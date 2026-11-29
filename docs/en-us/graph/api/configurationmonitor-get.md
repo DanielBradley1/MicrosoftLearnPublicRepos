@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/configurationmonitor-get?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2026-05-12 -->
+<!-- Sitemap-Last-Modified: 2026-11-17 -->
 
 # Get configurationMonitor
 
 Namespace: microsoft.graph
 
 Get the properties and relationships of a [configurationMonitor](https://learn.microsoft.com/en-us/graph/api/resources/configurationmonitor?view=graph-rest-1.0) object.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

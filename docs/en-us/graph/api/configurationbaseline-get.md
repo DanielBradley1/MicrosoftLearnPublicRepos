@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/configurationbaseline-get?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2026-09-05 -->
+<!-- Sitemap-Last-Modified: 2026-11-17 -->
 
 # Get configurationBaseline
 
 Namespace: microsoft.graph
 
 Read the properties and relationships of a [configurationBaseline](https://learn.microsoft.com/en-us/graph/api/resources/configurationbaseline?view=graph-rest-1.0) object that is attached to a specific monitor.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

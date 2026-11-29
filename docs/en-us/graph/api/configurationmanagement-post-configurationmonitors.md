@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/configurationmanagement-post-configurationmonitors?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2026-04-15 -->
+<!-- Sitemap-Last-Modified: 2026-11-17 -->
 
 # Create configurationMonitor
 
@@ -8,6 +8,8 @@ Namespace: microsoft.graph
 Create a new [configurationMonitor](https://learn.microsoft.com/en-us/graph/api/resources/configurationmonitor?view=graph-rest-1.0) object that runs periodically in the background at a scheduled frequency.
 
 You can create up to 30 **configurationMonitor** objects per tenant. Each monitor runs at a fixed interval of 6 hours and cannot be configured to run at any other frequency. An administrator can monitor up to 800 configuration resources per day per tenant across all monitors.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 
