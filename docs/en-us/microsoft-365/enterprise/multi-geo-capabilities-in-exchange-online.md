@@ -24,7 +24,7 @@ Exchange Online synchronizes the **PreferredDataLocation** property from Microso
 - When **PreferredDataLocation** is configured on a user with an existing mailbox, the mailbox is put into a relocation queue and automatically moved to the specified geo location.
 - When **PreferredDataLocation** is configured on a user without an existing mailbox, the mailbox is provisioned into the specified geo location when you provision the mailbox.
 - When **PreferredDataLocation** isn't specified on a user, the mailbox is provisioned in the central geo location when you provision the mailbox.
-- If the **PreferredDataLocation** code is incorrect \(for example, a typo of NAN instead of NAM\), the mailbox is provisioned in the central geo location.
+- If the **PreferredDataLocation** code is incorrect \(for example, a typo of NAN instead of NAM\), the mailbox is provisioned into the central geo location.
 
 Note
 
@@ -32,8 +32,8 @@ Multi-geo capabilities and Microsoft Teams regionally hosted meetings both use t
 
 ## Feature limitations for multi-geo in Exchange Online
 
-- Outlook for Mac users may experience a temporary loss of access to their Online Archive folder while you move their mailbox to a new geo location. This condition occurs when the user's the primary and archive mailboxes are in different geo locations, because cross-geo mailbox moves may complete at different times.
-- Users can't share *mailbox folders* across geo locations in Outlook on the web \(formerly known as Outlook Web App or OWA\). For example, a user in the European Union can't use Outlook on the web to open a shared folder in a mailbox that's located in the United States. However, Outlook on the Web users can open *other mailboxes* in different geo locations by using a separate browser window as described in [Open another person's mailbox in a separate browser window in Outlook Web App](https://support.office.com/article/A909AD30-E413-40B5-A487-0EA70B763081#__toc372210362).
+- Outlook for Mac users may experience a temporary loss of access to their Online Archive folder while you move their mailbox to a new geo location. This condition occurs when the user's primary and archive mailboxes are in different geo locations, because cross-geo mailbox moves may complete at different times.
+- Users can't share *mailbox folders* across geo locations in Outlook on the web \(formerly known as Outlook Web App or OWA\). For example, a user in the European Union \(EU\) can't use Outlook on the Web to open a shared folder in a mailbox that's located in the United States. However, Outlook on the Web users can open *other mailboxes* in different geo locations by using a separate browser window as described in [Open another person's mailbox in a separate browser window in Outlook Web App](https://support.office.com/article/A909AD30-E413-40B5-A487-0EA70B763081#__toc372210362).
 
   **Note**: Cross-geo mailbox folder sharing is supported in Outlook on Windows.
 - Public folders are supported in multi-geo organizations. However, the public folders must remain in the central geo location. You can't move public folders to satellite geo locations.
