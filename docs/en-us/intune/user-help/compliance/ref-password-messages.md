@@ -10,7 +10,9 @@
 - iOS/iPadOS
 - macOS
 
-This article lists the password-related messages you could receive from Intune Company Portal. These messages appear on devices during and after device enrollment, and enforce your organization's device password requirements. If you receive one or more of these messages, you may be blocked from accessing your org's network until you change your password settings. This article gives a brief description on how to fix your settings to meet each requirement. For more specific information about your organization's policies, contact your IT support person. Sign in to the [Company Portal website](https://go.microsoft.com/fwlink/?linkid=2010980) or app to find your organization's helpdesk information.
+This article lists the password-related messages you might receive from Intune Company Portal. These messages appear on devices during and after device enrollment, and enforce your organization's device password requirements. If you receive one or more of these messages, you might be blocked from accessing your organization's network until you change your password settings.
+
+This article gives a brief description of how to fix your settings to meet each requirement. For information about your organization's policies, contact your IT support person. Sign in to the [Company Portal website](https://go.microsoft.com/fwlink/?linkid=2010980) or app to find your organization's helpdesk information.
 
 Messages in this article are organized by operating system.
 
@@ -31,7 +33,7 @@ These password-related messages are sent to devices running Windows.
 
 ## iOS passcode messages
 
-These password-related messages are sent to iOS/iPadOS devices.
+These password-related messages are sent to iOS and iPadOS devices.
 
 | Message | How to fix |
 | --- | --- |
@@ -96,6 +98,6 @@ These password-related messages are sent to Android devices.
 | Password has expired. | Set a new password. Your organization requires you to change your password from time-to-time to keep your device secure. |
 | Your password was used too recently. | Create a brand new password. Your organization requires a certain amount of time to pass before you can reuse a password. |
 
-## Next steps
+## Next step
 
 For more information about password requirements, including how to change the password or screen lock on your device, see [Secure device with lock screen or password](https://learn.microsoft.com/en-us/intune/user-help/compliance/password-requirements).
