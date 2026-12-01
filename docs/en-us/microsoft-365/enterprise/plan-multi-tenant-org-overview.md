@@ -76,7 +76,8 @@ Use of the multitenant organization feature requires Microsoft Entra ID P1 licen
 The following are limitations of the multitenant organizations in Microsoft 365:
 
 - A maximum of 100 tenants in the multitenant organization is supported.
-- Microsoft Teams Rooms \(MTR\) aren't supported.
+- Microsoft Teams rooms on Windows can't initiate Microsoft Whiteboard and Powerpoint when joining from a member tenant.
+- Copilot recaps aren't supported in Microsoft Teams Rooms on Windows.
 - The ability to grant or revoke permission to receive notifications from other tenants and to switch between tenants isn't supported on mobile.
 - *People in your organization* links may not work for users from another tenant if their account had originally been a guest and they had previously accessed SharePoint resources.
 - It might take up to seven days for a user to appear in search once they've been synchronized. Contact Microsoft support if users aren't searchable after seven days.

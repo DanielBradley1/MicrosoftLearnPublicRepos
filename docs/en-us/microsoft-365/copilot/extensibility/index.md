@@ -9,7 +9,7 @@ Build and manage plugins for Microsoft 365 Copilot, from planning through publis
 
 ### Overview
 
-- [What is a plugin?](https://learn.microsoft.com/en-us/plugins/plugins-overview)
+- [What is a plugin?](https://learn.microsoft.com/en-us/plugins/overview)
 - [Compare plugins and Copilot-powered apps](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/overview)
 - [Browse the Copilot Plugin Catalog](https://aka.ms/CopilotPluginCatalog)
 

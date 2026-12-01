@@ -23,11 +23,11 @@ In the following figure, each dot represents a page that a user is requesting an
 
 As you can see from the diagram, the chances of any given user hitting a server with the cached version of their page are slim. Also, due to the large throughput and fact that the servers are shared between many sites, the cache doesn't last long since there is only so much space for caching available.
 
-For all of these reasons, relying on users getting cached objects is not an effective way to ensure a quality user experience and page load times in SharePoint.
+For all of these reasons, relying on users getting cached objects isn't an effective way to ensure a quality user experience and page load times in SharePoint.
 
 ## If we can't rely on the object cache to improve performance in SharePoint, what do we use instead?
 
-Since you shouldn't rely on caching in SharePoint, you should evaluate alternative design approaches for SharePoint customizations that use the object cache. This means using approaches for performance issues, which do not rely on the object caching in order to produce good results for users. This is described in some of the other articles in this series and includes:
+Since you shouldn't rely on caching in SharePoint, you should evaluate alternative design approaches for SharePoint customizations that use the object cache. This means using approaches for performance issues, which don't rely on the object caching to produce good results for users. This is described in some of the other articles in this series which include:
 
 - [Navigation options for SharePoint](https://learn.microsoft.com/en-us/microsoft-365/enterprise/navigation-options-for-sharepoint-online?view=o365-worldwide)
 - [Minification and bundling in SharePoint](https://learn.microsoft.com/en-us/microsoft-365/enterprise/minification-and-bundling-in-sharepoint-online?view=o365-worldwide)

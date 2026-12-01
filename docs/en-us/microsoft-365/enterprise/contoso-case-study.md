@@ -31,7 +31,7 @@ See these articles for the details:
   The Contoso infrastructure for Microsoft 365 Apps for enterprise deploys and automatically installs updates for the Microsoft Office suite of productivity software.
 - [Mobile device management](https://learn.microsoft.com/en-us/microsoft-365/enterprise/contoso-mdm?view=o365-worldwide)
 
-  With many roaming employees who have both company and personal smart phones and tablets, Contoso uses mobile device management to enroll and secure devices and their data and manage apps.
+  With many roaming employees who have both company and personal smart phones and tablets, Contoso uses mobile device management to enroll and secure devices and their data and to manage apps.
 - [Information protection](https://learn.microsoft.com/en-us/microsoft-365/enterprise/contoso-info-protect?view=o365-worldwide)
 
   To ensure that both common and high-value data are identified, labeled, and subject to layers of security, Contoso enforces its data-security policies with Microsoft 365 for enterprise information protection.

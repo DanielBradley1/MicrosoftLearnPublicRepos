@@ -44,6 +44,10 @@ Before you set up an admin-published FCC, make sure you have the following:
 - The authentication details your product requires, for example, an OAuth application with its client ID and client secret. Connectors that use OAuth 2.0 with Dynamic Client Registration \(DCR\) don't need a preregistered client.
 - An MCP server that exposes the tools required by the connector, with the necessary permissions in the source system.
 
+Note
+
+If the connector you're setting up requires an OAuth client app, register `https://teams.microsoft.com/api/platform/v1.0/oAuthRedirect` as an allowed redirect URI or authorization callback URL in the app's configuration with your OAuth provider. For more information, see [Troubleshoot MCP and API plugin authentication](https://learn.microsoft.com/en-us/plugins/plugin-authentication-troubleshooting).
+
 ## Set up an admin-published FCC
 
 To create an admin-published FCC for your organization:
@@ -99,7 +103,7 @@ The following connectors are published as admin-published FCCs. Check the connec
 | --- | --- | --- |
 | Benchling | `https://<tenant>.mcp.benchling.com/mcp` | OAuth 2.0 with Dynamic Client Registration \(DCR\) |
 | [Salesforce \(preview\)](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-admin-published-federated-connector) | `https://api.salesforce.com/platform/mcp/v1/platform/headless-360` | OAuth 2.0 \(client ID and secret\) |
-| ServiceNow | `https://<servicenowinstance>.service-now.com/sncapps/mcp-server/mcp/sn_itsm_mcp_server_itsm_default` | OAuth 2.0 \(client ID and secret\) |
+| [ServiceNow](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-admin-published-federated-connector) | `https://<servicenowinstance>.service-now.com/sncapps/mcp-server/mcp/sn_itsm_mcp_server_itsm_default` | OAuth 2.0 \(client ID and secret\) |
 | Snowflake | `https://{account}.snowflakecomputing.com/api/v2/databases/{database}/schemas/{schema}/mcp-servers/{name}` | OAuth 2.0 \(client ID and secret\) |
 
 ## Frequently asked questions

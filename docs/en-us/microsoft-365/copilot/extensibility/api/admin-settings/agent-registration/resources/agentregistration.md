@@ -32,7 +32,7 @@ Represents an agent registration containing metadata, endpoint configuration, an
 | `id` | String | Unique identifier for the agent registration. Inherited from [entity](https://learn.microsoft.com/en-us/graph/api/resources/entity). |
 | `lastPublishedBy` | String | The unique identifier of the last person to publish the agent. |
 | `managedByAppId` | String | Application identifier managing this agent. |
-| `originatingStore` | String | Name of the store or system where the agent originated. |
+| `originatingStore` | String | Name of the store or system where the agent originated. Required on create; must be non-null, non-empty, and contain at least one non-whitespace character. Reads of legacy registrations can return `null`. On update, omission or `null` preserves the stored value; an empty string is applied. |
 | `ownerIds` | String collection | List of owner identifiers for the agent. Either owners or `managedByAppId` is required. |
 | `sourceAgentId` | String | Original agent identifier from the source system. Required on create; must be non-null, non-empty, and contain at least one non-whitespace character. Reads of legacy registrations can return `null`. On update, omission or `null` preserves the stored value; an empty string is applied. |
 | `sourceCreatedDateTime` | DateTimeOffset | The date and time when the agent instance was created from source. |

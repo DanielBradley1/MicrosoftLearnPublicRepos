@@ -13,11 +13,11 @@ For more information about performance in SharePoint modern portals, see [Perfor
 
 ## Use the Page Diagnostics for SharePoint tool to analyze image optimization
 
-The Page Diagnostics for SharePoint tool is a browser extension for the new Microsoft Edge \([https://www.microsoft.com/edge](https://www.microsoft.com/edge)\) and Chrome browsers that analyzes both SharePoint modern portal and classic publishing site pages for SharePoint in Microsoft 365. The tool provides a report for each analyzed page showing how the page performs against a defined set of performance criteria. To install and learn about the Page Diagnostics for SharePoint tool, visit [Use the Page Diagnostics tool for SharePoint](https://learn.microsoft.com/en-us/microsoft-365/enterprise/page-diagnostics-for-spo?view=o365-worldwide).
+The Page Diagnostics for SharePoint tool is a browser extension for the new Microsoft Edge \([https://www.microsoft.com/edge](https://www.microsoft.com/edge)\) and Chrome browsers that analyzes both SharePoint modern portal and classic publishing site pages for SharePoint in Microsoft 365. The tool provides a report for each analyzed page, showing how the page performs against a defined set of performance criteria. To install and learn about the Page Diagnostics for SharePoint tool, visit [Use the Page Diagnostics tool for SharePoint](https://learn.microsoft.com/en-us/microsoft-365/enterprise/page-diagnostics-for-spo?view=o365-worldwide).
 
 Note
 
-The Page Diagnostics tool only works for SharePoint in Microsoft 365, and cannot be used on a SharePoint system page.
+The Page Diagnostics tool only works for SharePoint in Microsoft 365 and can't be used on a SharePoint system page.
 
 When you analyze a SharePoint modern site with the Page Diagnostics for SharePoint tool, you can see information about large images in the *Diagnostic tests* pane.
 

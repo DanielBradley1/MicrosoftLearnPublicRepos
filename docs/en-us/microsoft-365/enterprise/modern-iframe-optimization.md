@@ -3,7 +3,7 @@
 
 # Optimize iFrames in SharePoint modern and classic publishing site pages
 
-iFrames can be useful for previewing rich content such as videos or other media. However, because iFrames load a separate page within the SharePoint site page, content loaded in the iFrame could contain large images, videos or other elements that can contribute to overall page load times and that you cannot control on the page. This article will help you understand how to determine how iFrames in your pages affect user perceived latency, and how to remediate common issues.
+iFrames can be useful for previewing rich content such as videos or other media. However, because iFrames load a separate page within the SharePoint site page, content loaded in the iFrame could contain large images, videos, or other elements that can contribute to overall page load times and that you can't control on the page. This article will help you understand how to determine how iFrames in your pages affect user-perceived latency, and how to remediate common issues.
 
 Note
 
@@ -11,21 +11,21 @@ For more information about performance in SharePoint modern sites, see [Performa
 
 ## Use the Page Diagnostics for SharePoint tool to analyze web parts using iFrames
 
-The Page Diagnostics for SharePoint tool is a browser extension for the new [Microsoft Edge](https://www.microsoft.com/edge) and Chrome browsers that analyzes both SharePoint in Microsoft 365 modern portal and classic publishing site pages. The tool provides a report for each analyzed page showing how the page performs against a defined set of performance criteria. To install and learn about the Page Diagnostics for SharePoint tool, visit [Use the Page Diagnostics tool for SharePoint](https://learn.microsoft.com/en-us/microsoft-365/enterprise/page-diagnostics-for-spo?view=o365-worldwide).
+The Page Diagnostics for SharePoint tool is a browser extension for the new [Microsoft Edge](https://www.microsoft.com/edge) and Chrome browsers that analyzes both SharePoint in Microsoft 365 modern portal and classic publishing site pages. The tool provides a report for each analyzed page, showing how the page performs against a defined set of performance criteria. To install and learn about the Page Diagnostics for SharePoint tool, visit [Use the Page Diagnostics tool for SharePoint](https://learn.microsoft.com/en-us/microsoft-365/enterprise/page-diagnostics-for-spo?view=o365-worldwide).
 
 Note
 
-The Page Diagnostics tool only works for SharePoint in Microsoft 365, and cannot be used on a SharePoint system page.
+The Page Diagnostics tool only works for SharePoint in Microsoft 365 and can't be used on a SharePoint system page.
 
 When you analyze a SharePoint site page with the Page Diagnostics for SharePoint tool, you can see information about web parts containing iFrames in the *Diagnostic tests* pane. The baseline metric is the same for modern and classic pages.
 
 Possible results include:
 
-- **Attention required** \(red\): The page contains **three or more** web parts using iFrames
-- **Improvement opportunities** \(yellow\): The page contains **one or two** web parts using iFrames
-- **No action required** \(green\): The page contains no web parts using iFrames
+- **Attention required** \(red\): The page contains **three or more** web parts using iFrames.
+- **Improvement opportunities** \(yellow\): The page contains **one or two** web parts using iFrames.
+- **No action required** \(green\): The page contains no web parts using iFrames.
 
-If the **Web parts using iFrames detected** result appears in either the **Improvement opportunities** or **Attention required\)** section of the results, you can click the result to see the web parts that contain iFrames.
+If the **Web parts using iFrames detected** result appears in either the **Improvement opportunities** or **Attention required** section of the results, you can click the result to see the web parts that contain iFrames.
 
 ![Page Diagnostics tool results.](https://learn.microsoft.com/en-us/microsoft-365/media/modern-portal-optimization/pagediag-iframe-yellow.png?view=o365-worldwide)
 
@@ -33,13 +33,13 @@ If the **Web parts using iFrames detected** result appears in either the **Impro
 
 Use the **Web parts using iFrames detected** result in the Page Diagnostic tool to determine which web parts contain iFrames and may be contributing to slow page load times.
 
-iFrames are inherently slow because they load a separate external page including all associated content such as javascript, CSS and framework elements, potentially increasing the overhead of the site page by a factor of two or more.
+iFrames are inherently slow because they load a separate external page including all associated content such as javascript, CSS, and framework elements, potentially increasing the overhead of the site page by a factor of two or more.
 
 Follow the guidance below to ensure optimal use of iFrames.
 
-- When possible, use images instead of iFrames if the preview is small to begin with or non-interactive.
+- When possible, use images instead of iFrames if the preview is small to begin with or if it's non-interactive.
 - If iFrames must be used, minimize the number and/or move them out of the viewport.
-- Embedded Office files like Word, Excel and PowerPoint are interactive, but are slow to load. Image thumbnails with a link to the full document will often perform better.
+- Embedded Office files like Word, Excel, and PowerPoint are interactive but are slow to load. Image thumbnails with a link to the full document will often perform better.
 - Embedded YouTube videos and Twitter feeds tend to perform better in iFrames, but use these kinds of embeds judiciously.
 - Isolated web parts are a reasonable exception, but minimize their number and placement in the viewport.
 - If an iFrame is located out of the viewport, consider using an *IntersectionObserver* to delay rendering the iFrame until it comes into view.

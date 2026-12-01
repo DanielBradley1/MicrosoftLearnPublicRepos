@@ -5,7 +5,7 @@
 
 Agent Builder provides a simple interface for you to integrate knowledge sources to make your declarative agent more intelligent and context-aware. These knowledge sources ground your agent in enterprise data, public content, and user-specific information to enable it to deliver more accurate, relevant, and personalized responses.
 
-Agent Builder supports public websites, SharePoint and OneDrive content, Teams chats and meetings, Outlook email, embedded files, and Microsoft 365 Copilot connectors. Limits vary by source type.
+Agent Builder supports public websites, SharePoint and OneDrive content, Teams chats and meetings, Fabric, Outlook email, embedded files, and Microsoft 365 Copilot connectors. Limits vary by source type.
 
 | Knowledge source | Limit for each agent |
 | --- | --- |
@@ -14,6 +14,7 @@ Agent Builder supports public websites, SharePoint and OneDrive content, Teams c
 | SharePoint lists | One list |
 | OneDrive files | 50 files |
 | Teams chats and meetings | Five chats and five meetings |
+| Fabric | Uses Power BI content that the signed-in user can access. Individual item selection isn't available. |
 | Embedded files uploaded from your device | 20 files |
 | Microsoft 365 Copilot connectors | No documented numerical limit. Your organization's administrator must enable the connectors. |
 | Dynamics 365 and Power Apps data | No documented numerical limit. Your organization's administrator must enable **Business Applications in Work IQ**. |
@@ -37,7 +38,7 @@ If you use natural language to create your agent, Agent Builder adds knowledge s
 
 If you're configuring your agent manually, to add knowledge sources to your agent:
 
-1. In Microsoft 365 Copilot, choose **New agent** from the left pane, and choose **Skip to configure**.
+1. In Microsoft 365 Copilot, choose **New agent** from the left pane, and choose **Skip**.
 2. In the **Knowledge** section, use one of the following methods to add knowledge sources:
 
    - **Search** - Type keywords to search for items. Use this option to add sources such as email and Teams messages.
@@ -47,9 +48,11 @@ If you're configuring your agent manually, to add knowledge sources to your agen
 
 ![A screenshot of the Knowledge section of the Configure tab.](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/assets/images/agent-builder-screenshots/agent-builder-knowledge-configure.png)
 
+To enable Fabric, under **Work content**, turn on **Fabric**. Fabric isn't added through the **Knowledge** section.
+
 ## Verify your knowledge sources
 
-After you add knowledge sources, verify that they appear in the **Knowledge** section on the **Configure** tab. Then, on the **Try it** tab, ask a question whose answer is available in one of the sources and confirm that the response uses the expected information.
+After you add knowledge sources, verify that they appear in the **Knowledge** section on the **Configure** tab. Then, on the **Preview** tab, ask a question whose answer is available in one of the sources and confirm that the response uses the expected information.
 
 Newly uploaded SharePoint and OneDrive content might display a **Preparing** status. You can test the agent while a source is preparing, but the agent doesn't use that source in its responses until the source is ready.
 
@@ -116,7 +119,7 @@ The SharePoint picker might not show all the [communication sites](https://learn
 
 ### File readiness
 
-When you upload new files to SharePoint or OneDrive, it can take up to several minutes for the agent to include them in its response. You can still test your agent on the **Try it** tab if sources aren't ready. However, responses don't include information from the newly uploaded file until it's ready.
+When you upload new files to SharePoint or OneDrive, it can take up to several minutes for the agent to include them in its response. You can still test your agent on the **Preview** tab if sources aren't ready. However, responses don't include information from the newly uploaded file until it's ready.
 
 You can check the file readiness in the **Knowledge** section in the **Configure** tab; the file has the word "Preparing" next to it. When you rename or delete the underlying file uploaded to SharePoint or OneDrive, the agent picks up the changes. You can also select the refresh button on top of the **Knowledge** section to manually reload the state.
 
@@ -261,6 +264,14 @@ Availability of this capability depends on your license. For details, see [Micro
 Note
 
 People data acts as a personalization layer, enriching agent responses with context from Microsoft 365. It doesn't introduce new privacy risks, but it provides transparency and control for users and administrators.
+
+## Fabric
+
+Turn on Fabric to connect your agent to Fabric IQ. The agent can find and use Power BI content that the signed-in user can access to answer business questions.
+
+You don't select individual reports or semantic models. Fabric finds relevant Power BI content based on the user's question. Turning on Fabric doesn't grant access to additional content. Existing Power BI permissions, row-level security \(RLS\), and object-level security \(OLS\) continue to apply.
+
+Fabric provides read-only question answering and doesn't create, update, or delete Power BI content. For setup guidance and limitations, see [Use Fabric IQ in Microsoft 365 Agent Builder](https://learn.microsoft.com/en-us/fabric/iq/connectors/agent-builder-overview).
 
 ## Copilot connectors
 

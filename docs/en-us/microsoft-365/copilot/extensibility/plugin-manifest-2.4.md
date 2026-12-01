@@ -5,7 +5,7 @@
 
 Note
 
-This schema describes API and MCP plugins that provide actions to a declarative agent. It isn't the Microsoft 365 app manifest for the installable plugin package. See [Plugins and declarative agent actions](https://learn.microsoft.com/en-us/plugins/plugins-overview#plugins-and-declarative-agent-actions) for the manifest relationship. To assemble the installable package, see [Package your plugin](https://learn.microsoft.com/en-us/plugins/package-plugin).
+This schema describes API and MCP plugins that provide actions to a declarative agent. It isn't the Microsoft 365 app manifest for the installable plugin package. See [Plugins and declarative agent actions](https://learn.microsoft.com/en-us/plugins/overview#plugins-and-declarative-agent-actions) for the manifest relationship. To assemble the installable package, see [Package your plugin](https://learn.microsoft.com/en-us/plugins/package-plugin).
 
 API and MCP plugins enable declarative agents in Microsoft 365 Copilot to interact with MCP servers or REST APIs described by an [OpenAPI description](https://www.openapis.org/what-is-openapi). A plugin includes a plugin manifest file that provides metadata about the plugin, such as the plugin's name, description, and version. The plugin manifest also includes information about the plugin's capabilities, such as the MCP tools or APIs it supports and the operations it can perform.
 
@@ -451,15 +451,14 @@ The OpenAPI specification object contains the following properties.
 
 ```json
 {
-  "runtimes":
-  [
-    {  
+  "runtimes": [
+    {
       "type": "OpenApi",
       "auth": {
         "type": "None"
       },
       "spec": {
-        "url": "https://example.org/api/openapi.yaml",  
+        "url": "https://example.org/api/openapi.yaml"
       }
     }
   ]
@@ -612,6 +611,7 @@ Here's an example of a plugin manifest file that uses most of the manifest prope
 {
   "schema_version": "v2.4",
   "name_for_human": "Contoso Real Estate",
+  "namespace": "ContosoRealEstate",
   "description_for_human": "Find up-to-date, detailed real estate properties for sale on the market",
   "description_for_model": "Plugin for finding properties for sale. Use it whenever a user asks about real estate properties for sale on the market. This plugin can be used to search for properties in a particular city, and with a given number of bedrooms, bathrooms, and amenities.",
   "capabilities": {
@@ -839,7 +839,7 @@ Here's an example of a plugin manifest file that uses most of the manifest prope
     {
       "type": "OpenApi",
       "auth": {
-        "type": "none"
+        "type": "None"
       },
       "run_for_functions": [
         "getListings",
@@ -852,6 +852,9 @@ Here's an example of a plugin manifest file that uses most of the manifest prope
     },
     {
       "type": "LocalPlugin",
+      "auth": {
+        "type": "None"
+      },
       "run_for_functions": [
         "FillColor"
       ],
@@ -862,7 +865,7 @@ Here's an example of a plugin manifest file that uses most of the manifest prope
     {
       "type": "RemoteMCPServer",
       "auth": {
-        "type": "none"
+        "type": "None"
       },
       "run_for_functions": [
         "getWeather"

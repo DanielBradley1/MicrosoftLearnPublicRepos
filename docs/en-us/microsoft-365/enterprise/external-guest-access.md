@@ -26,11 +26,11 @@ If you have business processes or requirements around allowing collaboration wit
 
 ## Document, site, and team sharing with guest accounts
 
-Sharing documents, sites, and teams with people outside your organization uses *guest accounts*. Guest accounts are a type of account in Microsoft Entra ID that is managed through [Microsoft Entra B2B collaboration](https://learn.microsoft.com/en-us/entra/external-id/what-is-b2b). They can be used to share resources in your organization with anyone who has an email address, including people in [other Microsoft 365 cloud environments](#cross-cloud-sharing-and-meetings). You can manage guest accounts the same way you manage users in your organization. Guests don't require a license for most features of collaboration.
+Sharing documents, sites, and teams with people outside your organization uses *guest accounts*. Guest accounts are a type of account in Microsoft Entra ID that's managed through [Microsoft Entra B2B collaboration](https://learn.microsoft.com/en-us/entra/external-id/what-is-b2b). They can be used to share resources in your organization with anyone who has an email address, including people in [other Microsoft 365 cloud environments](#cross-cloud-sharing-and-meetings). You can manage guest accounts the same way you manage users in your organization. Guests don't require a license for most features of collaboration.
 
 Guests can only access resources that you specifically share with them.
 
-If the guest has a work or school account in another organization, or a Microsoft account, they can log in with their regular username and password. If they have a different type of account - such as a Gmail account - they can log in by using a one-time passcode that is sent to their email address.
+If the guest has a work or school account in another organization, or a Microsoft account, they can sign in with their regular username and password. If they have a different type of account - such as a Gmail account - they can sign in by using a one-time passcode that's sent to their email address.
 
 With guests you can:
 
@@ -52,7 +52,7 @@ For information about how to set up Microsoft 365 for collaboration with guests,
 
 Shared channels are a type of Teams channel that allows you to share with people outside the team, including people in other Microsoft 365 organizations. While shared channels is turned on by default in Teams, external collaboration with shared channels is disabled by default. External collaboration with shared channels uses [Microsoft Entra B2B direct connect](https://learn.microsoft.com/en-us/entra/external-id/b2b-direct-connect-overview) which allows you to add people from other Microsoft 365 organizations to Teams channels without the need for creating a guest account.
 
-Shared channels have a particular advantage over guest accounts in that they don't require external participants to switch accounts in the Teams desktop client or log into your organization. They can use their regular work or school account and access the channel directly.
+Shared channels have a particular advantage over guest accounts in that they don't require external participants to switch accounts in the Teams desktop client or sign in to your organization. They can use their regular work or school account and access the channel directly.
 
 Sharing channels with people outside your organization requires that your organization and the external organization both configure an organizational relationship in Microsoft Entra B2B Direct Connect.
 
@@ -66,7 +66,7 @@ For information about how to set up Microsoft 365 for external collaboration wit
 
 Users in your organization can chat, add users to meetings, and use audio or video conferencing in Teams with users in external Microsoft 365 organizations. By default, users in your organization can communicate in these ways with all other Microsoft 365 domains. People in other organizations can communicate in these ways with your users if they know the user's email address. You can allow or block specific domains or block all domains if you want to disable the feature.
 
-You can also allow users in your organization to communicate with people from outside your organization who are using Teams accounts that aren't managed by an organization, as well as Skype for Business \(online and on-premises\) and Skype users.
+You can also allow users in your organization to communicate with people from outside your organization who are using Teams accounts that aren't managed by an organization, and with Skype for Business \(online and on-premises\) and Skype users.
 
 Guest accounts aren't used as part of external chat and meetings. External participants remain signed in to their organization or to Skype and can communicate directly with people in your organization. They don't have access to your teams or channels.
 
@@ -79,13 +79,13 @@ For information about how to set up Microsoft 365 for external chat and meetings
 
 People from outside your organization can join meetings in the following ways:
 
-- If they're logged in to your organization with a guest account, they join meetings as a guest.
-- If they're logged in to a different organization with a work or school account, and both organizations trust each other in [external access](https://learn.microsoft.com/en-us/microsoftteams/manage-external-access) or are part of [cross-cloud meeting connection](https://learn.microsoft.com/en-us/microsoftteams/cross-cloud-meetings#add-a-new-cross-cloud-meeting-connection), they join meetings as an external participant.
+- If they're signed in to your organization with a guest account, they join meetings as a guest.
+- If they're signed in to a different organization with a work or school account, and both organizations trust each other in [external access](https://learn.microsoft.com/en-us/microsoftteams/manage-external-access) or are part of [cross-cloud meeting connection](https://learn.microsoft.com/en-us/microsoftteams/cross-cloud-meetings#add-a-new-cross-cloud-meeting-connection), they join meetings as an external participant.
 - If they're not a guest or external participant, they must join meetings anonymously.
 
-If the anonymous join setting is enabled for your organization, anonymous users can join a meeting using a meeting link that has been shared with them \(such as a link in the meeting invitation\). They're prompted to enter a display name of their choosing when joining the meeting anonymously. Depending on the lobby settings, the anonymous user may be automatically admitted to the meeting, or be added to a lobby where the meeting organizer \(or meeting participants with the presenter role\) can allow or deny access to the meeting.
+If the anonymous join setting is enabled for your organization, anonymous users can join a meeting using a meeting link that has been shared with them \(such as a link in the meeting invitation\). They're prompted to enter a display name of their choice when joining the meeting anonymously. Depending on the lobby settings, the anonymous user may be automatically admitted to the meeting, or be added to a lobby where the meeting organizer \(or meeting participants with the presenter role\) can allow or deny access to the meeting.
 
-It is not possible to verify the identity of anonymous users before, during or after the meeting.
+It's not possible to verify the identity of anonymous users before, during, or after the meeting.
 
 You can control anonymous users' ability to join meetings at the organization level and through meeting policy settings. For information about configuring anonymous join for meetings, see [Manage anonymous participant access to Teams meetings](https://learn.microsoft.com/en-us/microsoftteams/anonymous-users-in-meetings).
 

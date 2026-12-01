@@ -13,7 +13,7 @@ To connect to all services at once, see [Connect to all Microsoft 365 services i
 
 ## Microsoft Graph PowerShell cmdlets
 
-The [Microsoft Graph PowerShell](https://learn.microsoft.com/en-us/powershell/microsoftgraph/overview) for Graph cmdlet reference topics are in the Reference section of the Microsoft Graph PowerShell for Graph documentation.
+The Microsoft Graph PowerShell for Graph cmdlet reference topics are in the Reference section of the [Microsoft Graph PowerShell for Graph](https://learn.microsoft.com/en-us/powershell/microsoftgraph/overview) documentation.
 
 For Microsoft 365 PowerShell connection instructions, see [Connect to Microsoft 365 with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/connect-to-microsoft-365-powershell?view=o365-worldwide).
 
@@ -41,7 +41,7 @@ For connection instructions for Skype for Business Online PowerShell, see [Manag
 
 ## Security & Compliance PowerShell cmdlets
 
-The Security & Compliance Center cmdlet references are in the Reference section of the [Security & Compliance PowerShell documentation](https://learn.microsoft.com/en-us/powershell/exchange/scc-powershell).
+For Security & Compliance Center cmdlet references, see [Security & Compliance PowerShell documentation](https://learn.microsoft.com/en-us/powershell/exchange/scc-powershell).
 
 For connection instructions for Security & Compliance PowerShell, see [Connect to the Security & Compliance PowerShell](https://learn.microsoft.com/en-us/powershell/exchange/connect-to-scc-powershell).
 

@@ -83,8 +83,6 @@ The following example shows a request to retrieve data from SharePoint. The requ
 
 The following example shows the request.
 
-[▶ Try it in the Interactive Demo](https://aka.ms/copilot.dev?page=%2Fcopilot%2Fsearch-and-retrieval-api&query=How+to+setup+corporate+VPN%3F&expand=retrieval&submit=true)
-
 ```http
 POST https://graph.microsoft.com/beta/copilot/retrieval
 Content-Type: application/json
@@ -984,5 +982,4 @@ Content-Type: application/json
 ## Related content
 
 - [Overview of the Microsoft 365 Copilot Retrieval API](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/ai-services/retrieval/overview)
-- [Try with the Interactive Demo](https://aka.ms/copilot.dev?page=%2Fcopilot%2Fsearch-and-retrieval-api&query=How+to+setup+corporate+VPN%3F&expand=retrieval&submit=true)
 - [Batch requests](https://learn.microsoft.com/en-us/graph/json-batching)

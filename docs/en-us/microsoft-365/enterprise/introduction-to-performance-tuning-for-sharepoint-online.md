@@ -20,7 +20,7 @@ General benchmarking data tells us:
 
 - Most of the pages perform well on SharePoint.
 - Noncustomized pages load more quickly.
-- OneDrive, team sites and system pages, such as \_layouts, etc., are all quick to load.
+- OneDrive, team sites, and system pages, such as \_layouts, and so on, are all quick to load.
 - The slowest 1% of SharePoint pages take more than 5,000 milliseconds to load.
 
 One simple benchmark test you can use would be to measure performance by comparing the load time of your own portal against the load time of the OneDrive home page as it uses few customized features. This step is often the first step Support asks you to complete when troubleshooting network performance issues.
@@ -29,17 +29,17 @@ One simple benchmark test you can use would be to measure performance by compari
 
 A site admin, Site Owner, Editor, or Contributor belong to another security groups, have more permissions, and therefore have extra elements that SharePoint loads on a page.
 
-This scenario is applicable to SharePoint on-premises and SharePoint in Microsoft 365, but in an on-premises scenario the differences can't be as easily noticed as in SharePoint in Microsoft 365.
+This scenario is applicable to SharePoint on-premises and SharePoint in Microsoft 365, but in an on-premises scenario, the differences can't be as easily noticed as in SharePoint in Microsoft 365.
 
-In order to correctly evaluate how a page performs for users, you should use a standard user account to avoid loading the authoring controls and extra traffic related to security groups.
+To correctly evaluate how a page performs for users, you should use a standard user account to avoid loading the authoring controls and extra traffic related to security groups.
 
 ## Connection categories for performance tuning
 
 You can categorize the connections between the server and the user into three main components. Consider these components when designing SharePoint pages for insight into load times.
 
-- **Server** The servers that Microsoft hosts in datacenters.
-- **Network** The Microsoft network, the Internet, and your on-premises network between the datacenter and your users.
-- **Browser** Where the page is loaded.
+- **Server**: The servers that Microsoft hosts in datacenters.
+- **Network**: The Microsoft network, the internet, and your on-premises network between the datacenter and your users.
+- **Browser**: Where the page is loaded.
 
 Within these three connections, there are typically five reasons that cause 95% of slow pages. Each of these reasons is discussed in this article:
 
@@ -47,7 +47,7 @@ Within these three connections, there are typically five reasons that cause 95% 
 - Content roll-up
 - Large files
 - Many requests to the server
-- Web Part processing
+- Web part processing
 
 ### Server connection
 
@@ -79,7 +79,7 @@ With on-premises SharePoint that doesn't make use of a WAN, you can use a high-s
 With SharePoint in Microsoft 365, there are a few more factors to consider; for example:
 
 - The Microsoft network
-- The Internet
+- The internet
 - The Internet Service Provider \(ISP\)
 
 Regardless of which version of SharePoint \(and which network\) you're using, things that typically cause the network to be busy include:
@@ -88,7 +88,7 @@ Regardless of which version of SharePoint \(and which network\) you're using, th
 - Many files
 - Large physical distance to the server
 
-One feature that you can use in SharePoint in Microsoft 365 is the Microsoft 365 CDN \(Content Delivery Network\). A CDN is basically a distributed collection of servers deployed across multiple datacenters. With a CDN, content on pages can be hosted on a server close to the client even if the client is far away from the originating SharePoint server. Microsoft will be using this feature more in the future to store local instances of pages that can't be customized, for example the SharePoint admin home page. For more information about CDNs, see [Content delivery networks](https://learn.microsoft.com/en-us/microsoft-365/enterprise/content-delivery-networks?view=o365-worldwide).
+One feature that you can use in SharePoint in Microsoft 365 is the Microsoft 365 CDN \(Content Delivery Network\). A CDN is basically a distributed collection of servers deployed across multiple datacenters. With a CDN, content on pages can be hosted on a server close to the client even if the client is far away from the originating SharePoint server. Microsoft will be using this feature more in the future to store local instances of pages that can't be customized, for example, the SharePoint admin home page. For more information about CDNs, see [Content delivery networks](https://learn.microsoft.com/en-us/microsoft-365/enterprise/content-delivery-networks?view=o365-worldwide).
 
 Something that you need to be aware of but have no control over is the connection speed of your ISP. A simple speed test tool tells you the connection speed.
 

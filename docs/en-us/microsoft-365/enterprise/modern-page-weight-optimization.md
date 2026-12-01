@@ -3,7 +3,7 @@
 
 # Optimize page weight in SharePoint modern site pages
 
-SharePoint modern site pages contain serialized code that is required to render page content of the page, including images, text, objects in the content area underneath navigation/command bars and other HTML code that forms the framework of the page. Page weight is a measurement of this HTML code, and should be limited to ensure optimal page load times.
+SharePoint modern site pages contain a serialized code that's required to render page content of the page, including images, text, objects in the content area underneath navigation/command bars and other HTML code that forms the framework of the page. Page weight is a measurement of this HTML code and should be limited to ensure optimal page load times.
 
 This article will help you understand how to reduce page weight in your modern site pages.
 
@@ -13,11 +13,11 @@ For more information about performance in SharePoint modern portals, see [Perfor
 
 ## Use the Page Diagnostics for SharePoint tool to analyze page weight
 
-The Page Diagnostics for SharePoint tool is a browser extension for the new Microsoft Edge \([https://www.microsoft.com/edge](https://www.microsoft.com/edge)\) and Chrome browsers that analyzes both SharePoint modern portal and classic publishing site pages. The tool provides a report for each analyzed page showing how the page performs against a defined set of performance criteria. To install and learn about the Page Diagnostics for SharePoint tool, visit [Use the Page Diagnostics tool for SharePoint](https://learn.microsoft.com/en-us/microsoft-365/enterprise/page-diagnostics-for-spo?view=o365-worldwide).
+The Page Diagnostics for SharePoint tool is a browser extension for the new Microsoft Edge \([https://www.microsoft.com/edge](https://www.microsoft.com/edge)\) and Chrome browsers that analyzes both SharePoint modern portal and classic publishing site pages. The tool provides a report for each analyzed page, showing how the page performs against a defined set of performance criteria. To install and learn about the Page Diagnostics for SharePoint tool, visit [Use the Page Diagnostics tool for SharePoint](https://learn.microsoft.com/en-us/microsoft-365/enterprise/page-diagnostics-for-spo?view=o365-worldwide).
 
 Note
 
-The Page Diagnostics tool only works for SharePoint in Microsoft 365, and cannot be used on a SharePoint system page.
+The Page Diagnostics tool only works for SharePoint in Microsoft 365 and can't be used on a SharePoint system page.
 
 When you analyze a SharePoint site page with the Page Diagnostics for SharePoint tool, you can see information about page in the **Page weight under 500KB** result of the *Diagnostic tests* pane. The result will appear in green if the page weight is under the baseline value, and red if the page weight exceeds the baseline value.
 

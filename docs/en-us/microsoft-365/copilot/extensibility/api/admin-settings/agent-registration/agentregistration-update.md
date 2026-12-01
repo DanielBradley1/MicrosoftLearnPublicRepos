@@ -54,7 +54,7 @@ Properties that you don't include in the request retain their existing values.
 | `displayName` | String | Display name for the agent instance. Optional. |
 | `lastPublishedBy` | String | The unique identifier of the last person to publish the agent. Optional. |
 | `managedByAppId` | String | Application identifier managing this agent. Optional. |
-| `originatingStore` | String | Name of the store or system where the agent originated. Optional. |
+| `originatingStore` | String | Name of the store or system where the agent originated. Optional. Omitting this property or supplying `null` preserves the stored value. Supplying an empty string updates the stored value to an empty string. |
 | `ownerIds` | String collection | List of owner identifiers for the agent. Optional. |
 | `sourceAgentId` | String | Original agent identifier from the source system. Optional. Omitting this property or supplying `null` preserves the stored value. Supplying an empty string updates the stored value to an empty string. |
 | `sourceLastModifiedDateTime` | DateTimeOffset | The date and time when the agent instance was last modified from source. Optional. |
