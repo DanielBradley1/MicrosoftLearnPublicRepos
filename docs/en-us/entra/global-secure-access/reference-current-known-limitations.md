@@ -281,7 +281,7 @@ Known limitations for access controls include:
 - Only the Global Secure Access client for Windows \(version 1.8.239.0 or later\) supports Universal CAE. On other platforms, the Global Secure Access client uses regular access tokens.
 - Microsoft Entra ID issues short-lived tokens for Global Secure Access. A Universal CAE access token lasts 60 to 90 minutes and supports near real-time revocation.
 - It takes approximately two to five minutes for the Microsoft Entra ID signal to reach the Global Secure Access client and prompt the user to reauthenticate.
-- The Global Secure Access client prompts the user three times to authenticate, with a 2-minute grace period each time. This means that the entire CAE flow includes 4-5 minutes to signal the Global Secure Access client, then up to a 6-minute grace period, resulting in a disconnect after approximately 10 minutes.
+- After a CAE event is detected, the Global Secure Access client prompts the user separately for each of the enabled tunnels \(Internet Access, Private Access, and Microsoft Traffic\). Each tunnel re-authentication event has a 2-minute grace period to allow the user to complete the re-authentication flows with Microsoft Entra.
 
 ## Traffic forwarding profile limitations
 

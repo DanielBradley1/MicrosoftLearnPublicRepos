@@ -72,7 +72,7 @@ Don't apply **Every time strict \(preview\)** to Office 365 applications or broa
 
 Important
 
-Select **Every time strict \(preview\)**. The **Every time** option does not apply to Global Secure Access private applications.
+Select **Every time strict \(preview\)** for Global Secure Access private applications. The **Every time strict \(preview\)** control supports the 5-minute enforcement in Global Secure Access. The **Every time** option only works when access tokens expire, which would mean that the user will be re-authenticated only once every 60-90 minutes, upon expiration of the access token.
 
 ## Test with an enforced pilot
 

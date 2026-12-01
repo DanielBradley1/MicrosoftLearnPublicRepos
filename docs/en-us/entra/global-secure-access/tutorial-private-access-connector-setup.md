@@ -21,7 +21,7 @@ This video covers most steps across the Private Access tutorials including conne
 
 ## Background
 
-Before enabling Microsoft Entra Private Access policies, you should validate your test environment and deploy at least one Private Network Connector. The connector is the outbound bridge between Microsoft's service edge and your internal resources.
+Before configuring any Microsoft Entra Private Access applications, you should validate your test environment meets the prerequisites and deploy at least one Private Network Connector. The connector is the bridge between Microsoft's service edge and your internal resources and uses only outbound connectivity from your internal network.
 
 ## Key concepts
 
@@ -50,16 +50,11 @@ You need both components before proceeding: \(1\) a connector server and \(2\) a
 3. Select **Download connector service**.
 4. Copy the downloaded package to your connector server \(if you didn't download it directly\).
 5. On the connector server, run the installer with local administrator privileges.
-6. Complete sign-in when prompted using an account with the Global Admin role.
-
-Note
-
-You only need Global Admin to register the first Private Network Connector in a tenant. Subsequent connector registrations can be done with the Application Admin role.
-
+6. Complete sign-in when prompted using an account with the Application Admin role.
 7. Wait for installation and registration to complete.
 8. Run the Connector Diagnostics to verify proper connectivity and function.
 
-   - Default location is `C:/Program Files/Microsoft Entra Private Network Connector/ConnectorDiagnosticsTool.exe`.
+   - You can launch of the Connector Diagnostics from the system tray or directly from `C:/Program Files/Microsoft Entra Private Network Connector/ConnectorDiagnosticsTool.exe`.
 
 ![Screenshot that shows connector health check results with successful connectivity.](https://learn.microsoft.com/en-us/entra/global-secure-access/media/tutorial-private-access-connector-setup/connector-health-check.png)
 
@@ -67,7 +62,7 @@ You only need Global Admin to register the first Private Network Connector in a 
 
 1. Return to **Global Secure Access** > **Connect** > **Connectors and sensors**.
 2. Confirm your newly installed connector appears in the connector list.
-3. Verify connector health/status shows as **Active**.
+3. Verify connector status shows as **Active**.
 4. Open the connector details and confirm key metadata such as:
 
    - Machine Name

@@ -55,7 +55,7 @@ If you don't want to publish an entire network segment \(for example, you're not
 4. Select the **Connector group** created in the connector setup tutorial from the dropdown menu.
 5. Select **Save** to create your Quick Access app without any network segments configured yet.
 6. Navigate to **Quick Access** > **Network access properties**.
-7. Select **Create application segment** and enter the following:
+7. Select **Add Quick Access application segment** and enter the following:
 
    - **Destination type:** Select **IP address range \(CIDR\)**
    - **Starting address:** Enter the network starting address \(for example, `10.0.0.0`\)

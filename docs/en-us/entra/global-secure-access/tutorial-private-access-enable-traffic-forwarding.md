@@ -30,22 +30,22 @@ Enabling the forwarding profile alone doesn't grant access to every private reso
 
 1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com/) as a **Global Secure Access Administrator**.
 2. Browse to **Global Secure Access > Connect > Traffic forwarding**.
-3. Enable the **Private Access profile** by selecting the checkbox.
+3. If the banner **Traffic Forwarding Profiles v2 is here** is visible, select **Switch to v2** then click **Okay** to confirm.
+4. Select **Private access traffic forwarding profile**.
+5. Set **Status** to **Enable** and click **Save**.
 
 ### Step 2: Assign users and groups
 
-1. On the **Traffic forwarding** page, locate the **Private access profile** section.
-2. Under **User and group assignments**, select **View**.
-3. Under **Assigned**, select **0 users, 0 groups assigned**.
-4. Select **Add user/group**.
-5. Search for and select the users or groups you want to include.
-6. Select **Assign**.
+1. Continuing on the **Edit Private access traffic forwarding profile** page, select **Assignments**.
+2. Next to **User and device assignments**, select **View**.
+3. Select **Selected users and devices** then click **Okay**.
+4. Select **0 users, 0 groups, 0 devices assigned**.
+5. Search for and select the users or groups you want to include, then click **Select**.
+6. Click **Save**.
 
 Note
 
 For POC testing, consider creating a dedicated security group containing only your test users.
-
-![Screenshot showing the Private Access traffic forwarding profile assignment page.](https://learn.microsoft.com/en-us/entra/global-secure-access/media/tutorial-private-access-enable-traffic-forwarding/enable-private-access-profile.png)
 
 Note
 
