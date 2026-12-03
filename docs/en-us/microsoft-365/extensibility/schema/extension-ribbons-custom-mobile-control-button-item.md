@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-custom-mobile-control-button-item?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-custom-mobile-control-button-item?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # extensionRibbonsCustomMobileControlButtonItem object
 
@@ -7,7 +7,7 @@ Defines the controls in the group. Only mobile buttons are supported.
 
 Properties that reference this object type:
 
-- [root.extensions.ribbons.tabs.customMobileRibbonGroups.controls](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-custom-mobile-group-item?view=m365-app-1.30#controls-property)
+- [root.extensions.ribbons.tabs.customMobileRibbonGroups.controls](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-custom-mobile-group-item?view=m365-app-1.31#controls-property)
 
 ## Syntax
 
@@ -128,7 +128,7 @@ Maximum string length: 32.
 
 Specifies the label on the control.
 
-This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.30).
+This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.31).
 
 **Type**  
 string
@@ -147,7 +147,7 @@ Maximum string length: 32.
 Specifies the icons that will appear on the control depending on the dimensions and DPI of the mobile device screen. There must be exactly 9 icons.
 
 **Type**  
-Array of [extensionCustomMobileIcon](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-custom-mobile-icon?view=m365-app-1.30)
+Array of [extensionCustomMobileIcon](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-custom-mobile-icon?view=m365-app-1.31)
 
 **Required**  
 ✅

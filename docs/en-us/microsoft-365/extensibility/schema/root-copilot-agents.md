@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-copilot-agents?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-copilot-agents?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # root.copilotAgents object
 
@@ -11,7 +11,7 @@ Custom engine agents support in Microsoft 365 Copilot is currently in public pre
 
 Properties that reference this object type:
 
-- [root.copilotAgents](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root?view=m365-app-1.30#copilotAgents-property)
+- [root.copilotAgents](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root?view=m365-app-1.31#copilotAgents-property)
 
 ## Syntax
 
@@ -419,7 +419,7 @@ Array of objects that each define a declarative agent.
 The `declarativeAgents` property is required if `customEngineAgents` is not specified.
 
 **Type**  
-Array of [declarativeAgentRef](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/declarative-agent-ref?view=m365-app-1.30)
+Array of [declarativeAgentRef](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/declarative-agent-ref?view=m365-app-1.31)
 
 **Required**  
 —
@@ -435,7 +435,7 @@ Minimum array items: 1. Maximum array items: 1.
 Array of objects that each define a declarative agent.
 
 **Type**  
-Array of [declarativeAgentRef](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/declarative-agent-ref?view=m365-app-1.30)
+Array of [declarativeAgentRef](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/declarative-agent-ref?view=m365-app-1.31)
 
 **Required**  
 ✅
@@ -453,7 +453,7 @@ Array of objects that each define a custom engine agent.
 The `customEngineAgents` property is required if `declarativeAgents` is not specified.
 
 **Type**  
-Array of [customEngineAgents](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-copilot-agents-custom-engine-agents?view=m365-app-1.30)
+Array of [customEngineAgents](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-copilot-agents-custom-engine-agents?view=m365-app-1.31)
 
 **Required**  
 —

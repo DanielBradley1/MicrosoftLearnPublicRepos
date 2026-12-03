@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-developer?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-developer?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # root.developer object
 
@@ -9,7 +9,7 @@ Specifies information about the developer and their business. For Teams Store ap
 
 Properties that reference this object type:
 
-- [root.developer](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root?view=m365-app-1.30#developer-property)
+- [root.developer](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root?view=m365-app-1.31#developer-property)
 
 ## Syntax
 
@@ -294,7 +294,7 @@ The string must start with `http://` or `https://`.
 App developer's contact information.
 
 **Type**  
-[contactInfo](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-developer-contact-info?view=m365-app-1.30)
+[contactInfo](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-developer-contact-info?view=m365-app-1.31)
 
 **Required**  
 —

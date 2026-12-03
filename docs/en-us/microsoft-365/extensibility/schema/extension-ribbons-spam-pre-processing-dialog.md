@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-spam-pre-processing-dialog?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-spam-pre-processing-dialog?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # extensionRibbonsSpamPreProcessingDialog object
 
@@ -7,7 +7,7 @@ Configures the preprocessing dialog of an [integrated spam-reporting](https://le
 
 Properties that reference this object type:
 
-- [root.extensions.ribbons.spamPreProcessingDialog](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-array?view=m365-app-1.30#spamPreProcessingDialog-property)
+- [root.extensions.ribbons.spamPreProcessingDialog](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-array?view=m365-app-1.31#spamPreProcessingDialog-property)
 
 ## Syntax
 
@@ -344,7 +344,7 @@ Maximum string length: 128.
 
 Specifies the custom title of the preprocessing dialog of a spam-reporting add-in.
 
-This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.30).
+This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.31).
 
 **Type**  
 string
@@ -378,7 +378,7 @@ Maximum string length: 250.
 
 Specifies the custom text that appears in the preprocessing dialog of a spam-reporting add-in.
 
-This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.30).
+This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.31).
 
 **Type**  
 string
@@ -413,7 +413,7 @@ Default value: `false`.
 Specifies up to five options that a user can select from the preprocessing dialog to provide a reason for reporting a message.
 
 **Type**  
-[spamReportingOptions](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-spam-pre-processing-dialog-spam-reporting-options?view=m365-app-1.30)
+[spamReportingOptions](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-spam-pre-processing-dialog-spam-reporting-options?view=m365-app-1.31)
 
 **Required**  
 —
@@ -444,7 +444,7 @@ Maximum string length: 128.
 
 Adds a text box to the preprocessing dialog for users to provide additional information on the message they're reporting. The string provided in this property appears above the text box.
 
-This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.30).
+This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.31).
 
 **Type**  
 string
@@ -463,7 +463,7 @@ Maximum string length: 128.
 Configures a link to provide informational resources to a user. In the preprocessing dialog, the link appears below the text provided in `spamPreProcessingDialog.description`.
 
 **Type**  
-[spamMoreInfo](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-spam-pre-processing-dialog-spam-more-info?view=m365-app-1.30)
+[spamMoreInfo](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-spam-pre-processing-dialog-spam-more-info?view=m365-app-1.31)
 
 **Required**  
 —

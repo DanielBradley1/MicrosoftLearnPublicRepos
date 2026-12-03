@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-subscription-offer?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-subscription-offer?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # root.subscriptionOffer object
 
@@ -7,7 +7,7 @@ Specifies the SaaS offer associated with your app.
 
 Properties that reference this object type:
 
-- [root.subscriptionOffer](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root?view=m365-app-1.30#subscriptionOffer-property)
+- [root.subscriptionOffer](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root?view=m365-app-1.31#subscriptionOffer-property)
 
 ## Syntax
 

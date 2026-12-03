@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-runtimes-array?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-09-30 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-runtimes-array?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # extensionRuntimesArray object
 
@@ -7,7 +7,7 @@ The `extensions.runtimes` array configures the sets of runtimes and actions that
 
 Properties that reference this object type:
 
-- [root.extensions.runtimes](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/element-extensions?view=m365-app-1.30#runtimes-property)
+- [root.extensions.runtimes](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/element-extensions?view=m365-app-1.31#runtimes-property)
 
 ## Syntax
 
@@ -509,7 +509,7 @@ Properties that reference this object type:
 Specifies the scopes, formFactors, and Office JavaScript library requirement sets that must be supported on the Office client in order for the runtime to be included in the add-in. For more information, see [Specify Office Add-in requirements in the unified manifest for Microsoft 365](https://learn.microsoft.com/en-us/office/dev/add-ins/develop/requirements-property-unified-manifest).
 
 **Type**  
-[requirementsExtensionElement](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.30)
+[requirementsExtensionElement](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.31)
 
 **Required**  
 —
@@ -557,7 +557,7 @@ Allowed values: `general`.
 Specifies the location of code for the runtime. Based on `runtime.type`, add-ins can use either a JavaScript file or an HTML page with an embedded `script` tag that specifies the URL of a JavaScript file. Both URLs are necessary in situations where the `runtime.type` is uncertain.
 
 **Type**  
-[extensionRuntimeCode](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-runtime-code?view=m365-app-1.30)
+[extensionRuntimeCode](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-runtime-code?view=m365-app-1.31)
 
 **Required**  
 ✅
@@ -572,7 +572,7 @@ Specifies the location of code for the runtime. Based on `runtime.type`, add-ins
 
 Specifies the lifetime of the runtime. The possible values are the following:
 
-`short` \(default\): Doesn't preserve state across executions. It enables an [Outlook add-in to process unsolicited messages](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-spam-pre-processing-dialog?view=m365-app-1.30).
+`short` \(default\): Doesn't preserve state across executions. It enables an [Outlook add-in to process unsolicited messages](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-spam-pre-processing-dialog?view=m365-app-1.31).
 
 `long` : Preserves the state across executions, allowing the add-in to run indefinitely. For example, task pane code will continue running even when the user closes the task pane. It can also be shared across different features of your add-in. See [Configure your Office Add-in to use a shared JavaScript runtime](https://learn.microsoft.com/en-us/office/dev/add-ins/develop/configure-your-add-in-to-use-a-shared-runtime) for details.
 
@@ -593,7 +593,7 @@ Allowed values: `short`, `long`.
 Specifies the set of actions supported by the runtime. An action is either running a JavaScript function or opening a view such as a task pane.
 
 **Type**  
-Array of [extensionRuntimesActionsItem](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-runtimes-actions-item?view=m365-app-1.30)
+Array of [extensionRuntimesActionsItem](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-runtimes-actions-item?view=m365-app-1.31)
 
 **Required**  
 —
@@ -609,7 +609,7 @@ Minimum array items: 1. Maximum array items: 150.
 Specifies the set of actions supported by the runtime. An action is either running a JavaScript function or opening a view such as a task pane.
 
 **Type**  
-Array of [extensionRuntimesActionsItem](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-runtimes-actions-item?view=m365-app-1.30)
+Array of [extensionRuntimesActionsItem](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-runtimes-actions-item?view=m365-app-1.31)
 
 **Required**  
 —
@@ -623,7 +623,7 @@ Minimum array items: 1. Maximum array items: 20.
 #### customFunctions
 
 **Type**  
-[extensionCustomFunctions](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-custom-functions?view=m365-app-1.30)
+[extensionCustomFunctions](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-custom-functions?view=m365-app-1.31)
 
 **Required**  
 —

@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-array?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-array?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # extensionRibbonsArray object
 
@@ -7,7 +7,7 @@ The `extensions.ribbons` property provides the ability to add [add-in commands](
 
 Properties that reference this object type:
 
-- [root.extensions.ribbons](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/element-extensions?view=m365-app-1.30#ribbons-property)
+- [root.extensions.ribbons](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/element-extensions?view=m365-app-1.31#ribbons-property)
 
 ## Syntax
 
@@ -634,7 +634,7 @@ Properties that reference this object type:
 Specifies the scopes, formFactors, and Office JavaScript library requirement sets that must be supported on the Office client in order for the ribbon customization to appear. For more information, see [Specify Office Add-in requirements in the unified manifest for Microsoft 365](https://learn.microsoft.com/en-us/office/dev/add-ins/develop/requirements-property-unified-manifest).
 
 **Type**  
-[requirementsExtensionElement](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.30)
+[requirementsExtensionElement](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.31)
 
 **Required**  
 —
@@ -744,7 +744,7 @@ Allowed values: `mailRead`, `mailCompose`, `meetingDetailsOrganizer`, `meetingDe
 Configures custom tabs or customized built-in tabs on the Office application ribbon.
 
 **Type**  
-Array of [extensionRibbonsArrayTabsItem](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-array-tabs-item?view=m365-app-1.30)
+Array of [extensionRibbonsArrayTabsItem](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-array-tabs-item?view=m365-app-1.31)
 
 **Required**  
 ✅
@@ -760,7 +760,7 @@ Maximum array items: 20.
 Configures the button of an [integrated spam-reporting](https://learn.microsoft.com/en-us/office/dev/add-ins/outlook/spam-reporting) add-in in Outlook. Must configure if `spamReportingOverride` is specified in the `extensions.ribbons.contexts` array.
 
 **Type**  
-Array of [extensionRibbonsArrayFixedControlItem](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-array-fixed-control-item?view=m365-app-1.30)
+Array of [extensionRibbonsArrayFixedControlItem](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-array-fixed-control-item?view=m365-app-1.31)
 
 **Required**  
 —
@@ -776,7 +776,7 @@ Minimum array items: 1. Maximum array items: 1.
 Configures the button of an [integrated spam-reporting](https://learn.microsoft.com/en-us/office/dev/add-ins/outlook/spam-reporting) add-in in Outlook. Must configure if `spamReportingOverride` is specified in the `extensions.ribbons.contexts` array.
 
 **Type**  
-Array of [extensionRibbonsArrayFixedControlItem](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-array-fixed-control-item?view=m365-app-1.30)
+Array of [extensionRibbonsArrayFixedControlItem](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-array-fixed-control-item?view=m365-app-1.31)
 
 **Required**  
 —
@@ -792,7 +792,7 @@ Array of [extensionRibbonsArrayFixedControlItem](https://learn.microsoft.com/en-
 Configures the preprocessing dialog of an [integrated spam-reporting](https://learn.microsoft.com/en-us/office/dev/add-ins/outlook/spam-reporting) add-in in Outlook.
 
 **Type**  
-[extensionRibbonsSpamPreProcessingDialog](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-spam-pre-processing-dialog?view=m365-app-1.30)
+[extensionRibbonsSpamPreProcessingDialog](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-spam-pre-processing-dialog?view=m365-app-1.31)
 
 **Required**  
 —

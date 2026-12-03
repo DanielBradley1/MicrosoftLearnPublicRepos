@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-authorization-microsoft-entra-configuration?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-authorization-microsoft-entra-configuration?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # root.composeExtensions.authorization.microsoftEntraConfiguration object
 
@@ -7,7 +7,7 @@ Object capturing details needed to do microsoftEntra auth flow. Applicable only 
 
 Properties that reference this object type:
 
-- [root.composeExtensions.authorization.microsoftEntraConfiguration](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-authorization?view=m365-app-1.30#microsoftEntraConfiguration-property)
+- [root.composeExtensions.authorization.microsoftEntraConfiguration](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-authorization?view=m365-app-1.31#microsoftEntraConfiguration-property)
 
 ## Syntax
 

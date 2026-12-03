@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/enum?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/enum?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # enum object
 
@@ -7,7 +7,7 @@ Array of custom defined enum objects.
 
 Properties that reference this object type:
 
-- [root.extensions.runtimes.customFunctions.enums](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-custom-functions?view=m365-app-1.30#enums-property)
+- [root.extensions.runtimes.customFunctions.enums](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-custom-functions?view=m365-app-1.31#enums-property)
 
 ## Syntax
 
@@ -131,7 +131,7 @@ Allowed values: `number`, `string`.
 Array that defines the constants for the enum.
 
 **Type**  
-Array of [values](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/enum-values?view=m365-app-1.30)
+Array of [values](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/enum-values?view=m365-app-1.31)
 
 **Required**  
 ✅

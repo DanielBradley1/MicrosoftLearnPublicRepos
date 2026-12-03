@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-localization-info?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-localization-info?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # root.localizationInfo object
 
@@ -7,7 +7,7 @@ Allows the specification of a default language, and pointers to additional langu
 
 Properties that reference this object type:
 
-- [root.localizationInfo](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root?view=m365-app-1.30#localizationInfo-property)
+- [root.localizationInfo](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root?view=m365-app-1.31#localizationInfo-property)
 
 ## Syntax
 
@@ -109,7 +109,7 @@ Maximum string length: 2048.
 An array of objects, each with properties to specify additional language translations.
 
 **Type**  
-Array of [additionalLanguages](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-localization-info-additional-languages?view=m365-app-1.30)
+Array of [additionalLanguages](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-localization-info-additional-languages?view=m365-app-1.31)
 
 **Required**  
 —

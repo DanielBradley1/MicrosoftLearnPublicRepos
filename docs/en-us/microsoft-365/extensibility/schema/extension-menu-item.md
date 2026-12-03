@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-menu-item?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-menu-item?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # extensionMenuItem object
 
@@ -7,7 +7,7 @@ The title used for the top of the callout.
 
 Properties that reference this object type:
 
-- [root.extensions.contextMenus.menus](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-context-menu-array?view=m365-app-1.30#menus-property)
+- [root.extensions.contextMenus.menus](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-context-menu-array?view=m365-app-1.31#menus-property)
 
 ## Syntax
 
@@ -284,7 +284,7 @@ Allowed values: `text`, `cell`.
 #### controls
 
 **Type**  
-Array of [extensionCommonCustomGroupControlsItem](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-custom-group-controls-item?view=m365-app-1.30)
+Array of [extensionCommonCustomGroupControlsItem](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-custom-group-controls-item?view=m365-app-1.31)
 
 **Required**  
 ✅

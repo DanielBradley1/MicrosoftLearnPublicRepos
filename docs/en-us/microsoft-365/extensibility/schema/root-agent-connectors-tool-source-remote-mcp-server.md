@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-agent-connectors-tool-source-remote-mcp-server?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-10-28 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-agent-connectors-tool-source-remote-mcp-server?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # root.agentConnectors.toolSource.remoteMcpServer object
 
@@ -7,7 +7,7 @@ Adds support for connectors that leverage a Remote MCP Server as the source of d
 
 Properties that reference this object type:
 
-- [root.agentConnectors.toolSource.remoteMcpServer](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-agent-connectors-tool-source?view=m365-app-1.30#remoteMcpServer-property)
+- [root.agentConnectors.toolSource.remoteMcpServer](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-agent-connectors-tool-source?view=m365-app-1.31#remoteMcpServer-property)
 
 ## Syntax
 
@@ -485,7 +485,7 @@ Configuration for MCP tool descriptions, either by file reference or inline cont
 To enable dynamic tool discovery, omit the [mcpToolDescription](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-agent-connectors-tool-source-remote-mcp-server-mcp-tool-description) property from your `remoteMcpServer` configuration.
 
 **Type**  
-[mcpToolDescription](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-agent-connectors-tool-source-remote-mcp-server-mcp-tool-description?view=m365-app-1.30)
+[mcpToolDescription](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-agent-connectors-tool-source-remote-mcp-server-mcp-tool-description?view=m365-app-1.31)
 
 **Required**  
 —
@@ -503,7 +503,7 @@ Configuration for MCP tool descriptions, either by file reference or inline cont
 To enable dynamic tool discovery, omit the [mcpToolDescription](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-agent-connectors-tool-source-remote-mcp-server-mcp-tool-description) property from your `remoteMcpServer` configuration.
 
 **Type**  
-[mcpToolDescription](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-agent-connectors-tool-source-remote-mcp-server-mcp-tool-description?view=m365-app-1.30)
+[mcpToolDescription](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-agent-connectors-tool-source-remote-mcp-server-mcp-tool-description?view=m365-app-1.31)
 
 **Required**  
 —
@@ -519,7 +519,7 @@ To enable dynamic tool discovery, omit the [mcpToolDescription](https://learn.mi
 Configuration for MCP tool descriptions, either by file reference or inline content \(but not both\). When this property is present it indicates that dynamic discovery will not be used.
 
 **Type**  
-[mcpToolDescription](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-agent-connectors-tool-source-remote-mcp-server-mcp-tool-description?view=m365-app-1.30)
+[mcpToolDescription](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-agent-connectors-tool-source-remote-mcp-server-mcp-tool-description?view=m365-app-1.31)
 
 **Required**  
 ✅
@@ -535,7 +535,7 @@ Configuration for MCP tool descriptions, either by file reference or inline cont
 Authorization configuration for connecting to the local MCP server. The design mirrors that of [API plugin manifests](https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/api-plugin-manifest-2.3).
 
 **Type**  
-[authorization](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-agent-connectors-tool-source-remote-mcp-server-authorization?view=m365-app-1.30)
+[authorization](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-agent-connectors-tool-source-remote-mcp-server-authorization?view=m365-app-1.31)
 
 **Required**  
 —

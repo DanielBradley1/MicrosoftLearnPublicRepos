@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-content-runtime-array?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-content-runtime-array?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # extensionContentRuntimeArray object
 
@@ -7,7 +7,7 @@ Defines the configuration for embedded content runtimes in Excel or PowerPoint d
 
 Properties that reference this object type:
 
-- [root.extensions.contentRuntimes](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/element-extensions?view=m365-app-1.30#contentRuntimes-property)
+- [root.extensions.contentRuntimes](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/element-extensions?view=m365-app-1.31#contentRuntimes-property)
 
 ## Syntax
 
@@ -160,7 +160,7 @@ Properties that reference this object type:
 #### requirements
 
 **Type**  
-[requirementsExtensionElement](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.30)
+[requirementsExtensionElement](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.31)
 
 **Required**  
 —
@@ -176,7 +176,7 @@ Properties that reference this object type:
 Specifies the Office requirement sets for content add-in runtime. If the user's Office version doesn't support the specified requirements, the component will not be available in that client.
 
 **Type**  
-[requirementsExtensionElement](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.30)
+[requirementsExtensionElement](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.31)
 
 **Required**  
 —
@@ -206,7 +206,7 @@ Maximum string length: 64.
 #### code
 
 **Type**  
-[extensionRuntimeCode](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-runtime-code?view=m365-app-1.30)
+[extensionRuntimeCode](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-runtime-code?view=m365-app-1.31)
 
 **Required**  
 ✅
@@ -222,7 +222,7 @@ Maximum string length: 64.
 Specifies the location of code for this runtime. Depending on the runtime.type, add-ins use either a JavaScript file or an HTML page with an embedded <script> tag that specifies the URL of a JavaScript file.
 
 **Type**  
-[extensionRuntimeCode](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-runtime-code?view=m365-app-1.30)
+[extensionRuntimeCode](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-runtime-code?view=m365-app-1.31)
 
 **Required**  
 ✅

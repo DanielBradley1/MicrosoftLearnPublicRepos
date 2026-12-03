@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-shortcut?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-shortcut?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # extensionShortcut object
 
@@ -7,7 +7,7 @@ Array of mappings from actions to the key combinations that invoke the actions.
 
 Properties that reference this object type:
 
-- [root.extensions.keyboardShortcuts.shortcuts](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-keyboard-shortcut?view=m365-app-1.30#shortcuts-property)
+- [root.extensions.keyboardShortcuts.shortcuts](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-keyboard-shortcut?view=m365-app-1.31#shortcuts-property)
 
 ## Syntax
 
@@ -53,7 +53,7 @@ Properties that reference this object type:
 #### key
 
 **Type**  
-[extensionKeyCombination](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-key-combination?view=m365-app-1.30)
+[extensionKeyCombination](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-key-combination?view=m365-app-1.31)
 
 **Required**  
 ✅

@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/declarative-agent-ref?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/declarative-agent-ref?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # declarativeAgentRef object
 
@@ -7,7 +7,7 @@ Declarative agents are customizations of Microsoft 365 Copilot that run on the s
 
 Properties that reference this object type:
 
-- [root.copilotAgents.declarativeAgents](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-copilot-agents?view=m365-app-1.30#declarativeAgents-property)
+- [root.copilotAgents.declarativeAgents](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-copilot-agents?view=m365-app-1.31#declarativeAgents-property)
 
 ## Syntax
 

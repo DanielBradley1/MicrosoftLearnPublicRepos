@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/enum-values?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/enum-values?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # enum.values object
 
@@ -7,7 +7,7 @@ Array that defines the constants for the enum.
 
 Properties that reference this object type:
 
-- [root.extensions.runtimes.customFunctions.enums.values](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/enum?view=m365-app-1.30#values-property)
+- [root.extensions.runtimes.customFunctions.enums.values](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/enum?view=m365-app-1.31#values-property)
 
 ## Syntax
 
@@ -62,7 +62,7 @@ Properties that reference this object type:
 
 A brief description of the constant.
 
-This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.30).
+This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.31).
 
 **Type**  
 string
@@ -112,7 +112,7 @@ string
 
 Additional information about the constant, intended to provide more context or details.
 
-This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.30).
+This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.31).
 
 **Type**  
 string

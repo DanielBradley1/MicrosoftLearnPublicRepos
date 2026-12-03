@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # extensionAlternateVersionsArray object
 
@@ -7,7 +7,7 @@ The `extensions.alternates` property is used to hide or prioritize specific in-m
 
 Properties that reference this object type:
 
-- [root.extensions.alternates](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/element-extensions?view=m365-app-1.30#alternates-property)
+- [root.extensions.alternates](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/element-extensions?view=m365-app-1.31#alternates-property)
 
 ## Syntax
 
@@ -765,7 +765,7 @@ Properties that reference this object type:
 Specifies the scopes, formFactors, and Office JavaScript library requirement sets that must be supported on the Office client in order for the `hide`, `prefer`, or `alternateIcons` properties to take effect. For more information, see [Specify Office Add-in requirements in the unified manifest for Microsoft 365](https://learn.microsoft.com/en-us/office/dev/add-ins/develop/requirements-property-unified-manifest).
 
 **Type**  
-[requirementsExtensionElement](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.30)
+[requirementsExtensionElement](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.31)
 
 **Required**  
 —
@@ -781,7 +781,7 @@ Specifies the scopes, formFactors, and Office JavaScript library requirement set
 Specifies an equivalent COM add-in or VSTO add-in that should be used in Office on Windows instead of the Office Web Add-in.
 
 **Type**  
-[prefer](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-prefer?view=m365-app-1.30)
+[prefer](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-prefer?view=m365-app-1.31)
 
 **Required**  
 —
@@ -797,7 +797,7 @@ Specifies an equivalent COM add-in or VSTO add-in that should be used in Office 
 Configures how to hide another add-in that you've published whenever the add-in is installed, so users don't see both in the Microsoft 365 UI. For example, use this property when you've previously published an add-in that uses the old XML app manifest and you're replacing it with a version that uses the new JSON app manifest.
 
 **Type**  
-[hide](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-hide?view=m365-app-1.30)
+[hide](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-hide?view=m365-app-1.31)
 
 **Required**  
 —
@@ -813,7 +813,7 @@ Configures how to hide another add-in that you've published whenever the add-in 
 For future use. We are working on a system that will enable Office Add-ins that use the unified manifest for Microsoft 365 to be installable on older or non-subscription Office versions or platforms that do not directly support the unified manifest. That system will use this object to specify the icons that represent the add-in Office Add-in in the add-in insertion UX and the vertical task pane tab bar. For more information, see [Office Add-ins with the unified app manifest for Microsoft 365 - Client and platform support](https://learn.microsoft.com/en-us/office/dev/add-ins/develop/unified-manifest-overview#client-and-platform-support).
 
 **Type**  
-[alternateIcons](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-alternate-icons?view=m365-app-1.30)
+[alternateIcons](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-alternate-icons?view=m365-app-1.31)
 
 **Required**  
 ✅
@@ -829,7 +829,7 @@ For future use. We are working on a system that will enable Office Add-ins that 
 For future use. We are working on a system that will enable Office Add-ins that use the unified manifest for Microsoft 365 to be installable on older or non-subscription Office versions or platforms that do not directly support the unified manifest. That system will use this object to specify the icons that represent the add-in Office Add-in in the add-in insertion UX and the vertical task pane tab bar. For more information, see [Office Add-ins with the unified app manifest for Microsoft 365 - Client and platform support](https://learn.microsoft.com/en-us/office/dev/add-ins/develop/unified-manifest-overview#client-and-platform-support).
 
 **Type**  
-[alternateIcons](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-alternate-icons?view=m365-app-1.30)
+[alternateIcons](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-alternate-icons?view=m365-app-1.31)
 
 **Required**  
 —
@@ -845,7 +845,7 @@ For future use. We are working on a system that will enable Office Add-ins that 
 For future use. We are working on a system that will make Office Add-ins that use the unified manifest for Microsoft 365 installable on older or non-subscription Office versions or platforms that do not directly support the unified manifest. That system will use this object to specify the icons that represent the add-in Office Add-in in the add-in insertion UX and the vertical task pane tab bar. For more information, see [Office Add-ins with the unified app manifest for Microsoft 365 - Client and platform support](https://learn.microsoft.com/en-us/office/dev/add-ins/develop/unified-manifest-overview#client-and-platform-support).
 
 **Type**  
-[alternateIcons](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-alternate-icons?view=m365-app-1.30)
+[alternateIcons](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-alternate-icons?view=m365-app-1.31)
 
 **Required**  
 —

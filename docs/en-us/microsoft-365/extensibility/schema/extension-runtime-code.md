@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-runtime-code?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-runtime-code?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # extensionRuntimeCode object
 
@@ -7,12 +7,12 @@ Specifies the location of code for the runtime. Based on `runtime.type`, add-ins
 
 Properties that reference this object type:
 
-- [root.extensions.contentRuntimes.code](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-content-runtime-array?view=m365-app-1.30#code-property)
-- [root.extensions.runtimes.code](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-runtimes-array?view=m365-app-1.30#code-property)
+- [root.extensions.contentRuntimes.code](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-content-runtime-array?view=m365-app-1.31#code-property)
+- [root.extensions.runtimes.code](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-runtimes-array?view=m365-app-1.31#code-property)
 
 Properties that reference this object type:
 
-- [root.extensions.runtimes.code](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-runtimes-array?view=m365-app-1.30#code-property)
+- [root.extensions.runtimes.code](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-runtimes-array?view=m365-app-1.31#code-property)
 
 ## Syntax
 
@@ -82,7 +82,7 @@ Properties that reference this object type:
 
 Specifies the URL of the web page that contains an embedded `script` tag, which specifies the URL of a JavaScript file \(to be loaded in a [browser-based runtime](https://learn.microsoft.com/en-us/office/dev/add-ins/testing/runtimes#browser-runtime)\).
 
-This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.30).
+This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.31).
 
 **Type**  
 string
@@ -100,7 +100,7 @@ The string must start with `https://`.
 
 Specifies the URL of the web page that contains an embedded `script` tag, which specifies the URL of a JavaScript file \(to be loaded in a [browser-based runtime](https://learn.microsoft.com/en-us/office/dev/add-ins/testing/runtimes#browser-runtime)\).
 
-This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.30).
+This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.31).
 
 **Type**  
 string
@@ -118,7 +118,7 @@ The string must start with `http://` or `https://`.
 
 Specifies the URL of the JavaScript file to be loaded in [JavaScript-only runtime](https://learn.microsoft.com/en-us/office/dev/add-ins/testing/runtimes#javascript-only-runtime).
 
-This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.30).
+This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.31).
 
 **Type**  
 string
@@ -136,7 +136,7 @@ The string must start with `https://`.
 
 Specifies the URL of the JavaScript file to be loaded in [JavaScript-only runtime](https://learn.microsoft.com/en-us/office/dev/add-ins/testing/runtimes#javascript-only-runtime).
 
-This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.30).
+This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.31).
 
 **Type**  
 string

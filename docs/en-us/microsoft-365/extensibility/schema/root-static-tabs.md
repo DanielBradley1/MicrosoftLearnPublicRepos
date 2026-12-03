@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-static-tabs?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-10-28 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-static-tabs?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # root.staticTabs object
 
@@ -7,7 +7,7 @@ A set of tabs that may be 'pinned' by default, without the user adding them manu
 
 Properties that reference this object type:
 
-- [root.staticTabs](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root?view=m365-app-1.30#staticTabs-property)
+- [root.staticTabs](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root?view=m365-app-1.31#staticTabs-property)
 
 ## Syntax
 
@@ -524,7 +524,7 @@ Maximum string length: 64.
 
 The display name of the tab.
 
-This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.30).
+This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.31).
 
 **Type**  
 string
@@ -655,7 +655,7 @@ Allowed values: `desktop`, `mobile`, `teamsMeetingDevices`.
 Runtime requirements for the tab to function properly in the Microsoft 365 host application. If one or more of the requirements aren't supported by the runtime host, the host won't load the tab.
 
 **Type**  
-[elementRequirementSet](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/element-requirement-set?view=m365-app-1.30)
+[elementRequirementSet](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/element-requirement-set?view=m365-app-1.31)
 
 **Required**  
 —

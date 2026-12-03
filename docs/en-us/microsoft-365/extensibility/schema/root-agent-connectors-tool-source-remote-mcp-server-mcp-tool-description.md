@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-agent-connectors-tool-source-remote-mcp-server-mcp-tool-description?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-agent-connectors-tool-source-remote-mcp-server-mcp-tool-description?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # root.agentConnectors.toolSource.remoteMcpServer.mcpToolDescription object
 
@@ -7,7 +7,7 @@ Configuration for MCP tool descriptions, either by file reference or inline cont
 
 Properties that reference this object type:
 
-- [root.agentConnectors.toolSource.remoteMcpServer.mcpToolDescription](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-agent-connectors-tool-source-remote-mcp-server?view=m365-app-1.30#mcpToolDescription-property)
+- [root.agentConnectors.toolSource.remoteMcpServer.mcpToolDescription](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-agent-connectors-tool-source-remote-mcp-server?view=m365-app-1.31#mcpToolDescription-property)
 
 ## Syntax
 

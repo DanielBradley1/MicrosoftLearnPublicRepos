@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-hide-custom-office-addin?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-hide-custom-office-addin?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # extensionAlternateVersionsArray.hide.customOfficeAddin object
 
@@ -7,7 +7,7 @@ Configures how to hide an in-market add-in that isn't distributed through AppSou
 
 Properties that reference this object type:
 
-- [root.extensions.alternates.hide.customOfficeAddin](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-hide?view=m365-app-1.30#customOfficeAddin-property)
+- [root.extensions.alternates.hide.customOfficeAddin](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-hide?view=m365-app-1.31#customOfficeAddin-property)
 
 ## Syntax
 

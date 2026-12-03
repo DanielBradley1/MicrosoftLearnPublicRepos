@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-configurable-tabs?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-configurable-tabs?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # root.configurableTabs object
 
@@ -7,7 +7,7 @@ These are tabs users can optionally add to their channels and 1:1 or group chats
 
 Properties that reference this object type:
 
-- [root.configurableTabs](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root?view=m365-app-1.30#configurableTabs-property)
+- [root.configurableTabs](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root?view=m365-app-1.31#configurableTabs-property)
 
 ## Syntax
 
@@ -445,7 +445,7 @@ Properties that reference this object type:
 
 #### id
 
-A unique identifier for the tab. Used when defining one-way and mutual app capability dependencies under [elementRelationshipSet](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-element-relationship-set?view=m365-app-1.30). This id must be unique within the app manifest.
+A unique identifier for the tab. Used when defining one-way and mutual app capability dependencies under [elementRelationshipSet](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-element-relationship-set?view=m365-app-1.31). This id must be unique within the app manifest.
 
 **Type**  
 string

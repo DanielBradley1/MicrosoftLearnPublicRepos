@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/task-info?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/task-info?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # taskInfo object
 
@@ -7,9 +7,9 @@ Task module to be launched when fetch task set to false.
 
 Properties that reference this object type:
 
-- [root.bots.configuration.groupChat.taskInfo](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots-configuration-group-chat?view=m365-app-1.30#taskInfo-property)
-- [root.bots.configuration.team.taskInfo](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots-configuration-team?view=m365-app-1.30#taskInfo-property)
-- [root.composeExtensions.commands.taskInfo](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-commands?view=m365-app-1.30#taskInfo-property)
+- [root.bots.configuration.groupChat.taskInfo](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots-configuration-group-chat?view=m365-app-1.31#taskInfo-property)
+- [root.bots.configuration.team.taskInfo](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots-configuration-team?view=m365-app-1.31#taskInfo-property)
+- [root.composeExtensions.commands.taskInfo](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-commands?view=m365-app-1.31#taskInfo-property)
 
 ## Syntax
 
@@ -133,7 +133,7 @@ Properties that reference this object type:
 
 Initial dialog title.
 
-This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.30).
+This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.31).
 
 **Type**  
 string

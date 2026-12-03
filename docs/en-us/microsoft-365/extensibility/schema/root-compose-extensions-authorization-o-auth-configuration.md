@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-authorization-o-auth-configuration?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-authorization-o-auth-configuration?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # root.composeExtensions.authorization.oAuthConfiguration object
 
@@ -7,7 +7,7 @@ Object capturing details needed to match the application's OAuth configuration f
 
 Properties that reference this object type:
 
-- [root.composeExtensions.authorization.oAuthConfiguration](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-authorization?view=m365-app-1.30#oAuthConfiguration-property)
+- [root.composeExtensions.authorization.oAuthConfiguration](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-authorization?view=m365-app-1.31#oAuthConfiguration-property)
 
 ## Syntax
 

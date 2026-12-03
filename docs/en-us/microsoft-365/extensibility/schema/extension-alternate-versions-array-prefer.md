@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-prefer?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-prefer?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # extensionAlternateVersionsArray.prefer object
 
@@ -7,7 +7,7 @@ Specifies an equivalent COM add-in or VSTO add-in that must be used in place of 
 
 Properties that reference this object type:
 
-- [root.extensions.alternates.prefer](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array?view=m365-app-1.30#prefer-property)
+- [root.extensions.alternates.prefer](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array?view=m365-app-1.31#prefer-property)
 
 ## Syntax
 
@@ -92,7 +92,7 @@ Properties that reference this object type:
 Specifies a COM or VSTO add-in that must be used in place of the Microsoft 365 Web Add-in for Windows.
 
 **Type**  
-[comAddin](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-prefer-com-addin?view=m365-app-1.30)
+[comAddin](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-prefer-com-addin?view=m365-app-1.31)
 
 **Required**  
 —
@@ -106,7 +106,7 @@ Specifies a COM or VSTO add-in that must be used in place of the Microsoft 365 W
 #### xllCustomFunctions
 
 **Type**  
-[extensionXllCustomFunctions](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-xll-custom-functions?view=m365-app-1.30)
+[extensionXllCustomFunctions](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-xll-custom-functions?view=m365-app-1.31)
 
 **Required**  
 —

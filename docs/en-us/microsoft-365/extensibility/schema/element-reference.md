@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/element-reference?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/element-reference?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # elementReference object
 
@@ -7,8 +7,8 @@ Describes an app capability \(`element`\) in an `elementRelationshipSet`.
 
 Properties that reference this object type:
 
-- [root.elementRelationshipSet.oneWayDependencies.dependsOn](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/one-way-dependency?view=m365-app-1.30#dependsOn-property)
-- [root.elementRelationshipSet.oneWayDependencies.element](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/one-way-dependency?view=m365-app-1.30#element-property)
+- [root.elementRelationshipSet.oneWayDependencies.dependsOn](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/one-way-dependency?view=m365-app-1.31#dependsOn-property)
+- [root.elementRelationshipSet.oneWayDependencies.element](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/one-way-dependency?view=m365-app-1.31#element-property)
 
 ## Syntax
 

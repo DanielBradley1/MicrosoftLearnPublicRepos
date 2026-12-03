@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/one-way-dependency?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/one-way-dependency?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # oneWayDependency object
 
@@ -7,7 +7,7 @@ Describes the unidirectional dependency of one app capability \(X\) to another \
 
 Properties that reference this object type:
 
-- [root.elementRelationshipSet.oneWayDependencies](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-element-relationship-set?view=m365-app-1.30#oneWayDependencies-property)
+- [root.elementRelationshipSet.oneWayDependencies](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-element-relationship-set?view=m365-app-1.31#oneWayDependencies-property)
 
 ## Syntax
 
@@ -66,7 +66,7 @@ Properties that reference this object type:
 Represents an individual app capability \(represented by [`element`](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/element-reference)\) that has a one-way runtime dependency on another capability being loaded.
 
 **Type**  
-[elementReference](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/element-reference?view=m365-app-1.30)
+[elementReference](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/element-reference?view=m365-app-1.31)
 
 **Required**  
 ✅
@@ -82,7 +82,7 @@ Represents an individual app capability \(represented by [`element`](https://lea
 Defines one or more app capabilities \(each represented by [`element`](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/element-reference)\) required for the specified `element` to load.
 
 **Type**  
-Array of [elementReference](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/element-reference?view=m365-app-1.30)
+Array of [elementReference](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/element-reference?view=m365-app-1.31)
 
 **Required**  
 ✅

@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-auto-run-events-array-events?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-12 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-auto-run-events-array-events?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # extensionAutoRunEventsArray.events object
 
@@ -7,7 +7,7 @@ Configures the event that cause actions in an Outlook Add-in to run automaticall
 
 Properties that reference this object type:
 
-- [root.extensions.autoRunEvents.events](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-auto-run-events-array?view=m365-app-1.30#events-property)
+- [root.extensions.autoRunEvents.events](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-auto-run-events-array?view=m365-app-1.31#events-property)
 
 ## Syntax
 
@@ -262,7 +262,7 @@ Maximum string length: 64.
 Configures how Outlook responds to the event. Specify one of the supported values in the `options` object: `sendMode` or `headerName`.
 
 **Type**  
-[options](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-auto-run-events-array-events-options?view=m365-app-1.30)
+[options](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-auto-run-events-array-events-options?view=m365-app-1.31)
 
 **Required**  
 —

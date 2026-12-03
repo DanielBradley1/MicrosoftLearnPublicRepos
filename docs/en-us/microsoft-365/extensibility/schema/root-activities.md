@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-activities?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-activities?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # root.activities object
 
@@ -7,7 +7,7 @@ Defines the notifications your app posts to the user's [activity feed](https://l
 
 Properties that reference this object type:
 
-- [root.activities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root?view=m365-app-1.30#activities-property)
+- [root.activities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root?view=m365-app-1.31#activities-property)
 
 ## Syntax
 
@@ -368,7 +368,7 @@ Properties that reference this object type:
 Array of objects representing activity notifications that your app can post to a user's activity feed in Teams. The `systemDefault` activity type is a reserved value and invalid for use.
 
 **Type**  
-Array of [activityTypes](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-activities-activity-types?view=m365-app-1.30)
+Array of [activityTypes](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-activities-activity-types?view=m365-app-1.31)
 
 **Required**  
 —
@@ -384,7 +384,7 @@ Maximum array items: 128.
 Specify the customized icons that your app can post to a users activity feed
 
 **Type**  
-Array of [activityIcons](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-activities-activity-icons?view=m365-app-1.30)
+Array of [activityIcons](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-activities-activity-icons?view=m365-app-1.31)
 
 **Required**  
 —

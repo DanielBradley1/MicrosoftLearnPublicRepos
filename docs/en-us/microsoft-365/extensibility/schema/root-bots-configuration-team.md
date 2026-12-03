@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots-configuration-team?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots-configuration-team?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # root.bots.configuration.team object
 
@@ -7,7 +7,7 @@ Dialog configuration info for bot in team scope
 
 Properties that reference this object type:
 
-- [root.bots.configuration.team](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots-configuration?view=m365-app-1.30#team-property)
+- [root.bots.configuration.team](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots-configuration?view=m365-app-1.31#team-property)
 
 ## Syntax
 
@@ -97,7 +97,7 @@ Default value: `False`.
 The dialog to preload when you use a bot.
 
 **Type**  
-[taskInfo](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/task-info?view=m365-app-1.30)
+[taskInfo](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/task-info?view=m365-app-1.31)
 
 **Required**  
 —

@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-agent-connectors-tool-source?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-10-28 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-agent-connectors-tool-source?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # root.agentConnectors.toolSource object
 
@@ -7,7 +7,7 @@ Configuration details for connectors that provide tools for agents, either via a
 
 Properties that reference this object type:
 
-- [root.agentConnectors.toolSource](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-agent-connectors?view=m365-app-1.30#toolSource-property)
+- [root.agentConnectors.toolSource](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-agent-connectors?view=m365-app-1.31#toolSource-property)
 
 ## Syntax
 
@@ -649,7 +649,7 @@ Properties that reference this object type:
 Configuration details for connectors that leverage a Plugin Manifest. Either both id and file properties must be provided \(for external plugin reference\), or only the description property must be provided \(for inline plugin manifest\).
 
 **Type**  
-[plugin](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-agent-connectors-tool-source-plugin?view=m365-app-1.30)
+[plugin](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-agent-connectors-tool-source-plugin?view=m365-app-1.31)
 
 **Required**  
 —
@@ -665,7 +665,7 @@ Configuration details for connectors that leverage a Plugin Manifest. Either bot
 Adds support for connectors that leverage a Remote MCP Server as the source of data.
 
 **Type**  
-[remoteMcpServer](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-agent-connectors-tool-source-remote-mcp-server?view=m365-app-1.30)
+[remoteMcpServer](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-agent-connectors-tool-source-remote-mcp-server?view=m365-app-1.31)
 
 **Required**  
 —
@@ -681,7 +681,7 @@ Adds support for connectors that leverage a Remote MCP Server as the source of d
 Adds support for connectors that leverage a local MCP Server as the source of data.
 
 **Type**  
-[localMcpServer](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-agent-connectors-tool-source-local-mcp-server?view=m365-app-1.30)
+[localMcpServer](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-agent-connectors-tool-source-local-mcp-server?view=m365-app-1.31)
 
 **Required**  
 —
@@ -697,7 +697,7 @@ Adds support for connectors that leverage a local MCP Server as the source of da
 Adds support for connectors backed by an HTTP API described by an OpenAPI description, such as a Power Platform connector. The OpenAPI description is not carried in the app package; it is resolved at runtime from the connector identity supplied in the authorization referenceId.
 
 **Type**  
-[openApiConnector](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-agent-connectors-tool-source-open-api-connector?view=m365-app-1.30)
+[openApiConnector](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-agent-connectors-tool-source-open-api-connector?view=m365-app-1.31)
 
 **Required**  
 —

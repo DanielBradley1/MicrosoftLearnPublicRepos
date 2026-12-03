@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-context-menu-array?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-context-menu-array?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # extensionContextMenuArray object
 
@@ -7,7 +7,7 @@ Specifies the context menus for your extension. A context menu is a shortcut men
 
 Properties that reference this object type:
 
-- [root.extensions.contextMenus](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/element-extensions?view=m365-app-1.30#contextMenus-property)
+- [root.extensions.contextMenus](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/element-extensions?view=m365-app-1.31#contextMenus-property)
 
 ## Syntax
 
@@ -67,7 +67,7 @@ Properties that reference this object type:
 #### requirements
 
 **Type**  
-[requirementsExtensionElement](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.30)
+[requirementsExtensionElement](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.31)
 
 **Required**  
 —
@@ -83,7 +83,7 @@ Properties that reference this object type:
 Configures the context menus. Minimum size is 1.
 
 **Type**  
-Array of [extensionMenuItem](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-menu-item?view=m365-app-1.30)
+Array of [extensionMenuItem](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-menu-item?view=m365-app-1.31)
 
 **Required**  
 ✅

@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-key-combination?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-key-combination?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # extensionKeyCombination object
 
@@ -7,7 +7,7 @@
 
 Properties that reference this object type:
 
-- [root.extensions.keyboardShortcuts.shortcuts.key](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-shortcut?view=m365-app-1.30#key-property)
+- [root.extensions.keyboardShortcuts.shortcuts.key](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-shortcut?view=m365-app-1.31#key-property)
 
 ## Syntax
 
@@ -121,7 +121,7 @@ Properties that reference this object type:
 
 The default custom key combination. Also, the fallback key combination for any platform that isn't specified.
 
-This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.30).
+This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.31).
 
 **Type**  
 string
@@ -139,7 +139,7 @@ The string value must contain only letters, numbers, hyphens, underscores, and p
 
 The custom key for Mac platform. Alt is mapped to the Option key.
 
-This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.30).
+This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.31).
 
 **Type**  
 string
@@ -157,7 +157,7 @@ The string value must contain only letters, numbers, hyphens, underscores, and p
 
 The custom key for web platform.
 
-This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.30).
+This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.31).
 
 **Type**  
 string
@@ -175,7 +175,7 @@ The string value must contain only letters, numbers, hyphens, underscores, and p
 
 Custom key for windows platform. Command is mapped to the Ctrl key.
 
-This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.30).
+This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.31).
 
 **Type**  
 string

@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-alternate-icons?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-alternate-icons?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # extensionAlternateVersionsArray.alternateIcons object
 
@@ -7,7 +7,7 @@ For future use. We are working on a system that will make Office Add-ins that us
 
 Properties that reference this object type:
 
-- [root.extensions.alternates.alternateIcons](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array?view=m365-app-1.30#alternateIcons-property)
+- [root.extensions.alternates.alternateIcons](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array?view=m365-app-1.31#alternateIcons-property)
 
 ## Syntax
 
@@ -52,7 +52,7 @@ Properties that reference this object type:
 
 Specifies properties of the image file used to represent the add-in in the add-in acquisition UI in an Office application, and in the vertical task pane tab bar, for certain old or non-subscription versions of Office.
 
-The file should be a version of the same image used for the [icons.color](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-icons?view=m365-app-1.30#color) property. But it must be 64 x 64 pixels if `mail` is in the `extensions.requirements.scopes` array \(or there is no `extensions.requirements.scopes` property in the manifest\), otherwise it must be 32 x 32 pixels. The file must have one of the following file formats: GIF, JPG, PNG, EXIF, BMP, TIFF.
+The file should be a version of the same image used for the [icons.color](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-icons?view=m365-app-1.31#color) property. But it must be 64 x 64 pixels if `mail` is in the `extensions.requirements.scopes` array \(or there is no `extensions.requirements.scopes` property in the manifest\), otherwise it must be 32 x 32 pixels. The file must have one of the following file formats: GIF, JPG, PNG, EXIF, BMP, TIFF.
 
 Important
 
@@ -61,7 +61,7 @@ The descendant `icon.size` property is ignored, but it must be present and have 
 For more information, see [Create a consistent visual identity](https://learn.microsoft.com/en-us/partner-center/marketplace-offers/create-effective-office-store-listings#create-a-consistent-visual-identity).
 
 **Type**  
-[extensionCommonIcon](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.30)
+[extensionCommonIcon](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.31)
 
 **Required**  
 ✅
@@ -76,7 +76,7 @@ For more information, see [Create a consistent visual identity](https://learn.mi
 
 Specifies properties of the image file used to represent the add-in on high DPI screens in the add-in acquisition UI in an Office application, and in the vertical task pane tab bar, for certain old or non-subscription versions of Office.
 
-The file should be a version of the same image used for the [icons.color](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-icons?view=m365-app-1.30#color) property. But it must be 128 x 128 pixels if `mail` is in the `extensions.requirements.scopes` array \(or there is no `extensions.requirements.scopes` property in the manifest\), otherwise it must be 64 x 64 pixels. The file must have one of the following file formats: GIF, JPG, PNG, EXIF, BMP, TIFF.
+The file should be a version of the same image used for the [icons.color](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-icons?view=m365-app-1.31#color) property. But it must be 128 x 128 pixels if `mail` is in the `extensions.requirements.scopes` array \(or there is no `extensions.requirements.scopes` property in the manifest\), otherwise it must be 64 x 64 pixels. The file must have one of the following file formats: GIF, JPG, PNG, EXIF, BMP, TIFF.
 
 Important
 
@@ -85,7 +85,7 @@ The descendant `highResolutionIcon.size` property is ignored, but it must be pre
 For more information, see [Create a consistent visual identity](https://learn.microsoft.com/en-us/partner-center/marketplace-offers/create-effective-office-store-listings#create-a-consistent-visual-identity).
 
 **Type**  
-[extensionCommonIcon](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.30)
+[extensionCommonIcon](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.31)
 
 **Required**  
 ✅

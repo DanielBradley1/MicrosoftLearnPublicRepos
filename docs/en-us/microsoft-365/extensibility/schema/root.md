@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-10-28 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # root object
 
@@ -49537,7 +49537,7 @@ Maximum string length: 64.
 Allows the specification of a default language, and pointers to additional language files. See [localization](https://learn.microsoft.com/en-us/microsoftteams/platform/concepts/build-and-test/apps-localization).
 
 **Type**  
-[localizationInfo](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-localization-info?view=m365-app-1.30)
+[localizationInfo](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-localization-info?view=m365-app-1.31)
 
 **Required**  
 —
@@ -49553,7 +49553,7 @@ Allows the specification of a default language, and pointers to additional langu
 Specifies information about your company. For apps submitted to the Teams Store, these values must match the information in your Teams Store listing. For more information, see the [Teams Store publishing guidelines](https://learn.microsoft.com/en-us/microsoftteams/platform/concepts/deploy-and-publish/appsource/publish). Developer name helps improve your app discoverability in the Teams Store.
 
 **Type**  
-[developer](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-developer?view=m365-app-1.30)
+[developer](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-developer?view=m365-app-1.31)
 
 **Required**  
 ✅
@@ -49569,7 +49569,7 @@ Specifies information about your company. For apps submitted to the Teams Store,
 The name of your app experience, displayed to users in the Teams experience. For apps submitted to AppSource, these values must match the information in your AppSource entry. The values of `short` and `full` must be different. App name helps improve your app discoverability in the Teams Store.
 
 **Type**  
-[name](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-name?view=m365-app-1.30)
+[name](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-name?view=m365-app-1.31)
 
 **Required**  
 ✅
@@ -49585,7 +49585,7 @@ The name of your app experience, displayed to users in the Teams experience. For
 Describes your app to users.
 
 **Type**  
-[description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-description?view=m365-app-1.30)
+[description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-description?view=m365-app-1.31)
 
 **Required**  
 ✅
@@ -49601,7 +49601,7 @@ Describes your app to users.
 Icons used within the Teams app. The icon files must be included as part of the upload package. For more information, see [Icons](https://learn.microsoft.com/en-us/microsoftteams/platform/concepts/build-and-test/apps-package#app-icons).
 
 **Type**  
-[icons](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-icons?view=m365-app-1.30)
+[icons](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-icons?view=m365-app-1.31)
 
 **Required**  
 ✅
@@ -49633,7 +49633,7 @@ Value must be a hexidecimal color value, like `#FFFFF`.
 These are tabs users can optionally add to their channels and 1:1 or group chats and require extra configuration before they are added. Configurable tabs are not supported in the personal scope. Currently only one configurable tab per app is supported.
 
 **Type**  
-Array of [configurableTabs](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-configurable-tabs?view=m365-app-1.30)
+Array of [configurableTabs](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-configurable-tabs?view=m365-app-1.31)
 
 **Required**  
 —
@@ -49651,7 +49651,7 @@ A set of tabs that may be 'pinned' by default, without the user adding them manu
 This property is required only for solutions that provide a static tab solution.
 
 **Type**  
-Array of [staticTabs](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-static-tabs?view=m365-app-1.30)
+Array of [staticTabs](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-static-tabs?view=m365-app-1.31)
 
 **Required**  
 —
@@ -49667,7 +49667,7 @@ Maximum array items: 16. Array items must be unique.
 The set of bots for this app. Currently only one bot per app is supported.
 
 **Type**  
-Array of [bots](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots?view=m365-app-1.30)
+Array of [bots](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots?view=m365-app-1.31)
 
 **Required**  
 —
@@ -49683,7 +49683,7 @@ Maximum array items: 1.
 The set of Office365 connectors for this app. Currently only one connector per app is supported.
 
 **Type**  
-Array of [connectors](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-connectors?view=m365-app-1.30)
+Array of [connectors](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-connectors?view=m365-app-1.31)
 
 **Required**  
 —
@@ -49699,7 +49699,7 @@ Maximum array items: 1.
 Subscription offer associated with this app.
 
 **Type**  
-[subscriptionOffer](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-subscription-offer?view=m365-app-1.30)
+[subscriptionOffer](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-subscription-offer?view=m365-app-1.31)
 
 **Required**  
 —
@@ -49715,7 +49715,7 @@ Subscription offer associated with this app.
 The set of compose extensions for this app. Currently only one compose extension per app is supported.
 
 **Type**  
-Array of [composeExtensions](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions?view=m365-app-1.30)
+Array of [composeExtensions](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions?view=m365-app-1.31)
 
 **Required**  
 —
@@ -49731,7 +49731,7 @@ Maximum array items: 1.
 The scope constraints imposed on an app to specify in which threads you can install the app. When no constraints are specified, you can install the app to all threads within the specific scope.
 
 **Type**  
-[scopeConstraints](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-scope-constraints?view=m365-app-1.30)
+[scopeConstraints](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-scope-constraints?view=m365-app-1.31)
 
 **Required**  
 —
@@ -49899,7 +49899,7 @@ If your app is registered with Microsoft Entra ID, use this object to provide ap
 The `webApplicationInfo` property is related to a single domain and isn't supported for multiple domains. Therefore, if you've two apps hosted on different domains, you need to create separate app manifests for each app.
 
 **Type**  
-[webApplicationInfo](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-web-application-info?view=m365-app-1.30)
+[webApplicationInfo](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-web-application-info?view=m365-app-1.31)
 
 **Required**  
 —
@@ -49915,7 +49915,7 @@ The `webApplicationInfo` property is related to a single domain and isn't suppor
 Specify the app's Graph connector configuration. If this is present then webApplicationInfo.id must also be specified.
 
 **Type**  
-[graphConnector](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-graph-connector?view=m365-app-1.30)
+[graphConnector](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-graph-connector?view=m365-app-1.31)
 
 **Required**  
 —
@@ -49967,7 +49967,7 @@ Default value: `False`.
 Defines the notifications your app posts to the user's [activity feed](https://learn.microsoft.com/en-us/graph/teams-send-activityfeednotifications) in Teams.
 
 **Type**  
-[activities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-activities?view=m365-app-1.30)
+[activities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-activities?view=m365-app-1.31)
 
 **Required**  
 —
@@ -50131,7 +50131,7 @@ Allowed values: `personal`, `team`, `groupChat`, `meetings`.
 When a group install scope is selected, this will define the default capability when the user installs the app.
 
 **Type**  
-[defaultGroupCapability](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-default-group-capability?view=m365-app-1.30)
+[defaultGroupCapability](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-default-group-capability?view=m365-app-1.31)
 
 **Required**  
 —
@@ -50147,7 +50147,7 @@ When a group install scope is selected, this will define the default capability 
 Specify meeting extension definition.
 
 **Type**  
-[meetingExtensionDefinition](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-meeting-extension-definition?view=m365-app-1.30)
+[meetingExtensionDefinition](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-meeting-extension-definition?view=m365-app-1.31)
 
 **Required**  
 —
@@ -50163,7 +50163,7 @@ Specify meeting extension definition.
 Specify and consolidates authorization related information for the App.
 
 **Type**  
-[authorization](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-authorization?view=m365-app-1.30)
+[authorization](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-authorization?view=m365-app-1.31)
 
 **Required**  
 —
@@ -50179,7 +50179,7 @@ Specify and consolidates authorization related information for the App.
 Specifies Outlook Add-ins within an app manifest and simplifies the distribution and acquisition across the Microsoft 365 ecosystem. Each app supports only one extension. For more information, see [Office Add-ins manifest for Microsoft 365](https://learn.microsoft.com/en-us/office/dev/add-ins/develop/unified-manifest-overview).
 
 **Type**  
-Array of [elementExtensions](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/element-extensions?view=m365-app-1.30)
+Array of [elementExtensions](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/element-extensions?view=m365-app-1.31)
 
 **Required**  
 —
@@ -50195,7 +50195,7 @@ Maximum array items: 1.
 Defines a list of cards that can be pinned to a dashboard, such as Microsoft Viva Connections, to provide a summarized view of app information. To learn more about creating cards for Viva Connections Dashboard, see [Overview of Bot Powered Adaptive Card Extensions](https://learn.microsoft.com/en-us/sharepoint/dev/spfx/viva/bot-powered/overview-bot-powered-aces).
 
 **Type**  
-Array of [dashboardCard](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/dashboard-card?view=m365-app-1.30)
+Array of [dashboardCard](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/dashboard-card?view=m365-app-1.31)
 
 **Required**  
 —
@@ -50211,7 +50211,7 @@ Array of [dashboardCard](https://learn.microsoft.com/en-us/microsoft-365/extensi
 Properties related to app support for Microsoft Intune.
 
 **Type**  
-[intuneInfo](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-intune-info?view=m365-app-1.30)
+[intuneInfo](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-intune-info?view=m365-app-1.31)
 
 **Required**  
 —
@@ -50227,7 +50227,7 @@ Properties related to app support for Microsoft Intune.
 Defines one or more agents to Microsoft 365 Copilot, selectable as **Agents** from the Microsoft 365 Copilot navigation panel. [Declarative agents](https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/overview-declarative-agent) are customizations of Microsoft 365 Copilot that run on the same orchestrator and foundation models. [Custom engine agents](https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/overview-custom-engine-agent) use custom AI language models and orchestration.
 
 **Type**  
-[copilotAgents](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-copilot-agents?view=m365-app-1.30)
+[copilotAgents](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-copilot-agents?view=m365-app-1.31)
 
 **Required**  
 —
@@ -50243,7 +50243,7 @@ Defines one or more agents to Microsoft 365 Copilot, selectable as **Agents** fr
 An array of agentic user templates references.
 
 **Type**  
-Array of [agenticUserTemplateRef](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/agentic-user-template-ref?view=m365-app-1.30)
+Array of [agenticUserTemplateRef](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/agentic-user-template-ref?view=m365-app-1.31)
 
 **Required**  
 —
@@ -50259,7 +50259,7 @@ Maximum array items: 1.
 Describes relationships among individual app capabilities, including `staticTabs`, `configurableTabs`, `composeExtensions`, and `bots`. It's used to specify runtime dependencies to ensure that the app only launches in applicable Microsoft 365 hosts, such as Teams, Outlook, and the Microsoft 365 \(Office\) app. For more information, see [how to specify runtime requirements in your app manifest](https://learn.microsoft.com/en-us/microsoftteams/platform/m365-apps/specify-runtime-requirements).
 
 **Type**  
-[elementRelationshipSet](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-element-relationship-set?view=m365-app-1.30)
+[elementRelationshipSet](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-element-relationship-set?view=m365-app-1.31)
 
 **Required**  
 —
@@ -50275,7 +50275,7 @@ Describes relationships among individual app capabilities, including `staticTabs
 Optional property containing background loading configuration. By opting in to this performance enhancement, your app is eligible to be loaded in the background in any Microsoft 365 application host that supports this feature.
 
 **Type**  
-[backgroundLoadConfiguration](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-background-load-configuration?view=m365-app-1.30)
+[backgroundLoadConfiguration](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-background-load-configuration?view=m365-app-1.31)
 
 **Required**  
 —
@@ -50291,7 +50291,7 @@ Optional property containing background loading configuration. By opting in to t
 A list of agent connector objects to included in the Unified App Manifest.
 
 **Type**  
-Array of [agentConnectors](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-agent-connectors?view=m365-app-1.30)
+Array of [agentConnectors](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-agent-connectors?view=m365-app-1.31)
 
 **Required**  
 —
@@ -50307,7 +50307,7 @@ Maximum array items: 10.
 Agent skill declarations following the Agent Skills open standard \(agentskills.io\). Each entry references a SKILL.md folder.
 
 **Type**  
-Array of [agentSkills](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-agent-skills?view=m365-app-1.30)
+Array of [agentSkills](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-agent-skills?view=m365-app-1.31)
 
 **Required**  
 —

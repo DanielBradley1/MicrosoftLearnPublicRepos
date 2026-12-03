@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/dashboard-card-content-source-bot-configuration?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/dashboard-card-content-source-bot-configuration?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # dashboardCardContentSource.botConfiguration object
 
@@ -7,7 +7,7 @@ The configuration for the bot source. Required if the `sourceType` is set to `bo
 
 Properties that reference this object type:
 
-- [root.dashboardCards.contentSource.botConfiguration](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/dashboard-card-content-source?view=m365-app-1.30#botConfiguration-property)
+- [root.dashboardCards.contentSource.botConfiguration](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/dashboard-card-content-source?view=m365-app-1.31#botConfiguration-property)
 
 ## Syntax
 

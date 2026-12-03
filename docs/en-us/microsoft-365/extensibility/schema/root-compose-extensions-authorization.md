@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-authorization?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-authorization?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # root.composeExtensions.authorization object
 
@@ -7,7 +7,7 @@ The authorization property represents authorization info for API-based message e
 
 Properties that reference this object type:
 
-- [root.composeExtensions.authorization](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions?view=m365-app-1.30#authorization-property)
+- [root.composeExtensions.authorization](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions?view=m365-app-1.31#authorization-property)
 
 ## Syntax
 
@@ -256,7 +256,7 @@ Allowed values: `none`, `apiSecretServiceAuth`, `microsoftEntra`.
 Object capturing details needed to do microsoftEntra auth flow. Applicable only when auth type is `microsoftEntra`.
 
 **Type**  
-[microsoftEntraConfiguration](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-authorization-microsoft-entra-configuration?view=m365-app-1.30)
+[microsoftEntraConfiguration](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-authorization-microsoft-entra-configuration?view=m365-app-1.31)
 
 **Required**  
 —
@@ -272,7 +272,7 @@ Object capturing details needed to do microsoftEntra auth flow. Applicable only 
 Object capturing details needed to do service auth. Applicable only when auth type is `apiSecretServiceAuth`.
 
 **Type**  
-[apiSecretServiceAuthConfiguration](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-authorization-api-secret-service-auth-configuration?view=m365-app-1.30)
+[apiSecretServiceAuthConfiguration](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-authorization-api-secret-service-auth-configuration?view=m365-app-1.31)
 
 **Required**  
 —
@@ -288,7 +288,7 @@ Object capturing details needed to do service auth. Applicable only when auth ty
 Object capturing details needed to match the application's OAuth configuration for the app. This should be and must be populated only when `authType` is set to *oAuth2.0*.
 
 **Type**  
-[oAuthConfiguration](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-authorization-o-auth-configuration?view=m365-app-1.30)
+[oAuthConfiguration](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-authorization-o-auth-configuration?view=m365-app-1.31)
 
 **Required**  
 —

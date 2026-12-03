@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-background-load-configuration?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-background-load-configuration?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # root.backgroundLoadConfiguration object
 
@@ -7,7 +7,7 @@ Optional property containing background loading configuration. By opting in to t
 
 Properties that reference this object type:
 
-- [root.backgroundLoadConfiguration](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root?view=m365-app-1.30#backgroundLoadConfiguration-property)
+- [root.backgroundLoadConfiguration](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root?view=m365-app-1.31#backgroundLoadConfiguration-property)
 
 ## Syntax
 
@@ -123,7 +123,7 @@ Properties that reference this object type:
 Optional property within backgroundLoadConfiguration containing tab settings for background loading.
 
 **Type**  
-[tabConfiguration](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-background-load-configuration-tab-configuration?view=m365-app-1.30)
+[tabConfiguration](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-background-load-configuration-tab-configuration?view=m365-app-1.31)
 
 **Required**  
 —

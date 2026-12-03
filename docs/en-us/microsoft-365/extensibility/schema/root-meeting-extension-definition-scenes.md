@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-meeting-extension-definition-scenes?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-meeting-extension-definition-scenes?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # root.meetingExtensionDefinition.scenes object
 
@@ -7,7 +7,7 @@ Meeting supported scenes.
 
 Properties that reference this object type:
 
-- [root.meetingExtensionDefinition.scenes](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-meeting-extension-definition?view=m365-app-1.30#scenes-property)
+- [root.meetingExtensionDefinition.scenes](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-meeting-extension-definition?view=m365-app-1.31#scenes-property)
 
 ## Syntax
 
@@ -91,7 +91,7 @@ The string value must be a [guid](https://en.wikipedia.org/wiki/Universally_uniq
 
 The name of the scene.
 
-This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.30).
+This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.31).
 
 **Type**  
 string

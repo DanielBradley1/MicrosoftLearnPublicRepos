@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-prefer-com-addin?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-prefer-com-addin?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # extensionAlternateVersionsArray.prefer.comAddin object
 
@@ -7,7 +7,7 @@ Specifies a COM or VSTO add-in that must be used in place of the Microsoft 365 W
 
 Properties that reference this object type:
 
-- [root.extensions.alternates.prefer.comAddin](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-prefer?view=m365-app-1.30#comAddin-property)
+- [root.extensions.alternates.prefer.comAddin](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-prefer?view=m365-app-1.31#comAddin-property)
 
 ## Syntax
 

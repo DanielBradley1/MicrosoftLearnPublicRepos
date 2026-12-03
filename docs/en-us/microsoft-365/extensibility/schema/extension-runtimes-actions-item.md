@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-runtimes-actions-item?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-09-30 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-runtimes-actions-item?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # extensionRuntimesActionsItem object
 
@@ -7,7 +7,7 @@ Specifies the set of actions supported by this runtime. An action is either runn
 
 Properties that reference this object type:
 
-- [root.extensions.runtimes.actions](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-runtimes-array?view=m365-app-1.30#actions-property)
+- [root.extensions.runtimes.actions](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-runtimes-array?view=m365-app-1.31#actions-property)
 
 ## Syntax
 
@@ -232,7 +232,7 @@ Specifies the ID for the action.
 
 Tip
 
-When the `type` value is `executeFunction` or `executeDataFunction`, the ID used here is is passed to the [code file](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-runtimes-array?view=m365-app-1.30#code-property). In that file, the ID is mapped to a specific JavaScript function by a call of [Office.action.associate](https://learn.microsoft.com/en-us/javascript/api/office/office.actions#office-office-actions-associate-member\(1\)) in the code file. In most cases, you can just use the same string as the actual name of the function. But the code file can also have branching logic that maps different functions onto the action ID depending on which branch is taken. In that case, consider using a more generic action ID, but be as descriptive as possible. If possible, avoid uninformative action IDs such as "action".
+When the `type` value is `executeFunction` or `executeDataFunction`, the ID used here is is passed to the [code file](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-runtimes-array?view=m365-app-1.31#code-property). In that file, the ID is mapped to a specific JavaScript function by a call of [Office.action.associate](https://learn.microsoft.com/en-us/javascript/api/office/office.actions#office-office-actions-associate-member\(1\)) in the code file. In most cases, you can just use the same string as the actual name of the function. But the code file can also have branching logic that maps different functions onto the action ID depending on which branch is taken. In that case, consider using a more generic action ID, but be as descriptive as possible. If possible, avoid uninformative action IDs such as "action".
 
 **Type**  
 string
@@ -326,7 +326,7 @@ Allowed values: `executeFunction`, `openPage`.
 
 If the add-in includes a custom keyboard shortcut to invoke the action, this property specifies a description of a shortcut in a dialog that reports a conflict between the custom shortcut and a shortcut built into Office or installed with another add-in. This property is *not* the label of a button or a menu item that invokes the action \(which is configured with `tabs.groups.controls.label`\).
 
-This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.30).
+This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.31).
 
 **Type**  
 string
@@ -434,7 +434,7 @@ Default value: `False`.
 Configuration for the task pane opened by this action.
 
 **Type**  
-[taskpane](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-runtimes-actions-item-taskpane?view=m365-app-1.30)
+[taskpane](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-runtimes-actions-item-taskpane?view=m365-app-1.31)
 
 **Required**  
 —

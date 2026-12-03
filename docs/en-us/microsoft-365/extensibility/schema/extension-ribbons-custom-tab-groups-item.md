@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-custom-tab-groups-item?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-10-29 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-custom-tab-groups-item?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # extensionRibbonsCustomTabGroupsItem object
 
@@ -7,7 +7,7 @@ Defines groups of controls on a ribbon tab on a non-mobile device. For mobile de
 
 Properties that reference this object type:
 
-- [root.extensions.ribbons.tabs.groups](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-array-tabs-item?view=m365-app-1.30#groups-property)
+- [root.extensions.ribbons.tabs.groups](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-array-tabs-item?view=m365-app-1.31#groups-property)
 
 ## Syntax
 
@@ -567,7 +567,7 @@ Maximum string length: 64.
 
 Specifies the text displayed for the group. Despite the maximum length of 64 characters, to correctly align the tab in the ribbon, we recommend you limit the label to 16 characters.
 
-This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.30).
+This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.31).
 
 **Type**  
 string
@@ -586,7 +586,7 @@ Maximum string length: 64.
 Specifies the icons displayed for the group.
 
 **Type**  
-Array of [extensionCommonIcon](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.30)
+Array of [extensionCommonIcon](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.31)
 
 **Required**  
 —
@@ -602,7 +602,7 @@ Minimum array items: 3. Maximum array items: 8.
 Specifies the icons displayed for the group.
 
 **Type**  
-Array of [extensionCommonIcon](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.30)
+Array of [extensionCommonIcon](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.31)
 
 **Required**  
 —
@@ -618,7 +618,7 @@ Minimum array items: 1. Maximum array items: 3.
 Configures the buttons and menus in the group.
 
 **Type**  
-Array of [extensionCommonCustomGroupControlsItem](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-custom-group-controls-item?view=m365-app-1.30)
+Array of [extensionCommonCustomGroupControlsItem](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-custom-group-controls-item?view=m365-app-1.31)
 
 **Required**  
 —

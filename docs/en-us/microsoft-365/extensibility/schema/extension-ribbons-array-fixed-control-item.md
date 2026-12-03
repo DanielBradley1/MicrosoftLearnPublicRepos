@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-array-fixed-control-item?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-array-fixed-control-item?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # extensionRibbonsArrayFixedControlItem object
 
@@ -7,7 +7,7 @@ Configures the button of an [integrated spam-reporting](https://learn.microsoft.
 
 Properties that reference this object type:
 
-- [root.extensions.ribbons.fixedControls](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-array?view=m365-app-1.30#fixedControls-property)
+- [root.extensions.ribbons.fixedControls](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-array?view=m365-app-1.31#fixedControls-property)
 
 ## Syntax
 
@@ -144,7 +144,7 @@ Maximum string length: 64.
 
 Specifies the text that appears on button of a spam-reporting add-in.
 
-This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.30).
+This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.31).
 
 **Type**  
 string
@@ -163,7 +163,7 @@ Maximum string length: 64.
 Defines the icons for the button of a spam-reporting add-in. There must be at least three child objects, each with icon sizes of `16`, `32`, and `80` pixels respectively.
 
 **Type**  
-Array of [extensionCommonIcon](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.30)
+Array of [extensionCommonIcon](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.31)
 
 **Required**  
 ✅
@@ -179,7 +179,7 @@ Minimum array items: 1. Maximum array items: 3.
 Configures a supertip for the button of a spam-reporting add-in.
 
 **Type**  
-[extensionCommonSuperToolTip](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-super-tool-tip?view=m365-app-1.30)
+[extensionCommonSuperToolTip](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-super-tool-tip?view=m365-app-1.31)
 
 **Required**  
 ✅

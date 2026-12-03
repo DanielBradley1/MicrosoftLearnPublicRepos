@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-09-30 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # Localization schema root object
 
@@ -7,7 +7,7 @@ Configure your app to support multiple languages and regions, ensuring accessibi
 
 [The localization JSON schema](#syntax) defines how to add support of a client language settings in the App manifest. For detailed instructions on how to enable localization for your app, refer to the [**App localization guidance**](https://learn.microsoft.com/en-us/microsoftteams/platform/concepts/build-and-test/apps-localization). For instructions on how to localize an agent, see [Localize agents for Microsoft 365 Copilot](https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/localize-agents).
 
-In the manifest schema, the [`localizationInfo`](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-localization-info?view=m365-app-1.30) property lets developers support multiple languages for their apps using [`additionalLanguages`](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-localization-info-additional-languages?view=m365-app-1.30). The [`file`](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-localization-info-additional-languages?view=m365-app-1.30#file) sub-property indicates the relative path to the JSON file that defines the app's supported languages.
+In the manifest schema, the [`localizationInfo`](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-localization-info?view=m365-app-1.31) property lets developers support multiple languages for their apps using [`additionalLanguages`](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-localization-info-additional-languages?view=m365-app-1.31). The [`file`](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-localization-info-additional-languages?view=m365-app-1.31#file) sub-property indicates the relative path to the JSON file that defines the app's supported languages.
 
 ## Syntax
 
@@ -4484,7 +4484,7 @@ string
 
 #### name.short
 
-This property specifies a localized value for the [name.short](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-name?view=m365-app-1.30#short) property. The short display name for the app. It replaces the corresponding string from the app manifest with the value provided here.
+This property specifies a localized value for the [name.short](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-name?view=m365-app-1.31#short) property. The short display name for the app. It replaces the corresponding string from the app manifest with the value provided here.
 
 **Type**  
 string
@@ -4500,7 +4500,7 @@ The string value must not be 'null' \(case insensitive\) and must not be empty o
 
 #### name.short
 
-This property specifies a localized value for the [name.short](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-name?view=m365-app-1.30#short) property. The short display name for the app. It replaces the corresponding string from the app manifest with the value provided here.
+This property specifies a localized value for the [name.short](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-name?view=m365-app-1.31#short) property. The short display name for the app. It replaces the corresponding string from the app manifest with the value provided here.
 
 **Type**  
 string
@@ -4516,7 +4516,7 @@ Maximum string length: 30.
 
 #### name.full
 
-This property specifies a localized value for the [name.full](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-name?view=m365-app-1.30#full) property. The full name of the app. It replaces the corresponding string from the app manifest with the value provided here.
+This property specifies a localized value for the [name.full](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-name?view=m365-app-1.31#full) property. The full name of the app. It replaces the corresponding string from the app manifest with the value provided here.
 
 **Type**  
 string
@@ -4532,7 +4532,7 @@ The string value must not be 'null' \(case insensitive\) and must not be empty o
 
 #### name.full
 
-This property specifies a localized value for the [name.full](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-name?view=m365-app-1.30#full) property. The full name of the app. It replaces the corresponding string from the app manifest with the value provided here.
+This property specifies a localized value for the [name.full](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-name?view=m365-app-1.31#full) property. The full name of the app. It replaces the corresponding string from the app manifest with the value provided here.
 
 **Type**  
 string
@@ -4548,7 +4548,7 @@ Maximum string length: 100.
 
 #### description.short
 
-This property specifies a localized value for the [description.short](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-description?view=m365-app-1.30#short) property. A short description of the app, used when space is limited. It replaces the corresponding string from the app manifest with the value provided here.
+This property specifies a localized value for the [description.short](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-description?view=m365-app-1.31#short) property. A short description of the app, used when space is limited. It replaces the corresponding string from the app manifest with the value provided here.
 
 **Type**  
 string
@@ -4564,7 +4564,7 @@ The string value must not be 'null' \(case insensitive\) and must not be empty o
 
 #### description.short
 
-This property specifies a localized value for the [description.short](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-description?view=m365-app-1.30#short) property. A short description of the app, used when space is limited. It replaces the corresponding string from the app manifest with the value provided here.
+This property specifies a localized value for the [description.short](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-description?view=m365-app-1.31#short) property. A short description of the app, used when space is limited. It replaces the corresponding string from the app manifest with the value provided here.
 
 **Type**  
 string
@@ -4580,7 +4580,7 @@ The string value must not be 'null' \(case insensitive\) and must not be empty o
 
 #### description.short
 
-This property specifies a localized value for the [description.short](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-description?view=m365-app-1.30#short) property. A short description of the app, used when space is limited. It replaces the corresponding string from the app manifest with the value provided here.
+This property specifies a localized value for the [description.short](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-description?view=m365-app-1.31#short) property. A short description of the app, used when space is limited. It replaces the corresponding string from the app manifest with the value provided here.
 
 **Type**  
 string
@@ -4596,7 +4596,7 @@ Maximum string length: 80.
 
 #### description.full
 
-This property specifies a localized value for the [description.full](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-description?view=m365-app-1.30#full) property. The full description of the app. It replaces the corresponding string from the app manifest with the value provided here.
+This property specifies a localized value for the [description.full](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-description?view=m365-app-1.31#full) property. The full description of the app. It replaces the corresponding string from the app manifest with the value provided here.
 
 **Type**  
 string
@@ -4612,7 +4612,7 @@ The string value must not be 'null' \(case insensitive\) and must not be empty o
 
 #### description.full
 
-This property specifies a localized value for the [description.full](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-description?view=m365-app-1.30#full) property. The full description of the app. It replaces the corresponding string from the app manifest with the value provided here.
+This property specifies a localized value for the [description.full](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-description?view=m365-app-1.31#full) property. The full description of the app. It replaces the corresponding string from the app manifest with the value provided here.
 
 **Type**  
 string
@@ -4653,7 +4653,7 @@ object
 
 #### staticTabs.name
 
-This property specifies a localized value for the [staticTabs.name](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-static-tabs?view=m365-app-1.30#name-property) property. The property name should be a JSON path expression in the following form: `staticTabs[0-15].name`.
+This property specifies a localized value for the [staticTabs.name](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-static-tabs?view=m365-app-1.31#name-property) property. The property name should be a JSON path expression in the following form: `staticTabs[0-15].name`.
 
 **Type**  
 string
@@ -4669,7 +4669,7 @@ Maximum string length: 128.
 
 #### bots.commandLists.commands.title
 
-This property specifies a localized value for the [bots.commandLists.commands.title](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots-command-lists-commands?view=m365-app-1.30#title-property) property. The property name should be a JSON path expression in the following form: `bots[0].commandLists[0-2].commands[0-11].title`.
+This property specifies a localized value for the [bots.commandLists.commands.title](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots-command-lists-commands?view=m365-app-1.31#title-property) property. The property name should be a JSON path expression in the following form: `bots[0].commandLists[0-2].commands[0-11].title`.
 
 **Type**  
 string
@@ -4685,7 +4685,7 @@ Maximum string length: 128.
 
 #### bots.commandLists.commands.title
 
-This property specifies a localized value for the [bots.commandLists.commands.title](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots-command-lists-commands?view=m365-app-1.30#title-property) property. The property name should be a JSON path expression in the following form: `bots[0].commandLists[0-2].commands[0-9].title`.
+This property specifies a localized value for the [bots.commandLists.commands.title](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots-command-lists-commands?view=m365-app-1.31#title-property) property. The property name should be a JSON path expression in the following form: `bots[0].commandLists[0-2].commands[0-9].title`.
 
 **Type**  
 string
@@ -4701,7 +4701,7 @@ Maximum string length: 128.
 
 #### bots.commandLists.commands.title
 
-This property specifies a localized value for the [bots.commandLists.commands.title](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots-command-lists-commands?view=m365-app-1.30#title-property) property. The property name should be a JSON path expression in the following form: `bots[0].commandLists[0-2].commands[0-9].title`.
+This property specifies a localized value for the [bots.commandLists.commands.title](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots-command-lists-commands?view=m365-app-1.31#title-property) property. The property name should be a JSON path expression in the following form: `bots[0].commandLists[0-2].commands[0-9].title`.
 
 **Type**  
 string
@@ -4717,7 +4717,7 @@ Maximum string length: 32.
 
 #### bots.commandLists.commands.description
 
-This property specifies a localized value for the [bots.commandLists.commands.description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots-command-lists-commands?view=m365-app-1.30#description-property) property. The property name should be a JSON path expression in the following form: `bots[0].commandLists[0-2].commands[0-11].description`.
+This property specifies a localized value for the [bots.commandLists.commands.description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots-command-lists-commands?view=m365-app-1.31#description-property) property. The property name should be a JSON path expression in the following form: `bots[0].commandLists[0-2].commands[0-11].description`.
 
 **Type**  
 string
@@ -4733,7 +4733,7 @@ Maximum string length: 4000.
 
 #### bots.commandLists.commands.description
 
-This property specifies a localized value for the [bots.commandLists.commands.description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots-command-lists-commands?view=m365-app-1.30#description-property) property. The property name should be a JSON path expression in the following form: `bots[0].commandLists[0-2].commands[0-9].description`.
+This property specifies a localized value for the [bots.commandLists.commands.description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots-command-lists-commands?view=m365-app-1.31#description-property) property. The property name should be a JSON path expression in the following form: `bots[0].commandLists[0-2].commands[0-9].description`.
 
 **Type**  
 string
@@ -4749,7 +4749,7 @@ Maximum string length: 4000.
 
 #### bots.commandLists.commands.description
 
-This property specifies a localized value for the [bots.commandLists.commands.description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots-command-lists-commands?view=m365-app-1.30#description-property) property. The property name should be a JSON path expression in the following form: `bots[0].commandLists[0-2].commands[0-9].description`.
+This property specifies a localized value for the [bots.commandLists.commands.description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots-command-lists-commands?view=m365-app-1.31#description-property) property. The property name should be a JSON path expression in the following form: `bots[0].commandLists[0-2].commands[0-9].description`.
 
 **Type**  
 string
@@ -4765,7 +4765,7 @@ Maximum string length: 128.
 
 #### composeExtensions.commands.title
 
-This property specifies a localized value for the [composeExtensions.commands.title](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-commands?view=m365-app-1.30#title-property) property. The property name should be a JSON path expression in the following form: `composeExtensions[0].commands[0-9].title`.
+This property specifies a localized value for the [composeExtensions.commands.title](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-commands?view=m365-app-1.31#title-property) property. The property name should be a JSON path expression in the following form: `composeExtensions[0].commands[0-9].title`.
 
 **Type**  
 string
@@ -4781,7 +4781,7 @@ Maximum string length: 32.
 
 #### composeExtensions.commands.description
 
-This property specifies a localized value for the [composeExtensions.commands.description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-commands?view=m365-app-1.30#description-property) property. The property name should be a JSON path expression in the following form: `composeExtensions[0].commands[0-9].description`.
+This property specifies a localized value for the [composeExtensions.commands.description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-commands?view=m365-app-1.31#description-property) property. The property name should be a JSON path expression in the following form: `composeExtensions[0].commands[0-9].description`.
 
 **Type**  
 string
@@ -4797,7 +4797,7 @@ Maximum string length: 128.
 
 #### composeExtensions.commands.parameters.title
 
-This property specifies a localized value for the [composeExtensions.commands.parameters.title](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-commands-parameters?view=m365-app-1.30#title-property) property. The property name should be a JSON path expression in the following form: `composeExtensions[0].commands[0-9].parameters[0-4].title`.
+This property specifies a localized value for the [composeExtensions.commands.parameters.title](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-commands-parameters?view=m365-app-1.31#title-property) property. The property name should be a JSON path expression in the following form: `composeExtensions[0].commands[0-9].parameters[0-4].title`.
 
 **Type**  
 string
@@ -4813,7 +4813,7 @@ Maximum string length: 32.
 
 #### composeExtensions.commands.parameters.description
 
-This property specifies a localized value for the [composeExtensions.commands.parameters.description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-commands-parameters?view=m365-app-1.30#description-property) property. The property name should be a JSON path expression in the following form: `composeExtensions[0].commands[0-9].parameters[0-4].description`.
+This property specifies a localized value for the [composeExtensions.commands.parameters.description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-commands-parameters?view=m365-app-1.31#description-property) property. The property name should be a JSON path expression in the following form: `composeExtensions[0].commands[0-9].parameters[0-4].description`.
 
 **Type**  
 string
@@ -4829,7 +4829,7 @@ Maximum string length: 128.
 
 #### composeExtensions.commands.parameters.value
 
-This property specifies a localized value for the [composeExtensions.commands.parameters.value](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-commands-parameters?view=m365-app-1.30#value-property) property. The property name should be a JSON path expression in the following form: `composeExtensions[0].commands[0-9].parameters[0-4].value`.
+This property specifies a localized value for the [composeExtensions.commands.parameters.value](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-commands-parameters?view=m365-app-1.31#value-property) property. The property name should be a JSON path expression in the following form: `composeExtensions[0].commands[0-9].parameters[0-4].value`.
 
 **Type**  
 string
@@ -4845,7 +4845,7 @@ Maximum string length: 512.
 
 #### composeExtensions.commands.parameters.choices.title
 
-This property specifies a localized value for the [composeExtensions.commands.parameters.choices.title](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-commands-parameters-choices?view=m365-app-1.30#title-property) property. The property name should be a JSON path expression in the following form: `composeExtensions[0].commands[0-9].parameters[0-4].choices[0-9].title`.
+This property specifies a localized value for the [composeExtensions.commands.parameters.choices.title](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-commands-parameters-choices?view=m365-app-1.31#title-property) property. The property name should be a JSON path expression in the following form: `composeExtensions[0].commands[0-9].parameters[0-4].choices[0-9].title`.
 
 **Type**  
 string
@@ -4861,7 +4861,7 @@ Maximum string length: 128.
 
 #### composeExtensions.commands.taskInfo.title
 
-This property specifies a localized value for the [composeExtensions.commands.taskInfo.title](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/task-info?view=m365-app-1.30#title-property) property. The property name should be a JSON path expression in the following form: `composeExtensions[0].commands[0-9].taskInfo.title`.
+This property specifies a localized value for the [composeExtensions.commands.taskInfo.title](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/task-info?view=m365-app-1.31#title-property) property. The property name should be a JSON path expression in the following form: `composeExtensions[0].commands[0-9].taskInfo.title`.
 
 **Type**  
 string
@@ -4877,7 +4877,7 @@ Maximum string length: 64.
 
 #### activities.activityTypes.description
 
-This property specifies a localized value for the [activities.activityTypes.description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-activities-activity-types?view=m365-app-1.30#description-property) property. The property name should be a JSON path expression in the following form: `activities.activityTypes[0-127].description`.
+This property specifies a localized value for the [activities.activityTypes.description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-activities-activity-types?view=m365-app-1.31#description-property) property. The property name should be a JSON path expression in the following form: `activities.activityTypes[0-127].description`.
 
 **Type**  
 string
@@ -4893,7 +4893,7 @@ Maximum string length: 128.
 
 #### activities.activityTypes.templateText
 
-This property specifies a localized value for the [activities.activityTypes.templateText](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-activities-activity-types?view=m365-app-1.30#templateText-property) property. The property name should be a JSON path expression in the following form: `activities.activityTypes[0-127].templateText`.
+This property specifies a localized value for the [activities.activityTypes.templateText](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-activities-activity-types?view=m365-app-1.31#templateText-property) property. The property name should be a JSON path expression in the following form: `activities.activityTypes[0-127].templateText`.
 
 **Type**  
 string
@@ -4909,7 +4909,7 @@ Maximum string length: 128.
 
 #### activities.activityTypes.displayName
 
-This property specifies a localized value for the [activities.activityTypes.displayName](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-activities-activity-types?view=m365-app-1.30#displayName-property) property. The property name should be a JSON path expression in the following form: `activities.activityTypes[0-127].displayName`.
+This property specifies a localized value for the [activities.activityTypes.displayName](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-activities-activity-types?view=m365-app-1.31#displayName-property) property. The property name should be a JSON path expression in the following form: `activities.activityTypes[0-127].displayName`.
 
 **Type**  
 string
@@ -4925,7 +4925,7 @@ The string must match the following regular expression: `\S`.
 
 #### meetingExtensionDefinition.scenes.name
 
-This property specifies a localized value for the [meetingExtensionDefinition.scenes.name](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-meeting-extension-definition-scenes?view=m365-app-1.30#name-property) property. The property name should be a JSON path expression in the following form: `meetingExtensionDefinition.scenes[0-4].name`.
+This property specifies a localized value for the [meetingExtensionDefinition.scenes.name](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-meeting-extension-definition-scenes?view=m365-app-1.31#name-property) property. The property name should be a JSON path expression in the following form: `meetingExtensionDefinition.scenes[0-4].name`.
 
 **Type**  
 string
@@ -4941,7 +4941,7 @@ Maximum string length: 128.
 
 #### meetingExtensionDefinition.videoFilters.name
 
-This property specifies a localized value for the [meetingExtensionDefinition.videoFilters.name](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-meeting-extension-definition-video-filters?view=m365-app-1.30#name-property) property. The property name should be a JSON path expression in the following form: `meetingExtensionDefinition.videoFilters[0-31].name`.
+This property specifies a localized value for the [meetingExtensionDefinition.videoFilters.name](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-meeting-extension-definition-video-filters?view=m365-app-1.31#name-property) property. The property name should be a JSON path expression in the following form: `meetingExtensionDefinition.videoFilters[0-31].name`.
 
 **Type**  
 string
@@ -4957,7 +4957,7 @@ Maximum string length: 128.
 
 #### extensions.audienceClaimUrl
 
-This property specifies a localized value for the [extensions.audienceClaimUrl](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/element-extensions?view=m365-app-1.30#audienceClaimUrl-property) property. The property name should be a JSON path expression in the following form: `extensions[0].audienceClaimUrl`.
+This property specifies a localized value for the [extensions.audienceClaimUrl](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/element-extensions?view=m365-app-1.31#audienceClaimUrl-property) property. The property name should be a JSON path expression in the following form: `extensions[0].audienceClaimUrl`.
 
 **Type**  
 string
@@ -4973,7 +4973,7 @@ Maximum string length: 2048.
 
 #### extensions.ribbons.tabs.label
 
-This property specifies a localized value for the [extensions.ribbons.tabs.label](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-array-tabs-item?view=m365-app-1.30#label-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].tabs[0-19].label`.
+This property specifies a localized value for the [extensions.ribbons.tabs.label](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-array-tabs-item?view=m365-app-1.31#label-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].tabs[0-19].label`.
 
 **Type**  
 string
@@ -4989,7 +4989,7 @@ Maximum string length: 64.
 
 #### extensions.ribbons.tabs.customMobileRibbonGroups.label
 
-This property specifies a localized value for the [extensions.ribbons.tabs.customMobileRibbonGroups.label](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-custom-mobile-group-item?view=m365-app-1.30#label-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].tabs[0-19].customMobileRibbonGroups[0-9].label`.
+This property specifies a localized value for the [extensions.ribbons.tabs.customMobileRibbonGroups.label](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-custom-mobile-group-item?view=m365-app-1.31#label-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].tabs[0-19].customMobileRibbonGroups[0-9].label`.
 
 **Type**  
 string
@@ -5005,7 +5005,7 @@ Maximum string length: 32.
 
 #### extensions.ribbons.tabs.customMobileRibbonGroups.controls.icons.url
 
-This property specifies a localized value for the [extensions.ribbons.tabs.customMobileRibbonGroups.controls.icons.url](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-custom-mobile-icon?view=m365-app-1.30#url-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].tabs[0-19].customMobileRibbonGroups[0-9].controls[0-19].icons[0-8].url`.
+This property specifies a localized value for the [extensions.ribbons.tabs.customMobileRibbonGroups.controls.icons.url](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-custom-mobile-icon?view=m365-app-1.31#url-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].tabs[0-19].customMobileRibbonGroups[0-9].controls[0-19].icons[0-8].url`.
 
 **Type**  
 string
@@ -5021,7 +5021,7 @@ Maximum string length: 2048.
 
 #### extensions.ribbons.tabs.groups.icons.url
 
-This property specifies a localized value for the [extensions.ribbons.tabs.groups.icons.url](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.30#url-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].tabs[0-19].groups[0-9].icons[0-7].url`.
+This property specifies a localized value for the [extensions.ribbons.tabs.groups.icons.url](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.31#url-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].tabs[0-19].groups[0-9].icons[0-7].url`.
 
 **Type**  
 string
@@ -5037,7 +5037,7 @@ Maximum string length: 2048.
 
 #### extensions.ribbons.tabs.groups.icons.url
 
-This property specifies a localized value for the [extensions.ribbons.tabs.groups.icons.url](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.30#url-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].tabs[0-19].groups[0-9].icons[0-2].url`.
+This property specifies a localized value for the [extensions.ribbons.tabs.groups.icons.url](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.31#url-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].tabs[0-19].groups[0-9].icons[0-2].url`.
 
 **Type**  
 string
@@ -5053,7 +5053,7 @@ Maximum string length: 2048.
 
 #### extensions.ribbons.tabs.groups.label
 
-This property specifies a localized value for the [extensions.ribbons.tabs.groups.label](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-custom-tab-groups-item?view=m365-app-1.30#label-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].tabs[0-19].groups[0-9].label`.
+This property specifies a localized value for the [extensions.ribbons.tabs.groups.label](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-custom-tab-groups-item?view=m365-app-1.31#label-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].tabs[0-19].groups[0-9].label`.
 
 **Type**  
 string
@@ -5069,7 +5069,7 @@ Maximum string length: 64.
 
 #### extensions.ribbons.tabs.groups.controls.icons.url
 
-This property specifies a localized value for the [extensions.ribbons.tabs.groups.controls.icons.url](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.30#url-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].tabs[0-19].groups[0-9].controls[0-19].icons[0-7].url`.
+This property specifies a localized value for the [extensions.ribbons.tabs.groups.controls.icons.url](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.31#url-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].tabs[0-19].groups[0-9].controls[0-19].icons[0-7].url`.
 
 **Type**  
 string
@@ -5085,7 +5085,7 @@ Maximum string length: 2048.
 
 #### extensions.ribbons.tabs.groups.controls.icons.url
 
-This property specifies a localized value for the [extensions.ribbons.tabs.groups.controls.icons.url](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.30#url-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].tabs[0-19].groups[0-9].controls[0-19].icons[0-2].url`.
+This property specifies a localized value for the [extensions.ribbons.tabs.groups.controls.icons.url](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.31#url-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].tabs[0-19].groups[0-9].controls[0-19].icons[0-2].url`.
 
 **Type**  
 string
@@ -5101,7 +5101,7 @@ Maximum string length: 2048.
 
 #### extensions.ribbons.tabs.groups.controls.label
 
-This property specifies a localized value for the [extensions.ribbons.tabs.groups.controls.label](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-custom-group-controls-item?view=m365-app-1.30#label-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].tabs[0-19].groups[0-9].controls[0-19].label`.
+This property specifies a localized value for the [extensions.ribbons.tabs.groups.controls.label](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-custom-group-controls-item?view=m365-app-1.31#label-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].tabs[0-19].groups[0-9].controls[0-19].label`.
 
 **Type**  
 string
@@ -5117,7 +5117,7 @@ Maximum string length: 64.
 
 #### extensions.ribbons.tabs.groups.controls.supertip.title
 
-This property specifies a localized value for the [extensions.ribbons.tabs.groups.controls.supertip.title](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-super-tool-tip?view=m365-app-1.30#title-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].tabs[0-19].groups[0-9].controls[0-19].supertip.title`.
+This property specifies a localized value for the [extensions.ribbons.tabs.groups.controls.supertip.title](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-super-tool-tip?view=m365-app-1.31#title-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].tabs[0-19].groups[0-9].controls[0-19].supertip.title`.
 
 **Type**  
 string
@@ -5133,7 +5133,7 @@ Maximum string length: 64.
 
 #### extensions.ribbons.tabs.groups.controls.supertip.description
 
-This property specifies a localized value for the [extensions.ribbons.tabs.groups.controls.supertip.description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-super-tool-tip?view=m365-app-1.30#description-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].tabs[0-19].groups[0-9].controls[0-19].supertip.description`.
+This property specifies a localized value for the [extensions.ribbons.tabs.groups.controls.supertip.description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-super-tool-tip?view=m365-app-1.31#description-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].tabs[0-19].groups[0-9].controls[0-19].supertip.description`.
 
 **Type**  
 string
@@ -5149,7 +5149,7 @@ Maximum string length: 250.
 
 #### extensions.ribbons.tabs.groups.controls.items.icons.url
 
-This property specifies a localized value for the [extensions.ribbons.tabs.groups.controls.items.icons.url](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.30#url-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].tabs[0-19].groups[0-9].controls[0-19].items[0-29].icons[0-7].url`.
+This property specifies a localized value for the [extensions.ribbons.tabs.groups.controls.items.icons.url](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.31#url-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].tabs[0-19].groups[0-9].controls[0-19].items[0-29].icons[0-7].url`.
 
 **Type**  
 string
@@ -5165,7 +5165,7 @@ Maximum string length: 2048.
 
 #### extensions.ribbons.tabs.groups.controls.items.icons.url
 
-This property specifies a localized value for the [extensions.ribbons.tabs.groups.controls.items.icons.url](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.30#url-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].tabs[0-19].groups[0-9].controls[0-19].items[0-29].icons[0-2].url`.
+This property specifies a localized value for the [extensions.ribbons.tabs.groups.controls.items.icons.url](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.31#url-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].tabs[0-19].groups[0-9].controls[0-19].items[0-29].icons[0-2].url`.
 
 **Type**  
 string
@@ -5181,7 +5181,7 @@ Maximum string length: 2048.
 
 #### extensions.ribbons.tabs.groups.controls.items.icons.url
 
-This property specifies a localized value for the [extensions.ribbons.tabs.groups.controls.items.icons.url](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.30#url-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].tabs[0-19].groups[0-9].controls[0-19].items[0-19].icons[0-2].url`.
+This property specifies a localized value for the [extensions.ribbons.tabs.groups.controls.items.icons.url](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.31#url-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].tabs[0-19].groups[0-9].controls[0-19].items[0-19].icons[0-2].url`.
 
 **Type**  
 string
@@ -5197,7 +5197,7 @@ Maximum string length: 2048.
 
 #### extensions.ribbons.tabs.groups.controls.items.label
 
-This property specifies a localized value for the [extensions.ribbons.tabs.groups.controls.items.label](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-custom-control-menu-item?view=m365-app-1.30#label-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].tabs[0-19].groups[0-9].controls[0-19].items[0-29].label`.
+This property specifies a localized value for the [extensions.ribbons.tabs.groups.controls.items.label](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-custom-control-menu-item?view=m365-app-1.31#label-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].tabs[0-19].groups[0-9].controls[0-19].items[0-29].label`.
 
 **Type**  
 string
@@ -5213,7 +5213,7 @@ Maximum string length: 64.
 
 #### extensions.ribbons.tabs.groups.controls.items.label
 
-This property specifies a localized value for the [extensions.ribbons.tabs.groups.controls.items.label](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-custom-control-menu-item?view=m365-app-1.30#label-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].tabs[0-19].groups[0-9].controls[0-19].items[0-19].label`.
+This property specifies a localized value for the [extensions.ribbons.tabs.groups.controls.items.label](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-custom-control-menu-item?view=m365-app-1.31#label-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].tabs[0-19].groups[0-9].controls[0-19].items[0-19].label`.
 
 **Type**  
 string
@@ -5229,7 +5229,7 @@ Maximum string length: 64.
 
 #### extensions.ribbons.tabs.groups.controls.items.supertip.title
 
-This property specifies a localized value for the [extensions.ribbons.tabs.groups.controls.items.supertip.title](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-super-tool-tip?view=m365-app-1.30#title-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].tabs[0-19].groups[0-9].controls[0-19].items[0-29].supertip.title`.
+This property specifies a localized value for the [extensions.ribbons.tabs.groups.controls.items.supertip.title](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-super-tool-tip?view=m365-app-1.31#title-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].tabs[0-19].groups[0-9].controls[0-19].items[0-29].supertip.title`.
 
 **Type**  
 string
@@ -5245,7 +5245,7 @@ Maximum string length: 64.
 
 #### extensions.ribbons.tabs.groups.controls.items.supertip.title
 
-This property specifies a localized value for the [extensions.ribbons.tabs.groups.controls.items.supertip.title](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-super-tool-tip?view=m365-app-1.30#title-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].tabs[0-19].groups[0-9].controls[0-19].items[0-19].supertip.title`.
+This property specifies a localized value for the [extensions.ribbons.tabs.groups.controls.items.supertip.title](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-super-tool-tip?view=m365-app-1.31#title-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].tabs[0-19].groups[0-9].controls[0-19].items[0-19].supertip.title`.
 
 **Type**  
 string
@@ -5261,7 +5261,7 @@ Maximum string length: 64.
 
 #### extensions.ribbons.tabs.groups.controls.items.supertip.description
 
-This property specifies a localized value for the [extensions.ribbons.tabs.groups.controls.items.supertip.description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-super-tool-tip?view=m365-app-1.30#description-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].tabs[0-19].groups[0-9].controls[0-19].items[0-29].supertip.description`.
+This property specifies a localized value for the [extensions.ribbons.tabs.groups.controls.items.supertip.description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-super-tool-tip?view=m365-app-1.31#description-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].tabs[0-19].groups[0-9].controls[0-19].items[0-29].supertip.description`.
 
 **Type**  
 string
@@ -5277,7 +5277,7 @@ Maximum string length: 250.
 
 #### extensions.ribbons.tabs.groups.controls.items.supertip.description
 
-This property specifies a localized value for the [extensions.ribbons.tabs.groups.controls.items.supertip.description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-super-tool-tip?view=m365-app-1.30#description-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].tabs[0-19].groups[0-9].controls[0-19].items[0-19].supertip.description`.
+This property specifies a localized value for the [extensions.ribbons.tabs.groups.controls.items.supertip.description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-super-tool-tip?view=m365-app-1.31#description-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].tabs[0-19].groups[0-9].controls[0-19].items[0-19].supertip.description`.
 
 **Type**  
 string
@@ -5293,7 +5293,7 @@ Maximum string length: 250.
 
 #### extensions.runtimes.code.page
 
-This property specifies a localized value for the [extensions.runtimes.code.page](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-runtime-code?view=m365-app-1.30#page-property) property. The property name should be a JSON path expression in the following form: `extensions[0].runtimes[0-19].code.page`.
+This property specifies a localized value for the [extensions.runtimes.code.page](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-runtime-code?view=m365-app-1.31#page-property) property. The property name should be a JSON path expression in the following form: `extensions[0].runtimes[0-19].code.page`.
 
 **Type**  
 string
@@ -5309,7 +5309,7 @@ Maximum string length: 2048.
 
 #### extensions.runtimes.code.script
 
-This property specifies a localized value for the [extensions.runtimes.code.script](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-runtime-code?view=m365-app-1.30#script-property) property. The property name should be a JSON path expression in the following form: `extensions[0].runtimes[0-19].code.script`.
+This property specifies a localized value for the [extensions.runtimes.code.script](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-runtime-code?view=m365-app-1.31#script-property) property. The property name should be a JSON path expression in the following form: `extensions[0].runtimes[0-19].code.script`.
 
 **Type**  
 string
@@ -5325,7 +5325,7 @@ Maximum string length: 2048.
 
 #### extensions.runtimes.actions.displayName
 
-This property specifies a localized value for the [extensions.runtimes.actions.displayName](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-runtimes-actions-item?view=m365-app-1.30#displayName-property) property. The property name should be a JSON path expression in the following form: `extensions[0].runtimes[0-19].actions[0-149].displayName`.
+This property specifies a localized value for the [extensions.runtimes.actions.displayName](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-runtimes-actions-item?view=m365-app-1.31#displayName-property) property. The property name should be a JSON path expression in the following form: `extensions[0].runtimes[0-19].actions[0-149].displayName`.
 
 **Type**  
 string
@@ -5341,7 +5341,7 @@ Maximum string length: 64.
 
 #### extensions.runtimes.actions.displayName
 
-This property specifies a localized value for the [extensions.runtimes.actions.displayName](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-runtimes-actions-item?view=m365-app-1.30#displayName-property) property. The property name should be a JSON path expression in the following form: `extensions[0].runtimes[0-19].actions[0-19].displayName`.
+This property specifies a localized value for the [extensions.runtimes.actions.displayName](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-runtimes-actions-item?view=m365-app-1.31#displayName-property) property. The property name should be a JSON path expression in the following form: `extensions[0].runtimes[0-19].actions[0-19].displayName`.
 
 **Type**  
 string
@@ -5357,7 +5357,7 @@ Maximum string length: 64.
 
 #### extensions.alternates.alternateIcons.icon.url
 
-This property specifies a localized value for the [extensions.alternates.alternateIcons.icon.url](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.30#url-property) property. The property name should be a JSON path expression in the following form: `extensions[0].alternates[0-9].alternateIcons.icon.url`.
+This property specifies a localized value for the [extensions.alternates.alternateIcons.icon.url](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.31#url-property) property. The property name should be a JSON path expression in the following form: `extensions[0].alternates[0-9].alternateIcons.icon.url`.
 
 **Type**  
 string
@@ -5373,7 +5373,7 @@ Maximum string length: 2048.
 
 #### extensions.alternates.alternateIcons.highResolutionIcon.url
 
-This property specifies a localized value for the [extensions.alternates.alternateIcons.highResolutionIcon.url](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.30#url-property) property. The property name should be a JSON path expression in the following form: `extensions[0].alternates[0-9].alternateIcons.highResolutionIcon.url`.
+This property specifies a localized value for the [extensions.alternates.alternateIcons.highResolutionIcon.url](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.31#url-property) property. The property name should be a JSON path expression in the following form: `extensions[0].alternates[0-9].alternateIcons.highResolutionIcon.url`.
 
 **Type**  
 string
@@ -5389,7 +5389,7 @@ Maximum string length: 2048.
 
 #### extensions.getStartedMessages.title
 
-This property specifies a localized value for the [extensions.getStartedMessages.title](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-get-started-message-array?view=m365-app-1.30#title-property) property. The property name should be a JSON path expression in the following form: `extensions[0].getStartedMessages[0-2].title`.
+This property specifies a localized value for the [extensions.getStartedMessages.title](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-get-started-message-array?view=m365-app-1.31#title-property) property. The property name should be a JSON path expression in the following form: `extensions[0].getStartedMessages[0-2].title`.
 
 **Type**  
 string
@@ -5405,7 +5405,7 @@ Maximum string length: 125.
 
 #### extensions.getStartedMessages.description
 
-This property specifies a localized value for the [extensions.getStartedMessages.description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-get-started-message-array?view=m365-app-1.30#description-property) property. The property name should be a JSON path expression in the following form: `extensions[0].getStartedMessages[0-2].description`.
+This property specifies a localized value for the [extensions.getStartedMessages.description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-get-started-message-array?view=m365-app-1.31#description-property) property. The property name should be a JSON path expression in the following form: `extensions[0].getStartedMessages[0-2].description`.
 
 **Type**  
 string
@@ -5421,7 +5421,7 @@ Maximum string length: 250.
 
 #### extensions.getStartedMessages.learnMoreUrl
 
-This property specifies a localized value for the [extensions.getStartedMessages.learnMoreUrl](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-get-started-message-array?view=m365-app-1.30#learnMoreUrl-property) property. The property name should be a JSON path expression in the following form: `extensions[0].getStartedMessages[0-2].learnMoreUrl`.
+This property specifies a localized value for the [extensions.getStartedMessages.learnMoreUrl](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-get-started-message-array?view=m365-app-1.31#learnMoreUrl-property) property. The property name should be a JSON path expression in the following form: `extensions[0].getStartedMessages[0-2].learnMoreUrl`.
 
 **Type**  
 string
@@ -5437,7 +5437,7 @@ Maximum string length: 2048.
 
 #### extensions.contentRuntimes.code.page
 
-This property specifies a localized value for the [extensions.contentRuntimes.code.page](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-runtime-code?view=m365-app-1.30#page-property) property. The property name should be a JSON path expression in the following form: `extensions[0].contentRuntimes[].code.page`.
+This property specifies a localized value for the [extensions.contentRuntimes.code.page](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-runtime-code?view=m365-app-1.31#page-property) property. The property name should be a JSON path expression in the following form: `extensions[0].contentRuntimes[].code.page`.
 
 **Type**  
 string
@@ -5453,7 +5453,7 @@ Maximum string length: 2048.
 
 #### extensions.runtimes.customFunctions.functions.name
 
-This property specifies a localized value for the [extensions.runtimes.customFunctions.functions.name](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-function?view=m365-app-1.30#name-property) property. The property name should be a JSON path expression in the following form: `extensions[0].runtimes[0-19].customFunctions.functions[0-19999].name`.
+This property specifies a localized value for the [extensions.runtimes.customFunctions.functions.name](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-function?view=m365-app-1.31#name-property) property. The property name should be a JSON path expression in the following form: `extensions[0].runtimes[0-19].customFunctions.functions[0-19999].name`.
 
 **Type**  
 string
@@ -5469,7 +5469,7 @@ Maximum string length: 64.
 
 #### extensions.runtimes.customFunctions.functions.description
 
-This property specifies a localized value for the [extensions.runtimes.customFunctions.functions.description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-function?view=m365-app-1.30#description-property) property. The property name should be a JSON path expression in the following form: `extensions[0].runtimes[0-19].customFunctions.functions[0-19999].description`.
+This property specifies a localized value for the [extensions.runtimes.customFunctions.functions.description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-function?view=m365-app-1.31#description-property) property. The property name should be a JSON path expression in the following form: `extensions[0].runtimes[0-19].customFunctions.functions[0-19999].description`.
 
 **Type**  
 string
@@ -5485,7 +5485,7 @@ Maximum string length: 1024.
 
 #### extensions.runtimes.customFunctions.functions.description
 
-This property specifies a localized value for the [extensions.runtimes.customFunctions.functions.description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-function?view=m365-app-1.30#description-property) property. The property name should be a JSON path expression in the following form: `extensions[0].runtimes[0-19].customFunctions.functions[0-19999].description`.
+This property specifies a localized value for the [extensions.runtimes.customFunctions.functions.description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-function?view=m365-app-1.31#description-property) property. The property name should be a JSON path expression in the following form: `extensions[0].runtimes[0-19].customFunctions.functions[0-19999].description`.
 
 **Type**  
 string
@@ -5501,7 +5501,7 @@ Maximum string length: 128.
 
 #### extensions.runtimes.customFunctions.functions.parameters.name
 
-This property specifies a localized value for the [extensions.runtimes.customFunctions.functions.parameters.name](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-function-parameter?view=m365-app-1.30#name-property) property. The property name should be a JSON path expression in the following form: `extensions[0].runtimes[0-19].customFunctions.functions[0-19999].parameters[0-127].name`.
+This property specifies a localized value for the [extensions.runtimes.customFunctions.functions.parameters.name](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-function-parameter?view=m365-app-1.31#name-property) property. The property name should be a JSON path expression in the following form: `extensions[0].runtimes[0-19].customFunctions.functions[0-19999].parameters[0-127].name`.
 
 **Type**  
 string
@@ -5517,7 +5517,7 @@ Maximum string length: 64.
 
 #### extensions.runtimes.customFunctions.functions.parameters.description
 
-This property specifies a localized value for the [extensions.runtimes.customFunctions.functions.parameters.description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-function-parameter?view=m365-app-1.30#description-property) property. The property name should be a JSON path expression in the following form: `extensions[0].runtimes[0-19].customFunctions.functions[0-19999].parameters[0-127].description`.
+This property specifies a localized value for the [extensions.runtimes.customFunctions.functions.parameters.description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-function-parameter?view=m365-app-1.31#description-property) property. The property name should be a JSON path expression in the following form: `extensions[0].runtimes[0-19].customFunctions.functions[0-19999].parameters[0-127].description`.
 
 **Type**  
 string
@@ -5533,7 +5533,7 @@ Maximum string length: 512.
 
 #### extensions.runtimes.customFunctions.functions.parameters.description
 
-This property specifies a localized value for the [extensions.runtimes.customFunctions.functions.parameters.description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-function-parameter?view=m365-app-1.30#description-property) property. The property name should be a JSON path expression in the following form: `extensions[0].runtimes[0-19].customFunctions.functions[0-19999].parameters[0-127].description`.
+This property specifies a localized value for the [extensions.runtimes.customFunctions.functions.parameters.description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-function-parameter?view=m365-app-1.31#description-property) property. The property name should be a JSON path expression in the following form: `extensions[0].runtimes[0-19].customFunctions.functions[0-19999].parameters[0-127].description`.
 
 **Type**  
 string
@@ -5549,7 +5549,7 @@ Maximum string length: 128.
 
 #### extensions.runtimes.customFunctions.namespace.name
 
-This property specifies a localized value for the [extensions.runtimes.customFunctions.namespace.name](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-custom-functions-namespace?view=m365-app-1.30#name-property) property. The property name should be a JSON path expression in the following form: `extensions[0].runtimes[0-19].customFunctions.namespace.name`.
+This property specifies a localized value for the [extensions.runtimes.customFunctions.namespace.name](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-custom-functions-namespace?view=m365-app-1.31#name-property) property. The property name should be a JSON path expression in the following form: `extensions[0].runtimes[0-19].customFunctions.namespace.name`.
 
 **Type**  
 string
@@ -5565,7 +5565,7 @@ Maximum string length: 32.
 
 #### extensions.runtimes.customFunctions.enums.values.name
 
-This property specifies a localized value for the [extensions.runtimes.customFunctions.enums.values.name](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/enum-values?view=m365-app-1.30#name-property) property. The property name should be a JSON path expression in the following form: `extensions[0].runtimes[0-19].customFunctions.enums[0-255].values[].name`.
+This property specifies a localized value for the [extensions.runtimes.customFunctions.enums.values.name](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/enum-values?view=m365-app-1.31#name-property) property. The property name should be a JSON path expression in the following form: `extensions[0].runtimes[0-19].customFunctions.enums[0-255].values[].name`.
 
 **Type**  
 string
@@ -5581,7 +5581,7 @@ Maximum string length: 256.
 
 #### extensions.runtimes.customFunctions.enums.values.name
 
-This property specifies a localized value for the [extensions.runtimes.customFunctions.enums.values.name](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/enum-values?view=m365-app-1.30#name-property) property. The property name should be a JSON path expression in the following form: `extensions[0].runtimes[0-19].customFunctions.enums[0-19999].values[].name`.
+This property specifies a localized value for the [extensions.runtimes.customFunctions.enums.values.name](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/enum-values?view=m365-app-1.31#name-property) property. The property name should be a JSON path expression in the following form: `extensions[0].runtimes[0-19].customFunctions.enums[0-19999].values[].name`.
 
 **Type**  
 string
@@ -5597,7 +5597,7 @@ Maximum string length: 256.
 
 #### extensions.runtimes.customFunctions.enums.values.tooltip
 
-This property specifies a localized value for the [extensions.runtimes.customFunctions.enums.values.tooltip](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/enum-values?view=m365-app-1.30#tooltip-property) property. The property name should be a JSON path expression in the following form: `extensions[0].runtimes[0-19].customFunctions.enums[0-255].values[].tooltip`.
+This property specifies a localized value for the [extensions.runtimes.customFunctions.enums.values.tooltip](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/enum-values?view=m365-app-1.31#tooltip-property) property. The property name should be a JSON path expression in the following form: `extensions[0].runtimes[0-19].customFunctions.enums[0-255].values[].tooltip`.
 
 **Type**  
 string
@@ -5613,7 +5613,7 @@ Maximum string length: 256.
 
 #### extensions.runtimes.customFunctions.enums.values.tooltip
 
-This property specifies a localized value for the [extensions.runtimes.customFunctions.enums.values.tooltip](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/enum-values?view=m365-app-1.30#tooltip-property) property. The property name should be a JSON path expression in the following form: `extensions[0].runtimes[0-19].customFunctions.enums[0-19999].values[].tooltip`.
+This property specifies a localized value for the [extensions.runtimes.customFunctions.enums.values.tooltip](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/enum-values?view=m365-app-1.31#tooltip-property) property. The property name should be a JSON path expression in the following form: `extensions[0].runtimes[0-19].customFunctions.enums[0-19999].values[].tooltip`.
 
 **Type**  
 string
@@ -5629,7 +5629,7 @@ Maximum string length: 256.
 
 #### extensions.keyboardShortcuts.shortcuts.key.default
 
-This property specifies a localized value for the [extensions.keyboardShortcuts.shortcuts.key.default](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-key-combination?view=m365-app-1.30#default-property) property. The property name should be a JSON path expression in the following form: `extensions[0].keyboardShortcuts[0-9].shortcuts[0-19999].key.default`.
+This property specifies a localized value for the [extensions.keyboardShortcuts.shortcuts.key.default](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-key-combination?view=m365-app-1.31#default-property) property. The property name should be a JSON path expression in the following form: `extensions[0].keyboardShortcuts[0-9].shortcuts[0-19999].key.default`.
 
 **Type**  
 string
@@ -5645,7 +5645,7 @@ Maximum string length: 32.
 
 #### extensions.keyboardShortcuts.shortcuts.key.mac
 
-This property specifies a localized value for the [extensions.keyboardShortcuts.shortcuts.key.mac](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-key-combination?view=m365-app-1.30#mac-property) property. The property name should be a JSON path expression in the following form: `extensions[0].keyboardShortcuts[0-9].shortcuts[0-19999].key.mac`.
+This property specifies a localized value for the [extensions.keyboardShortcuts.shortcuts.key.mac](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-key-combination?view=m365-app-1.31#mac-property) property. The property name should be a JSON path expression in the following form: `extensions[0].keyboardShortcuts[0-9].shortcuts[0-19999].key.mac`.
 
 **Type**  
 string
@@ -5661,7 +5661,7 @@ Maximum string length: 32.
 
 #### extensions.keyboardShortcuts.shortcuts.key.web
 
-This property specifies a localized value for the [extensions.keyboardShortcuts.shortcuts.key.web](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-key-combination?view=m365-app-1.30#web-property) property. The property name should be a JSON path expression in the following form: `extensions[0].keyboardShortcuts[0-9].shortcuts[0-19999].key.web`.
+This property specifies a localized value for the [extensions.keyboardShortcuts.shortcuts.key.web](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-key-combination?view=m365-app-1.31#web-property) property. The property name should be a JSON path expression in the following form: `extensions[0].keyboardShortcuts[0-9].shortcuts[0-19999].key.web`.
 
 **Type**  
 string
@@ -5677,7 +5677,7 @@ Maximum string length: 32.
 
 #### extensions.keyboardShortcuts.shortcuts.key.windows
 
-This property specifies a localized value for the [extensions.keyboardShortcuts.shortcuts.key.windows](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-key-combination?view=m365-app-1.30#windows-property) property. The property name should be a JSON path expression in the following form: `extensions[0].keyboardShortcuts[0-9].shortcuts[0-19999].key.windows`.
+This property specifies a localized value for the [extensions.keyboardShortcuts.shortcuts.key.windows](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-key-combination?view=m365-app-1.31#windows-property) property. The property name should be a JSON path expression in the following form: `extensions[0].keyboardShortcuts[0-9].shortcuts[0-19999].key.windows`.
 
 **Type**  
 string
@@ -5693,7 +5693,7 @@ Maximum string length: 32.
 
 #### extensions.contextMenus.menus.controls.icons.url
 
-This property specifies a localized value for the [extensions.contextMenus.menus.controls.icons.url](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.30#url-property) property. The property name should be a JSON path expression in the following form: `extensions[0].contextMenus[].menus[].controls[].icons[0-7].url`.
+This property specifies a localized value for the [extensions.contextMenus.menus.controls.icons.url](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.31#url-property) property. The property name should be a JSON path expression in the following form: `extensions[0].contextMenus[].menus[].controls[].icons[0-7].url`.
 
 **Type**  
 string
@@ -5709,7 +5709,7 @@ Maximum string length: 2048.
 
 #### extensions.contextMenus.menus.controls.icons.url
 
-This property specifies a localized value for the [extensions.contextMenus.menus.controls.icons.url](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.30#url-property) property. The property name should be a JSON path expression in the following form: `extensions[0].contextMenus[].menus[].controls[].icons[0-2].url`.
+This property specifies a localized value for the [extensions.contextMenus.menus.controls.icons.url](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.31#url-property) property. The property name should be a JSON path expression in the following form: `extensions[0].contextMenus[].menus[].controls[].icons[0-2].url`.
 
 **Type**  
 string
@@ -5725,7 +5725,7 @@ Maximum string length: 2048.
 
 #### extensions.contextMenus.menus.controls.label
 
-This property specifies a localized value for the [extensions.contextMenus.menus.controls.label](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-custom-group-controls-item?view=m365-app-1.30#label-property) property. The property name should be a JSON path expression in the following form: `extensions[0].contextMenus[].menus[].controls[].label`.
+This property specifies a localized value for the [extensions.contextMenus.menus.controls.label](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-custom-group-controls-item?view=m365-app-1.31#label-property) property. The property name should be a JSON path expression in the following form: `extensions[0].contextMenus[].menus[].controls[].label`.
 
 **Type**  
 string
@@ -5741,7 +5741,7 @@ Maximum string length: 64.
 
 #### extensions.contextMenus.menus.controls.supertip.title
 
-This property specifies a localized value for the [extensions.contextMenus.menus.controls.supertip.title](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-super-tool-tip?view=m365-app-1.30#title-property) property. The property name should be a JSON path expression in the following form: `extensions[0].contextMenus[].menus[].controls[].supertip.title`.
+This property specifies a localized value for the [extensions.contextMenus.menus.controls.supertip.title](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-super-tool-tip?view=m365-app-1.31#title-property) property. The property name should be a JSON path expression in the following form: `extensions[0].contextMenus[].menus[].controls[].supertip.title`.
 
 **Type**  
 string
@@ -5757,7 +5757,7 @@ Maximum string length: 64.
 
 #### extensions.contextMenus.menus.controls.supertip.description
 
-This property specifies a localized value for the [extensions.contextMenus.menus.controls.supertip.description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-super-tool-tip?view=m365-app-1.30#description-property) property. The property name should be a JSON path expression in the following form: `extensions[0].contextMenus[].menus[].controls[].supertip.description`.
+This property specifies a localized value for the [extensions.contextMenus.menus.controls.supertip.description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-super-tool-tip?view=m365-app-1.31#description-property) property. The property name should be a JSON path expression in the following form: `extensions[0].contextMenus[].menus[].controls[].supertip.description`.
 
 **Type**  
 string
@@ -5773,7 +5773,7 @@ Maximum string length: 250.
 
 #### extensions.contextMenus.menus.controls.items.icons.url
 
-This property specifies a localized value for the [extensions.contextMenus.menus.controls.items.icons.url](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.30#url-property) property. The property name should be a JSON path expression in the following form: `extensions[0].contextMenus[].menus[].controls[].items[0-29].icons[0-7].url`.
+This property specifies a localized value for the [extensions.contextMenus.menus.controls.items.icons.url](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.31#url-property) property. The property name should be a JSON path expression in the following form: `extensions[0].contextMenus[].menus[].controls[].items[0-29].icons[0-7].url`.
 
 **Type**  
 string
@@ -5789,7 +5789,7 @@ Maximum string length: 2048.
 
 #### extensions.contextMenus.menus.controls.items.icons.url
 
-This property specifies a localized value for the [extensions.contextMenus.menus.controls.items.icons.url](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.30#url-property) property. The property name should be a JSON path expression in the following form: `extensions[0].contextMenus[].menus[].controls[].items[0-29].icons[0-2].url`.
+This property specifies a localized value for the [extensions.contextMenus.menus.controls.items.icons.url](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.31#url-property) property. The property name should be a JSON path expression in the following form: `extensions[0].contextMenus[].menus[].controls[].items[0-29].icons[0-2].url`.
 
 **Type**  
 string
@@ -5805,7 +5805,7 @@ Maximum string length: 2048.
 
 #### extensions.contextMenus.menus.controls.items.icons.url
 
-This property specifies a localized value for the [extensions.contextMenus.menus.controls.items.icons.url](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.30#url-property) property. The property name should be a JSON path expression in the following form: `extensions[0].contextMenus[].menus[].controls[].items[0-19].icons[0-2].url`.
+This property specifies a localized value for the [extensions.contextMenus.menus.controls.items.icons.url](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.31#url-property) property. The property name should be a JSON path expression in the following form: `extensions[0].contextMenus[].menus[].controls[].items[0-19].icons[0-2].url`.
 
 **Type**  
 string
@@ -5821,7 +5821,7 @@ Maximum string length: 2048.
 
 #### extensions.contextMenus.menus.controls.items.label
 
-This property specifies a localized value for the [extensions.contextMenus.menus.controls.items.label](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-custom-control-menu-item?view=m365-app-1.30#label-property) property. The property name should be a JSON path expression in the following form: `extensions[0].contextMenus[].menus[].controls[].items[0-29].label`.
+This property specifies a localized value for the [extensions.contextMenus.menus.controls.items.label](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-custom-control-menu-item?view=m365-app-1.31#label-property) property. The property name should be a JSON path expression in the following form: `extensions[0].contextMenus[].menus[].controls[].items[0-29].label`.
 
 **Type**  
 string
@@ -5837,7 +5837,7 @@ Maximum string length: 64.
 
 #### extensions.contextMenus.menus.controls.items.label
 
-This property specifies a localized value for the [extensions.contextMenus.menus.controls.items.label](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-custom-control-menu-item?view=m365-app-1.30#label-property) property. The property name should be a JSON path expression in the following form: `extensions[0].contextMenus[].menus[].controls[].items[0-19].label`.
+This property specifies a localized value for the [extensions.contextMenus.menus.controls.items.label](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-custom-control-menu-item?view=m365-app-1.31#label-property) property. The property name should be a JSON path expression in the following form: `extensions[0].contextMenus[].menus[].controls[].items[0-19].label`.
 
 **Type**  
 string
@@ -5853,7 +5853,7 @@ Maximum string length: 64.
 
 #### extensions.contextMenus.menus.controls.items.supertip.title
 
-This property specifies a localized value for the [extensions.contextMenus.menus.controls.items.supertip.title](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-super-tool-tip?view=m365-app-1.30#title-property) property. The property name should be a JSON path expression in the following form: `extensions[0].contextMenus[].menus[].controls[].items[0-29].supertip.title`.
+This property specifies a localized value for the [extensions.contextMenus.menus.controls.items.supertip.title](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-super-tool-tip?view=m365-app-1.31#title-property) property. The property name should be a JSON path expression in the following form: `extensions[0].contextMenus[].menus[].controls[].items[0-29].supertip.title`.
 
 **Type**  
 string
@@ -5869,7 +5869,7 @@ Maximum string length: 64.
 
 #### extensions.contextMenus.menus.controls.items.supertip.title
 
-This property specifies a localized value for the [extensions.contextMenus.menus.controls.items.supertip.title](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-super-tool-tip?view=m365-app-1.30#title-property) property. The property name should be a JSON path expression in the following form: `extensions[0].contextMenus[].menus[].controls[].items[0-19].supertip.title`.
+This property specifies a localized value for the [extensions.contextMenus.menus.controls.items.supertip.title](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-super-tool-tip?view=m365-app-1.31#title-property) property. The property name should be a JSON path expression in the following form: `extensions[0].contextMenus[].menus[].controls[].items[0-19].supertip.title`.
 
 **Type**  
 string
@@ -5885,7 +5885,7 @@ Maximum string length: 64.
 
 #### extensions.contextMenus.menus.controls.items.supertip.description
 
-This property specifies a localized value for the [extensions.contextMenus.menus.controls.items.supertip.description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-super-tool-tip?view=m365-app-1.30#description-property) property. The property name should be a JSON path expression in the following form: `extensions[0].contextMenus[].menus[].controls[].items[0-29].supertip.description`.
+This property specifies a localized value for the [extensions.contextMenus.menus.controls.items.supertip.description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-super-tool-tip?view=m365-app-1.31#description-property) property. The property name should be a JSON path expression in the following form: `extensions[0].contextMenus[].menus[].controls[].items[0-29].supertip.description`.
 
 **Type**  
 string
@@ -5901,7 +5901,7 @@ Maximum string length: 250.
 
 #### extensions.contextMenus.menus.controls.items.supertip.description
 
-This property specifies a localized value for the [extensions.contextMenus.menus.controls.items.supertip.description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-super-tool-tip?view=m365-app-1.30#description-property) property. The property name should be a JSON path expression in the following form: `extensions[0].contextMenus[].menus[].controls[].items[0-19].supertip.description`.
+This property specifies a localized value for the [extensions.contextMenus.menus.controls.items.supertip.description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-super-tool-tip?view=m365-app-1.31#description-property) property. The property name should be a JSON path expression in the following form: `extensions[0].contextMenus[].menus[].controls[].items[0-19].supertip.description`.
 
 **Type**  
 string
@@ -5917,7 +5917,7 @@ Maximum string length: 250.
 
 #### copilotAgents.customEngineAgents.disclaimer.text
 
-This property specifies a localized value for the [copilotAgents.customEngineAgents.disclaimer.text](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-copilot-agents-custom-engine-agents-disclaimer?view=m365-app-1.30#text-property) property. The property name should be a JSON path expression in the following form: `copilotAgents.customEngineAgents[0].disclaimer.text`.
+This property specifies a localized value for the [copilotAgents.customEngineAgents.disclaimer.text](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-copilot-agents-custom-engine-agents-disclaimer?view=m365-app-1.31#text-property) property. The property name should be a JSON path expression in the following form: `copilotAgents.customEngineAgents[0].disclaimer.text`.
 
 **Type**  
 string
@@ -5933,7 +5933,7 @@ Maximum string length: 500.
 
 #### description.features.title
 
-This property specifies a localized value for the [description.features.title](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-description-features?view=m365-app-1.30#title-property) property. The property name should be a JSON path expression in the following form: `description.features[0-2].title`.
+This property specifies a localized value for the [description.features.title](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-description-features?view=m365-app-1.31#title-property) property. The property name should be a JSON path expression in the following form: `description.features[0-2].title`.
 
 **Type**  
 string
@@ -5949,7 +5949,7 @@ Maximum string length: 45.
 
 #### description.features.description
 
-This property specifies a localized value for the [description.features.description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-description-features?view=m365-app-1.30#description-property) property. The property name should be a JSON path expression in the following form: `description.features[0-2].description`.
+This property specifies a localized value for the [description.features.description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-description-features?view=m365-app-1.31#description-property) property. The property name should be a JSON path expression in the following form: `description.features[0-2].description`.
 
 **Type**  
 string
@@ -5965,7 +5965,7 @@ Maximum string length: 120.
 
 #### bots.commandLists.commands.prompt
 
-This property specifies a localized value for the [bots.commandLists.commands.prompt](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots-command-lists-commands?view=m365-app-1.30#prompt-property) property. The property name should be a JSON path expression in the following form: `bots[0].commandLists[0-2].commands[0-11].prompt`.
+This property specifies a localized value for the [bots.commandLists.commands.prompt](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots-command-lists-commands?view=m365-app-1.31#prompt-property) property. The property name should be a JSON path expression in the following form: `bots[0].commandLists[0-2].commands[0-11].prompt`.
 
 **Type**  
 string
@@ -5981,7 +5981,7 @@ Maximum string length: 4000.
 
 #### composeExtensions.commands.samplePrompts.text
 
-This property specifies a localized value for the [composeExtensions.commands.samplePrompts.text](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-commands-sample-prompts?view=m365-app-1.30#text-property) property. The property name should be a JSON path expression in the following form: `composeExtensions[0].commands[0-9].samplePrompts[0-4].text`.
+This property specifies a localized value for the [composeExtensions.commands.samplePrompts.text](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-commands-sample-prompts?view=m365-app-1.31#text-property) property. The property name should be a JSON path expression in the following form: `composeExtensions[0].commands[0-9].samplePrompts[0-4].text`.
 
 **Type**  
 string
@@ -5997,7 +5997,7 @@ Maximum string length: 128.
 
 #### activities.activityTypes.displayName
 
-This property specifies a localized value for the [activities.activityTypes.displayName](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-activities-activity-types?view=m365-app-1.30#displayName-property) property. The property name should be a JSON path expression in the following form: `activities.activityTypes[0-127].displayName`.
+This property specifies a localized value for the [activities.activityTypes.displayName](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-activities-activity-types?view=m365-app-1.31#displayName-property) property. The property name should be a JSON path expression in the following form: `activities.activityTypes[0-127].displayName`.
 
 **Type**  
 string
@@ -6013,7 +6013,7 @@ The string must match the following regular expression: `\S`.
 
 #### extensions.ribbons.tabs.customMobileRibbonGroups.controls.label
 
-This property specifies a localized value for the [extensions.ribbons.tabs.customMobileRibbonGroups.controls.label](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-custom-mobile-control-button-item?view=m365-app-1.30#label-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].tabs[0-19].customMobileRibbonGroups[0-9].controls[0-19].label`.
+This property specifies a localized value for the [extensions.ribbons.tabs.customMobileRibbonGroups.controls.label](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-custom-mobile-control-button-item?view=m365-app-1.31#label-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].tabs[0-19].customMobileRibbonGroups[0-9].controls[0-19].label`.
 
 **Type**  
 string
@@ -6029,7 +6029,7 @@ Maximum string length: 32.
 
 #### extensions.ribbons.fixedControls.label
 
-This property specifies a localized value for the [extensions.ribbons.fixedControls.label](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-array-fixed-control-item?view=m365-app-1.30#label-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].fixedControls[0].label`.
+This property specifies a localized value for the [extensions.ribbons.fixedControls.label](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-array-fixed-control-item?view=m365-app-1.31#label-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].fixedControls[0].label`.
 
 **Type**  
 string
@@ -6045,7 +6045,7 @@ Maximum string length: 64.
 
 #### extensions.ribbons.fixedControls.label
 
-This property specifies a localized value for the [extensions.ribbons.fixedControls.label](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-array-fixed-control-item?view=m365-app-1.30#label-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].fixedControls[].label`.
+This property specifies a localized value for the [extensions.ribbons.fixedControls.label](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-array-fixed-control-item?view=m365-app-1.31#label-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].fixedControls[].label`.
 
 **Type**  
 string
@@ -6061,7 +6061,7 @@ Maximum string length: 64.
 
 #### extensions.ribbons.fixedControls.supertip.title
 
-This property specifies a localized value for the [extensions.ribbons.fixedControls.supertip.title](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-super-tool-tip?view=m365-app-1.30#title-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].fixedControls[0].supertip.title`.
+This property specifies a localized value for the [extensions.ribbons.fixedControls.supertip.title](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-super-tool-tip?view=m365-app-1.31#title-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].fixedControls[0].supertip.title`.
 
 **Type**  
 string
@@ -6077,7 +6077,7 @@ Maximum string length: 64.
 
 #### extensions.ribbons.fixedControls.supertip.title
 
-This property specifies a localized value for the [extensions.ribbons.fixedControls.supertip.title](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-super-tool-tip?view=m365-app-1.30#title-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].fixedControls[].supertip.title`.
+This property specifies a localized value for the [extensions.ribbons.fixedControls.supertip.title](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-super-tool-tip?view=m365-app-1.31#title-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].fixedControls[].supertip.title`.
 
 **Type**  
 string
@@ -6093,7 +6093,7 @@ Maximum string length: 64.
 
 #### extensions.ribbons.fixedControls.supertip.description
 
-This property specifies a localized value for the [extensions.ribbons.fixedControls.supertip.description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-super-tool-tip?view=m365-app-1.30#description-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].fixedControls[0].supertip.description`.
+This property specifies a localized value for the [extensions.ribbons.fixedControls.supertip.description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-super-tool-tip?view=m365-app-1.31#description-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].fixedControls[0].supertip.description`.
 
 **Type**  
 string
@@ -6109,7 +6109,7 @@ Maximum string length: 128.
 
 #### extensions.ribbons.fixedControls.supertip.description
 
-This property specifies a localized value for the [extensions.ribbons.fixedControls.supertip.description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-super-tool-tip?view=m365-app-1.30#description-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].fixedControls[].supertip.description`.
+This property specifies a localized value for the [extensions.ribbons.fixedControls.supertip.description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-super-tool-tip?view=m365-app-1.31#description-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].fixedControls[].supertip.description`.
 
 **Type**  
 string
@@ -6125,7 +6125,7 @@ Maximum string length: 128.
 
 #### extensions.ribbons.spamPreProcessingDialog.title
 
-This property specifies a localized value for the [extensions.ribbons.spamPreProcessingDialog.title](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-spam-pre-processing-dialog?view=m365-app-1.30#title-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].spamPreProcessingDialog.title`.
+This property specifies a localized value for the [extensions.ribbons.spamPreProcessingDialog.title](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-spam-pre-processing-dialog?view=m365-app-1.31#title-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].spamPreProcessingDialog.title`.
 
 **Type**  
 string
@@ -6141,7 +6141,7 @@ Maximum string length: 128.
 
 #### extensions.ribbons.spamPreProcessingDialog.description
 
-This property specifies a localized value for the [extensions.ribbons.spamPreProcessingDialog.description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-spam-pre-processing-dialog?view=m365-app-1.30#description-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].spamPreProcessingDialog.description`.
+This property specifies a localized value for the [extensions.ribbons.spamPreProcessingDialog.description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-spam-pre-processing-dialog?view=m365-app-1.31#description-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].spamPreProcessingDialog.description`.
 
 **Type**  
 string
@@ -6157,7 +6157,7 @@ Maximum string length: 250.
 
 #### extensions.ribbons.spamPreProcessingDialog.spamFreeTextSectionTitle
 
-This property specifies a localized value for the [extensions.ribbons.spamPreProcessingDialog.spamFreeTextSectionTitle](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-spam-pre-processing-dialog?view=m365-app-1.30#spamFreeTextSectionTitle-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].spamPreProcessingDialog.spamFreeTextSectionTitle`.
+This property specifies a localized value for the [extensions.ribbons.spamPreProcessingDialog.spamFreeTextSectionTitle](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-spam-pre-processing-dialog?view=m365-app-1.31#spamFreeTextSectionTitle-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].spamPreProcessingDialog.spamFreeTextSectionTitle`.
 
 **Type**  
 string
@@ -6173,7 +6173,7 @@ Maximum string length: 128.
 
 #### extensions.ribbons.spamPreProcessingDialog.spamReportingOptions.title
 
-This property specifies a localized value for the [extensions.ribbons.spamPreProcessingDialog.spamReportingOptions.title](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-spam-pre-processing-dialog-spam-reporting-options?view=m365-app-1.30#title-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].spamPreProcessingDialog.spamReportingOptions.title`.
+This property specifies a localized value for the [extensions.ribbons.spamPreProcessingDialog.spamReportingOptions.title](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-spam-pre-processing-dialog-spam-reporting-options?view=m365-app-1.31#title-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].spamPreProcessingDialog.spamReportingOptions.title`.
 
 **Type**  
 string
@@ -6189,7 +6189,7 @@ Maximum string length: 128.
 
 #### extensions.ribbons.spamPreProcessingDialog.spamReportingOptions.options
 
-This property specifies a localized value for the [extensions.ribbons.spamPreProcessingDialog.spamReportingOptions.options](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-spam-pre-processing-dialog-spam-reporting-options?view=m365-app-1.30#options-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].spamPreProcessingDialog.spamReportingOptions.options[]`.
+This property specifies a localized value for the [extensions.ribbons.spamPreProcessingDialog.spamReportingOptions.options](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-spam-pre-processing-dialog-spam-reporting-options?view=m365-app-1.31#options-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].spamPreProcessingDialog.spamReportingOptions.options[]`.
 
 **Type**  
 string
@@ -6205,7 +6205,7 @@ Maximum string length: 128.
 
 #### extensions.ribbons.spamPreProcessingDialog.spamMoreInfo.text
 
-This property specifies a localized value for the [extensions.ribbons.spamPreProcessingDialog.spamMoreInfo.text](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-spam-pre-processing-dialog-spam-more-info?view=m365-app-1.30#text-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].spamPreProcessingDialog.spamMoreInfo.text`.
+This property specifies a localized value for the [extensions.ribbons.spamPreProcessingDialog.spamMoreInfo.text](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-spam-pre-processing-dialog-spam-more-info?view=m365-app-1.31#text-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].spamPreProcessingDialog.spamMoreInfo.text`.
 
 **Type**  
 string
@@ -6221,7 +6221,7 @@ Maximum string length: 128.
 
 #### extensions.ribbons.spamPreProcessingDialog.spamMoreInfo.url
 
-This property specifies a localized value for the [extensions.ribbons.spamPreProcessingDialog.spamMoreInfo.url](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-spam-pre-processing-dialog-spam-more-info?view=m365-app-1.30#url-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].spamPreProcessingDialog.spamMoreInfo.url`.
+This property specifies a localized value for the [extensions.ribbons.spamPreProcessingDialog.spamMoreInfo.url](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-spam-pre-processing-dialog-spam-more-info?view=m365-app-1.31#url-property) property. The property name should be a JSON path expression in the following form: `extensions[0].ribbons[0-19].spamPreProcessingDialog.spamMoreInfo.url`.
 
 **Type**  
 string
@@ -6237,7 +6237,7 @@ Maximum string length: 2048.
 
 #### extensions.runtimes.customFunctions.metadataUrl
 
-This property specifies a localized value for the [extensions.runtimes.customFunctions.metadataUrl](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-custom-functions?view=m365-app-1.30#metadataUrl-property) property. The property name should be a JSON path expression in the following form: `extensions[0].runtimes[0-19].customFunctions.metadataUrl`.
+This property specifies a localized value for the [extensions.runtimes.customFunctions.metadataUrl](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-custom-functions?view=m365-app-1.31#metadataUrl-property) property. The property name should be a JSON path expression in the following form: `extensions[0].runtimes[0-19].customFunctions.metadataUrl`.
 
 **Type**  
 string
@@ -6253,7 +6253,7 @@ Maximum string length: 2048.
 
 #### agentConnectors.displayName
 
-This property specifies a localized value for the [agentConnectors.displayName](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-agent-connectors?view=m365-app-1.30#displayName-property) property. The property name should be a JSON path expression in the following form: `agentConnectors[0-9].displayName`.
+This property specifies a localized value for the [agentConnectors.displayName](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-agent-connectors?view=m365-app-1.31#displayName-property) property. The property name should be a JSON path expression in the following form: `agentConnectors[0-9].displayName`.
 
 **Type**  
 string
@@ -6269,7 +6269,7 @@ Maximum string length: 128.
 
 #### agentConnectors.description
 
-This property specifies a localized value for the [agentConnectors.description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-agent-connectors?view=m365-app-1.30#description-property) property. The property name should be a JSON path expression in the following form: `agentConnectors[0-9].description`.
+This property specifies a localized value for the [agentConnectors.description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-agent-connectors?view=m365-app-1.31#description-property) property. The property name should be a JSON path expression in the following form: `agentConnectors[0-9].description`.
 
 **Type**  
 string

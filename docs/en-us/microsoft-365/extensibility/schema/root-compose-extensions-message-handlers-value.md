@@ -1,11 +1,11 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-message-handlers-value?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-message-handlers-value?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # root.composeExtensions.messageHandlers.value object
 
 Properties that reference this object type:
 
-- [root.composeExtensions.messageHandlers.value](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-message-handlers?view=m365-app-1.30#value-property)
+- [root.composeExtensions.messageHandlers.value](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-message-handlers?view=m365-app-1.31#value-property)
 
 ## Syntax
 

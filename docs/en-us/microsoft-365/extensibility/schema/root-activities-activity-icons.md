@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-activities-activity-icons?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-activities-activity-icons?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # root.activities.activityIcons object
 
@@ -7,7 +7,7 @@ Defines custom activity feed icons for your app in Teams. These icons help users
 
 Properties that reference this object type:
 
-- [root.activities.activityIcons](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-activities?view=m365-app-1.30#activityIcons-property)
+- [root.activities.activityIcons](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-activities?view=m365-app-1.31#activityIcons-property)
 
 ## Syntax
 

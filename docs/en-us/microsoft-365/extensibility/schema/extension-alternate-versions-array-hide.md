@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-hide?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-hide?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # extensionAlternateVersionsArray.hide object
 
@@ -7,7 +7,7 @@ Configures how to hide another add-in that you've published whenever the add-in 
 
 Properties that reference this object type:
 
-- [root.extensions.alternates.hide](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array?view=m365-app-1.30#hide-property)
+- [root.extensions.alternates.hide](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array?view=m365-app-1.31#hide-property)
 
 ## Syntax
 
@@ -412,7 +412,7 @@ Properties that reference this object type:
 Specifies a Microsoft 365 Add-in available in Microsoft AppSource.
 
 **Type**  
-[storeOfficeAddin](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-hide-store-office-addin?view=m365-app-1.30)
+[storeOfficeAddin](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-hide-store-office-addin?view=m365-app-1.31)
 
 **Required**  
 —
@@ -428,7 +428,7 @@ Specifies a Microsoft 365 Add-in available in Microsoft AppSource.
 Configures how to hide an in-market add-in that isn't distributed through AppSource.
 
 **Type**  
-[customOfficeAddin](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-hide-custom-office-addin?view=m365-app-1.30)
+[customOfficeAddin](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-hide-custom-office-addin?view=m365-app-1.31)
 
 **Required**  
 —
@@ -444,7 +444,7 @@ Configures how to hide an in-market add-in that isn't distributed through AppSou
 Configures how to hide windows native extensions
 
 **Type**  
-[windowsExtensions](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-hide-windows-extensions?view=m365-app-1.30)
+[windowsExtensions](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-hide-windows-extensions?view=m365-app-1.31)
 
 **Required**  
 —

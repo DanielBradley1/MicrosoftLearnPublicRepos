@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element-capabilities?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element-capabilities?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # requirementsExtensionElement.capabilities object
 
@@ -11,36 +11,36 @@ Configuring requirements can be error prone. We strongly recommend that you fami
 
 Properties that reference this object type:
 
-- [root.extensions.alternates.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.30#capabilities-property)
-- [root.extensions.appDeeplinks.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.30#capabilities-property)
-- [root.extensions.autoRunEvents.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.30#capabilities-property)
-- [root.extensions.contentRuntimes.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.30#capabilities-property)
-- [root.extensions.contextMenus.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.30#capabilities-property)
-- [root.extensions.getStartedMessages.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.30#capabilities-property)
-- [root.extensions.keyboardShortcuts.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.30#capabilities-property)
-- [root.extensions.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.30#capabilities-property)
-- [root.extensions.ribbons.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.30#capabilities-property)
-- [root.extensions.runtimes.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.30#capabilities-property)
+- [root.extensions.alternates.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.31#capabilities-property)
+- [root.extensions.appDeeplinks.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.31#capabilities-property)
+- [root.extensions.autoRunEvents.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.31#capabilities-property)
+- [root.extensions.contentRuntimes.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.31#capabilities-property)
+- [root.extensions.contextMenus.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.31#capabilities-property)
+- [root.extensions.getStartedMessages.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.31#capabilities-property)
+- [root.extensions.keyboardShortcuts.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.31#capabilities-property)
+- [root.extensions.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.31#capabilities-property)
+- [root.extensions.ribbons.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.31#capabilities-property)
+- [root.extensions.runtimes.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.31#capabilities-property)
 
 Properties that reference this object type:
 
-- [root.extensions.alternates.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.30#capabilities-property)
-- [root.extensions.autoRunEvents.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.30#capabilities-property)
-- [root.extensions.contentRuntimes.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.30#capabilities-property)
-- [root.extensions.contextMenus.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.30#capabilities-property)
-- [root.extensions.getStartedMessages.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.30#capabilities-property)
-- [root.extensions.keyboardShortcuts.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.30#capabilities-property)
-- [root.extensions.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.30#capabilities-property)
-- [root.extensions.ribbons.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.30#capabilities-property)
-- [root.extensions.runtimes.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.30#capabilities-property)
+- [root.extensions.alternates.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.31#capabilities-property)
+- [root.extensions.autoRunEvents.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.31#capabilities-property)
+- [root.extensions.contentRuntimes.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.31#capabilities-property)
+- [root.extensions.contextMenus.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.31#capabilities-property)
+- [root.extensions.getStartedMessages.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.31#capabilities-property)
+- [root.extensions.keyboardShortcuts.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.31#capabilities-property)
+- [root.extensions.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.31#capabilities-property)
+- [root.extensions.ribbons.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.31#capabilities-property)
+- [root.extensions.runtimes.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.31#capabilities-property)
 
 Properties that reference this object type:
 
-- [root.extensions.alternates.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.30#capabilities-property)
-- [root.extensions.autoRunEvents.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.30#capabilities-property)
-- [root.extensions.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.30#capabilities-property)
-- [root.extensions.ribbons.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.30#capabilities-property)
-- [root.extensions.runtimes.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.30#capabilities-property)
+- [root.extensions.alternates.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.31#capabilities-property)
+- [root.extensions.autoRunEvents.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.31#capabilities-property)
+- [root.extensions.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.31#capabilities-property)
+- [root.extensions.ribbons.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.31#capabilities-property)
+- [root.extensions.runtimes.requirements.capabilities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.31#capabilities-property)
 
 ## Syntax
 

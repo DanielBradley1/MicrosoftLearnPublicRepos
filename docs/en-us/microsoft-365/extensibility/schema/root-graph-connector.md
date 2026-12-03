@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-graph-connector?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-graph-connector?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # root.graphConnector object
 
@@ -7,7 +7,7 @@ Specify the app's Graph connector configuration. If this is present, then [webAp
 
 Properties that reference this object type:
 
-- [root.graphConnector](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root?view=m365-app-1.30#graphConnector-property)
+- [root.graphConnector](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root?view=m365-app-1.31#graphConnector-property)
 
 ## Syntax
 

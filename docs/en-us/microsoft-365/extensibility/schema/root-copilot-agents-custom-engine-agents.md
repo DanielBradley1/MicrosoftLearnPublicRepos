@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-copilot-agents-custom-engine-agents?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-copilot-agents-custom-engine-agents?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # root.copilotAgents.customEngineAgents object
 
@@ -7,7 +7,7 @@ Custom engine agents represent advanced, custom workflows and provide full contr
 
 Properties that reference this object type:
 
-- [root.copilotAgents.customEngineAgents](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-copilot-agents?view=m365-app-1.30#customEngineAgents-property)
+- [root.copilotAgents.customEngineAgents](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-copilot-agents?view=m365-app-1.31#customEngineAgents-property)
 
 ## Syntax
 
@@ -199,7 +199,7 @@ Allowed values: `bot`.
 The disclaimer message shown to users before they interact with this application.
 
 **Type**  
-[disclaimer](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-copilot-agents-custom-engine-agents-disclaimer?view=m365-app-1.30)
+[disclaimer](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-copilot-agents-custom-engine-agents-disclaimer?view=m365-app-1.31)
 
 **Required**  
 —

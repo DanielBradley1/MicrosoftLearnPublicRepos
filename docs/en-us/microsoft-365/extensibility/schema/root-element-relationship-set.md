@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-element-relationship-set?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-element-relationship-set?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # root.elementRelationshipSet object
 
@@ -7,7 +7,7 @@ Describes relationships among individual app capabilities, including `staticTabs
 
 Properties that reference this object type:
 
-- [root.elementRelationshipSet](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root?view=m365-app-1.30#elementRelationshipSet-property)
+- [root.elementRelationshipSet](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root?view=m365-app-1.31#elementRelationshipSet-property)
 
 ## Syntax
 
@@ -86,7 +86,7 @@ Properties that reference this object type:
 Defines one or more unidirectional dependency relationships among app components \(each represented by a `oneWayDependency` object with a *dependent* `element` and a `dependsOn` [`element`](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/element-reference)\).
 
 **Type**  
-Array of [oneWayDependency](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/one-way-dependency?view=m365-app-1.30)
+Array of [oneWayDependency](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/one-way-dependency?view=m365-app-1.31)
 
 **Required**  
 —
@@ -99,7 +99,7 @@ Minimum array items: 1.
 
 #### mutualDependencies
 
-Defines one or more mutual dependency relationships among app capabilities \(each represented by a `mutualDependency` array of [`element` objects](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/element-reference?view=m365-app-1.30)\).
+Defines one or more mutual dependency relationships among app capabilities \(each represented by a `mutualDependency` array of [`element` objects](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/element-reference?view=m365-app-1.31)\).
 
 Use the `mutualDependencies` array to group app capabilities that must load together to support their intended function. Each object in the array represents a set of mutually dependent app capabilities. The following JSON snippet shows a bot, static tab, message extension, and configurable tab that are mutually dependent on each other:
 
@@ -121,7 +121,7 @@ Note
 The `mutualDependencies` property is a list of mutual dependency groups, and is defined in JSON as an array of arrays. The outer array defines the list of dependency groups and must have at least one item in the array. The inner array is the list of mutual dependencies for each group and must have at least two items in the array.
 
 **Type**  
-Array of [elementReference](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/element-reference?view=m365-app-1.30)
+Array of [elementReference](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/element-reference?view=m365-app-1.31)
 
 **Required**  
 —

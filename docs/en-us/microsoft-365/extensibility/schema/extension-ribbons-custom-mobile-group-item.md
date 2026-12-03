@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-custom-mobile-group-item?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-custom-mobile-group-item?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # extensionRibbonsCustomMobileGroupItem object
 
@@ -7,7 +7,7 @@ Defines groups of controls on the default tab of the ribbon on a mobile device. 
 
 Properties that reference this object type:
 
-- [root.extensions.ribbons.tabs.customMobileRibbonGroups](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-array-tabs-item?view=m365-app-1.30#customMobileRibbonGroups-property)
+- [root.extensions.ribbons.tabs.customMobileRibbonGroups](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-array-tabs-item?view=m365-app-1.31#customMobileRibbonGroups-property)
 
 ## Syntax
 
@@ -87,7 +87,7 @@ Maximum string length: 250.
 
 Specifies the label on the group.
 
-This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.30).
+This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.31).
 
 **Type**  
 string
@@ -106,7 +106,7 @@ Maximum string length: 32.
 Defines the controls in the group. Only mobile buttons are supported.
 
 **Type**  
-Array of [extensionRibbonsCustomMobileControlButtonItem](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-custom-mobile-control-button-item?view=m365-app-1.30)
+Array of [extensionRibbonsCustomMobileControlButtonItem](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-custom-mobile-control-button-item?view=m365-app-1.31)
 
 **Required**  
 ✅

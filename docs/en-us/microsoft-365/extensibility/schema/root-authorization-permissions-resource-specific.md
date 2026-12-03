@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-authorization-permissions-resource-specific?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-authorization-permissions-resource-specific?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # root.authorization.permissions.resourceSpecific object
 
@@ -7,7 +7,7 @@ Permissions that guard data access on a resource instance level.
 
 Properties that reference this object type:
 
-- [root.authorization.permissions.resourceSpecific](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-authorization-permissions?view=m365-app-1.30#resourceSpecific-property)
+- [root.authorization.permissions.resourceSpecific](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-authorization-permissions?view=m365-app-1.31#resourceSpecific-property)
 
 ## Syntax
 

@@ -1,7 +1,7 @@
 <!-- Source: https://learn.microsoft.com/en-us/microsoft-365/copilot-managed-runtime/developer/apps/collaborate-on-app?view=o365-worldwide -->
-<!-- Sitemap-Last-Modified: 2026-11-13 -->
+<!-- Sitemap-Last-Modified: 2026-12-01 -->
 
-# Collaborate on an app
+# Collaborate on a Copilot Managed Runtime app
 
 Use the Copilot Managed Runtime CLI to collaborate on an existing app, including an app created in Copilot Cowork or Microsoft Copilot Studio. Apps created in these experiences are backed by Git. After the app owner grants you edit access, you can find the app, clone its repository, and continue development in your preferred code editor.
 
@@ -34,7 +34,7 @@ Tip
 
 If the app doesn't appear, verify that you're signed in with the account that received edit access and that the owner shared the app by using `--access edit`.
 
-## Clone the app
+## Clone the app's Git repository
 
 Use [`ms app clone`](https://learn.microsoft.com/en-us/microsoft-365/copilot-managed-runtime/developer/apps/ms-cli-command-reference?view=o365-worldwide#ms-app-clone) with the app ID to clone the app's platform-managed Git repository:
 
@@ -53,7 +53,8 @@ The `[directory]` argument is optional. If you omit it, the CLI creates a folder
 
 Note
 
-`ms app clone` supports platform-managed Git repositories. If the app uses an external GitHub or GitHub Enterprise Cloud repository, you must have access to that repository and use `git clone <repository-url>` instead. You can't clone an app that doesn't have a source-control binding.
+- `ms app clone` supports platform-managed Git repositories. If the app uses an external GitHub or GitHub Enterprise Cloud repository, you must have access to that repository and use `git clone <repository-url>` instead. You can't clone an app that doesn't have a source-control binding.
+- On macOS, `ms app clone` might fail with a libcurl error. See [`ms app clone` fails on macOS because libcurl rejects the TLS 1.3 setting](#ms-app-clone-fails-on-macos-because-libcurl-rejects-the-tls-13-setting).
 
 ## Start developing
 
@@ -79,6 +80,47 @@ git push
 ```
 
 The pushed commit updates the app's source repository. It doesn't update the live app. To build, preview, and deploy the changes, see [Build, preview, and deploy Microsoft Copilot Managed Runtime apps](https://learn.microsoft.com/en-us/microsoft-365/copilot-managed-runtime/developer/apps/dev-inner-loop?view=o365-worldwide).
+
+## Troubleshooting
+
+Use the information in this section to troubleshoot issues.
+
+### `ms app clone` fails on macOS because libcurl rejects the TLS 1.3 setting
+
+On macOS, `ms app clone` fails with `A requested feature, protocol or option was not found built-in in this libcurl due to a build-time decision.` Some CLI versions show `The failure was not recognized as safely retryable, so the CLI did not retry it.` instead.
+
+#### Cause
+
+The CLI requires Git to use TLS 1.3, and the libcurl library that Git uses on macOS rejects an explicit TLS version setting. Updating Git doesn't help, because Git installed with Homebrew uses the same libcurl that ships with macOS.
+
+#### Fix: Clear the TLS version setting on macOS
+
+Clear the TLS version setting, and then run the command again.
+
+Set the `GIT_SSL_VERSION` environment variable to an empty value. The empty value overrides the CLI's TLS 1.3 setting, so libcurl chooses a supported TLS version. Encryption and certificate validation stay on.
+
+To apply the setting to a single command, add it before the command:
+
+```bash
+GIT_SSL_VERSION= ms app clone --app <app-id>
+```
+
+To apply the setting to every command in your current terminal session, export it first:
+
+```bash
+export GIT_SSL_VERSION=
+ms app clone --app <app-id>
+```
+
+The exported setting lasts until you close the terminal window. Set the variable to an empty value as shown. Don't remove it with `unset`, because Git uses the CLI's TLS 1.3 setting when the variable doesn't exist.
+
+If the clone still fails, also set Git to use HTTP/1.1:
+
+```bash
+GIT_SSL_VERSION= GIT_CONFIG_COUNT=1 \
+  GIT_CONFIG_KEY_0=http.version GIT_CONFIG_VALUE_0=HTTP/1.1 \
+  ms app clone --app <app-id>
+```
 
 ## Related information
 

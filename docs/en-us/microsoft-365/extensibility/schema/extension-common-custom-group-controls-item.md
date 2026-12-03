@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-custom-group-controls-item?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-10-29 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-custom-group-controls-item?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # extensionCommonCustomGroupControlsItem object
 
@@ -7,12 +7,12 @@ Configures the buttons and menus in the group.
 
 Properties that reference this object type:
 
-- [root.extensions.contextMenus.menus.controls](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-menu-item?view=m365-app-1.30#controls-property)
-- [root.extensions.ribbons.tabs.groups.controls](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-custom-tab-groups-item?view=m365-app-1.30#controls-property)
+- [root.extensions.contextMenus.menus.controls](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-menu-item?view=m365-app-1.31#controls-property)
+- [root.extensions.ribbons.tabs.groups.controls](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-custom-tab-groups-item?view=m365-app-1.31#controls-property)
 
 Properties that reference this object type:
 
-- [root.extensions.ribbons.tabs.groups.controls](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-custom-tab-groups-item?view=m365-app-1.30#controls-property)
+- [root.extensions.ribbons.tabs.groups.controls](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-custom-tab-groups-item?view=m365-app-1.31#controls-property)
 
 ## Syntax
 
@@ -1065,7 +1065,7 @@ Maximum string length: 64.
 
 Specifies the text displayed for the control. Despite the maximum length of 64 characters, to correctly align the tab in the ribbon, we recommend you limit the label to 16 characters.
 
-This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.30).
+This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.31).
 
 **Type**  
 string
@@ -1084,7 +1084,7 @@ Maximum string length: 64.
 Defines the icons for the control. There must be at least three child objects; one each with `size` properties of `16`, `32`, and `80` pixels.
 
 **Type**  
-Array of [extensionCommonIcon](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.30)
+Array of [extensionCommonIcon](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.31)
 
 **Required**  
 ✅
@@ -1100,7 +1100,7 @@ Minimum array items: 3. Maximum array items: 8.
 Defines the icons for the control. There must be at least three child objects; one each with `size` properties of `16`, `32`, and `80` pixels.
 
 **Type**  
-Array of [extensionCommonIcon](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.30)
+Array of [extensionCommonIcon](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.31)
 
 **Required**  
 ✅
@@ -1116,7 +1116,7 @@ Minimum array items: 1. Maximum array items: 3.
 Configures a supertip for the control. A supertip is a UI feature that displays a brief box of help information about a control when the cursor hovers over it. The box may contain multiple lines of text.
 
 **Type**  
-[extensionCommonSuperToolTip](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-super-tool-tip?view=m365-app-1.30)
+[extensionCommonSuperToolTip](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-super-tool-tip?view=m365-app-1.31)
 
 **Required**  
 ✅
@@ -1225,7 +1225,7 @@ Default value: `True`.
 Configures the items for a menu control.
 
 **Type**  
-Array of [extensionCommonCustomControlMenuItem](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-custom-control-menu-item?view=m365-app-1.30)
+Array of [extensionCommonCustomControlMenuItem](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-custom-control-menu-item?view=m365-app-1.31)
 
 **Required**  
 —
@@ -1241,7 +1241,7 @@ Minimum array items: 1. Maximum array items: 30.
 Configures the items for a menu control.
 
 **Type**  
-Array of [extensionCommonCustomControlMenuItem](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-custom-control-menu-item?view=m365-app-1.30)
+Array of [extensionCommonCustomControlMenuItem](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-custom-control-menu-item?view=m365-app-1.31)
 
 **Required**  
 —

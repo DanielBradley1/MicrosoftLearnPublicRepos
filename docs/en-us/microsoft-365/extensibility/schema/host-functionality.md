@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/host-functionality?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/host-functionality?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # hostFunctionality object
 
@@ -7,9 +7,9 @@ An object representing a specific functionality that a host must support.
 
 Properties that reference this object type:
 
-- [root.bots.requirementSet.hostMustSupportFunctionalities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/element-requirement-set?view=m365-app-1.30#hostMustSupportFunctionalities-property)
-- [root.composeExtensions.requirementSet.hostMustSupportFunctionalities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/element-requirement-set?view=m365-app-1.30#hostMustSupportFunctionalities-property)
-- [root.staticTabs.requirementSet.hostMustSupportFunctionalities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/element-requirement-set?view=m365-app-1.30#hostMustSupportFunctionalities-property)
+- [root.bots.requirementSet.hostMustSupportFunctionalities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/element-requirement-set?view=m365-app-1.31#hostMustSupportFunctionalities-property)
+- [root.composeExtensions.requirementSet.hostMustSupportFunctionalities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/element-requirement-set?view=m365-app-1.31#hostMustSupportFunctionalities-property)
+- [root.staticTabs.requirementSet.hostMustSupportFunctionalities](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/element-requirement-set?view=m365-app-1.31#hostMustSupportFunctionalities-property)
 
 ## Syntax
 

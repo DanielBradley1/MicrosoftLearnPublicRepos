@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-commands?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-commands?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # root.composeExtensions.commands object
 
@@ -7,7 +7,7 @@ The command object represents configuration info and metadata about a specific s
 
 Properties that reference this object type:
 
-- [root.composeExtensions.commands](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions?view=m365-app-1.30#commands-property)
+- [root.composeExtensions.commands](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions?view=m365-app-1.31#commands-property)
 
 ## Syntax
 
@@ -1294,7 +1294,7 @@ Allowed values: `slash`.
 Property used by Microsoft 365 Copilot to display prompts supported by the agent to the user. For Microsoft 365 Copilot scenarios, this property is required in order to pass app validation for store submission.
 
 **Type**  
-Array of [samplePrompts](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-commands-sample-prompts?view=m365-app-1.30)
+Array of [samplePrompts](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-commands-sample-prompts?view=m365-app-1.31)
 
 **Required**  
 —
@@ -1341,7 +1341,7 @@ Allowed values: `compose`, `commandBox`, `message`.
 
 The user-friendly command name.
 
-This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.30).
+This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.31).
 
 **Type**  
 string
@@ -1359,7 +1359,7 @@ Maximum string length: 32.
 
 The description that appears to users to indicate the purpose of this command.
 
-This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.30).
+This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.31).
 
 **Type**  
 string
@@ -1410,7 +1410,7 @@ Default value: `False`.
 The list of parameters the command takes.
 
 **Type**  
-Array of [parameters](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-commands-parameters?view=m365-app-1.30)
+Array of [parameters](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-commands-parameters?view=m365-app-1.31)
 
 **Required**  
 —
@@ -1426,7 +1426,7 @@ Minimum array items: 1. Maximum array items: 5.
 Specifies the dialog to preload when using a message extension command.
 
 **Type**  
-[taskInfo](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/task-info?view=m365-app-1.30)
+[taskInfo](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/task-info?view=m365-app-1.31)
 
 **Required**  
 —

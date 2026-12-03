@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-default-group-capability?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-default-group-capability?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # root.defaultGroupCapability object
 
@@ -7,7 +7,7 @@ When a group install scope is selected, it defines the default capability when t
 
 Properties that reference this object type:
 
-- [root.defaultGroupCapability](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root?view=m365-app-1.30#defaultGroupCapability-property)
+- [root.defaultGroupCapability](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root?view=m365-app-1.31#defaultGroupCapability-property)
 
 ## Syntax
 

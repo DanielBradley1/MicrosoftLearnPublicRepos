@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # extensionCommonIcon object
 
@@ -7,31 +7,31 @@ Specifies properties of the image file used to represent the add-in.
 
 Properties that reference this object type:
 
-- [root.extensions.alternates.alternateIcons.highResolutionIcon](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-alternate-icons?view=m365-app-1.30#highResolutionIcon-property)
-- [root.extensions.alternates.alternateIcons.icon](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-alternate-icons?view=m365-app-1.30#icon-property)
-- [root.extensions.contextMenus.menus.controls.icons](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-custom-group-controls-item?view=m365-app-1.30#icons-property)
-- [root.extensions.contextMenus.menus.controls.items.icons](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-custom-control-menu-item?view=m365-app-1.30#icons-property)
-- [root.extensions.ribbons.fixedControls.icons](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-array-fixed-control-item?view=m365-app-1.30#icons-property)
-- [root.extensions.ribbons.tabs.groups.controls.icons](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-custom-group-controls-item?view=m365-app-1.30#icons-property)
-- [root.extensions.ribbons.tabs.groups.controls.items.icons](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-custom-control-menu-item?view=m365-app-1.30#icons-property)
-- [root.extensions.ribbons.tabs.groups.icons](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-custom-tab-groups-item?view=m365-app-1.30#icons-property)
+- [root.extensions.alternates.alternateIcons.highResolutionIcon](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-alternate-icons?view=m365-app-1.31#highResolutionIcon-property)
+- [root.extensions.alternates.alternateIcons.icon](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-alternate-icons?view=m365-app-1.31#icon-property)
+- [root.extensions.contextMenus.menus.controls.icons](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-custom-group-controls-item?view=m365-app-1.31#icons-property)
+- [root.extensions.contextMenus.menus.controls.items.icons](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-custom-control-menu-item?view=m365-app-1.31#icons-property)
+- [root.extensions.ribbons.fixedControls.icons](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-array-fixed-control-item?view=m365-app-1.31#icons-property)
+- [root.extensions.ribbons.tabs.groups.controls.icons](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-custom-group-controls-item?view=m365-app-1.31#icons-property)
+- [root.extensions.ribbons.tabs.groups.controls.items.icons](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-custom-control-menu-item?view=m365-app-1.31#icons-property)
+- [root.extensions.ribbons.tabs.groups.icons](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-custom-tab-groups-item?view=m365-app-1.31#icons-property)
 
 Properties that reference this object type:
 
-- [root.extensions.alternates.alternateIcons.highResolutionIcon](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-alternate-icons?view=m365-app-1.30#highResolutionIcon-property)
-- [root.extensions.alternates.alternateIcons.icon](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-alternate-icons?view=m365-app-1.30#icon-property)
-- [root.extensions.ribbons.fixedControls.icons](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-array-fixed-control-item?view=m365-app-1.30#icons-property)
-- [root.extensions.ribbons.tabs.groups.controls.icons](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-custom-group-controls-item?view=m365-app-1.30#icons-property)
-- [root.extensions.ribbons.tabs.groups.controls.items.icons](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-custom-control-menu-item?view=m365-app-1.30#icons-property)
-- [root.extensions.ribbons.tabs.groups.icons](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-custom-tab-groups-item?view=m365-app-1.30#icons-property)
+- [root.extensions.alternates.alternateIcons.highResolutionIcon](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-alternate-icons?view=m365-app-1.31#highResolutionIcon-property)
+- [root.extensions.alternates.alternateIcons.icon](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-alternate-icons?view=m365-app-1.31#icon-property)
+- [root.extensions.ribbons.fixedControls.icons](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-array-fixed-control-item?view=m365-app-1.31#icons-property)
+- [root.extensions.ribbons.tabs.groups.controls.icons](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-custom-group-controls-item?view=m365-app-1.31#icons-property)
+- [root.extensions.ribbons.tabs.groups.controls.items.icons](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-custom-control-menu-item?view=m365-app-1.31#icons-property)
+- [root.extensions.ribbons.tabs.groups.icons](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-custom-tab-groups-item?view=m365-app-1.31#icons-property)
 
 Properties that reference this object type:
 
-- [root.extensions.alternates.alternateIcons.highResolutionIcon](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-alternate-icons?view=m365-app-1.30#highResolutionIcon-property)
-- [root.extensions.alternates.alternateIcons.icon](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-alternate-icons?view=m365-app-1.30#icon-property)
-- [root.extensions.ribbons.tabs.groups.controls.icons](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-custom-group-controls-item?view=m365-app-1.30#icons-property)
-- [root.extensions.ribbons.tabs.groups.controls.items.icons](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-custom-control-menu-item?view=m365-app-1.30#icons-property)
-- [root.extensions.ribbons.tabs.groups.icons](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-custom-tab-groups-item?view=m365-app-1.30#icons-property)
+- [root.extensions.alternates.alternateIcons.highResolutionIcon](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-alternate-icons?view=m365-app-1.31#highResolutionIcon-property)
+- [root.extensions.alternates.alternateIcons.icon](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-alternate-icons?view=m365-app-1.31#icon-property)
+- [root.extensions.ribbons.tabs.groups.controls.icons](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-custom-group-controls-item?view=m365-app-1.31#icons-property)
+- [root.extensions.ribbons.tabs.groups.controls.items.icons](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-custom-control-menu-item?view=m365-app-1.31#icons-property)
+- [root.extensions.ribbons.tabs.groups.icons](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-custom-tab-groups-item?view=m365-app-1.31#icons-property)
 
 ## Syntax
 
@@ -139,7 +139,7 @@ Allowed values: 16, 20, 24, 32, 40, 48, 64, 80.
 
 Specifies the full, absolute URL of the image file that is used to represent the add-in.
 
-This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.30).
+This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.31).
 
 **Type**  
 string

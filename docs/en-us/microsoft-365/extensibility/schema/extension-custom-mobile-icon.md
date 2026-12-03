@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-custom-mobile-icon?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-custom-mobile-icon?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # extensionCustomMobileIcon object
 
@@ -7,7 +7,7 @@ Specifies the icons that will appear on the control depending on the dimensions 
 
 Properties that reference this object type:
 
-- [root.extensions.ribbons.tabs.customMobileRibbonGroups.controls.icons](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-custom-mobile-control-button-item?view=m365-app-1.30#icons-property)
+- [root.extensions.ribbons.tabs.customMobileRibbonGroups.controls.icons](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-custom-mobile-control-button-item?view=m365-app-1.31#icons-property)
 
 ## Syntax
 
@@ -127,7 +127,7 @@ Allowed values: 25, 32, 48.
 
 The full, absolute URL of the icon's image file.
 
-This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.30).
+This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.31).
 
 **Type**  
 string

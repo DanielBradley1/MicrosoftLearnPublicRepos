@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-agent-connectors-tool-source-remote-mcp-server-authorization?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-10-29 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-agent-connectors-tool-source-remote-mcp-server-authorization?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # root.agentConnectors.toolSource.remoteMcpServer.authorization object
 
@@ -7,7 +7,7 @@ Authorization configuration for connecting to the local MCP server. The design m
 
 Properties that reference this object type:
 
-- [root.agentConnectors.toolSource.remoteMcpServer.authorization](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-agent-connectors-tool-source-remote-mcp-server?view=m365-app-1.30#authorization-property)
+- [root.agentConnectors.toolSource.remoteMcpServer.authorization](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-agent-connectors-tool-source-remote-mcp-server?view=m365-app-1.31#authorization-property)
 
 ## Syntax
 

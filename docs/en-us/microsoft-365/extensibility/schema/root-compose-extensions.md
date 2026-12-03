@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-09-30 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # root.composeExtensions object
 
@@ -7,7 +7,7 @@ The compose extension property defines a message extension for the app. Currentl
 
 Properties that reference this object type:
 
-- [root.composeExtensions](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root?view=m365-app-1.30#composeExtensions-property)
+- [root.composeExtensions](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root?view=m365-app-1.31#composeExtensions-property)
 
 ## Syntax
 
@@ -3265,7 +3265,7 @@ Allowed values: `botBased`, `apiBased`.
 Object capturing authorization information for the API-based message extension.
 
 **Type**  
-[authorization](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-authorization?view=m365-app-1.30)
+[authorization](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-authorization?view=m365-app-1.31)
 
 **Required**  
 —
@@ -3313,7 +3313,7 @@ boolean \| null
 Array of commands the message extension supports.
 
 **Type**  
-Array of [commands](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-commands?view=m365-app-1.30)
+Array of [commands](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-commands?view=m365-app-1.31)
 
 **Required**  
 —
@@ -3329,7 +3329,7 @@ Maximum array items: 10.
 A list of handlers that allow apps to be invoked when certain conditions are met. Domains must also be listed in `validDomains`.
 
 **Type**  
-Array of [messageHandlers](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-message-handlers?view=m365-app-1.30)
+Array of [messageHandlers](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-message-handlers?view=m365-app-1.31)
 
 **Required**  
 —
@@ -3345,7 +3345,7 @@ Maximum array items: 5.
 Runtime requirements for the message extension to function properly in the Microsoft 365 host application. If one or more of the requirements aren't supported by the runtime host, the host won't load the message extension.
 
 **Type**  
-[elementRequirementSet](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/element-requirement-set?view=m365-app-1.30)
+[elementRequirementSet](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/element-requirement-set?view=m365-app-1.31)
 
 **Required**  
 —

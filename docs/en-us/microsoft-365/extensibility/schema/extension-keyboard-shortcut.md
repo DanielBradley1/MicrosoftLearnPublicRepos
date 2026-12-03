@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-keyboard-shortcut?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-keyboard-shortcut?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # extensionKeyboardShortcut object
 
@@ -7,7 +7,7 @@
 
 Properties that reference this object type:
 
-- [root.extensions.keyboardShortcuts](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/element-extensions?view=m365-app-1.30#keyboardShortcuts-property)
+- [root.extensions.keyboardShortcuts](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/element-extensions?view=m365-app-1.31#keyboardShortcuts-property)
 
 ## Syntax
 
@@ -190,7 +190,7 @@ Properties that reference this object type:
 Specifies the Office requirement sets.
 
 **Type**  
-[requirementsExtensionElement](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.30)
+[requirementsExtensionElement](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.31)
 
 **Required**  
 —
@@ -206,7 +206,7 @@ Specifies the Office requirement sets.
 Array of mappings from actions to the key combinations that invoke the actions.
 
 **Type**  
-Array of [extensionShortcut](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-shortcut?view=m365-app-1.30)
+Array of [extensionShortcut](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-shortcut?view=m365-app-1.31)
 
 **Required**  
 —
@@ -222,7 +222,7 @@ Minimum array items: 1. Maximum array items: 20000.
 Array of mappings from actions to the key combinations that invoke the actions.
 
 **Type**  
-Array of [extensionShortcut](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-shortcut?view=m365-app-1.30)
+Array of [extensionShortcut](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-shortcut?view=m365-app-1.31)
 
 **Required**  
 ✅
@@ -238,7 +238,7 @@ Minimum array items: 1. Maximum array items: 20000.
 Specifies the full URLs for shortcuts mapping and localization resource files that don't directly support the unified manifest.
 
 **Type**  
-[keyboardShortcutsMappingFiles](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/keyboard-shortcuts-mapping-files?view=m365-app-1.30)
+[keyboardShortcutsMappingFiles](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/keyboard-shortcuts-mapping-files?view=m365-app-1.31)
 
 **Required**  
 —

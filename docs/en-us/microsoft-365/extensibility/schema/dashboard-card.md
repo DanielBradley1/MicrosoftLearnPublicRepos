@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/dashboard-card?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/dashboard-card?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # dashboardCard object
 
@@ -7,7 +7,7 @@ Defines a single dashboard card and its properties.
 
 Properties that reference this object type:
 
-- [root.dashboardCards](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root?view=m365-app-1.30#dashboardCards-property)
+- [root.dashboardCards](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root?view=m365-app-1.31#dashboardCards-property)
 
 ## Syntax
 
@@ -155,7 +155,7 @@ The string value must be a [guid](https://en.wikipedia.org/wiki/Universally_uniq
 Specifies the icon for the card.
 
 **Type**  
-[dashboardCardIcon](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/dashboard-card-icon?view=m365-app-1.30)
+[dashboardCardIcon](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/dashboard-card-icon?view=m365-app-1.31)
 
 **Required**  
 —
@@ -171,7 +171,7 @@ Specifies the icon for the card.
 Specifies the source of the card's content.
 
 **Type**  
-[dashboardCardContentSource](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/dashboard-card-content-source?view=m365-app-1.30)
+[dashboardCardContentSource](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/dashboard-card-content-source?view=m365-app-1.31)
 
 **Required**  
 ✅

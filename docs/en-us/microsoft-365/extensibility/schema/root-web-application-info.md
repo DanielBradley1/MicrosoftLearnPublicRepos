@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-web-application-info?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-10-01 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-web-application-info?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # root.webApplicationInfo object
 
@@ -7,7 +7,7 @@ Specifies information about the app's Microsoft Entra ID application registratio
 
 Properties that reference this object type:
 
-- [root.webApplicationInfo](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root?view=m365-app-1.30#webApplicationInfo-property)
+- [root.webApplicationInfo](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root?view=m365-app-1.31#webApplicationInfo-property)
 
 ## Syntax
 
@@ -312,7 +312,7 @@ Maximum string length: 2048.
 By including this property, an NAA token based on its contents will be prefetched when the tab is loaded.
 
 **Type**  
-Array of [nestedAppAuthInfo](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-web-application-info-nested-app-auth-info?view=m365-app-1.30)
+Array of [nestedAppAuthInfo](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-web-application-info-nested-app-auth-info?view=m365-app-1.31)
 
 **Required**  
 —

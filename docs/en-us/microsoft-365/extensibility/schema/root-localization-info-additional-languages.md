@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-localization-info-additional-languages?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-localization-info-additional-languages?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # root.localizationInfo.additionalLanguages object
 
@@ -7,7 +7,7 @@ An array of objects, each with the following properties to specify additional la
 
 Properties that reference this object type:
 
-- [root.localizationInfo.additionalLanguages](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-localization-info?view=m365-app-1.30#additionalLanguages-property)
+- [root.localizationInfo.additionalLanguages](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-localization-info?view=m365-app-1.31#additionalLanguages-property)
 
 ## Syntax
 

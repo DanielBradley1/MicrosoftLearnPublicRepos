@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-description?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-description?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # root.description object
 
@@ -7,7 +7,7 @@ Describes your app to users. For apps submitted to AppSource, these values must 
 
 Properties that reference this object type:
 
-- [root.description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root?view=m365-app-1.30#description-property)
+- [root.description](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root?view=m365-app-1.31#description-property)
 
 ## Syntax
 
@@ -148,7 +148,7 @@ Maximum string length: 4000.
 Array of features sections describing what the app can do.
 
 **Type**  
-Array of [features](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-description-features?view=m365-app-1.30)
+Array of [features](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-description-features?view=m365-app-1.31)
 
 **Required**  
 —

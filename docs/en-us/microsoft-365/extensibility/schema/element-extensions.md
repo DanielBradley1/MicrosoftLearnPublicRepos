@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/element-extensions?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/element-extensions?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # elementExtensions object
 
@@ -7,7 +7,7 @@ The `extensions` property specifies Outlook Add-ins within an app manifest and s
 
 Properties that reference this object type:
 
-- [root.extensions](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root?view=m365-app-1.30#extensions-property)
+- [root.extensions](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root?view=m365-app-1.31#extensions-property)
 
 ## Syntax
 
@@ -1223,7 +1223,7 @@ Properties that reference this object type:
 Specifies the set of client or host requirements for the extension.
 
 **Type**  
-[requirementsExtensionElement](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.30)
+[requirementsExtensionElement](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/requirements-extension-element?view=m365-app-1.31)
 
 **Required**  
 —
@@ -1239,7 +1239,7 @@ Specifies the set of client or host requirements for the extension.
 Configures the set of runtimes and actions that can be used by each extension point. For more information, see [runtimes in Office Add-ins](https://learn.microsoft.com/en-us/office/dev/add-ins/testing/runtimes).
 
 **Type**  
-Array of [extensionRuntimesArray](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-runtimes-array?view=m365-app-1.30)
+Array of [extensionRuntimesArray](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-runtimes-array?view=m365-app-1.31)
 
 **Required**  
 —
@@ -1255,7 +1255,7 @@ Minimum array items: 1. Maximum array items: 20.
 Defines the ribbons extension point.
 
 **Type**  
-Array of [extensionRibbonsArray](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-array?view=m365-app-1.30)
+Array of [extensionRibbonsArray](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-array?view=m365-app-1.31)
 
 **Required**  
 —
@@ -1271,7 +1271,7 @@ Minimum array items: 1. Maximum array items: 20.
 Defines the event-based activation extension point.
 
 **Type**  
-Array of [extensionAutoRunEventsArray](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-auto-run-events-array?view=m365-app-1.30)
+Array of [extensionAutoRunEventsArray](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-auto-run-events-array?view=m365-app-1.31)
 
 **Required**  
 —
@@ -1287,7 +1287,7 @@ Minimum array items: 1. Maximum array items: 10.
 Specifies the relationship to alternate existing Microsoft 365 solutions. It's used to hide or prioritize add-ins from the same publisher with overlapping functionality.
 
 **Type**  
-Array of [extensionAlternateVersionsArray](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array?view=m365-app-1.30)
+Array of [extensionAlternateVersionsArray](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array?view=m365-app-1.31)
 
 **Required**  
 —
@@ -1302,7 +1302,7 @@ Minimum array items: 1. Maximum array items: 10.
 
 Specifies the URL for your extension and is used to validate Exchange user identity tokens. For more information, see [inside the Exchange identity token](https://learn.microsoft.com/en-us/office/dev/add-ins/outlook/inside-the-identity-token).
 
-This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.30).
+This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.31).
 
 **Type**  
 string
@@ -1321,7 +1321,7 @@ The string must start with `http://` or `https://`.
 Do not use. For Microsoft internal use only.
 
 **Type**  
-Array of [extensionAppDeeplinksArray](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-app-deeplinks-array?view=m365-app-1.30)
+Array of [extensionAppDeeplinksArray](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-app-deeplinks-array?view=m365-app-1.31)
 
 **Required**  
 —
@@ -1337,7 +1337,7 @@ Minimum array items: 1.
 Configures a page of content that is embedded in an Excel or PowerPoint document.
 
 **Type**  
-Array of [extensionContentRuntimeArray](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-content-runtime-array?view=m365-app-1.30)
+Array of [extensionContentRuntimeArray](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-content-runtime-array?view=m365-app-1.31)
 
 **Required**  
 —
@@ -1353,7 +1353,7 @@ Minimum array items: 1.
 Provides information used by the callout that appears when the add-in is installed.
 
 **Type**  
-Array of [extensionGetStartedMessageArray](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-get-started-message-array?view=m365-app-1.30)
+Array of [extensionGetStartedMessageArray](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-get-started-message-array?view=m365-app-1.31)
 
 **Required**  
 —
@@ -1369,7 +1369,7 @@ Minimum array items: 1. Maximum array items: 3.
 Specifies the context menus for your extension. A context menu is a shortcut menu that appears when a user right-clicks \(selects and holds\) in the Office UI. Min size 1.
 
 **Type**  
-Array of [extensionContextMenuArray](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-context-menu-array?view=m365-app-1.30)
+Array of [extensionContextMenuArray](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-context-menu-array?view=m365-app-1.31)
 
 **Required**  
 —
@@ -1385,7 +1385,7 @@ Minimum array items: 1.
 Keyboard shortcuts, also known as key combinations, enable your add-in's users to work more efficiently. Keyboard shortcuts also improve the add-in's accessibility for users with disabilities by providing an alternative to the mouse.
 
 **Type**  
-Array of [extensionKeyboardShortcut](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-keyboard-shortcut?view=m365-app-1.30)
+Array of [extensionKeyboardShortcut](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-keyboard-shortcut?view=m365-app-1.31)
 
 **Required**  
 —

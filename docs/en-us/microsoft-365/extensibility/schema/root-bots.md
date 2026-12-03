@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-10-28 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # root.bots object
 
@@ -7,7 +7,7 @@ Defines a bot solution, along with optional information such as default command 
 
 Properties that reference this object type:
 
-- [root.bots](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root?view=m365-app-1.30#bots-property)
+- [root.bots](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root?view=m365-app-1.31#bots-property)
 
 ## Syntax
 
@@ -1985,7 +1985,7 @@ The string value must be a [guid](https://en.wikipedia.org/wiki/Universally_uniq
 Represents configuration information for the given scope of the bot.
 
 **Type**  
-[configuration](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots-configuration?view=m365-app-1.30)
+[configuration](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots-configuration?view=m365-app-1.31)
 
 **Required**  
 —
@@ -2145,7 +2145,7 @@ Default value: `False`.
 The list of commands that the bot supplies, including their usage, description, and the scope for which the commands are valid. A separate command list should be used for each scope.
 
 **Type**  
-Array of [commandLists](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots-command-lists?view=m365-app-1.30)
+Array of [commandLists](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots-command-lists?view=m365-app-1.31)
 
 **Required**  
 —
@@ -2161,7 +2161,7 @@ Maximum array items: 3.
 Runtime requirements for the bot to function properly in the Microsoft 365 host application. If one or more of the requirements aren't supported by the runtime host, the host won't load the bot.
 
 **Type**  
-[elementRequirementSet](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/element-requirement-set?view=m365-app-1.30)
+[elementRequirementSet](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/element-requirement-set?view=m365-app-1.31)
 
 **Required**  
 —
@@ -2177,7 +2177,7 @@ Runtime requirements for the bot to function properly in the Microsoft 365 host 
 System‑generated metadata. This information is maintained by Microsoft services and must not be modified manually.
 
 **Type**  
-[registrationInfo](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots-registration-info?view=m365-app-1.30)
+[registrationInfo](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots-registration-info?view=m365-app-1.31)
 
 **Required**  
 —
@@ -2192,7 +2192,7 @@ System‑generated metadata. This information is maintained by Microsoft service
 
 The item is an array \(maximum of only one element— only one bot is allowed per app\) with all elements of the type `object`. This block is required only for solutions that provide a bot experience.
 
-To enable a custom engine agent in Microsoft 365 Copilot, you need to define both the *copilot* value in `scopes` and the [`customEngineAgent`](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-copilot-agents-custom-engine-agents?view=m365-app-1.30). If you define one without the other, it will result in a manifest validation error.
+To enable a custom engine agent in Microsoft 365 Copilot, you need to define both the *copilot* value in `scopes` and the [`customEngineAgent`](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-copilot-agents-custom-engine-agents?view=m365-app-1.31). If you define one without the other, it will result in a manifest validation error.
 
 ## Examples
 

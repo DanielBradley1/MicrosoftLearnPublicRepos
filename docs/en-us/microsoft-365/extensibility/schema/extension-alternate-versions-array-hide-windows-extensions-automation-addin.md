@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-hide-windows-extensions-automation-addin?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-hide-windows-extensions-automation-addin?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # extensionAlternateVersionsArray.hide.windowsExtensions.automationAddin object
 
@@ -7,7 +7,7 @@ Specifies the equivalent automation add-ins
 
 Properties that reference this object type:
 
-- [root.extensions.alternates.hide.windowsExtensions.automationAddin](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-hide-windows-extensions?view=m365-app-1.30#automationAddin-property)
+- [root.extensions.alternates.hide.windowsExtensions.automationAddin](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-hide-windows-extensions?view=m365-app-1.31#automationAddin-property)
 
 ## Syntax
 

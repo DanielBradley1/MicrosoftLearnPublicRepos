@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-hide-store-office-addin?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-hide-store-office-addin?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # extensionAlternateVersionsArray.hide.storeOfficeAddin object
 
@@ -7,7 +7,7 @@ Specifies a Microsoft 365 Add-in available in Microsoft AppSource.
 
 Properties that reference this object type:
 
-- [root.extensions.alternates.hide.storeOfficeAddin](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-hide?view=m365-app-1.30#storeOfficeAddin-property)
+- [root.extensions.alternates.hide.storeOfficeAddin](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-hide?view=m365-app-1.31#storeOfficeAddin-property)
 
 ## Syntax
 

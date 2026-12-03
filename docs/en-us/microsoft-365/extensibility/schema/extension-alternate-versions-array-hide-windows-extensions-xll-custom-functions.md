@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-hide-windows-extensions-xll-custom-functions?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-hide-windows-extensions-xll-custom-functions?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # extensionAlternateVersionsArray.hide.windowsExtensions.xllCustomFunctions object
 
@@ -7,7 +7,7 @@ Specifies the XLL-based add-ins custom function
 
 Properties that reference this object type:
 
-- [root.extensions.alternates.hide.windowsExtensions.xllCustomFunctions](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-hide-windows-extensions?view=m365-app-1.30#xllCustomFunctions-property)
+- [root.extensions.alternates.hide.windowsExtensions.xllCustomFunctions](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-hide-windows-extensions?view=m365-app-1.31#xllCustomFunctions-property)
 
 ## Syntax
 

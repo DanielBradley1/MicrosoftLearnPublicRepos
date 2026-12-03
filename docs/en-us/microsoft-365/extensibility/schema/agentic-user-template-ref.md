@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/agentic-user-template-ref?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/agentic-user-template-ref?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # agenticUserTemplateRef object
 
@@ -7,7 +7,7 @@ An array of agentic user templates references.
 
 Properties that reference this object type:
 
-- [root.agenticUserTemplates](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root?view=m365-app-1.30#agenticUserTemplates-property)
+- [root.agenticUserTemplates](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root?view=m365-app-1.31#agenticUserTemplates-property)
 
 ## Syntax
 

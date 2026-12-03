@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/dashboard-card-content-source?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/dashboard-card-content-source?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # dashboardCardContentSource object
 
@@ -7,7 +7,7 @@ Defines the content source of a given dashboard card.
 
 Properties that reference this object type:
 
-- [root.dashboardCards.contentSource](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/dashboard-card?view=m365-app-1.30#contentSource-property)
+- [root.dashboardCards.contentSource](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/dashboard-card?view=m365-app-1.31#contentSource-property)
 
 ## Syntax
 
@@ -74,7 +74,7 @@ Allowed values: `bot`.
 The configuration for the bot source. Required if the `sourceType` is set to `bot`.
 
 **Type**  
-[botConfiguration](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/dashboard-card-content-source-bot-configuration?view=m365-app-1.30)
+[botConfiguration](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/dashboard-card-content-source-bot-configuration?view=m365-app-1.31)
 
 **Required**  
 —

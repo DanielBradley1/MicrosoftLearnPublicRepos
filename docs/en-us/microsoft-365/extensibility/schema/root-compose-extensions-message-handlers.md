@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-message-handlers?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-message-handlers?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # root.composeExtensions.messageHandlers object
 
@@ -7,7 +7,7 @@ A list of handlers that allow apps to be invoked when certain conditions are met
 
 Properties that reference this object type:
 
-- [root.composeExtensions.messageHandlers](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions?view=m365-app-1.30#messageHandlers-property)
+- [root.composeExtensions.messageHandlers](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions?view=m365-app-1.31#messageHandlers-property)
 
 ## Syntax
 
@@ -200,7 +200,7 @@ Allowed values: `link`.
 Configuration info for the message handler.
 
 **Type**  
-[value](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-message-handlers-value?view=m365-app-1.30)
+[value](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-message-handlers-value?view=m365-app-1.31)
 
 **Required**  
 ✅

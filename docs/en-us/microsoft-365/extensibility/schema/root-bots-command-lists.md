@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots-command-lists?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots-command-lists?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # root.bots.commandLists object
 
@@ -7,7 +7,7 @@ A list of commands that your bot can recommend to users, including their usage, 
 
 Properties that reference this object type:
 
-- [root.bots.commandLists](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots?view=m365-app-1.30#commandLists-property)
+- [root.bots.commandLists](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots?view=m365-app-1.31#commandLists-property)
 
 ## Syntax
 
@@ -448,7 +448,7 @@ Allowed values: `team`, `personal`, `groupChat`.
 An array of commands the bot supports.
 
 **Type**  
-Array of [commands](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots-command-lists-commands?view=m365-app-1.30)
+Array of [commands](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots-command-lists-commands?view=m365-app-1.31)
 
 **Required**  
 ✅
@@ -464,7 +464,7 @@ Maximum array items: 12.
 An array of commands the bot supports.
 
 **Type**  
-Array of [commands](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots-command-lists-commands?view=m365-app-1.30)
+Array of [commands](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots-command-lists-commands?view=m365-app-1.31)
 
 **Required**  
 ✅

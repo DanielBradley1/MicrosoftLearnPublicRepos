@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots-configuration?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots-configuration?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # root.bots.configuration object
 
@@ -7,7 +7,7 @@ The dialog configuration provides information specific to the bot's scope. It en
 
 Properties that reference this object type:
 
-- [root.bots.configuration](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots?view=m365-app-1.30#configuration-property)
+- [root.bots.configuration](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots?view=m365-app-1.31#configuration-property)
 
 ## Syntax
 
@@ -121,7 +121,7 @@ Properties that reference this object type:
 Specifies whether the bot experience is available in the context of a channel in a team.
 
 **Type**  
-[team](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots-configuration-team?view=m365-app-1.30)
+[team](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots-configuration-team?view=m365-app-1.31)
 
 **Required**  
 —
@@ -137,7 +137,7 @@ Specifies whether the bot experience is available in the context of a channel in
 Specifies whether the bot experience is available in a group chat.
 
 **Type**  
-[groupChat](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots-configuration-group-chat?view=m365-app-1.30)
+[groupChat](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots-configuration-group-chat?view=m365-app-1.31)
 
 **Required**  
 —

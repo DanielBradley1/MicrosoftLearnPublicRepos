@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-hide-windows-extensions?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-hide-windows-extensions?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # extensionAlternateVersionsArray.hide.windowsExtensions object
 
@@ -7,7 +7,7 @@ Configures how to hide Windows-only types of extensions in favor of Office Web A
 
 Properties that reference this object type:
 
-- [root.extensions.alternates.hide.windowsExtensions](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-hide?view=m365-app-1.30#windowsExtensions-property)
+- [root.extensions.alternates.hide.windowsExtensions](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-hide?view=m365-app-1.31#windowsExtensions-property)
 
 ## Syntax
 
@@ -284,7 +284,7 @@ Allowed values: `userOptionToDisable`, `disableWithNotification`.
 Specifies the equivalent COM or VSTO add-ins
 
 **Type**  
-[comAddin](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-hide-windows-extensions-com-addin?view=m365-app-1.30)
+[comAddin](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-hide-windows-extensions-com-addin?view=m365-app-1.31)
 
 **Required**  
 —
@@ -300,7 +300,7 @@ Specifies the equivalent COM or VSTO add-ins
 Specifies the equivalent automation add-ins
 
 **Type**  
-[automationAddin](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-hide-windows-extensions-automation-addin?view=m365-app-1.30)
+[automationAddin](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-hide-windows-extensions-automation-addin?view=m365-app-1.31)
 
 **Required**  
 —
@@ -316,7 +316,7 @@ Specifies the equivalent automation add-ins
 Specifies the XLL-based add-ins custom function
 
 **Type**  
-[xllCustomFunctions](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-hide-windows-extensions-xll-custom-functions?view=m365-app-1.30)
+[xllCustomFunctions](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-alternate-versions-array-hide-windows-extensions-xll-custom-functions?view=m365-app-1.31)
 
 **Required**  
 —

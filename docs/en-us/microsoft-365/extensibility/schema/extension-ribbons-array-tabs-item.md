@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-array-tabs-item?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-12 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-array-tabs-item?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # extensionRibbonsArrayTabsItem object
 
@@ -7,7 +7,7 @@ Configures a custom tab, or customized built-in tab, on the Office application r
 
 Properties that reference this object type:
 
-- [root.extensions.ribbons.tabs](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-array?view=m365-app-1.30#tabs-property)
+- [root.extensions.ribbons.tabs](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-array?view=m365-app-1.31#tabs-property)
 
 ## Syntax
 
@@ -625,7 +625,7 @@ Maximum string length: 64.
 
 Specifies the text displayed for a custom tab. Despite the maximum length of 64 characters, to correctly align the tab in the ribbon, we recommend you limit the label to 16 characters.
 
-This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.30).
+This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.31).
 
 **Type**  
 string
@@ -644,7 +644,7 @@ Maximum string length: 64.
 Configures the position of the custom tab relative to other tabs on the ribbon.
 
 **Type**  
-[position](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-array-tabs-item-position?view=m365-app-1.30)
+[position](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-array-tabs-item-position?view=m365-app-1.31)
 
 **Required**  
 —
@@ -680,7 +680,7 @@ Maximum string length: 64.
 Defines groups of controls on a ribbon tab on a non-mobile device. For mobile devices, see `tabs.customMobileRibbonGroups`.
 
 **Type**  
-Array of [extensionRibbonsCustomTabGroupsItem](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-custom-tab-groups-item?view=m365-app-1.30)
+Array of [extensionRibbonsCustomTabGroupsItem](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-custom-tab-groups-item?view=m365-app-1.31)
 
 **Required**  
 —
@@ -696,7 +696,7 @@ Minimum array items: 1. Maximum array items: 10.
 Defines groups of controls on the default tab of the ribbon on a mobile device. This array property can only be present on tab objects that have a `tabs.builtInTabId` property that is set to `DefaultTab`. For non-mobile devices, see `tabs.groups` above.
 
 **Type**  
-Array of [extensionRibbonsCustomMobileGroupItem](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-custom-mobile-group-item?view=m365-app-1.30)
+Array of [extensionRibbonsCustomMobileGroupItem](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-ribbons-custom-mobile-group-item?view=m365-app-1.31)
 
 **Required**  
 —

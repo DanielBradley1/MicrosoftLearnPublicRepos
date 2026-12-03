@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-authorization?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-authorization?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # root.authorization object
 
@@ -7,7 +7,7 @@ Represents authorization requirements for the app.
 
 Properties that reference this object type:
 
-- [root.authorization](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root?view=m365-app-1.30#authorization-property)
+- [root.authorization](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root?view=m365-app-1.31#authorization-property)
 
 ## Syntax
 
@@ -140,7 +140,7 @@ Properties that reference this object type:
 List of permissions that the app needs to function.
 
 **Type**  
-[permissions](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-authorization-permissions?view=m365-app-1.30)
+[permissions](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-authorization-permissions?view=m365-app-1.31)
 
 **Required**  
 —

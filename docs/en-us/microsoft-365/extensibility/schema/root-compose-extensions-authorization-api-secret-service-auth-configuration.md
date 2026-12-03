@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-authorization-api-secret-service-auth-configuration?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-authorization-api-secret-service-auth-configuration?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # root.composeExtensions.authorization.apiSecretServiceAuthConfiguration object
 
@@ -7,7 +7,7 @@ Object capturing details needed to do service auth. Applicable only when auth ty
 
 Properties that reference this object type:
 
-- [root.composeExtensions.authorization.apiSecretServiceAuthConfiguration](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-authorization?view=m365-app-1.30#apiSecretServiceAuthConfiguration-property)
+- [root.composeExtensions.authorization.apiSecretServiceAuthConfiguration](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-compose-extensions-authorization?view=m365-app-1.31#apiSecretServiceAuthConfiguration-property)
 
 ## Syntax
 

@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-custom-control-menu-item?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-12 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-custom-control-menu-item?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # extensionCommonCustomControlMenuItem object
 
@@ -7,12 +7,12 @@ Configures the items for a menu control.
 
 Properties that reference this object type:
 
-- [root.extensions.contextMenus.menus.controls.items](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-custom-group-controls-item?view=m365-app-1.30#items-property)
-- [root.extensions.ribbons.tabs.groups.controls.items](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-custom-group-controls-item?view=m365-app-1.30#items-property)
+- [root.extensions.contextMenus.menus.controls.items](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-custom-group-controls-item?view=m365-app-1.31#items-property)
+- [root.extensions.ribbons.tabs.groups.controls.items](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-custom-group-controls-item?view=m365-app-1.31#items-property)
 
 Properties that reference this object type:
 
-- [root.extensions.ribbons.tabs.groups.controls.items](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-custom-group-controls-item?view=m365-app-1.30#items-property)
+- [root.extensions.ribbons.tabs.groups.controls.items](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-custom-group-controls-item?view=m365-app-1.31#items-property)
 
 ## Syntax
 
@@ -316,7 +316,7 @@ Allowed values: `menuItem`.
 
 Specifies the text displayed for the menu item.
 
-This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.30).
+This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.31).
 
 **Type**  
 string
@@ -335,7 +335,7 @@ Maximum string length: 64.
 Configures the icons for the menu item.
 
 **Type**  
-Array of [extensionCommonIcon](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.30)
+Array of [extensionCommonIcon](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.31)
 
 **Required**  
 —
@@ -351,7 +351,7 @@ Minimum array items: 3. Maximum array items: 8.
 Configures the icons for the menu item.
 
 **Type**  
-Array of [extensionCommonIcon](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.30)
+Array of [extensionCommonIcon](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-icon?view=m365-app-1.31)
 
 **Required**  
 —
@@ -367,7 +367,7 @@ Minimum array items: 1. Maximum array items: 3.
 Configures a supertip for the menu item. A supertip is a UI feature that displays a brief box of help information about a control when the cursor hovers over it. The box may contain multiple lines of text.
 
 **Type**  
-[extensionCommonSuperToolTip](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-super-tool-tip?view=m365-app-1.30)
+[extensionCommonSuperToolTip](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-common-super-tool-tip?view=m365-app-1.31)
 
 **Required**  
 ✅

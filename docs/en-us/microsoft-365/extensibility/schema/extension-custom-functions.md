@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-custom-functions?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-custom-functions?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # extensionCustomFunctions object
 
@@ -7,7 +7,7 @@
 
 Properties that reference this object type:
 
-- [root.extensions.runtimes.customFunctions](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-runtimes-array?view=m365-app-1.30#customFunctions-property)
+- [root.extensions.runtimes.customFunctions](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-runtimes-array?view=m365-app-1.31#customFunctions-property)
 
 ## Syntax
 
@@ -506,7 +506,7 @@ Properties that reference this object type:
 Array of function object which defines function metadata.
 
 **Type**  
-Array of [extensionFunction](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-function?view=m365-app-1.30)
+Array of [extensionFunction](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-function?view=m365-app-1.31)
 
 **Required**  
 —
@@ -522,7 +522,7 @@ Minimum array items: 1. Maximum array items: 20000.
 Array of function object which defines function metadata.
 
 **Type**  
-Array of [extensionFunction](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-function?view=m365-app-1.30)
+Array of [extensionFunction](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-function?view=m365-app-1.31)
 
 **Required**  
 ✅
@@ -538,7 +538,7 @@ Minimum array items: 1. Maximum array items: 20000.
 A unique identifier for your custom functions.
 
 **Type**  
-[extensionCustomFunctionsNamespace](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-custom-functions-namespace?view=m365-app-1.30)
+[extensionCustomFunctionsNamespace](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-custom-functions-namespace?view=m365-app-1.31)
 
 **Required**  
 —
@@ -552,7 +552,7 @@ A unique identifier for your custom functions.
 #### namespace
 
 **Type**  
-[extensionCustomFunctionsNamespace](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-custom-functions-namespace?view=m365-app-1.30)
+[extensionCustomFunctionsNamespace](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-custom-functions-namespace?view=m365-app-1.31)
 
 **Required**  
 ✅
@@ -599,7 +599,7 @@ The string must start with `https://`.
 
 The full URL of a metadata json file with default locale.
 
-This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.30).
+This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.31).
 
 **Type**  
 string
@@ -617,7 +617,7 @@ The string must start with `https://`.
 
 The full URL of a metadata json file with default locale.
 
-This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.30).
+This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.31).
 
 **Type**  
 string
@@ -634,7 +634,7 @@ The string must start with `http://` or `https://`.
 #### enums
 
 **Type**  
-Array of [enum](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/enum?view=m365-app-1.30)
+Array of [enum](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/enum?view=m365-app-1.31)
 
 **Required**  
 —
@@ -650,7 +650,7 @@ Maximum array items: 256.
 Array of custom defined enum objects.
 
 **Type**  
-Array of [enum](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/enum?view=m365-app-1.30)
+Array of [enum](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/enum?view=m365-app-1.31)
 
 **Required**  
 —
@@ -666,7 +666,7 @@ Maximum array items: 256.
 Array of custom defined enum objects.
 
 **Type**  
-Array of [enum](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/enum?view=m365-app-1.30)
+Array of [enum](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/enum?view=m365-app-1.31)
 
 **Required**  
 —

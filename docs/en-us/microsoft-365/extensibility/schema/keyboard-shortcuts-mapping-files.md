@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/keyboard-shortcuts-mapping-files?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/keyboard-shortcuts-mapping-files?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # keyboardShortcutsMappingFiles object
 
@@ -7,7 +7,7 @@ Specifies the full URLs for shortcuts mapping and localization resource files th
 
 Properties that reference this object type:
 
-- [root.extensions.keyboardShortcuts.keyMappingFiles](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-keyboard-shortcut?view=m365-app-1.30#keyMappingFiles-property)
+- [root.extensions.keyboardShortcuts.keyMappingFiles](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-keyboard-shortcut?view=m365-app-1.31#keyMappingFiles-property)
 
 ## Syntax
 

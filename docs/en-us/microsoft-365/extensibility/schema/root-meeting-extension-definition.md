@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-meeting-extension-definition?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-meeting-extension-definition?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # root.meetingExtensionDefinition object
 
@@ -7,7 +7,7 @@ Specify meeting extension definition. For more information, see [custom Together
 
 Properties that reference this object type:
 
-- [root.meetingExtensionDefinition](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root?view=m365-app-1.30#meetingExtensionDefinition-property)
+- [root.meetingExtensionDefinition](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root?view=m365-app-1.31#meetingExtensionDefinition-property)
 
 ## Syntax
 
@@ -427,7 +427,7 @@ Properties that reference this object type:
 Meeting supported scenes.
 
 **Type**  
-Array of [scenes](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-meeting-extension-definition-scenes?view=m365-app-1.30)
+Array of [scenes](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-meeting-extension-definition-scenes?view=m365-app-1.31)
 
 **Required**  
 —
@@ -459,7 +459,7 @@ Default value: `False`.
 Meeting supported video filters.
 
 **Type**  
-Array of [videoFilters](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-meeting-extension-definition-video-filters?view=m365-app-1.30)
+Array of [videoFilters](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-meeting-extension-definition-video-filters?view=m365-app-1.31)
 
 **Required**  
 —

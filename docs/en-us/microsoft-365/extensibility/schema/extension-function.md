@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-function?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-function?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # extensionFunction object
 
@@ -7,7 +7,7 @@ Array of function object which defines [custom function](https://learn.microsoft
 
 Properties that reference this object type:
 
-- [root.extensions.runtimes.customFunctions.functions](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-custom-functions?view=m365-app-1.30#functions-property)
+- [root.extensions.runtimes.customFunctions.functions](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-custom-functions?view=m365-app-1.31#functions-property)
 
 ## Syntax
 
@@ -836,7 +836,7 @@ The string value must start with a letter and can contain only letters, numbers,
 
 The name of the function that end users see in Excel. In Excel, this function name is prefixed by the custom functions namespace that's specified in the manifest file.
 
-This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.30).
+This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.31).
 
 **Type**  
 string
@@ -854,7 +854,7 @@ The string value must start with a letter and can contain only letters, numbers,
 
 The description of the function that end users see in Excel.
 
-This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.30).
+This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.31).
 
 **Type**  
 string
@@ -872,7 +872,7 @@ Minimum string length: 1. Maximum string length: 1024.
 
 The description of the function that end users see in Excel.
 
-This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.30).
+This property is localizable. For more information, see the [localization schema](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/loc-schema/root?view=m365-app-1.31).
 
 **Type**  
 string
@@ -923,7 +923,7 @@ Minimum string length: 1. Maximum string length: 2048.
 Array that defines the input parameters for the function.
 
 **Type**  
-Array of [extensionFunctionParameter](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-function-parameter?view=m365-app-1.30)
+Array of [extensionFunctionParameter](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-function-parameter?view=m365-app-1.31)
 
 **Required**  
 ✅
@@ -937,7 +937,7 @@ Maximum array items: 128.
 #### result
 
 **Type**  
-[extensionResult](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-result?view=m365-app-1.30)
+[extensionResult](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/extension-result?view=m365-app-1.31)
 
 **Required**  
 ✅

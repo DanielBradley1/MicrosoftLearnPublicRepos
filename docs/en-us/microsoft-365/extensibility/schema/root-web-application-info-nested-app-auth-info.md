@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-web-application-info-nested-app-auth-info?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-10-01 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-web-application-info-nested-app-auth-info?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # root.webApplicationInfo.nestedAppAuthInfo object
 
@@ -7,7 +7,7 @@ By including this property, an NAA token based on its contents will be prefetche
 
 Properties that reference this object type:
 
-- [root.webApplicationInfo.nestedAppAuthInfo](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-web-application-info?view=m365-app-1.30#nestedAppAuthInfo-property)
+- [root.webApplicationInfo.nestedAppAuthInfo](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-web-application-info?view=m365-app-1.31#nestedAppAuthInfo-property)
 
 ## Syntax
 

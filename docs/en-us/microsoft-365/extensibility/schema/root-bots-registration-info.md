@@ -1,5 +1,5 @@
-<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots-registration-info?view=m365-app-1.30 -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Source: https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots-registration-info?view=m365-app-1.31 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # root.bots.registrationInfo object
 
@@ -7,7 +7,7 @@ System‑generated metadata. This information is maintained by Microsoft service
 
 Properties that reference this object type:
 
-- [root.bots.registrationInfo](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots?view=m365-app-1.30#registrationInfo-property)
+- [root.bots.registrationInfo](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-bots?view=m365-app-1.31#registrationInfo-property)
 
 ## Syntax
 
