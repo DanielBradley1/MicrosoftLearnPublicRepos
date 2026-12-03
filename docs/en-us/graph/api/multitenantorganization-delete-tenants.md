@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/multitenantorganization-delete-tenants?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-11-08 -->
+<!-- Sitemap-Last-Modified: 2026-07-03 -->
 
 # Remove multiTenantOrganizationMember
 
@@ -11,6 +11,8 @@ Remove a tenant from a multitenant organization. A tenant can be removed in the 
 - An active owner tenant can remove any other tenant.
 - An active owner tenant can remove itself as long as there is another active owner tenant remaining.
 - An active owner tenant can remove itself as long as there is no other active tenant remaining, thereby deleting the entire multitenant organization.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

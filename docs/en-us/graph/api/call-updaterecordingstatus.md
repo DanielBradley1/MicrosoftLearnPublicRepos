@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/call-updaterecordingstatus?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-07-23 -->
+<!-- Sitemap-Last-Modified: 2025-12-03 -->
 
 # call: updateRecordingStatus
 
@@ -8,6 +8,8 @@ Namespace: microsoft.graph
 Update the application's recording status associated with a call. This requires the use of the [Teams policy-based recording](https://learn.microsoft.com/en-us/MicrosoftTeams/teams-recording-policy) solution.
 
 > **Additional Restriction**: You may NOT use the Media Access API to record or otherwise persist media content from calls or meetings that your application accesses, or data derived from that media content \("record" or "recording"\), without first calling the **updateRecordingStatus** API to indicate that recording has begun, and receiving a success reply from that API. If your application begins recording any meeting, it must end the recording prior to calling the **updateRecordingStatus** API to indicate that the recording has ended.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/workhoursandlocationssetting-post-recurrences?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2026-10-03 -->
+<!-- Sitemap-Last-Modified: 2026-11-24 -->
 
 # Create workPlanRecurrence
 
@@ -24,8 +24,6 @@ Choose the permission or permissions marked as least privileged for this API. Us
 | Delegated \(work or school account\) | Calendars.ReadWrite | Not available. |
 | Delegated \(personal Microsoft account\) | Not supported. | Not supported. |
 | Application | Not supported. | Not supported. |
-
-> **Note:** Application permissions are supported only when using the `/users/{id}` endpoint.
 
 ## HTTP request
 

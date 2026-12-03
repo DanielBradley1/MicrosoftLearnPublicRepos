@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/educationmodule-get?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-06-21 -->
+<!-- Sitemap-Last-Modified: 2025-07-23 -->
 
 # Get educationModule
 
@@ -8,6 +8,8 @@ Namespace: microsoft.graph
 Get the properties and relationships of a [module](https://learn.microsoft.com/en-us/graph/api/resources/educationmodule?view=graph-rest-1.0). Only teachers, students, and applications with application permissions can perform this operation.
 
 Students can only see published modules; teachers and applications with application permissions can see all modules in a class.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

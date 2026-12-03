@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/outlooktask-list-attachments?view=graph-rest-beta -->
-<!-- Sitemap-Last-Modified: 2024-04-04 -->
+<!-- Sitemap-Last-Modified: 2026-05-19 -->
 
 # List attachments \(deprecated\)
 
@@ -14,6 +14,8 @@ Caution
 The Outlook tasks API is deprecated and stopped returning data on August 20, 2022. Use the [To Do API](https://learn.microsoft.com/en-us/graph/api/resources/todo-overview) instead.
 
 Get a list of [attachment](https://learn.microsoft.com/en-us/graph/api/resources/attachment?view=graph-rest-beta) objects attached to an Outlook task.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

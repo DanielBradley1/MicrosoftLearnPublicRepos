@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/backuprestoreroot-delete-serviceapps?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-12-19 -->
+<!-- Sitemap-Last-Modified: 2026-03-21 -->
 
 # Delete serviceApp
 
@@ -8,6 +8,8 @@ Namespace: microsoft.graph
 Delete a [serviceApp](https://learn.microsoft.com/en-us/graph/api/resources/serviceapp?view=graph-rest-1.0).
 
 \[!NOTE\] When this API is called via Microsoft Graph PowerShell, it returns a `403 Forbidden` response code.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

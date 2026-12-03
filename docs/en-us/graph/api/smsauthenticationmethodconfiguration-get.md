@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/smsauthenticationmethodconfiguration-get?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-11-13 -->
+<!-- Sitemap-Last-Modified: 2026-10-31 -->
 
 # Get smsAuthenticationMethodConfiguration
 
 Namespace: microsoft.graph
 
 Read the properties and relationships of a [smsAuthenticationMethodConfiguration](https://learn.microsoft.com/en-us/graph/api/resources/smsauthenticationmethodconfiguration?view=graph-rest-1.0) object, which represents the SMS authentication method policy for the Microsoft Entra tenant.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 
@@ -180,7 +182,13 @@ Content-Type: application/json
             "isUsableForSignIn": true
         }
     ],
-    "excludeTargets": []
+    "excludeTargets": [],
+    "telecomProviderSettings": {
+        "url": "https://provider.contoso.com/otp",
+        "appId": "b0e2c4d6-1a3b-4c5d-8e9f-0a1b2c3d4e5f",
+        "isEvaluationModeEnabled": true,
+        "migrationPercentage": 25
+    }
   }
 }
 ```

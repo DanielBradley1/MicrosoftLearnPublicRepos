@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/plannertaskdetails-get?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-04-05 -->
+<!-- Sitemap-Last-Modified: 2025-07-23 -->
 
 # Get plannerTaskDetails
 
 Namespace: microsoft.graph
 
 Retrieve the properties and relationships of a **plannerTaskDetails** object.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

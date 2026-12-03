@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/windowssetting-get?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-07-23 -->
+<!-- Sitemap-Last-Modified: 2025-11-13 -->
 
 # Get windowsSetting
 
 Namespace: microsoft.graph
 
 Read the properties and relationships of a [windowsSetting](https://learn.microsoft.com/en-us/graph/api/resources/windowssetting?view=graph-rest-1.0) object by passing the ID of the setting in the URL. This method gets the setting for the signed-in user.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

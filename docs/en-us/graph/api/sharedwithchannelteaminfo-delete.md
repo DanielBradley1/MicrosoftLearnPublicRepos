@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/sharedwithchannelteaminfo-delete?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-07-23 -->
+<!-- Sitemap-Last-Modified: 2025-11-08 -->
 
 # Delete sharedWithChannelTeamInfo
 
 Namespace: microsoft.graph
 
 Unshare a [channel](https://learn.microsoft.com/en-us/graph/api/resources/channel?view=graph-rest-1.0) with a [team](https://learn.microsoft.com/en-us/graph/api/resources/team?view=graph-rest-1.0) by deleting the corresponding [sharedWithChannelTeamInfo](https://learn.microsoft.com/en-us/graph/api/resources/sharedwithchannelteaminfo?view=graph-rest-1.0) resource. This operation is allowed only for channels with a **membershipType** value of `shared`.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

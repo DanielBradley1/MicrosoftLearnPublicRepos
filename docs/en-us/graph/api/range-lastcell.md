@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/range-lastcell?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-07-23 -->
+<!-- Sitemap-Last-Modified: 2026-08-28 -->
 
 # range: lastCell
 
 Namespace: microsoft.graph
 
 Get the last cell within the range. For example, the last cell of *B2:D5* is *D5*.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

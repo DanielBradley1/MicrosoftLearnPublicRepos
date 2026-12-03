@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/browsersitelist-update?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-04-05 -->
+<!-- Sitemap-Last-Modified: 2025-07-23 -->
 
 # Update browserSiteList
 
 Namespace: microsoft.graph
 
 Update the properties of a [browserSiteList](https://learn.microsoft.com/en-us/graph/api/resources/browsersitelist?view=graph-rest-1.0) object.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

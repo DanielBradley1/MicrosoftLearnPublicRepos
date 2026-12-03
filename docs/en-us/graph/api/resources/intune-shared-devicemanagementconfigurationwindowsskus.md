@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/resources/intune-shared-devicemanagementconfigurationwindowsskus?view=graph-rest-beta -->
-<!-- Sitemap-Last-Modified: 2025-07-11 -->
+<!-- Sitemap-Last-Modified: 2026-11-26 -->
 
 # deviceManagementConfigurationWindowsSkus enum type
 
@@ -9,9 +9,11 @@ Namespace: microsoft.graph
 
 > **Note:** The Microsoft Graph API for Intune requires an [active Intune license](https://go.microsoft.com/fwlink/?linkid=839381) for the tenant.
 
-Not yet documented
+Specifies the Windows SKU families to which a [deviceManagementConfigurationWindowsSettingApplicability](https://learn.microsoft.com/en-us/graph/api/resources/intune-shared-devicemanagementconfigurationwindowssettingapplicability?view=graph-rest-beta) resource applies.
 
 ## Members
+
+This enum is evolvable. Use the `Prefer: include-unknown-enum-members` request header to get the `windowsServer` member; otherwise, this member is returned as `unknownFutureValue`.
 
 | Member | Value | Description |
 | :--- | :--- | :--- |
@@ -30,3 +32,6 @@ Not yet documented
 | holographicForBusiness | 12 | Not yet documented |
 | windowsMultiSession | 13 | Not yet documented |
 | surfaceHub | 14 | Not yet documented |
+| windowsCPC | 18 | The setting applies to the Windows CPC SKU family. |
+| unknownFutureValue | 19 | Evolvable enumeration sentinel value. Don't use. |
+| windowsServer | 20 | The setting applies to the Windows Server SKU family. |

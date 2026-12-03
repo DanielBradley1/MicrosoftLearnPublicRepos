@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/mailboxfolder-delete-items?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2026-09-05 -->
+<!-- Sitemap-Last-Modified: 2026-10-22 -->
 
 # Delete mailboxItem
 
@@ -8,6 +8,8 @@ Namespace: microsoft.graph
 Delete a [mailboxItem](https://learn.microsoft.com/en-us/graph/api/resources/mailboxitem?view=graph-rest-1.0) from a [mailboxFolder](https://learn.microsoft.com/en-us/graph/api/resources/mailboxfolder?view=graph-rest-1.0) in a mailbox.
 
 Use the **disposalType** query parameter to specify whether to soft-delete or hard-delete the item.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 
@@ -43,7 +45,7 @@ In the request URL, provide the following required query parameter.
 
 | Name | Description |
 | :--- | :--- |
-| Authorization | \*\*\*\*\*\* Required. Learn more about [authentication and authorization](https://learn.microsoft.com/en-us/graph/auth/auth-concepts). |
+| Authorization | Bearer {token}. Required. Learn more about [authentication and authorization](https://learn.microsoft.com/en-us/graph/auth/auth-concepts). |
 
 ## Request body
 

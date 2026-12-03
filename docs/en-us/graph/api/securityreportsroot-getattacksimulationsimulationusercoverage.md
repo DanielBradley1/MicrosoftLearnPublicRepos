@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/securityreportsroot-getattacksimulationsimulationusercoverage?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-04-05 -->
+<!-- Sitemap-Last-Modified: 2025-11-13 -->
 
 # securityReportsRoot: getAttackSimulationSimulationUserCoverage
 
@@ -8,6 +8,8 @@ Namespace: microsoft.graph
 List [training coverage](https://learn.microsoft.com/en-us/graph/api/resources/attacksimulationtrainingusercoverage?view=graph-rest-1.0) for each tenant user in attack simulation and training campaigns.
 
 This function supports `@odata.nextLink` for pagination.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

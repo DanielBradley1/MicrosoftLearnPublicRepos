@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/timeoffrequest-list?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-06-26 -->
+<!-- Sitemap-Last-Modified: 2025-07-23 -->
 
 # List timeOffRequest
 
 Namespace: microsoft.graph
 
 Retrieve a list of [timeOffRequest](https://learn.microsoft.com/en-us/graph/api/resources/timeoffrequest?view=graph-rest-1.0) objects in the team.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

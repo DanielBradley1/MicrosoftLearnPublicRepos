@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/remotetenantgroup-get?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2026-08-12 -->
+<!-- Sitemap-Last-Modified: 2026-08-26 -->
 
 # Get remoteTenantGroup
 
 Namespace: microsoft.graph
 
 Read the properties and relationships of a [remoteTenantGroup](https://learn.microsoft.com/en-us/graph/api/resources/remotetenantgroup?view=graph-rest-1.0) object.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

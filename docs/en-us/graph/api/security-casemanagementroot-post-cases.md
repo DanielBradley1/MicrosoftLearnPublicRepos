@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/security-casemanagementroot-post-cases?view=graph-rest-beta -->
-<!-- Sitemap-Last-Modified: 2026-08-20 -->
+<!-- Sitemap-Last-Modified: 2026-08-26 -->
 
 # Create case management case
 
@@ -14,6 +14,8 @@ Create a [case](https://learn.microsoft.com/en-us/graph/api/resources/security-c
 Important
 
 You can't use this API to create [incidentCase](https://learn.microsoft.com/en-us/graph/api/resources/security-casemanagement-incidentcase?view=graph-rest-beta) objects. Incident cases are created by the service; API requests can't create new incident cases.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

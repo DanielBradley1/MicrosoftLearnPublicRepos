@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/reportroot-getskypeforbusinessdeviceusageusercounts?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-04-05 -->
+<!-- Sitemap-Last-Modified: 2025-07-23 -->
 
 # reportRoot: getSkypeForBusinessDeviceUsageUserCounts
 
@@ -8,6 +8,8 @@ Namespace: microsoft.graph
 Get the usage trends on how many users in your organization have connected using the Skype for Business app. You'll also get a breakdown by the type of device \(Windows, Windows phone, Android phone, iPhone, or iPad\) on which the Skype for Business client app is installed and used across your organization.
 
 > **Note:** For details about different report views and names, see [Microsoft 365 reports - Skype for Business clients used](https://support.office.com/client/Skype-for-Business-clients-used-b9019c36-034f-40c7-acb0-c2a0400b03c3).
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

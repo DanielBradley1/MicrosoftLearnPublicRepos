@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/permissionsmanagement-list-permissionsrequestchanges?view=graph-rest-beta -->
-<!-- Sitemap-Last-Modified: 2025-05-07 -->
+<!-- Sitemap-Last-Modified: 2025-11-13 -->
 
 # List permissionsRequestChanges
 
@@ -14,6 +14,8 @@ Note
 Effective April 1, 2025, Microsoft Entra Permissions Management will no longer be available for purchase, and on October 1, 2025, we'll retire and discontinue support of this product. More information can be found [here](https://aka.ms/MEPMretire).
 
 List the [permissionsRequestChange](https://learn.microsoft.com/en-us/graph/api/resources/permissionsrequestchange?view=graph-rest-beta) objects and their properties.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

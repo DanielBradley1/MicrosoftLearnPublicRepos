@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/chart-update?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-05-10 -->
+<!-- Sitemap-Last-Modified: 2026-05-14 -->
 
 # Update chart
 
 Namespace: microsoft.graph
 
 Update the properties of chart object.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

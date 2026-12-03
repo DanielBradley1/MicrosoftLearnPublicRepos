@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/reportroot-getyammergroupsactivitydetail?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-12-06 -->
+<!-- Sitemap-Last-Modified: 2026-06-19 -->
 
 # reportRoot: getYammerGroupsActivityDetail
 
@@ -8,6 +8,8 @@ Namespace: microsoft.graph
 Get details about Yammer groups activity by group.
 
 > **Note:** For details about different report views and names, see [Microsoft 365 reports - Yammer groups activity](https://support.office.com/client/Yammer-groups-activity-report-94dd92ec-ea73-43c6-b51f-2a11fd78aa31).
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

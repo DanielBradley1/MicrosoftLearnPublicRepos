@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/mailsearchfolder-permanentdelete?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-04-23 -->
+<!-- Sitemap-Last-Modified: 2025-11-08 -->
 
 # mailSearchFolder: permanentDelete
 
@@ -10,6 +10,8 @@ Permanently delete a mail search folder and remove its items from the user's mai
 Note
 
 Folders aren't placed in the **purges** folder when they're permanently deleted. Permanently deleted folders are removed from the mailbox.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

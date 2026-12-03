@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/range-insert?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-12-31 -->
+<!-- Sitemap-Last-Modified: 2026-08-28 -->
 
 # Range: insert
 
 Namespace: microsoft.graph
 
 Inserts a cell or a range of cells into the worksheet in place of this range, and shifts the other cells to make space. Returns a new Range object at the now blank space.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

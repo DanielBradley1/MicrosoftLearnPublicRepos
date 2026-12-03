@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/onenote-post-notebooks?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-06-22 -->
+<!-- Sitemap-Last-Modified: 2025-07-23 -->
 
 # Create notebook
 
 Namespace: microsoft.graph
 
 Create a new OneNote [notebook](https://learn.microsoft.com/en-us/graph/api/resources/notebook?view=graph-rest-1.0).
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

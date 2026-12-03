@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/section-list-pages?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-07-23 -->
+<!-- Sitemap-Last-Modified: 2026-05-11 -->
 
 # List pages
 
 Namespace: microsoft.graph
 
 Retrieve a list of [page](https://learn.microsoft.com/en-us/graph/api/resources/page?view=graph-rest-1.0) objects from the specified section.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/shift-get?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-06-26 -->
+<!-- Sitemap-Last-Modified: 2025-07-23 -->
 
 # Get shift
 
 Namespace: microsoft.graph
 
 Retrieve the properties and relationships of a [shift](https://learn.microsoft.com/en-us/graph/api/resources/shift?view=graph-rest-1.0) object by ID.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

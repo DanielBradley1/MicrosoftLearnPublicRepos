@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/bookingbusiness-list?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-08-14 -->
+<!-- Sitemap-Last-Modified: 2026-06-19 -->
 
 # List bookingBusinesses
 
@@ -10,6 +10,8 @@ Get a collection of [bookingBusiness](https://learn.microsoft.com/en-us/graph/ap
 This operation returns only the **id** and **displayName** of each Microsoft Bookings business in the collection. For performance considerations, it doesn't return other properties. You can get the other properties of a Bookings business by specifying its **id** in a [GET](https://learn.microsoft.com/en-us/graph/api/bookingbusiness-get?view=graph-rest-1.0) operation.
 
 > **Note:** Results are limited to 500 mailboxes. Pagination of the results is not currently supported.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/chartseries-list-points?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-05-10 -->
+<!-- Sitemap-Last-Modified: 2026-05-19 -->
 
 # List points
 
 Namespace: microsoft.graph
 
 Retrieve a list of chartpoints objects.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

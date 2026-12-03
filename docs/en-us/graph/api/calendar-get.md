@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/calendar-get?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-07-23 -->
+<!-- Sitemap-Last-Modified: 2026-11-20 -->
 
 # Get calendar
 
@@ -198,6 +198,7 @@ Content-type: application/json
     "canShare":true,
     "canViewPrivateItems":true,
     "hexColor": "",
+    "isSharedWithMe": false,
     "canEdit":true,
     "allowedOnlineMeetingProviders": [
                 "teamsForBusiness"

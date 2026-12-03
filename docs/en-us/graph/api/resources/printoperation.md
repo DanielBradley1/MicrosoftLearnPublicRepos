@@ -1,11 +1,11 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/resources/printoperation?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-12-26 -->
+<!-- Sitemap-Last-Modified: 2026-11-20 -->
 
 # printOperation resource type
 
 Namespace: microsoft.graph
 
-Represents a long-running Universal Print operation. Base class for operation types such as [printerCreateOperation](https://learn.microsoft.com/en-us/graph/api/resources/printercreateoperation?view=graph-rest-1.0).
+Represents a long-running Universal Print operation. Base class for operation types such as [printerCreateOperation](https://learn.microsoft.com/en-us/graph/api/resources/printercreateoperation?view=graph-rest-1.0) and [pullPrintPrinterCreateOperation](https://learn.microsoft.com/en-us/graph/api/resources/pullprintprintercreateoperation?view=graph-rest-1.0).
 
 ## Methods
 

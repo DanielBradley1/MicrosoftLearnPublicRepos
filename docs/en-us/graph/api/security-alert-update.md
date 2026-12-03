@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/security-alert-update?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2026-03-19 -->
+<!-- Sitemap-Last-Modified: 2026-08-28 -->
 
 # Update alert
 
 Namespace: microsoft.graph
 
 Update the properties of an [alert](https://learn.microsoft.com/en-us/graph/api/resources/security-alert?view=graph-rest-1.0) object in an organization based on the specified alert **id** property.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

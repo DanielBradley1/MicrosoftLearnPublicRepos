@@ -21,7 +21,7 @@ Choose the permission or permissions marked as least privileged for this API. Us
 | :--- | :--- | :--- |
 | Delegated \(work or school account\) | ConfigurationMonitoring.ReadWrite.All | Not available. |
 | Delegated \(personal Microsoft account\) | Not supported. | Not supported. |
-| Application | Not supported. | Not supported. |
+| Application | ConfigurationMonitoring.ReadWrite.All | Not available. |
 
 Remediation supports delegated permissions only. In addition to the calling app's delegated `ConfigurationMonitoring.ReadWrite.All` permission, the TCM service principal needs delegated permissions for the target workload, and the signed-in user needs the appropriate resource-management role. See [Set up permissions for remediation and applyOnce](https://learn.microsoft.com/en-us/graph/utcm-authentication-setup#set-up-permissions-for-remediation-and-applyonce-preview).
 

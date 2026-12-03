@@ -1,11 +1,19 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/virtualeventtownhall-getbyuseridandrole?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2026-07-29 -->
+<!-- Sitemap-Last-Modified: 2026-11-21 -->
 
 # virtualEventTownhall: getByUserIdAndRole
 
 Namespace: microsoft.graph
 
 Get a list of [virtualEventTownhall](https://learn.microsoft.com/en-us/graph/api/resources/virtualeventtownhall?view=graph-rest-1.0) objects where the specified user is either the organizer or a coorganizer.
+
+## API availability
+
+This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
+
+| Global service | US Government L4 | US Government L5 \(DOD\) | China operated by 21Vianet |
+| --- | --- | --- | --- |
+| ✅ | ❌ | ❌ | ❌ |
 
 ## Permissions
 

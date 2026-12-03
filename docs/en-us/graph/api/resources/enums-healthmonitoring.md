@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/resources/enums-healthmonitoring?view=graph-rest-beta -->
-<!-- Sitemap-Last-Modified: 2026-08-20 -->
+<!-- Sitemap-Last-Modified: 2026-11-21 -->
 
 # Health monitoring enum Values
 
@@ -28,6 +28,8 @@ Namespace: microsoft.graph.healthMonitoring
 | privateAppBlockedByConnector |
 | remoteNetworkTunnelConnectivity |
 | remoteNetworkBgpConnectivity |
+| agentIdAutonomousSignInFailure |
+| agentIdInteractiveSignInFailure |
 
 ### category values
 
@@ -57,3 +59,4 @@ Namespace: microsoft.graph.healthMonitoring
 | conditionalAccess |
 | saml |
 | gsa |
+| agentId |

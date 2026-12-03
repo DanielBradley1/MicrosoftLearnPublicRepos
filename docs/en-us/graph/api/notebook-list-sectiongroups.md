@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/notebook-list-sectiongroups?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-06-22 -->
+<!-- Sitemap-Last-Modified: 2026-05-14 -->
 
 # List sectionGroups
 
 Namespace: microsoft.graph
 
 Retrieve a list of [section groups](https://learn.microsoft.com/en-us/graph/api/resources/sectiongroup?view=graph-rest-1.0) from the specified notebook.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

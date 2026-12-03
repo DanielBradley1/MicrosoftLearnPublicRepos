@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/cloudpconpremisesconnection-delete?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-07-23 -->
+<!-- Sitemap-Last-Modified: 2026-05-12 -->
 
 # Delete cloudPcOnPremisesConnection
 
@@ -14,6 +14,8 @@ Important
 When you delete an Azure network connection, permissions to the service are removed from the specified Azure resources.
 
 You cannot delete an Azure network connection when it's in use, as indicated by the **inUse** property.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

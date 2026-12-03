@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/schedule-post-daynotes?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-02-04 -->
+<!-- Sitemap-Last-Modified: 2025-11-08 -->
 
 # Create dayNote
 
 Namespace: microsoft.graph
 
 Create a new [dayNote](https://learn.microsoft.com/en-us/graph/api/resources/daynote?view=graph-rest-1.0) object.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

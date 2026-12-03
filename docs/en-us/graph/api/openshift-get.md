@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/openshift-get?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-06-26 -->
+<!-- Sitemap-Last-Modified: 2025-07-23 -->
 
 # Get openShift
 
 Namespace: microsoft.graph
 
 Retrieve the properties and relationships of an [openshift](https://learn.microsoft.com/en-us/graph/api/resources/openshift?view=graph-rest-1.0) object.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

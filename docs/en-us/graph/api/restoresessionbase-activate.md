@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/restoresessionbase-activate?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-11-10 -->
+<!-- Sitemap-Last-Modified: 2025-11-08 -->
 
 # restoreSessionBase: activate
 
@@ -18,6 +18,8 @@ The following points apply to restoring a protection unit:
 - SharePoint sites and OneDrive accounts that are restored to a new URL have a read-only lock on that new URL until the restore completes. The global admin can still download documents or remove the read-only lock manually.
 - When a restore to a new location is performed, populating the property details of the new location can take more than 15 minutes.
 - The global admin, SharePoint admin, or Exchange admin can initiate a restore of up to 1,000 SharePoint sites, 1,000 OneDrive users, and 1,000 mailboxes queued in parallel at a time.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

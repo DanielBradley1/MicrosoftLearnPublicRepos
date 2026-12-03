@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/printjob-cancel?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-09-24 -->
+<!-- Sitemap-Last-Modified: 2026-06-19 -->
 
 # printJob: cancel
 
 Namespace: microsoft.graph
 
 Cancel a print job. Print jobs can be canceled only on behalf of a user, using delegated permissions.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

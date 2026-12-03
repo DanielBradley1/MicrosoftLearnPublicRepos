@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/onenoteoperation-get?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-06-22 -->
+<!-- Sitemap-Last-Modified: 2026-05-19 -->
 
 # Get onenoteOperation
 
@@ -12,6 +12,8 @@ You can poll the Operation-Location endpoint until the `status` property returns
 If the status is `completed`, the `resourceLocation` property contains the resource endpoint URI.
 
 If the status is `failed`, the error and `@api.diagnostics` properties provide error information.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

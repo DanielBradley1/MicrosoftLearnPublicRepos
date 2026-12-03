@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/educationsubmission-list-outcomes?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-08-20 -->
+<!-- Sitemap-Last-Modified: 2025-07-23 -->
 
 # List outcomes
 
@@ -18,6 +18,8 @@ A submission for an assignment with an attached rubric, if the rubric is a point
 A submission for a feedback resource has an [educationFeedbackResourceOutcome](https://learn.microsoft.com/en-us/graph/api/resources/educationfeedbackresourceoutcome?view=graph-rest-1.0).
 
 All outcome types have a regular and a published property appropriate to that type of outcome; for example, **points** and **publishedPoints**, **feedback** and **publishedFeedback**. The regular property is the most recent value updated by the teacher; the published property is the most recent value returned to the student.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

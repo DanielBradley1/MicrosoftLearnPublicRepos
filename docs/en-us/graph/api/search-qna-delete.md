@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/search-qna-delete?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-06-21 -->
+<!-- Sitemap-Last-Modified: 2025-11-08 -->
 
 # Delete qna
 
 Namespace: microsoft.graph.search
 
 Delete a [qna](https://learn.microsoft.com/en-us/graph/api/resources/search-qna?view=graph-rest-1.0) object.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

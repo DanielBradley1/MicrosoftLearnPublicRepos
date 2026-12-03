@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/security-labelsroot-post-authorities?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2026-05-21 -->
+<!-- Sitemap-Last-Modified: 2026-06-03 -->
 
 # Create authorityTemplate
 
 Namespace: microsoft.graph.security
 
 Create a new [authorityTemplate](https://learn.microsoft.com/en-us/graph/api/resources/security-authoritytemplate?view=graph-rest-1.0) object.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

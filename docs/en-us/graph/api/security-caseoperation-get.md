@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/security-caseoperation-get?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-06-11 -->
+<!-- Sitemap-Last-Modified: 2025-11-13 -->
 
 # Get caseOperation
 
 Namespace: microsoft.graph.security
 
 Read the properties and relationships of a [caseOperation](https://learn.microsoft.com/en-us/graph/api/resources/security-caseoperation?view=graph-rest-1.0) object.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

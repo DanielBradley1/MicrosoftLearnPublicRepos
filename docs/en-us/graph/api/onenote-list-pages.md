@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/onenote-list-pages?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-06-22 -->
+<!-- Sitemap-Last-Modified: 2026-05-14 -->
 
 # List onenotePages
 
 Namespace: microsoft.graph
 
 Retrieve a list of [page](https://learn.microsoft.com/en-us/graph/api/resources/page?view=graph-rest-1.0) objects.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

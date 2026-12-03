@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/multitenantorganizationidentitysyncpolicytemplate-get?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-11-13 -->
+<!-- Sitemap-Last-Modified: 2026-07-03 -->
 
 # Get multiTenantOrganizationIdentitySyncPolicyTemplate
 
 Namespace: microsoft.graph
 
 Get the cross-tenant access policy template with user synchronization settings for a multitenant organization.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/educationclass-get-group?view=graph-rest-beta -->
-<!-- Sitemap-Last-Modified: 2024-07-31 -->
+<!-- Sitemap-Last-Modified: 2026-05-11 -->
 
 # Get group
 
@@ -12,6 +12,8 @@ APIs under the `/beta` version in Microsoft Graph are subject to change. Use of 
 Retrieve the Microsoft 365 **group** that corresponds to this **educationClass**.
 
 > **Note:** If the delegated token is used, members can only see information about their own schools. Use the `...beta/education/me/schools` resource in this case.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

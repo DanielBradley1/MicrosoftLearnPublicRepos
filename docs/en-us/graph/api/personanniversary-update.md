@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/personanniversary-update?view=graph-rest-beta -->
-<!-- Sitemap-Last-Modified: 2024-06-26 -->
+<!-- Sitemap-Last-Modified: 2025-12-03 -->
 
 # Update personAnniversary
 
@@ -10,6 +10,8 @@ Important
 APIs under the `/beta` version in Microsoft Graph are subject to change. Use of these APIs in production applications is not supported. To determine whether an API is available in v1.0, use the **Version** selector.
 
 Update the properties of a [personAnniversary](https://learn.microsoft.com/en-us/graph/api/resources/personanniversary?view=graph-rest-beta) object in a user's [profile](https://learn.microsoft.com/en-us/graph/api/resources/profile?view=graph-rest-beta).
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

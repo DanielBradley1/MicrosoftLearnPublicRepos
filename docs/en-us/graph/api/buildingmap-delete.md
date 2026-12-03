@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/buildingmap-delete?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2026-03-21 -->
+<!-- Sitemap-Last-Modified: 2026-06-30 -->
 
 # Delete buildingMap
 
 Namespace: microsoft.graph
 
 Delete the [map](https://learn.microsoft.com/en-us/graph/api/resources/buildingmap?view=graph-rest-1.0) of a specific building.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

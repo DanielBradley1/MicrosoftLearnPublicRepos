@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/dynamics-companies-get?view=graph-rest-beta -->
-<!-- Sitemap-Last-Modified: 2024-04-04 -->
+<!-- Sitemap-Last-Modified: 2024-11-27 -->
 
 # Get companies
 
@@ -10,6 +10,8 @@ Important
 APIs under the `/beta` version in Microsoft Graph are subject to change. Use of these APIs in production applications is not supported. To determine whether an API is available in v1.0, use the **Version** selector.
 
 Get a [companies](https://learn.microsoft.com/en-us/graph/api/resources/dynamics-companies?view=graph-rest-beta) object in Dynamics 365 Business Central.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

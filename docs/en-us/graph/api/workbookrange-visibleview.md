@@ -1,9 +1,11 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/workbookrange-visibleview?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-07-23 -->
+<!-- Sitemap-Last-Modified: 2026-08-28 -->
 
 # workbookRange: visibleView
 
 Namespace: microsoft.graph
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

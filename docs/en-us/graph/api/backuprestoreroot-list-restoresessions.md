@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/backuprestoreroot-list-restoresessions?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-12-10 -->
+<!-- Sitemap-Last-Modified: 2025-11-13 -->
 
 # List restoreSessionBase objects
 
 Namespace: microsoft.graph
 
 Get a list of [restoreSession](https://learn.microsoft.com/en-us/graph/api/resources/restoresessionbase?view=graph-rest-1.0) objects and their properties.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

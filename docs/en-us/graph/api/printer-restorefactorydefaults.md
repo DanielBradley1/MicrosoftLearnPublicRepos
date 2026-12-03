@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/printer-restorefactorydefaults?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-07-23 -->
+<!-- Sitemap-Last-Modified: 2025-11-08 -->
 
 # printer: restoreFactoryDefaults
 
 Namespace: microsoft.graph
 
 Restore a [printer](https://learn.microsoft.com/en-us/graph/api/resources/printer?view=graph-rest-1.0)'s default settings to the values specified by the manufacturer.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

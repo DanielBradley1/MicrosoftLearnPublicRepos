@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/chart-delete?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-08-02 -->
+<!-- Sitemap-Last-Modified: 2026-08-28 -->
 
 # chart: delete
 
 Namespace: microsoft.graph
 
 Delete a chart object.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

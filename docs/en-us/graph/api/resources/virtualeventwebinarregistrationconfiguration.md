@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/resources/virtualeventwebinarregistrationconfiguration?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2026-07-23 -->
+<!-- Sitemap-Last-Modified: 2026-12-01 -->
 
 # virtualEventWebinarRegistrationConfiguration resource type
 
@@ -19,10 +19,10 @@ Inherits from [virtualEventRegistrationConfiguration](https://learn.microsoft.co
 
 | Property | Type | Description |
 | :--- | :--- | :--- |
-| capacity | Int32 | Total capacity of the virtual event. Inherited from [virtualEventRegistrationConfiguration](https://learn.microsoft.com/en-us/graph/api/resources/virtualeventregistrationconfiguration?view=graph-rest-1.0). |
+| capacity | Int32 | Total capacity of the virtual event. Currently not supported. Don't use this property. It returns `null` in responses. Inherited from [virtualEventRegistrationConfiguration](https://learn.microsoft.com/en-us/graph/api/resources/virtualeventregistrationconfiguration?view=graph-rest-1.0). |
 | id | String | Unique identifier for the **virtualEventRegistrationConfiguration** object. Inherited from [virtualEventRegistrationConfiguration](https://learn.microsoft.com/en-us/graph/api/resources/virtualeventregistrationconfiguration?view=graph-rest-1.0). |
-| isManualApprovalEnabled | Boolean | Indicates whether registrations require organizer approval before a participant is confirmed. Inherited from [virtualEventRegistrationConfiguration](https://learn.microsoft.com/en-us/graph/api/resources/virtualeventregistrationconfiguration?view=graph-rest-1.0). |
-| isWaitlistEnabled | Boolean | Indicates whether more registrants are automatically placed on a waitlist when capacity is reached. Inherited from [virtualEventRegistrationConfiguration](https://learn.microsoft.com/en-us/graph/api/resources/virtualeventregistrationconfiguration?view=graph-rest-1.0). |
+| isManualApprovalEnabled | Boolean | Indicates whether registrations require organizer approval before a participant is confirmed. Currently not supported. Don't use this property. It returns `null` in responses. Inherited from [virtualEventRegistrationConfiguration](https://learn.microsoft.com/en-us/graph/api/resources/virtualeventregistrationconfiguration?view=graph-rest-1.0). |
+| isWaitlistEnabled | Boolean | Indicates whether more registrants are automatically placed on a waitlist when capacity is reached. Currently not supported. Don't use this property. It returns `null` in responses. Inherited from [virtualEventRegistrationConfiguration](https://learn.microsoft.com/en-us/graph/api/resources/virtualeventregistrationconfiguration?view=graph-rest-1.0). |
 | registrationWebUrl | String | Registration portal URL of the webinar. Inherited from [virtualEventRegistrationConfiguration](https://learn.microsoft.com/en-us/graph/api/resources/virtualeventregistrationconfiguration?view=graph-rest-1.0). |
 
 ## JSON representation

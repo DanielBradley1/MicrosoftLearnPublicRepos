@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/channel-list-tabs?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-09-16 -->
+<!-- Sitemap-Last-Modified: 2025-12-29 -->
 
 # List tabs in channel
 
@@ -8,6 +8,8 @@ Namespace: microsoft.graph
 Retrieve the list of [tabs](https://learn.microsoft.com/en-us/graph/api/resources/teamstab?view=graph-rest-1.0) in the specified [channel](https://learn.microsoft.com/en-us/graph/api/resources/channel?view=graph-rest-1.0) within a [team](https://learn.microsoft.com/en-us/graph/api/resources/team?view=graph-rest-1.0).
 
 > **Note**: The Files tab is native to a channel or chat and is not returned by this API.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/outboundshareduserprofile-get?view=graph-rest-beta -->
-<!-- Sitemap-Last-Modified: 2024-05-17 -->
+<!-- Sitemap-Last-Modified: 2025-11-13 -->
 
 # Get outboundSharedUserProfile
 
@@ -10,6 +10,8 @@ Important
 APIs under the `/beta` version in Microsoft Graph are subject to change. Use of these APIs in production applications is not supported. To determine whether an API is available in v1.0, use the **Version** selector.
 
 Get the details of an [outboundSharedUserProfile](https://learn.microsoft.com/en-us/graph/api/resources/outboundshareduserprofile?view=graph-rest-beta).
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

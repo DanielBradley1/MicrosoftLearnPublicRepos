@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/learningcourseactivity-delete?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-07-23 -->
+<!-- Sitemap-Last-Modified: 2025-11-08 -->
 
 # Delete learningCourseActivity
 
@@ -8,6 +8,8 @@ Namespace: microsoft.graph
 Delete a [learningCourseActivity](https://learn.microsoft.com/en-us/graph/api/resources/learningcourseactivity?view=graph-rest-1.0) object using the course activity ID of either an assignment or a self-initiated activity.
 
 > **Note**: A provider can only manage Learning course activities when **isCourseAcitvitySyncEnabled** is set to `true`. To update the value, use the [Update learningProvider](https://learn.microsoft.com/en-us/graph/api/learningprovider-update?view=graph-rest-1.0) method.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

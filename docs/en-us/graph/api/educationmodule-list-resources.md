@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/educationmodule-list-resources?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-06-21 -->
+<!-- Sitemap-Last-Modified: 2025-07-23 -->
 
 # List module resources
 
 Namespace: microsoft.graph
 
 Get all the [educationModuleResource](https://learn.microsoft.com/en-us/graph/api/resources/educationmoduleresource?view=graph-rest-1.0) objects associated with a [module](https://learn.microsoft.com/en-us/graph/api/resources/educationmodule?view=graph-rest-1.0). Only teachers, students, and applications with application permissions can perform this operation.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

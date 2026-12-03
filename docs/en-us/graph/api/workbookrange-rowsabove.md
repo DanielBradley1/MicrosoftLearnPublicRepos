@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/workbookrange-rowsabove?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-10-30 -->
+<!-- Sitemap-Last-Modified: 2026-05-19 -->
 
 # workbookRange: rowsAbove
 
 Namespace: microsoft.graph
 
 Gets a certain number of rows above a given range.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

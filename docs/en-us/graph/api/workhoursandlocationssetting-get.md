@@ -25,8 +25,6 @@ Choose the permission or permissions marked as least privileged for this API. Us
 | Delegated \(personal Microsoft account\) | Not supported. | Not supported. |
 | Application | Not supported. | Not supported. |
 
-> **Note:** Application permissions are supported only when using the `/users/{id}` endpoint.
-
 ## HTTP request
 
 ```http

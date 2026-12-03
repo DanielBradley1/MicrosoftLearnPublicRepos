@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/taskfileattachment-createuploadsession?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-07-23 -->
+<!-- Sitemap-Last-Modified: 2025-11-08 -->
 
 # taskFileAttachment: createUploadSession
 
@@ -18,6 +18,8 @@ The following are the steps to attach a file to a Microsoft To Do task using an 
 > **Note:** Use this approach to attach a file of any supported size between 0 MB to 25 MB.
 
 For an example that describes the end-to-end attachment process, see [attach files to a To Do task](https://learn.microsoft.com/en-us/graph/todo-attachments).
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

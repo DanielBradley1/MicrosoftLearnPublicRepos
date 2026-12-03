@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/contactfolder-permanentdelete?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-04-23 -->
+<!-- Sitemap-Last-Modified: 2025-07-23 -->
 
 # contactFolder: permanentDelete
 
@@ -10,6 +10,8 @@ Permanently delete a contact folder and remove its items from the user's mailbox
 Note
 
 Folders aren't placed in the **purges** folder when they're permanently deleted. Permanently deleted folders are removed from the mailbox.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

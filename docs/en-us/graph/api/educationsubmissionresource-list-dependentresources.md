@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/educationsubmissionresource-list-dependentresources?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-10-29 -->
+<!-- Sitemap-Last-Modified: 2026-03-21 -->
 
 # List dependentResources
 
 Namespace: microsoft.graph
 
 List the dependent [education submission resources](https://learn.microsoft.com/en-us/graph/api/resources/educationsubmissionresource?view=graph-rest-1.0) for a given [education submission resource](https://learn.microsoft.com/en-us/graph/api/resources/educationsubmissionresource?view=graph-rest-1.0).
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/educationclass-delete-members?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-05-01 -->
+<!-- Sitemap-Last-Modified: 2025-07-23 -->
 
 # Remove member from educationClass
 
@@ -8,6 +8,8 @@ Namespace: microsoft.graph
 Remove an [educationUser](https://learn.microsoft.com/en-us/graph/api/resources/educationuser?view=graph-rest-1.0) from an [educationClass](https://learn.microsoft.com/en-us/graph/api/resources/educationclass?view=graph-rest-1.0).
 
 > **Note:** Teachers *and* students are in the class **members** collection. Before calling this API, ensure that the **educationUser** you are removing is not a teacher. Get the list of teachers by calling [educationclass\_list\_teachers](https://learn.microsoft.com/en-us/graph/api/educationclass-list-teachers?view=graph-rest-1.0) and verifying the user ID of the user to be removed is not in the returned teacher list.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

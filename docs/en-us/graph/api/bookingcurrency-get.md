@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/bookingcurrency-get?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-07-23 -->
+<!-- Sitemap-Last-Modified: 2026-05-19 -->
 
 # Get bookingCurrency
 
 Namespace: microsoft.graph
 
 Get the properties of a [bookingCurrency](https://learn.microsoft.com/en-us/graph/api/resources/bookingcurrency?view=graph-rest-1.0) object that is available to a Microsoft Bookings business. Use the **id** property, which is the currency code, to specify the currency.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/security-casemanagement-case-update?view=graph-rest-beta -->
-<!-- Sitemap-Last-Modified: 2026-08-20 -->
+<!-- Sitemap-Last-Modified: 2026-11-24 -->
 
 # Update case management case
 
@@ -10,6 +10,8 @@ Important
 APIs under the `/beta` version in Microsoft Graph are subject to change. Use of these APIs in production applications is not supported. To determine whether an API is available in v1.0, use the **Version** selector.
 
 Update the properties of a [microsoft.graph.security.caseManagement.case](https://learn.microsoft.com/en-us/graph/api/resources/security-casemanagement-case?view=graph-rest-beta) object.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 
@@ -85,6 +87,7 @@ For [incidentCase](https://learn.microsoft.com/en-us/graph/api/resources/securit
 | :--- | :--- | :--- |
 | assignedTo | String | The user assigned to the incident case. |
 | classification | [microsoft.graph.security.caseManagement.incidentClassification](https://learn.microsoft.com/en-us/graph/api/resources/security-casemanagement-incidentcase?view=graph-rest-beta#incidentclassification-values) | The classification assigned to the incident. |
+| description | String | The description of the incident case. Nullable. Separate from **summary**. |
 | determination | [microsoft.graph.security.caseManagement.incidentDetermination](https://learn.microsoft.com/en-us/graph/api/resources/security-casemanagement-incidentcase?view=graph-rest-beta#incidentdetermination-values) | The determination assigned to the incident. |
 | displayName | String | The display name of the incident case. |
 | severity | [microsoft.graph.security.caseManagement.incidentSeverity](https://learn.microsoft.com/en-us/graph/api/resources/security-casemanagement-incidentcase?view=graph-rest-beta#incidentseverity-values) | The severity assigned to the incident. |
@@ -115,15 +118,6 @@ If successful, this method returns one of the following response codes:
 
 The following example shows a request.
 
-- [HTTP](#tabpanel_1_http)
-- [C#](#tabpanel_1_csharp)
-- [Go](#tabpanel_1_go)
-- [Java](#tabpanel_1_java)
-- [JavaScript](#tabpanel_1_javascript)
-- [PHP](#tabpanel_1_php)
-- [PowerShell](#tabpanel_1_powershell)
-- [Python](#tabpanel_1_python)
-
 ```http
 PATCH https://graph.microsoft.com/beta/security/caseManagement/cases/{caseId}
 Content-Type: application/json
@@ -145,271 +139,6 @@ Content-Type: application/json
   }
 }
 ```
-
-```csharp
-
-// Code snippets are only available for the latest version. Current version is 5.x
-
-// Dependencies
-using Microsoft.Graph.Beta.Models.Security.CaseManagement;
-
-var requestBody = new GenericCase
-{
-	OdataType = "#microsoft.graph.security.caseManagement.genericCase",
-	DisplayName = "Case MS-001",
-	Status = "Open",
-	Description = "Investigating potential credential compromise.",
-	AssignedTo = "john.doe@contoso.com",
-	Priority = "high",
-	DueDateTime = DateTimeOffset.Parse("2026-06-29T17:54:43Z"),
-	ClosingNotes = "Follow up with the account owner.",
-	CustomFields = new CustomFieldValues
-	{
-		AdditionalData = new Dictionary<string, object>
-		{
-			{
-				"Customer impact" , new CustomFieldStringValue
-				{
-					OdataType = "#microsoft.graph.security.caseManagement.customFieldStringValue",
-					Value = "Multiple executive mailboxes affected",
-				}
-			},
-		},
-	},
-};
-
-// To initialize your graphClient, see https://learn.microsoft.com/en-us/graph/sdks/create-client?from=snippets&tabs=csharp
-var result = await graphClient.Security.CaseManagement.Cases["{case-id}"].PatchAsync(requestBody);
-```
-
-Important
-
-Microsoft Graph SDKs use the v1.0 version of the API by default, and do not support all the types, properties, and APIs available in the beta version. For details about accessing the beta API with the SDK, see [Use the Microsoft Graph SDKs with the beta API](https://learn.microsoft.com/en-us/graph/sdks/use-beta).
-
-For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```go
-
-
-// Code snippets are only available for the latest major version. Current major version is $v0.*
-
-// Dependencies
-import (
-	  "context"
-	  "time"
-	  msgraphsdk "github.com/microsoftgraph/msgraph-beta-sdk-go"
-	  graphmodelssecuritycasemanagement "github.com/microsoftgraph/msgraph-beta-sdk-go/models/security/casemanagement"
-	  //other-imports
-)
-
-requestBody := graphmodelssecuritycasemanagement.NewCase()
-displayName := "Case MS-001"
-requestBody.SetDisplayName(&displayName) 
-status := "Open"
-requestBody.SetStatus(&status) 
-description := "Investigating potential credential compromise."
-requestBody.SetDescription(&description) 
-assignedTo := "john.doe@contoso.com"
-requestBody.SetAssignedTo(&assignedTo) 
-priority := "high"
-requestBody.SetPriority(&priority) 
-dueDateTime , err := time.Parse(time.RFC3339, "2026-06-29T17:54:43Z")
-requestBody.SetDueDateTime(&dueDateTime) 
-closingNotes := "Follow up with the account owner."
-requestBody.SetClosingNotes(&closingNotes) 
-customFields := graphmodelssecuritycasemanagement.NewCustomFieldValues()
-additionalData := map[string]interface{}{
-customer impact := graphmodelssecuritycasemanagement.NewCustomFieldStringValue()
-value := "Multiple executive mailboxes affected"
-customer impact.SetValue(&value) 
-	customFields.SetCustomer impact(customer impact)
-}
-customFields.SetAdditionalData(additionalData)
-requestBody.SetCustomFields(customFields)
-
-// To initialize your graphClient, see https://learn.microsoft.com/en-us/graph/sdks/create-client?from=snippets&tabs=go
-cases, err := graphClient.Security().CaseManagement().Cases().ByCaseId("case-id").Patch(context.Background(), requestBody, nil)
-```
-
-Important
-
-Microsoft Graph SDKs use the v1.0 version of the API by default, and do not support all the types, properties, and APIs available in the beta version. For details about accessing the beta API with the SDK, see [Use the Microsoft Graph SDKs with the beta API](https://learn.microsoft.com/en-us/graph/sdks/use-beta).
-
-For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```java
-
-// Code snippets are only available for the latest version. Current version is 6.x
-
-GraphServiceClient graphClient = new GraphServiceClient(requestAdapter);
-
-com.microsoft.graph.beta.models.security.casemanagement.GenericCase caseEscaped = new com.microsoft.graph.beta.models.security.casemanagement.GenericCase();
-caseEscaped.setOdataType("#microsoft.graph.security.caseManagement.genericCase");
-caseEscaped.setDisplayName("Case MS-001");
-caseEscaped.setStatus("Open");
-caseEscaped.setDescription("Investigating potential credential compromise.");
-caseEscaped.setAssignedTo("john.doe@contoso.com");
-caseEscaped.setPriority("high");
-OffsetDateTime dueDateTime = OffsetDateTime.parse("2026-06-29T17:54:43Z");
-caseEscaped.setDueDateTime(dueDateTime);
-caseEscaped.setClosingNotes("Follow up with the account owner.");
-com.microsoft.graph.beta.models.security.casemanagement.CustomFieldValues customFields = new com.microsoft.graph.beta.models.security.casemanagement.CustomFieldValues();
-HashMap<String, Object> additionalData = new HashMap<String, Object>();
-com.microsoft.graph.beta.models.security.casemanagement.CustomFieldStringValue customerImpact = new com.microsoft.graph.beta.models.security.casemanagement.CustomFieldStringValue();
-customerImpact.setOdataType("#microsoft.graph.security.caseManagement.customFieldStringValue");
-customerImpact.setValue("Multiple executive mailboxes affected");
-additionalData.put("Customer impact", customerImpact);
-customFields.setAdditionalData(additionalData);
-caseEscaped.setCustomFields(customFields);
-com.microsoft.graph.models.security.casemanagement.Case result = graphClient.security().caseManagement().cases().byCaseId("{case-id}").patch(caseEscaped);
-```
-
-Important
-
-Microsoft Graph SDKs use the v1.0 version of the API by default, and do not support all the types, properties, and APIs available in the beta version. For details about accessing the beta API with the SDK, see [Use the Microsoft Graph SDKs with the beta API](https://learn.microsoft.com/en-us/graph/sdks/use-beta).
-
-For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```javascript
-
-const options = {
-	authProvider,
-};
-
-const client = Client.init(options);
-
-const _case = {
-  '@odata.type': '#microsoft.graph.security.caseManagement.genericCase',
-  displayName: 'Case MS-001',
-  status: 'Open',
-  description: 'Investigating potential credential compromise.',
-  assignedTo: 'john.doe@contoso.com',
-  priority: 'high',
-  dueDateTime: '2026-06-29T17:54:43Z',
-  closingNotes: 'Follow up with the account owner.',
-  customFields: {
-    'Customer impact': {
-      '@odata.type': '#microsoft.graph.security.caseManagement.customFieldStringValue',
-      value: 'Multiple executive mailboxes affected'
-    }
-  }
-};
-
-await client.api('/security/caseManagement/cases/{caseId}')
-	.version('beta')
-	.update(_case);
-```
-
-Important
-
-Microsoft Graph SDKs use the v1.0 version of the API by default, and do not support all the types, properties, and APIs available in the beta version. For details about accessing the beta API with the SDK, see [Use the Microsoft Graph SDKs with the beta API](https://learn.microsoft.com/en-us/graph/sdks/use-beta).
-
-For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```php
-
-<?php
-use Microsoft\Graph\Beta\GraphServiceClient;
-use Microsoft\Graph\Beta\Generated\Models\Security\CaseManagement\GenericCase;
-use Microsoft\Graph\Beta\Generated\Models\Security\CaseManagement\CustomFieldValues;
-use Microsoft\Graph\Beta\Generated\Models\Security\CaseManagement\CustomFieldStringValue;
-
-
-$graphServiceClient = new GraphServiceClient($tokenRequestContext, $scopes);
-
-$requestBody = new GenericCase();
-$requestBody->setOdataType('#microsoft.graph.security.caseManagement.genericCase');
-$requestBody->setDisplayName('Case MS-001');
-$requestBody->setStatus('Open');
-$requestBody->setDescription('Investigating potential credential compromise.');
-$requestBody->setAssignedTo('john.doe@contoso.com');
-$requestBody->setPriority('high');
-$requestBody->setDueDateTime(new \DateTime('2026-06-29T17:54:43Z'));
-$requestBody->setClosingNotes('Follow up with the account owner.');
-$customFields = new CustomFieldValues();
-$additionalData = [
-	'Customer impact' => [
-		'@odata.type' => '#microsoft.graph.security.caseManagement.customFieldStringValue',
-		'value' => 'Multiple executive mailboxes affected',
-	],
-];
-$customFields->setAdditionalData($additionalData);
-$requestBody->setCustomFields($customFields);
-
-$result = $graphServiceClient->security()->caseManagement()->cases()->byCaseId('case-id')->patch($requestBody)->wait();
-```
-
-Important
-
-Microsoft Graph SDKs use the v1.0 version of the API by default, and do not support all the types, properties, and APIs available in the beta version. For details about accessing the beta API with the SDK, see [Use the Microsoft Graph SDKs with the beta API](https://learn.microsoft.com/en-us/graph/sdks/use-beta).
-
-For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```powershell
-
-Import-Module Microsoft.Graph.Beta.Security
-
-$params = @{
-	"@odata.type" = "#microsoft.graph.security.caseManagement.genericCase"
-	displayName = "Case MS-001"
-	status = "Open"
-	description = "Investigating potential credential compromise."
-	assignedTo = "john.doe@contoso.com"
-	priority = "high"
-	dueDateTime = "2026-06-29T17:54:43Z"
-	closingNotes = "Follow up with the account owner."
-	customFields = @{
-		"Customer impact" = @{
-			"@odata.type" = "#microsoft.graph.security.caseManagement.customFieldStringValue"
-			value = "Multiple executive mailboxes affected"
-		}
-	}
-}
-
-Update-MgBetaSecurityCaseManagementCase -CaseId $caseId -BodyParameter $params
-```
-
-Important
-
-Microsoft Graph SDKs use the v1.0 version of the API by default, and do not support all the types, properties, and APIs available in the beta version. For details about accessing the beta API with the SDK, see [Use the Microsoft Graph SDKs with the beta API](https://learn.microsoft.com/en-us/graph/sdks/use-beta).
-
-For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```python
-
-# Code snippets are only available for the latest version. Current version is 1.x
-from msgraph_beta import GraphServiceClient
-from msgraph_beta.generated.models.security.case_management.generic_case import GenericCase
-from msgraph_beta.generated.models.security.case_management.custom_field_values import CustomFieldValues
-from msgraph_beta.generated.models.security.case_management.custom_field_string_value import CustomFieldStringValue
-# To initialize your graph_client, see https://learn.microsoft.com/en-us/graph/sdks/create-client?from=snippets&tabs=python
-request_body = GenericCase(
-	odata_type = "#microsoft.graph.security.caseManagement.genericCase",
-	display_name = "Case MS-001",
-	status = "Open",
-	description = "Investigating potential credential compromise.",
-	assigned_to = "john.doe@contoso.com",
-	priority = "high",
-	due_date_time = "2026-06-29T17:54:43Z",
-	closing_notes = "Follow up with the account owner.",
-	custom_fields = CustomFieldValues(
-		additional_data = {
-				"customer impact" : {
-						"@odata_type" : "#microsoft.graph.security.caseManagement.customFieldStringValue",
-						"value" : "Multiple executive mailboxes affected",
-				},
-		}
-	),
-)
-
-result = await graph_client.security.case_management.cases.by_case_id('case-id').patch(request_body)
-```
-
-Important
-
-Microsoft Graph SDKs use the v1.0 version of the API by default, and do not support all the types, properties, and APIs available in the beta version. For details about accessing the beta API with the SDK, see [Use the Microsoft Graph SDKs with the beta API](https://learn.microsoft.com/en-us/graph/sdks/use-beta).
-
-For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
 
 #### Response
 
@@ -448,14 +177,14 @@ Content-Type: application/json
 
 The following example updates properties that are synchronized with the underlying incident.
 
-- [HTTP](#tabpanel_2_http)
-- [C#](#tabpanel_2_csharp)
-- [Go](#tabpanel_2_go)
-- [Java](#tabpanel_2_java)
-- [JavaScript](#tabpanel_2_javascript)
-- [PHP](#tabpanel_2_php)
-- [PowerShell](#tabpanel_2_powershell)
-- [Python](#tabpanel_2_python)
+- [HTTP](#tabpanel_1_http)
+- [C#](#tabpanel_1_csharp)
+- [Go](#tabpanel_1_go)
+- [Java](#tabpanel_1_java)
+- [JavaScript](#tabpanel_1_javascript)
+- [PHP](#tabpanel_1_php)
+- [PowerShell](#tabpanel_1_powershell)
+- [Python](#tabpanel_1_python)
 
 ```http
 PATCH https://graph.microsoft.com/beta/security/caseManagement/cases/{caseId}
@@ -464,6 +193,7 @@ Content-Type: application/json
 {
   "@odata.type": "#microsoft.graph.security.caseManagement.incidentCase",
   "displayName": "Incident Case MS-002",
+  "description": "Investigation of suspicious sign-ins and related activity.",
   "status": "InProgress",
   "classification": "truePositive",
   "determination": "phishing",

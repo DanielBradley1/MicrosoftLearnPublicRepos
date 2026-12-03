@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/tablesort-get?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-05-10 -->
+<!-- Sitemap-Last-Modified: 2026-05-19 -->
 
 # Get TableSort
 
 Namespace: microsoft.graph
 
 Retrieve the properties and relationships of tablesort object.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

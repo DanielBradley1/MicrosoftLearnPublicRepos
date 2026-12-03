@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/printdocument-get-file?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-04-05 -->
+<!-- Sitemap-Last-Modified: 2025-07-23 -->
 
 # Download printDocument binary file
 
 Namespace: microsoft.graph
 
 Download the binary file associated with a [printDocument](https://learn.microsoft.com/en-us/graph/api/resources/printdocument?view=graph-rest-1.0). Calling this method yields a redirect response with a preauthenticated URL that can be used to download the payload.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/outlooktaskfolder-update?view=graph-rest-beta -->
-<!-- Sitemap-Last-Modified: 2024-04-05 -->
+<!-- Sitemap-Last-Modified: 2026-05-19 -->
 
 # Update outlooktaskfolder \(deprecated\)
 
@@ -16,6 +16,8 @@ The Outlook tasks API is deprecated and stopped returning data on August 20, 202
 Update the writable properties of an Outlook task folder.
 
 You cannot change the **name** property value of the default task folder, "Tasks".
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/entrarecoveryservices-recoveryjobbase-cancel?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2026-08-19 -->
+<!-- Sitemap-Last-Modified: 2026-10-22 -->
 
 # recoveryJobBase: cancel
 
@@ -7,11 +7,13 @@ Namespace: microsoft.graph.entraRecoveryServices
 
 Cancel a running [recoveryJobBase](https://learn.microsoft.com/en-us/graph/api/resources/entrarecoveryservices-recoveryjobbase?view=graph-rest-1.0) object \(either a preview or recovery job\). The job must be in a non-terminal state \(`initialized`, `calculating`, `loadingData`, or `running`\). After cancellation, the job status changes to `abandoned`.
 
+## API availability
+
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 
 | Global service | US Government L4 | US Government L5 \(DOD\) | China operated by 21Vianet |
 | --- | --- | --- | --- |
-| ✅ | ❌ | ❌ | ❌ |
+| ✅ | ✅ | ✅ | ❌ |
 
 ## Permissions
 

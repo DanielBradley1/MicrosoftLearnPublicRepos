@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/call-playprompt?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-07-23 -->
+<!-- Sitemap-Last-Modified: 2026-05-14 -->
 
 # call: playPrompt
 
@@ -12,6 +12,8 @@ For more information about how to handle operations, see [commsOperation](https:
 Note
 
 The **playPrompt** action is supported only for [calls](https://learn.microsoft.com/en-us/graph/api/resources/call?view=graph-rest-1.0) that are initiated with [serviceHostedMediaConfig](https://learn.microsoft.com/en-us/graph/api/resources/servicehostedmediaconfig?view=graph-rest-1.0).
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

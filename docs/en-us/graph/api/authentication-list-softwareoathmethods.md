@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/authentication-list-softwareoathmethods?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-08-02 -->
+<!-- Sitemap-Last-Modified: 2025-11-13 -->
 
 # List softwareOathMethods
 
 Namespace: microsoft.graph
 
 Retrieve a list of a user's [software OATH token authentication method](https://learn.microsoft.com/en-us/graph/api/resources/softwareoathauthenticationmethod?view=graph-rest-1.0) objects and their properties.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

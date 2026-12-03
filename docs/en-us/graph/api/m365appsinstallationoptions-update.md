@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/m365appsinstallationoptions-update?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-09-19 -->
+<!-- Sitemap-Last-Modified: 2025-11-08 -->
 
 # Update m365AppsInstallationOptions
 
 Namespace: microsoft.graph
 
 Update the properties of an [m365AppsInstallationOptions](https://learn.microsoft.com/en-us/graph/api/resources/m365appsinstallationoptions?view=graph-rest-1.0) object.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

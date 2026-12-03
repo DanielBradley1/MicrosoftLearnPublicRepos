@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/filestoragecontainer-update-recyclebinsettings?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-12-17 -->
+<!-- Sitemap-Last-Modified: 2025-11-08 -->
 
 # Update recycleBinSettings
 
 Namespace: microsoft.graph
 
 Update the settings of one recycleBin for a [fileStorageContainer](https://learn.microsoft.com/en-us/graph/api/resources/filestoragecontainer?view=graph-rest-1.0) by making a PATCH request on the [recycleBinSettings](https://learn.microsoft.com/en-us/graph/api/resources/recyclebinsettings?view=graph-rest-1.0) resource.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

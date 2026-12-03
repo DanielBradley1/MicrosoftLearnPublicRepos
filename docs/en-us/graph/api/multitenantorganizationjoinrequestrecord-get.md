@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/multitenantorganizationjoinrequestrecord-get?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-11-13 -->
+<!-- Sitemap-Last-Modified: 2026-07-03 -->
 
 # Get multiTenantOrganizationJoinRequestRecord
 
 Namespace: microsoft.graph
 
 Get the status of a tenant joining a multitenant organization.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

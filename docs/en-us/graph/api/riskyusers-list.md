@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/riskyusers-list?view=graph-rest-beta -->
-<!-- Sitemap-Last-Modified: 2024-10-17 -->
+<!-- Sitemap-Last-Modified: 2025-07-23 -->
 
 # List riskyUsers
 
@@ -12,6 +12,8 @@ APIs under the `/beta` version in Microsoft Graph are subject to change. Use of 
 Retrieve the properties and relationships of a collection of **riskyUser** objects.
 
 > **Note:** Using the riskyUsers API requires a Microsoft Entra ID P2 license.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

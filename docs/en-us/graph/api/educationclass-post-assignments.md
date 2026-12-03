@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/educationclass-post-assignments?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-07-23 -->
+<!-- Sitemap-Last-Modified: 2025-10-30 -->
 
 # Create educationAssignment
 
@@ -8,6 +8,8 @@ Namespace: microsoft.graph
 Create a new assignment.
 
 Only teachers in a class can create an assignment. Assignments start in draft status, which means that students can't see the assignment until it's published.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

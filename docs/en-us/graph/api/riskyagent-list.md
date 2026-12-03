@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/riskyagent-list?view=graph-rest-beta -->
-<!-- Sitemap-Last-Modified: 2025-12-03 -->
+<!-- Sitemap-Last-Modified: 2026-08-03 -->
 
 # List riskyAgents
 
@@ -10,6 +10,8 @@ Important
 APIs under the `/beta` version in Microsoft Graph are subject to change. Use of these APIs in production applications is not supported. To determine whether an API is available in v1.0, use the **Version** selector.
 
 Retrieve the properties and relationships of a collection of [riskyAgent](https://learn.microsoft.com/en-us/graph/api/resources/riskyagent?view=graph-rest-beta) objects.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

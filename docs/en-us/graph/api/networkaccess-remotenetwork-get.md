@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/networkaccess-remotenetwork-get?view=graph-rest-beta -->
-<!-- Sitemap-Last-Modified: 2026-06-03 -->
+<!-- Sitemap-Last-Modified: 2026-10-22 -->
 
 # Get remoteNetwork
 
@@ -11,11 +11,13 @@ APIs under the `/beta` version in Microsoft Graph are subject to change. Use of 
 
 Retrieve information about a specific remote network.
 
+## API availability
+
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 
 | Global service | US Government L4 | US Government L5 \(DOD\) | China operated by 21Vianet |
 | --- | --- | --- | --- |
-| ✅ | ❌ | ❌ | ❌ |
+| ✅ | ✅ | ✅ | ❌ |
 
 ## Permissions
 

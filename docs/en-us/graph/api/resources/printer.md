@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/resources/printer?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-12-03 -->
+<!-- Sitemap-Last-Modified: 2026-11-20 -->
 
 # printer resource type
 
@@ -29,6 +29,7 @@ Inherits from [printerBase](https://learn.microsoft.com/en-us/graph/api/resource
 | [List task triggers](https://learn.microsoft.com/en-us/graph/api/printer-list-tasktriggers?view=graph-rest-1.0) | None | List [printTaskTriggers](https://learn.microsoft.com/en-us/graph/api/resources/printtasktrigger?view=graph-rest-1.0) associated with this printer. |
 | [Create task trigger](https://learn.microsoft.com/en-us/graph/api/printer-post-tasktriggers?view=graph-rest-1.0) | [printTaskTrigger](https://learn.microsoft.com/en-us/graph/api/resources/printtasktrigger?view=graph-rest-1.0) | Create a [printTaskTrigger](https://learn.microsoft.com/en-us/graph/api/resources/printtasktrigger?view=graph-rest-1.0) that runs when print events occur. |
 | [Delete task trigger](https://learn.microsoft.com/en-us/graph/api/printer-delete-tasktrigger?view=graph-rest-1.0) | None | Delete a [printTaskTrigger](https://learn.microsoft.com/en-us/graph/api/resources/printtasktrigger?view=graph-rest-1.0) that is associated with the printer. |
+| [List pull print printers](https://learn.microsoft.com/en-us/graph/api/printer-list-pullprintprinters?view=graph-rest-1.0) | [pullPrintPrinter](https://learn.microsoft.com/en-us/graph/api/resources/pullprintprinter?view=graph-rest-1.0) collection | Get the [pullPrintPrinter](https://learn.microsoft.com/en-us/graph/api/resources/pullprintprinter?view=graph-rest-1.0) objects that a [printer](https://learn.microsoft.com/en-us/graph/api/resources/printer?view=graph-rest-1.0) is a member of. |
 
 ## Properties
 
@@ -45,6 +46,7 @@ Inherits from [printerBase](https://learn.microsoft.com/en-us/graph/api/resource
 | location | [printerLocation](https://learn.microsoft.com/en-us/graph/api/resources/printerlocation?view=graph-rest-1.0) | The physical and/or organizational location of the printer. Inherited from [printerBase](https://learn.microsoft.com/en-us/graph/api/resources/printerbase?view=graph-rest-1.0). |
 | manufacturer | String | The manufacturer reported by the printer. Inherited from [printerBase](https://learn.microsoft.com/en-us/graph/api/resources/printerbase?view=graph-rest-1.0). |
 | model | String | The model name reported by the printer. Inherited from [printerBase](https://learn.microsoft.com/en-us/graph/api/resources/printerbase?view=graph-rest-1.0). |
+| printerProvidedReleaseSupport | [printerProvidedReleaseSupport](https://learn.microsoft.com/en-us/graph/api/resources/printerprovidedreleasesupport?view=graph-rest-1.0) | The secure release capabilities that the physical printer reports as supported. Read-only. |
 | registeredDateTime | DateTimeOffset | The DateTimeOffset when the printer was registered. Read-only. |
 | status | [printerStatus](https://learn.microsoft.com/en-us/graph/api/resources/printerstatus?view=graph-rest-1.0) | The processing status of the printer, including any errors. Inherited from [printerBase](https://learn.microsoft.com/en-us/graph/api/resources/printerbase?view=graph-rest-1.0). |
 
@@ -54,6 +56,7 @@ Inherits from [printerBase](https://learn.microsoft.com/en-us/graph/api/resource
 | :--- | :--- | :--- |
 | connectors | [printConnector](https://learn.microsoft.com/en-us/graph/api/resources/printconnector?view=graph-rest-1.0) | The connectors that are associated with the printer. |
 | jobs | [printJob](https://learn.microsoft.com/en-us/graph/api/resources/printjob?view=graph-rest-1.0) collection | The list of jobs that the printer queues for printing. Inherited from [printerBase](https://learn.microsoft.com/en-us/graph/api/resources/printerbase?view=graph-rest-1.0). |
+| pullPrintPrinters | [pullPrintPrinter](https://learn.microsoft.com/en-us/graph/api/resources/pullprintprinter?view=graph-rest-1.0) collection | The pull print printers that this printer is a member of. |
 | shares | [printerShare](https://learn.microsoft.com/en-us/graph/api/resources/printershare?view=graph-rest-1.0) collection | The list of printerShares that are associated with the printer. Currently, only one printerShare can be associated with the printer. Read-only. Nullable. |
 | taskTriggers | [printTaskTrigger](https://learn.microsoft.com/en-us/graph/api/resources/printtasktrigger?view=graph-rest-1.0) collection | A list of task triggers that are associated with the printer. |
 
@@ -84,6 +87,7 @@ The following JSON representation shows the resource type.
   "registeredDateTime": "String (timestamp)",
   "isShared": "Boolean",
   "hasPhysicalDevice": "Boolean",
-  "lastSeenDateTime": "String (timestamp)"
+  "lastSeenDateTime": "String (timestamp)",
+  "printerProvidedReleaseSupport": {"@odata.type": "microsoft.graph.printerProvidedReleaseSupport"}
 }
 ```

@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/resources/networkaccess-forwardingpolicy?view=graph-rest-beta -->
-<!-- Sitemap-Last-Modified: 2024-05-23 -->
+<!-- Sitemap-Last-Modified: 2026-11-26 -->
 
 # forwardingPolicy resource type
 
@@ -28,7 +28,7 @@ Inherits from [microsoft.graph.networkaccess.policy](https://learn.microsoft.com
 | description | String | Forwarding policy description. Inherited from [microsoft.graph.networkaccess.policy](https://learn.microsoft.com/en-us/graph/api/resources/networkaccess-policy?view=graph-rest-beta). |
 | id | String | Identifier for the forwarding policy. Inherited from [microsoft.graph.entity](https://learn.microsoft.com/en-us/graph/api/resources/entity?view=graph-rest-beta). |
 | name | String | Forwarding policy name. Inherited from [microsoft.graph.networkaccess.policy](https://learn.microsoft.com/en-us/graph/api/resources/networkaccess-policy?view=graph-rest-beta). |
-| trafficForwardingType | microsoft.graph.networkaccess.trafficForwardingType | Traffic type for forwarding policy. The possible values are: `m365`, `internet`, `private`. |
+| trafficForwardingType | [microsoft.graph.networkaccess.trafficForwardingType](https://learn.microsoft.com/en-us/graph/api/resources/enums-networkaccess?view=graph-rest-beta#trafficforwardingtype-values) | Traffic type for forwarding policy. The possible values are: `m365`, `internet`, `private`, `unknownFutureValue`, `entra`. Use the `Prefer: include-unknown-enum-members` request header to get the following value or values in this evolvable enum: `entra`. |
 | version | String | Forwarding policy version. Inherited from [microsoft.graph.networkaccess.policy](https://learn.microsoft.com/en-us/graph/api/resources/networkaccess-policy?view=graph-rest-beta). |
 
 ## Relationships

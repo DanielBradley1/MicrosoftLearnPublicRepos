@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/cloudclipboardroot-list-items?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-07-16 -->
+<!-- Sitemap-Last-Modified: 2026-06-06 -->
 
 # List cloudClipboard items
 
@@ -11,6 +11,8 @@ Get a list of the [cloudClipboardItem](https://learn.microsoft.com/en-us/graph/a
 - An app on behalf of the user if the user grants delegated access to it.
 
 This API doesn't support using another user's credentials to get a [cloudClipboardItem](https://learn.microsoft.com/en-us/graph/api/resources/cloudclipboarditem?view=graph-rest-1.0) for a user.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

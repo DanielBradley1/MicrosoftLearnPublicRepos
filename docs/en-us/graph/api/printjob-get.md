@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/printjob-get?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-09-24 -->
+<!-- Sitemap-Last-Modified: 2025-11-08 -->
 
 # Get printJob
 
 Namespace: microsoft.graph
 
 Retrieve the properties and relationships of a print job.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

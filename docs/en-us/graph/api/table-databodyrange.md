@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/table-databodyrange?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-05-10 -->
+<!-- Sitemap-Last-Modified: 2026-05-19 -->
 
 # Table: DataBodyRange
 
 Namespace: microsoft.graph
 
 Gets the range object associated with the data body of the table.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/section-post-pages?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-07-23 -->
+<!-- Sitemap-Last-Modified: 2026-05-14 -->
 
 # Create page
 
 Namespace: microsoft.graph
 
 Create a new [page](https://learn.microsoft.com/en-us/graph/api/resources/page?view=graph-rest-1.0) in the specified section.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

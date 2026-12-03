@@ -1,429 +1,198 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/mcp-server/get-started -->
-<!-- Sitemap-Last-Modified: 2026-05-20 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
-# Get started with the Microsoft MCP Server for Enterprise
+# Get started with Microsoft MCP Server for IT Admins
 
-To start using the Microsoft MCP Server for Enterprise, you must enable it in your tenant. This process currently provisions both the MCP Server and Visual Studio Code. After provisioning, you can configure your MCP client to connect to the MCP Server.
+To use Microsoft MCP Server for IT Admins, register an app for your MCP client in your Microsoft Entra tenant, grant it Microsoft Graph delegated permissions, and configure the client with the server URL and the app's client ID.
 
-This article describes how to provision the MCP server and configure both VS Code and custom MCP clients to connect to the Microsoft MCP Server for Enterprise.
+This article describes how to register and configure an MCP client, connect the supported clients, and migrate from Microsoft MCP Server for Enterprise.
 
-## Provision the MCP Server and VS Code \(only required once per tenant\)
+## Prerequisites
 
-1. Start PowerShell in Administrator mode and install **Microsoft.Entra.Beta** PowerShell module \(version 1.0.13 or later\):
+- A Microsoft Entra tenant.
+- To register the app and grant admin consent, an account with the *Cloud Application Administrator* or *Application Administrator* role.
+- For each user of the MCP client, the Microsoft Entra roles needed for the Graph operations they run. The MCP server runs every request with the signed-in user's permissions.
 
-   ```powershell
-   Install-Module Microsoft.Entra.Beta -Force -AllowClobber
-   ```
+## Register and configure an MCP client
 
-2. Authenticate into the tenant where you'd like to register the MCP Server. You must be assigned either the *Application Administrator* or *Cloud Application Administrator* role to consent to the required permissions:
+Each MCP client needs an app registration in your tenant. Dynamic Client Registration \(DCR\) isn't supported. Support for Client ID Metadata Documents \(CIMD\) is coming for third-party clients such as ChatGPT and Claude, and will make the app registration optional for them. Visual Studio Code, the GitHub Copilot app, and GitHub Copilot CLI will still require an app registration.
 
-   ```powershell
-   Connect-Entra -Scopes 'Application.ReadWrite.All', 'Directory.Read.All', 'DelegatedPermissionGrant.ReadWrite.All'
-   ```
+An administrator completes these steps once per tenant for each client app:
 
+1. In the [Microsoft Entra admin center](https://entra.microsoft.com/#view/Microsoft_AAD_RegisteredApps/CreateApplicationBlade/quickStartType%7E/null/isMSAApp%7E/false), register an app for the MCP client. Under **Supported account types**, select **Accounts in this organizational directory only**.
+2. Add the redirect URI for your client from the [Supported clients](#supported-clients) table under **Mobile and desktop applications**. Microsoft Entra then treats the app as a public client, so the app doesn't need a client secret. All the clients in the table, including ChatGPT and Claude, connect as public clients.
 
-   Tip
+   Don't add the redirect URI under **Web**. Microsoft Entra treats Web apps as confidential clients and requires a client secret at sign-in. The admin center's **Redirect URIs** box doesn't accept `http://127.0.0.1`. To add it, open the app's **Manifest** and add `http://127.0.0.1` to `publicClient.redirectUris`, keeping any existing entries. For more information, see [Prefer 127.0.0.1 over localhost](https://learn.microsoft.com/en-us/entra/identity-platform/reply-url#prefer-127001-over-localhost).
+3. Go to **API permissions** > **Add a permission** > **Microsoft Graph** > **Delegated permissions**, and add:
 
+   - The three [required permissions](#required-permissions).
+   - The Graph permissions your scenarios need, such as `User.Read.All`, `Group.ReadWrite.All`, `Policy.Read.All`, or `DeviceManagementManagedDevices.Read.All`. For the full list, see the [Microsoft Graph permissions reference](https://learn.microsoft.com/en-us/graph/permissions-reference).
 
-   Run `Get-EntraContext` after authentication to confirm the account, tenant, and scopes currently in use.
+4. [Grant admin consent](https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/grant-admin-consent) for `MCP.Server.Access` and every other permission on the app that requires admin consent. On the **API permissions** page, select **Grant admin consent for <tenant>**. Use this page rather than **Consent on behalf of your organization** at client sign-in: the client requests only the three required permissions, so sign-in consent doesn't cover your scenario permissions.
+5. \(Optional\) To allow only selected users, open the app in **Enterprise applications**, set **Assignment required?** to **Yes**, and [assign users or groups](https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/assign-user-or-group-access-portal).
+6. Configure your client with the server URL and the app's **Application \(client\) ID**, as described in [Supported clients](#supported-clients).
 
-3. Register the Microsoft MCP Server for Enterprise in your tenant and grant all permissions to Visual Studio Code:
+Users then sign in with their work account when their client prompts them.
 
-   ```powershell
-   Grant-EntraBetaMCPServerPermission -ApplicationName VisualStudioCode
-   ```
+### Required permissions
 
-## Confirm the MCP server registration
-
-Verify that both applications exist by using Microsoft Graph, Microsoft Entra PowerShell, or the Microsoft Entra portal.
-
-| Name | Globally unique **appId** \(client ID\) |
+| Microsoft Graph delegated permission | Purpose |
 | --- | --- |
-| Microsoft MCP Server for Enterprise | `e8c77dc2-69b3-43f4-bc51-3213c9d915b4` |
-| Visual Studio Code | `aebc6443-996d-45c2-90f0-388ff96faa56` |
+| [MCP.Server.Access](https://learn.microsoft.com/en-us/graph/permissions-reference#mcpserveraccess) | Lets the client call Microsoft MCP Server for IT Admins. Requires admin consent. |
+| [User.Read](https://learn.microsoft.com/en-us/graph/permissions-reference#userread) | Signs in the user and reads their profile. |
+| [EntitlementMgmt-SubjectAccess.ReadWrite](https://learn.microsoft.com/en-us/graph/permissions-reference#entitlementmgmt-subjectaccessreadwrite) | Lets the `request_access` tool request access packages for the signed-in user. |
 
-- [Microsoft Graph - verify registration](#tabpanel_1_http)
-- [C#](#tabpanel_1_csharp)
-- [Go](#tabpanel_1_go)
-- [Java](#tabpanel_1_java)
-- [JavaScript](#tabpanel_1_javascript)
-- [PHP](#tabpanel_1_php)
-- [PowerShell](#tabpanel_1_powershell)
-- [Python](#tabpanel_1_python)
+Your MCP client requests only these three permissions when the user signs in. It writes them as OAuth scopes that start with the MCP server's URL. Clients that use OAuth discovery request them automatically. If your client asks you to enter scopes, use this value:
 
-```msgraph
-GET https://graph.microsoft.com/v1.0/servicePrincipals?$select=id,appId,displayName&$filter=appId in('e8c77dc2-69b3-43f4-bc51-3213c9d915b4','aebc6443-996d-45c2-90f0-388ff96faa56')
+```text
+https://mcp.svc.cloud.microsoft/admin/MCP.Server.Access https://mcp.svc.cloud.microsoft/admin/User.Read https://mcp.svc.cloud.microsoft/admin/EntitlementMgmt-SubjectAccess.ReadWrite
 ```
 
-```csharp
+Don't add your scenario permissions, such as `User.Read.All`, to this value. The MCP server calls Microsoft Graph with the permissions that you consented to on the app registration, so the client doesn't request them separately.
+
+### Configuration values
 
-// Code snippets are only available for the latest version. Current version is 5.x
+| Property | Value | Notes |
+| --- | --- | --- |
+| MCP endpoint | `https://mcp.svc.cloud.microsoft/admin` | Configure in your client. |
+| MCP client app ID | The **Application \(client\) ID** of your app registration | Required in every client. |
+| Redirect URI \(reply URL\) | See [Supported clients](#supported-clients) | Required on your app registration. |
+| Scopes | See [Required permissions](#required-permissions) | Most clients discover them automatically. |
+| Token endpoint auth method | `client_secret_post` | Required in some clients, such as ChatGPT, even though the app is a public client. Leave the client secret empty. |
+| MCP server app ID | `e8c77dc2-69b3-43f4-bc51-3213c9d915b4` | Appears in [Microsoft Graph activity logs](https://learn.microsoft.com/en-us/graph/mcp-server/overview#logs). You don't provision it in your tenant. |
 
-// To initialize your graphClient, see https://learn.microsoft.com/en-us/graph/sdks/create-client?from=snippets&tabs=csharp
-var result = await graphClient.ServicePrincipals.GetAsync((requestConfiguration) =>
-{
-	requestConfiguration.QueryParameters.Select = new string []{ "id","appId","displayName" };
-	requestConfiguration.QueryParameters.Filter = "appId in('e8c77dc2-69b3-43f4-bc51-3213c9d915b4','aebc6443-996d-45c2-90f0-388ff96faa56')";
-});
-```
+## Supported clients
 
-> Read the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview) for details on how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance.
+Microsoft MCP Server for IT Admins works with any MCP client that supports OAuth with a preregistered client ID.
 
-```go
+Write actions also require a client that supports elicitation on the latest MCP protocol version, [2026-07-28](https://modelcontextprotocol.io/specification/2026-07-28), which is stateless. In clients without that support, read tools work but the server denies write actions. When a client adopts the latest MCP version, write actions start working without any change on your side. A client that supports write actions can still fall back to an earlier protocol version when it connects, and the server then denies write actions for that connection. For more information, see [Troubleshooting](#troubleshooting).
 
+Add each redirect URI under **Mobile and desktop applications** in your app registration.
 
-// Code snippets are only available for the latest major version. Current major version is $v1.*
+| Client | Redirect URI | Write actions |
+| --- | --- | --- |
+| Visual Studio Code | `http://localhost` | Supported |
+| [GitHub Copilot app](https://github.com/github/app) | `http://127.0.0.1` \(add it through the manifest\) | Supported |
+| GitHub Copilot CLI | `http://127.0.0.1` \(add it through the manifest\) | Supported |
+| Claude Code | `http://localhost/callback` | Supported |
+| ChatGPT | `https://chatgpt.com/connector/oauth/<random_chars>` | Supported |
+| Claude \(claude.ai, desktop, and mobile app\) | `https://claude.ai/api/mcp/auth_callback` | Denied: elicitation isn't supported yet |
+
+Microsoft Entra ignores the port when it matches `localhost` and `127.0.0.1` redirect URIs, so clients can use dynamic ports.
 
-// Dependencies
-import (
-	  "context"
-	  msgraphsdk "github.com/microsoftgraph/msgraph-sdk-go"
-	  graphserviceprincipals "github.com/microsoftgraph/msgraph-sdk-go/serviceprincipals"
-	  //other-imports
-)
+Copilot Studio and Microsoft Foundry connect from a server-hosted connector and use a **Web** \(confidential client\) app registration. Use them for read queries; they aren't listed as supporting write actions. For their setup, see [Use Microsoft MCP Server for IT Admins from Copilot Studio](https://learn.microsoft.com/en-us/graph/mcp-server/use-it-admins-mcp-server-copilot-studio) and [Use Microsoft MCP Server for IT Admins from Microsoft Foundry](https://learn.microsoft.com/en-us/graph/mcp-server/use-it-admins-mcp-server-microsoft-foundry).
 
+- [Visual Studio Code](#tabpanel_1_vscode)
+- [GitHub Copilot app](#tabpanel_1_github-copilot-app)
+- [GitHub Copilot CLI](#tabpanel_1_github-copilot-cli)
+- [Claude Code](#tabpanel_1_claude-code)
+- [ChatGPT](#tabpanel_1_chatgpt)
+- [Claude](#tabpanel_1_claude)
+
+1. [Register an app](#register-and-configure-an-mcp-client) with `http://localhost` as the redirect URI under **Mobile and desktop applications**.
+2. In Visual Studio Code, run **MCP: Open User Configuration** from the Command Palette. Add the server to `mcp.json`, and replace the client ID:
+
+   ```json
+   {
+     "servers": {
+       "mcp-admin": {
+         "type": "http",
+         "url": "https://mcp.svc.cloud.microsoft/admin",
+         "oauth": {
+           "clientId": "<REGISTERED_APP_CLIENT_ID>"
+         }
+       }
+     }
+   }
+   ```
+
+3. Start the server from `mcp.json` and sign in with an account from your tenant.
+
+1. [Register an app](#register-and-configure-an-mcp-client) with `http://127.0.0.1` as the redirect URI. Add it to `publicClient.redirectUris` in the app's manifest, as described in step 2 of [Register and configure an MCP client](#register-and-configure-an-mcp-client).
+2. Go to **Customize** > **MCP** > **Add server**, select **HTTP**, and enter:
+
+   - **Name**: `mcp-admin`
+   - **URL**: `https://mcp.svc.cloud.microsoft/admin`
+   - **OAuth Client ID**: the client ID of your registered app
+
+3. Select **Sign in** and sign in with an account from your tenant.
+
+1. [Register an app](#register-and-configure-an-mcp-client) with `http://127.0.0.1` as the redirect URI. Add it to `publicClient.redirectUris` in the app's manifest, as described in step 2 of [Register and configure an MCP client](#register-and-configure-an-mcp-client).
+2. Add the server to `~/.copilot/mcp-config.json`. Put your app's client ID in `oauthClientId`, and set `oauthPublicClient` to `true`:
+
+   ```json
+   {
+     "mcpServers": {
+       "mcp-admin": {
+         "type": "http",
+         "url": "https://mcp.svc.cloud.microsoft/admin",
+         "headers": {},
+         "tools": ["*"],
+         "oauthClientId": "<REGISTERED_APP_CLIENT_ID>",
+         "oauthPublicClient": true
+       }
+     }
+   }
+   ```
+
+
+   You can also run `/mcp add` to enter the connection details interactively, and then add `oauthClientId` and `oauthPublicClient` to the new entry.
+
+3. Sign in with an account from your tenant when prompted.
+
+For more information, see the [GitHub Copilot CLI documentation](https://docs.github.com/en/copilot/concepts/agents/about-copilot-cli).
+
+1. [Register an app](#register-and-configure-an-mcp-client) with `http://localhost/callback` as the redirect URI under **Mobile and desktop applications**.
+2. Add the server, and replace the client ID:
+
+   ```bash
+   claude mcp add --transport http --client-id <REGISTERED_APP_CLIENT_ID> mcp-admin https://mcp.svc.cloud.microsoft/admin
+   ```
+
+3. In Claude Code, run `/mcp`, select `mcp-admin`, and sign in with an account from your tenant.
 
-requestFilter := "appId in('e8c77dc2-69b3-43f4-bc51-3213c9d915b4','aebc6443-996d-45c2-90f0-388ff96faa56')"
+1. In ChatGPT, go to **Settings** > **Apps** > **Create App**. Enter the **Name** and **MCP Server URL** \(`https://mcp.svc.cloud.microsoft/admin`\), select **OAuth** authentication, and open **Advanced settings**.
+2. Under **Registration method**, select **User-Defined OAuth Client** and copy the **Callback URL**.
+3. [Register an app](#register-and-configure-an-mcp-client) with the callback URL as the redirect URI under **Mobile and desktop applications**.
+4. Back in ChatGPT, enter your app's client ID and leave **OAuth Client Secret** empty. Keep `client_secret_post` as the **Token endpoint auth method**.
+5. Confirm the risk notice that ChatGPT shows, select **Create**, and sign in with an account from your tenant.
 
-requestParameters := &graphserviceprincipals.ServicePrincipalsRequestBuilderGetQueryParameters{
-	Select: [] string {"id","appId","displayName"},
-	Filter: &requestFilter,
-}
-configuration := &graphserviceprincipals.ServicePrincipalsRequestBuilderGetRequestConfiguration{
-	QueryParameters: requestParameters,
-}
+Note
 
-// To initialize your graphClient, see https://learn.microsoft.com/en-us/graph/sdks/create-client?from=snippets&tabs=go
-servicePrincipals, err := graphClient.ServicePrincipals().Get(context.Background(), configuration)
-```
+Claude.ai, Claude Desktop, and the Claude mobile app don't support MCP elicitation yet, so the server denies write actions and only read tools work. For write actions, use Claude Code.
 
-> Read the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview) for details on how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance.
+1. [Register an app](#register-and-configure-an-mcp-client) with `https://claude.ai/api/mcp/auth_callback` as the redirect URI under **Mobile and desktop applications**.
+2. In Claude, go to **Customize** > **Connectors**, select **+** > **Add custom connector**, and enter the **Name** and **URL** \(`https://mcp.svc.cloud.microsoft/admin`\).
+3. Open **Advanced settings**, enter your app's client ID, and leave the client secret empty.
+4. Save the connector, select **Connect**, and sign in with an account from your tenant.
 
-```java
+## Migrate from Microsoft MCP Server for Enterprise
 
-// Code snippets are only available for the latest version. Current version is 6.x
+Microsoft MCP Server for Enterprise \(`https://mcp.svc.cloud.microsoft/enterprise`\) is deprecated. The `/enterprise` endpoint keeps working for a few months, so you can migrate one client at a time:
 
-GraphServiceClient graphClient = new GraphServiceClient(requestAdapter);
+1. **Prepare an app registration.** Follow [Register and configure an MCP client](#register-and-configure-an-mcp-client). You can reuse an existing custom app if its redirect URI matches the [Supported clients](#supported-clients) table. The Visual Studio Code default app isn't supported, so every client needs its own app registration.
+2. **Map your permissions.** For each `MCP.<permission>` scope your client had, add the matching Microsoft Graph delegated permission `<permission>`. For example, `MCP.User.Read.All` becomes `User.Read.All`. Also add the three [required permissions](#required-permissions).
+3. **Grant admin consent** for the new permissions.
+4. **Update the client configuration.** Change the URL to `https://mcp.svc.cloud.microsoft/admin` and set your app's client ID.
+5. **Sign in again**, so the client gets a token with the new permissions.
+6. **Verify** with a read question that the app has permission for, such as "*How many users are in my tenant?*".
+7. **Remove the `/enterprise` server entry** from the client. After you migrate all your clients, you can revoke your apps' grants to the **Microsoft MCP Server for Enterprise** resource \(`MCP.User.Read.All` and the other `MCP.*` scopes it exposes\), because the new endpoint doesn't use them. Keep the Microsoft Graph `MCP.Server.Access` permission. The new endpoint also doesn't need the MCP server provisioned in your tenant or the Microsoft Entra PowerShell module.
 
-ServicePrincipalCollectionResponse result = graphClient.servicePrincipals().get(requestConfiguration -> {
-	requestConfiguration.queryParameters.select = new String []{"id", "appId", "displayName"};
-	requestConfiguration.queryParameters.filter = "appId in('e8c77dc2-69b3-43f4-bc51-3213c9d915b4','aebc6443-996d-45c2-90f0-388ff96faa56')";
-});
-```
+## Troubleshooting
 
-> Read the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview) for details on how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance.
+| Symptom | Cause and fix |
+| --- | --- |
+| `AADSTS50011`: redirect URI mismatch | Add your client's redirect URI from the [Supported clients](#supported-clients) table under **Mobile and desktop applications**. Add `http://127.0.0.1` through the manifest. For Copilot Studio and Microsoft Foundry, add the redirect URL that the connector shows under **Web**. |
+| `AADSTS7000218`: the request body must contain `client_assertion` or `client_secret` | The redirect URI is under **Web**, so Microsoft Entra expects a secret. For the clients in the [Supported clients](#supported-clients) table, move it to **Mobile and desktop applications**. For Copilot Studio and Microsoft Foundry, keep it under **Web** and check the connector's client secret or federated credential. |
+| `AADSTS65001`: consent required | [Grant admin consent](#register-and-configure-an-mcp-client) for `MCP.Server.Access` and the other permissions that require it. |
+| `AADSTS50105`: user not assigned | **Assignment required?** is set to **Yes** and the user isn't assigned. Assign the user, or one of their groups, to the app. |
+| Invalid scope error | The client still uses the Microsoft MCP Server for Enterprise configuration \(the `api://e8c77dc2-69b3-43f4-bc51-3213c9d915b4/.default` scope or `MCP.*` scopes such as `MCP.User.Read.All`\). Remove the server, add it again with the `/admin` URL, and sign in again. |
+| Microsoft Graph returns `403 Forbidden` | The app lacks the Graph permission, or the user lacks the role. Add the permission and grant consent, activate the role in PIM, or let the agent call `request_access`. |
+| Write action denied, or no confirmation prompt | The client doesn't support elicitation on MCP protocol version 2026-07-28. Use a client that supports write actions from the [Supported clients](#supported-clients) table. |
+| Write action denied in a client that supports write actions | The client fell back to an earlier MCP protocol version when it connected, so elicitation isn't available. Check the client's MCP logs for the negotiated protocol version, update the client to its latest version, and restart the server connection. |
 
-```javascript
+## Related content
 
-const options = {
-	authProvider,
-};
-
-const client = Client.init(options);
-
-let servicePrincipals = await client.api('/servicePrincipals')
-	.filter('appId in(\'e8c77dc2-69b3-43f4-bc51-3213c9d915b4\',\'aebc6443-996d-45c2-90f0-388ff96faa56\')')
-	.select('id,appId,displayName')
-	.get();
-```
-
-> Read the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview) for details on how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance.
-
-```php
-
-<?php
-use Microsoft\Graph\GraphServiceClient;
-use Microsoft\Graph\Generated\ServicePrincipals\ServicePrincipalsRequestBuilderGetRequestConfiguration;
-
-
-$graphServiceClient = new GraphServiceClient($tokenRequestContext, $scopes);
-
-$requestConfiguration = new ServicePrincipalsRequestBuilderGetRequestConfiguration();
-$queryParameters = ServicePrincipalsRequestBuilderGetRequestConfiguration::createQueryParameters();
-$queryParameters->select = ["id","appId","displayName"];
-$queryParameters->filter = "appId in('e8c77dc2-69b3-43f4-bc51-3213c9d915b4','aebc6443-996d-45c2-90f0-388ff96faa56')";
-$requestConfiguration->queryParameters = $queryParameters;
-
-
-$result = $graphServiceClient->servicePrincipals()->get($requestConfiguration)->wait();
-```
-
-> Read the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview) for details on how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance.
-
-```powershell
-
-Import-Module Microsoft.Graph.Applications
-
-Get-MgServicePrincipal -Property "id,appId,displayName" -Filter "appId in('e8c77dc2-69b3-43f4-bc51-3213c9d915b4','aebc6443-996d-45c2-90f0-388ff96faa56')" 
-```
-
-> Read the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview) for details on how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance.
-
-```python
-
-# Code snippets are only available for the latest version. Current version is 1.x
-from msgraph import GraphServiceClient
-from msgraph.generated.service_principals.service_principals_request_builder import ServicePrincipalsRequestBuilder
-from kiota_abstractions.base_request_configuration import RequestConfiguration
-# To initialize your graph_client, see https://learn.microsoft.com/en-us/graph/sdks/create-client?from=snippets&tabs=python
-query_params = ServicePrincipalsRequestBuilder.ServicePrincipalsRequestBuilderGetQueryParameters(
-		select = ["id","appId","displayName"],
-		filter = "appId in('e8c77dc2-69b3-43f4-bc51-3213c9d915b4','aebc6443-996d-45c2-90f0-388ff96faa56')",
-)
-
-request_configuration = RequestConfiguration(
-query_parameters = query_params,
-)
-
-result = await graph_client.service_principals.get(request_configuration = request_configuration)
-```
-
-> Read the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview) for details on how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance.
-
-## Confirm permissions granted to your MCP clients
-
-Validate the Microsoft MCP Server permissions that were granted to each MCP client.
-
-- [Microsoft Graph - verify permissions](#tabpanel_2_http)
-- [C#](#tabpanel_2_csharp)
-- [Go](#tabpanel_2_go)
-- [Java](#tabpanel_2_java)
-- [JavaScript](#tabpanel_2_javascript)
-- [PHP](#tabpanel_2_php)
-- [PowerShell](#tabpanel_2_powershell)
-- [Python](#tabpanel_2_python)
-
-```msgraph
-GET https://graph.microsoft.com/v1.0/oauth2PermissionGrants?$select=id,clientId,resourceId,scope&$filter=clientId eq '{mcp-client-servicePrincipal}' and resourceId eq '{mcp-server-servicePrincipal}'
-```
-
-```csharp
-
-// Code snippets are only available for the latest version. Current version is 5.x
-
-// To initialize your graphClient, see https://learn.microsoft.com/en-us/graph/sdks/create-client?from=snippets&tabs=csharp
-var result = await graphClient.Oauth2PermissionGrants.GetAsync((requestConfiguration) =>
-{
-	requestConfiguration.QueryParameters.Select = new string []{ "id","clientId","resourceId","scope" };
-	requestConfiguration.QueryParameters.Filter = "clientId eq '{mcp-client-servicePrincipal}' and resourceId eq '{mcp-server-servicePrincipal}'";
-});
-```
-
-> Read the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview) for details on how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance.
-
-```go
-
-
-// Code snippets are only available for the latest major version. Current major version is $v1.*
-
-// Dependencies
-import (
-	  "context"
-	  msgraphsdk "github.com/microsoftgraph/msgraph-sdk-go"
-	  graphoauth2permissiongrants "github.com/microsoftgraph/msgraph-sdk-go/oauth2permissiongrants"
-	  //other-imports
-)
-
-
-requestFilter := "clientId eq '{mcp-client-servicePrincipal}' and resourceId eq '{mcp-server-servicePrincipal}'"
-
-requestParameters := &graphoauth2permissiongrants.Oauth2PermissionGrantsRequestBuilderGetQueryParameters{
-	Select: [] string {"id","clientId","resourceId","scope"},
-	Filter: &requestFilter,
-}
-configuration := &graphoauth2permissiongrants.Oauth2PermissionGrantsRequestBuilderGetRequestConfiguration{
-	QueryParameters: requestParameters,
-}
-
-// To initialize your graphClient, see https://learn.microsoft.com/en-us/graph/sdks/create-client?from=snippets&tabs=go
-oauth2PermissionGrants, err := graphClient.Oauth2PermissionGrants().Get(context.Background(), configuration)
-```
-
-> Read the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview) for details on how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance.
-
-```java
-
-// Code snippets are only available for the latest version. Current version is 6.x
-
-GraphServiceClient graphClient = new GraphServiceClient(requestAdapter);
-
-OAuth2PermissionGrantCollectionResponse result = graphClient.oauth2PermissionGrants().get(requestConfiguration -> {
-	requestConfiguration.queryParameters.select = new String []{"id", "clientId", "resourceId", "scope"};
-	requestConfiguration.queryParameters.filter = "clientId eq '{mcp-client-servicePrincipal}' and resourceId eq '{mcp-server-servicePrincipal}'";
-});
-```
-
-> Read the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview) for details on how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance.
-
-```javascript
-
-const options = {
-	authProvider,
-};
-
-const client = Client.init(options);
-
-let oauth2PermissionGrants = await client.api('/oauth2PermissionGrants')
-	.filter('clientId eq \'{mcp-client-servicePrincipal}\' and resourceId eq \'{mcp-server-servicePrincipal}\'')
-	.select('id,clientId,resourceId,scope')
-	.get();
-```
-
-> Read the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview) for details on how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance.
-
-```php
-
-<?php
-use Microsoft\Graph\GraphServiceClient;
-use Microsoft\Graph\Generated\Oauth2PermissionGrants\Oauth2PermissionGrantsRequestBuilderGetRequestConfiguration;
-
-
-$graphServiceClient = new GraphServiceClient($tokenRequestContext, $scopes);
-
-$requestConfiguration = new Oauth2PermissionGrantsRequestBuilderGetRequestConfiguration();
-$queryParameters = Oauth2PermissionGrantsRequestBuilderGetRequestConfiguration::createQueryParameters();
-$queryParameters->select = ["id","clientId","resourceId","scope"];
-$queryParameters->filter = "clientId eq '{mcp-client-servicePrincipal}' and resourceId eq '{mcp-server-servicePrincipal}'";
-$requestConfiguration->queryParameters = $queryParameters;
-
-
-$result = $graphServiceClient->oauth2PermissionGrants()->get($requestConfiguration)->wait();
-```
-
-> Read the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview) for details on how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance.
-
-```powershell
-
-Import-Module Microsoft.Graph.Identity.SignIns
-
-Get-MgOauth2PermissionGrant -Property "id,clientId,resourceId,scope" -Filter "clientId eq '{mcp-client-servicePrincipal}' and resourceId eq '{mcp-server-servicePrincipal}'" 
-```
-
-> Read the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview) for details on how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance.
-
-```python
-
-# Code snippets are only available for the latest version. Current version is 1.x
-from msgraph import GraphServiceClient
-from msgraph.generated.oauth2_permission_grants.oauth2_permission_grants_request_builder import Oauth2PermissionGrantsRequestBuilder
-from kiota_abstractions.base_request_configuration import RequestConfiguration
-# To initialize your graph_client, see https://learn.microsoft.com/en-us/graph/sdks/create-client?from=snippets&tabs=python
-query_params = Oauth2PermissionGrantsRequestBuilder.Oauth2PermissionGrantsRequestBuilderGetQueryParameters(
-		select = ["id","clientId","resourceId","scope"],
-		filter = "clientId eq '{mcp-client-servicePrincipal}' and resourceId eq '{mcp-server-servicePrincipal}'",
-)
-
-request_configuration = RequestConfiguration(
-query_parameters = query_params,
-)
-
-result = await graph_client.oauth2_permission_grants.get(request_configuration = request_configuration)
-```
-
-> Read the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview) for details on how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance.
-
-## Connect your MCP client to the MCP Server
-
-- [VS Code](#tabpanel_3_vscode)
-- [Custom MCP clients](#tabpanel_3_custom-clients)
-
-1. Click [Install Microsoft MCP Server for Enterprise](https://vscode.dev/redirect/mcp/install?name=Microsoft%20MCP%20Server%20for%20Enterprise&config=%7b%22name%22:%22Microsoft%20MCP%20Server%20for%20Enterprise%22%2c%22type%22:%22http%22%2c%22url%22:%22https://mcp.svc.cloud.microsoft/enterprise%22%7d) to open VS Code's MCP install page.
-2. Select **Install** in VS Code and authenticate with an administrator account.
-3. Open Copilot Chat in **Agent** mode and ask a tenant-specific question such as "How many users are in my tenant?"
-
-   1. Review the MCP Server response, which includes:
-
-      1. The tools that were invoked to understand the intent.
-      2. The Microsoft Graph REST API call that was executed.
-      3. A natural language answer that summarizes the tenant data.
-
-1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) with an account that can register applications \(*Application Administrator* or *Cloud Application Administrator* roles are sufficient\).
-2. Register an application and consider the following settings:
-
-   1. Application name.
-   2. Supported account types \(Single tenant\).
-   3. Platform and redirect URI for your MCP client.
-
-3. Record both the **Application \(client\) ID** and the **Directory \(tenant\) ID** for later configuration.
-4. To grant permissions:
-
-   1. Select **Delegated permissions** and add the scopes that match your scenario \(for example, add `MCP.User.Read.All` to count users in the tenant\).
-   2. Grant admin consent for the delegated permissions that you added.
-
-5. Test your MCP client to confirm it can connect to the Microsoft MCP Server for Enterprise and complete the required operations.
-
-Manage scopes for custom MCP clients by using Microsoft Entra PowerShell:
-
-```powershell
-Grant-EntraBetaMCPServerPermission -ApplicationId "<MCP_Client_Application_Id>" -Scopes "<Scope1>", "<Scope2>", "<...>"
-Revoke-EntraBetaMCPServerPermission -ApplicationId "<MCP_Client_Application_Id>" -Scopes "<Scope1>", "<Scope2>", "<...>"
-```
-
-## View supported MCP Server scopes
-
-The MCP Server supports only delegated permissions for user-interactive scenarios. App-only permissions or app-only workflows aren't supported. Use one of the following options \(requires at least the `DelegatedPermissionGrant.Read.All` delegated permission\) to inspect the available MCP scopes, and focus on scopes where `isEnabled` is `true`.
-
-- [Microsoft Graph - list MCP scopes](#tabpanel_4_http)
-
-```msgraph
-GET https://graph.microsoft.com/v1.0/servicePrincipals(appId='e8c77dc2-69b3-43f4-bc51-3213c9d915b4')/oauth2PermissionScopes
-```
-
-## List of MCP Server scopes
-
-The naming of MCP scopes follows the pattern `MCP.{microsoft-graph-scope-name}`. For example, the [User.Read.All](https://learn.microsoft.com/en-us/graph/permissions-reference#userreadall) Microsoft Graph scope is exposed as `MCP.User.Read.All` on the MCP Server. To understand what each scope allows, refer back to the [Microsoft Graph permissions reference](https://learn.microsoft.com/en-us/graph/permissions-reference).
-
-- MCP.AccessReview.Read.All
-- MCP.AdministrativeUnit.Read.All
-- MCP.Application.Read.All
-- MCP.AuditLog.Read.All
-- MCP.AuthenticationContext.Read.All
-- MCP.DelegatedPermissionGrant.Read.All
-- MCP.Device.Read.All
-- MCP.DirectoryRecommendations.Read.All
-- MCP.Domain.Read.All
-- MCP.EntitlementManagement.Read.All
-- MCP.Group.Read.All
-- MCP.GroupMember.Read.All
-- MCP.GroupSettings.Read.All
-- MCP.HealthMonitoringAlert.Read.All
-- MCP.IdentityRiskEvent.Read.All
-- MCP.IdentityRiskyServicePrincipal.Read.All
-- MCP.IdentityRiskyUser.Read.All
-- MCP.LicenseAssignment.Read.All
-- MCP.LifecycleWorkflows.Read.All
-- MCP.LifecycleWorkflows-CustomExt.Read.All
-- MCP.LifecycleWorkflows-Reports.Read.All
-- MCP.LifecycleWorkflows-Workflow.Read.All
-- MCP.LifecycleWorkflows-Workflow.ReadBasic.All
-- MCP.NetworkAccess.Read.All
-- MCP.NetworkAccess-Reports.Read.All
-- MCP.Organization.Read.All
-- MCP.OrgContact.Read.All
-- MCP.Policy.Read.All
-- MCP.Policy.Read.ConditionalAccess
-- MCP.ProvisioningLog.Read.All
-- MCP.Reports.Read.All
-- MCP.RoleAssignmentSchedule.Read.Directory
-- MCP.RoleEligibilitySchedule.Read.Directory
-- MCP.RoleManagement.Read.Directory
-- MCP.SecurityAlert.Read.All
-- MCP.SecurityIncident.Read.All
-- MCP.ServiceHealth.Read.All
-- MCP.ServiceMessage.Read.All
-- MCP.Synchronization.Read.All
-- MCP.User.Read.All
-- MCP.UserAuthenticationMethod.Read.All
-
-## Disable the MCP Server for Enterprise
-
-Because the MCP Server for Enterprise is a Microsoft-owned service, you can't delete it from your tenant. However, you can disable it if needed.
-
-- [Microsoft Graph - disable MCP server](#tabpanel_5_http)
-
-```http
-PATCH https://graph.microsoft.com/v1.0/servicePrincipals(appId='e8c77dc2-69b3-43f4-bc51-3213c9d915b4')
-{
-  "accountEnabled": false
-}
-```
+- [Overview of Microsoft MCP Server for IT Admins](https://learn.microsoft.com/en-us/graph/mcp-server/overview)
+- [Sample prompts for Microsoft MCP Server for IT Admins](https://learn.microsoft.com/en-us/graph/mcp-server/mcp-server-sample-prompts)
+- [Microsoft Graph permissions reference](https://learn.microsoft.com/en-us/graph/permissions-reference)

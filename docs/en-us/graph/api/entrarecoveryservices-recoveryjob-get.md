@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/entrarecoveryservices-recoveryjob-get?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2026-08-19 -->
+<!-- Sitemap-Last-Modified: 2026-10-22 -->
 
 # Get recoveryJob
 
@@ -7,11 +7,13 @@ Namespace: microsoft.graph.entraRecoveryServices
 
 Read the properties and relationships of a [recoveryJob](https://learn.microsoft.com/en-us/graph/api/resources/entrarecoveryservices-recoveryjob?view=graph-rest-1.0) object to check the status of the recovery operation.
 
+## API availability
+
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 
 | Global service | US Government L4 | US Government L5 \(DOD\) | China operated by 21Vianet |
 | --- | --- | --- | --- |
-| ✅ | ❌ | ❌ | ❌ |
+| ✅ | ✅ | ✅ | ❌ |
 
 ## Permissions
 

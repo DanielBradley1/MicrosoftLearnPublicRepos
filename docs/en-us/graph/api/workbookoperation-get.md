@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/workbookoperation-get?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-04-05 -->
+<!-- Sitemap-Last-Modified: 2025-12-19 -->
 
 # Get workbookOperation
 
@@ -10,6 +10,8 @@ Meaningless if this url is called independently. This request is part of all asy
 Currently not all requests support async. Take Create session request as an example.
 
 Issue an async [Create session](https://learn.microsoft.com/en-us/graph/api/workbook-createsession?view=graph-rest-1.0) request, follow the documentation and you may get status code `202 Accepted`, async operation starts from here and you can find the url this document required from the response header, from the **location** part.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

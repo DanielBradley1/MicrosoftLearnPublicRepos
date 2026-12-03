@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/resources/networkaccess-forwardingprofile?view=graph-rest-beta -->
-<!-- Sitemap-Last-Modified: 2024-08-02 -->
+<!-- Sitemap-Last-Modified: 2026-11-26 -->
 
 # forwardingProfile resource type
 
@@ -34,7 +34,7 @@ Inherits from [microsoft.graph.networkaccess.profile](https://learn.microsoft.co
 | name | String | Profile name. Inherited from [microsoft.graph.networkaccess.profile](https://learn.microsoft.com/en-us/graph/api/resources/networkaccess-profile?view=graph-rest-beta). |
 | priority | Int32 | Profile priority. |
 | state | microsoft.graph.networkaccess.status | Determines whether the profile is active or inactive. Inherited from [microsoft.graph.networkaccess.profile](https://learn.microsoft.com/en-us/graph/api/resources/networkaccess-profile?view=graph-rest-beta). The possible values are: `enabled`, `disabled`. |
-| trafficForwardingType | microsoft.graph.networkaccess.trafficForwardingType | Profile traffic type. The possible values are: `m365`, `internet`, `private`. |
+| trafficForwardingType | [microsoft.graph.networkaccess.trafficForwardingType](https://learn.microsoft.com/en-us/graph/api/resources/enums-networkaccess?view=graph-rest-beta#trafficforwardingtype-values) | Profile traffic type. The possible values are: `m365`, `internet`, `private`, `unknownFutureValue`, `entra`. Use the `Prefer: include-unknown-enum-members` request header to get the following value or values in this evolvable enum: `entra`. |
 | version | String | Version. |
 
 ## Relationships

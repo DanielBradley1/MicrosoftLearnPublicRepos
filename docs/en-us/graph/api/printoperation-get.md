@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/printoperation-get?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-07-23 -->
+<!-- Sitemap-Last-Modified: 2026-11-20 -->
 
 # Get printOperation
 
 Namespace: microsoft.graph
 
 Retrieve the properties and relationships of a [printOperation](https://learn.microsoft.com/en-us/graph/api/resources/printoperation?view=graph-rest-1.0) object.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 
@@ -22,6 +24,10 @@ Choose the permission or permissions marked as least privileged for this API. Us
 | Delegated \(work or school account\) | Printer.Create | Printer.FullControl.All, Printer.ReadWrite.All |
 | Delegated \(personal Microsoft account\) | Not supported. | Not supported. |
 | Application | Not supported. | Not supported. |
+
+Important
+
+For delegated access using work or school accounts, the signed-in user must be assigned a supported [Microsoft Entra role](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference?toc=%2Fgraph%2Ftoc.json). *Printer Technician* is the least privileged role supported for this operation. *Printer Administrator* is also supported, including assignments scoped to an administrative unit.
 
 ## HTTP request
 

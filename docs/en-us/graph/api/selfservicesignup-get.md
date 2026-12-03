@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/selfservicesignup-get?view=graph-rest-beta -->
-<!-- Sitemap-Last-Modified: 2025-06-27 -->
+<!-- Sitemap-Last-Modified: 2025-11-13 -->
 
 # Get selfServiceSignUp
 
@@ -14,6 +14,8 @@ Retrieve a specific Microsoft Entra External ID user [selfServiceSignUp](https:/
 Note
 
 This article describes how to export personal data from a device or service. These steps can be used to support your obligations under the General Data Protection Regulation \(GDPR\). Authorized tenant admins can use Microsoft Graph to correct, update, or delete identifiable information about end users, including customer and employee user profiles or personal data, such as a user's name, work title, address, or phone number, in your [Microsoft Entra ID](https://www.microsoft.com/security/business/identity-access/microsoft-entra-id) environment.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

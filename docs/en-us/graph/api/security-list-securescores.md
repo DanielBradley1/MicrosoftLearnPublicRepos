@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/security-list-securescores?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-07-11 -->
+<!-- Sitemap-Last-Modified: 2025-07-23 -->
 
 # List secureScores
 
 Namespace: microsoft.graph
 
 Retrieve a list of [secureScore](https://learn.microsoft.com/en-us/graph/api/resources/securescore?view=graph-rest-1.0) objects.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

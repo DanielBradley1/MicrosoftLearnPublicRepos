@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/presence-clearpresence?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-07-23 -->
+<!-- Sitemap-Last-Modified: 2026-03-21 -->
 
 # presence: clearPresence
 
@@ -8,6 +8,8 @@ Namespace: microsoft.graph
 Clear the application's presence session for a user. If it is the user's only presence session, the user's presence will change to `Offline/Offline`.
 
 For details about presences sessions, see [presence: setPresence](https://learn.microsoft.com/en-us/graph/cloud-communications-manage-presence-state#presence-sessions).
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

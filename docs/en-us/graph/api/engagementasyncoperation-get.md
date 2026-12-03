@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/engagementasyncoperation-get?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-11-27 -->
+<!-- Sitemap-Last-Modified: 2025-09-17 -->
 
 # Get engagementAsyncOperation
 
 Namespace: microsoft.graph
 
 Get an [engagementAsyncOperation](https://learn.microsoft.com/en-us/graph/api/resources/engagementasyncoperation?view=graph-rest-1.0) to track a long-running operation request.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

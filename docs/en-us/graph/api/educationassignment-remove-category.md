@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/educationassignment-remove-category?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-09-11 -->
+<!-- Sitemap-Last-Modified: 2025-07-23 -->
 
 # Remove educationCategory
 
 Namespace: microsoft.graph
 
 Remove an [educationCategory](https://learn.microsoft.com/en-us/graph/api/resources/educationcategory?view=graph-rest-1.0) from an [educationAssignment](https://learn.microsoft.com/en-us/graph/api/resources/educationassignment?view=graph-rest-1.0). Only teachers can perform this operation.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

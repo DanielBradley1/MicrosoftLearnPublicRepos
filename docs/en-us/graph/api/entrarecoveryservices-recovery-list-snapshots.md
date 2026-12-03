@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/entrarecoveryservices-recovery-list-snapshots?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2026-08-19 -->
+<!-- Sitemap-Last-Modified: 2026-10-22 -->
 
 # List snapshots
 
@@ -7,11 +7,13 @@ Namespace: microsoft.graph.entraRecoveryServices
 
 Get a list of available backup [snapshot](https://learn.microsoft.com/en-us/graph/api/resources/entrarecoveryservices-snapshot?view=graph-rest-1.0) objects for the tenant. Snapshots represent points in time to which the tenant can be restored.
 
+## API availability
+
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 
 | Global service | US Government L4 | US Government L5 \(DOD\) | China operated by 21Vianet |
 | --- | --- | --- | --- |
-| ✅ | ❌ | ❌ | ❌ |
+| ✅ | ✅ | ✅ | ❌ |
 
 ## Permissions
 

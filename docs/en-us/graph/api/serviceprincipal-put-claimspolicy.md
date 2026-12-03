@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/serviceprincipal-put-claimspolicy?view=graph-rest-beta -->
-<!-- Sitemap-Last-Modified: 2025-02-05 -->
+<!-- Sitemap-Last-Modified: 2025-11-08 -->
 
 # Create or replace claimsPolicy
 
@@ -10,6 +10,8 @@ Important
 APIs under the `/beta` version in Microsoft Graph are subject to change. Use of these APIs in production applications is not supported. To determine whether an API is available in v1.0, use the **Version** selector.
 
 Create a new [customClaimsPolicy](https://learn.microsoft.com/en-us/graph/api/resources/customclaimspolicy?view=graph-rest-beta) object if it doesn't exist, or replace an existing one.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

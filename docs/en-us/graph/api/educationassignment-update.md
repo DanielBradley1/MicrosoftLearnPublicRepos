@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/educationassignment-update?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-07-23 -->
+<!-- Sitemap-Last-Modified: 2025-12-03 -->
 
 # Update educationassignment
 
@@ -10,6 +10,8 @@ Update an [educationAssignment](https://learn.microsoft.com/en-us/graph/api/reso
 Only teachers can perform this action.
 
 Alternatively, request to change the status of an **assignment** with [publish](https://learn.microsoft.com/en-us/graph/api/educationassignment-publish?view=graph-rest-1.0) action. Don't use a PATCH operation for this purpose.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

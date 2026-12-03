@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/user-list-cloudpcs?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-10-29 -->
+<!-- Sitemap-Last-Modified: 2025-11-13 -->
 
 # List cloudPCs for user
 
@@ -10,6 +10,8 @@ List the [cloudPC](https://learn.microsoft.com/en-us/graph/api/resources/cloudpc
 Note
 
 This operation returns only the following properties: **id**, **displayName**, **imageDisplayName**, **servicePlanId**, **servicePlanName**, **servicePlanType**, **lastModifiedDateTime**, **aadDeviceId**, **gracePeriodEndDateTime**, **provisioningType**.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

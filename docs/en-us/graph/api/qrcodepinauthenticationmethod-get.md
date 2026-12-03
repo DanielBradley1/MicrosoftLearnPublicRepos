@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/qrcodepinauthenticationmethod-get?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2026-02-13 -->
+<!-- Sitemap-Last-Modified: 2026-06-19 -->
 
 # Get qrCodePinAuthenticationMethod
 
@@ -10,6 +10,8 @@ Read the properties of a user's [qrCodePinAuthenticationMethod](https://learn.mi
 Note
 
 The PIN code is only returned at creation or reset time. For GET operations, the **code** property in the **pin** object returns `null`.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 
@@ -23,9 +25,9 @@ Choose the permission or permissions marked as least privileged for this API. Us
 
 | Permission type | Least privileged permissions | Higher privileged permissions |
 | :--- | :--- | :--- |
-| Delegated \(work or school account\) | UserAuthMethod-QR.Read | UserAuthenticationMethod.ReadWrite.All, UserAuthenticationMethod.Read, UserAuthenticationMethod.Read.All, UserAuthenticationMethod.ReadWrite, UserAuthMethod-QR.Read.All, UserAuthMethod-QR.ReadWrite, UserAuthMethod-QR.ReadWrite.All |
+| Delegated \(work or school account\) | UserAuthMethod-QR.Read | UserAuthenticationMethod.Read, UserAuthenticationMethod.Read.All, UserAuthenticationMethod.ReadWrite, UserAuthenticationMethod.ReadWrite.All, UserAuthMethod-QR.Read.All, UserAuthMethod-QR.ReadWrite, UserAuthMethod-QR.ReadWrite.All |
 | Delegated \(personal Microsoft account\) | Not supported. | Not supported. |
-| Application | UserAuthMethod-QR.Read.All | UserAuthenticationMethod.ReadWrite.All, UserAuthenticationMethod.Read.All, UserAuthMethod-QR.ReadWrite.All |
+| Application | UserAuthMethod-QR.Read.All | UserAuthenticationMethod.Read.All, UserAuthenticationMethod.ReadWrite.All, UserAuthMethod-QR.ReadWrite.All |
 
 Important
 

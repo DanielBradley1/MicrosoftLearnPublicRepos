@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/security-analyzedemail-remediate?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2026-08-05 -->
+<!-- Sitemap-Last-Modified: 2026-10-07 -->
 
 # analyzedEmail: remediate
 
@@ -8,6 +8,8 @@ Namespace: microsoft.graph.security
 Remove a potential threat from end users' mailboxes.
 
 Remediation means to take prescribed action against a threat. This API can trigger email purge actions like move to junk, move to deleted items, soft delete, hard delete, or move to Inbox. This API enables scenarios and use cases such as SOAR integration, playbooks, and automations. For more information read [email remediation, trigger action and track actions](https://learn.microsoft.com/en-us/microsoft-365/security/office-365-security/remediate-malicious-email-delivered-office-365?view=o365-worldwide&preserve-view=true). If there is false positives admins can take move to inbox action.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 
@@ -49,7 +51,7 @@ The following table lists the parameters that are required when you call this ac
 | displayName | String | The name of the remediation that is used as a reference in the action center. |
 | description | String | The description of the remediation. |
 | severity | microsoft.graph.security.remediationSeverity | The severity of the remediation. The possible values are: `low`, `medium`, `high`, `unknownFutureValue`. |
-| action | microsoft.graph.security.remediationAction | The types of move and delete actions that are supported. The possible values are: `moveToJunk`, `moveToInbox`, `hardDelete`, `softDelete`, `moveToDeletedItems`, `unknownFutureValue`, `moveToQuarantine`. Use the `Prefer: include-unknown-enum-members` request header to get the following members from this [evolvable enum](https://learn.microsoft.com/en-us/graph/best-practices-concept#handling-future-members-in-evolvable-enumerations): `moveToQuarantine`. |
+| action | microsoft.graph.security.remediationAction | The types of move and delete actions that are supported. The possible values are: `moveToJunk`, `moveToInbox`, `hardDelete`, `softDelete`, `moveToDeletedItems`, `unknownFutureValue`. Use the `Prefer: include-unknown-enum-members` request header to get the following members from this [evolvable enum](https://learn.microsoft.com/en-us/graph/best-practices-concept#handling-future-members-in-evolvable-enumerations): `moveToQuarantine`. The `moveToQuarantine` member isn't currently supported. |
 | remediateSendersCopy | Boolean | For internal or outbound email, indicates whether to remediate the sender's copy of an email. |
 | analyzedEmails | [microsoft.graph.security.analyzedEmail](https://learn.microsoft.com/en-us/graph/api/resources/security-analyzedemail?view=graph-rest-1.0) collection | Contains the **networkMessageId** and **recipientEmailAddress** values of the analyzed emails. |
 

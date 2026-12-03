@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/subjectrightsrequest-getfinalreport?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-07-23 -->
+<!-- Sitemap-Last-Modified: 2025-11-13 -->
 
 # subjectRightsRequest: getFinalReport
 
 Namespace: microsoft.graph
 
 Get the final report for a subject rights request. The report is a text file that contains information about the files that were included by the privacy administrator.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

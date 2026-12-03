@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/driverestoreartifactsbulkadditionrequest-delete?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-05-28 -->
+<!-- Sitemap-Last-Modified: 2025-07-23 -->
 
 # Delete driveRestoreArtifactsBulkAdditionRequest
 
 Namespace: microsoft.graph
 
 Delete a [driveRestoreArtifactsBulkAdditionRequest](https://learn.microsoft.com/en-us/graph/api/resources/driverestoreartifactsbulkadditionrequest?view=graph-rest-1.0) object associated with a [oneDriveForBusinessRestoreSession](https://learn.microsoft.com/en-us/graph/api/resources/onedriveforbusinessrestoresession?view=graph-rest-1.0).
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

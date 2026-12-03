@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/page-delete?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-06-22 -->
+<!-- Sitemap-Last-Modified: 2025-07-23 -->
 
 # Delete page
 
 Namespace: microsoft.graph
 
 Delete a OneNote page.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

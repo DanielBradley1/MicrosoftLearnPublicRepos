@@ -1,11 +1,11 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/microsoft-graph-activity-logs-overview -->
-<!-- Sitemap-Last-Modified: 2026-07-04 -->
+<!-- Sitemap-Last-Modified: 2026-11-25 -->
 
 # Access Microsoft Graph activity logs
 
 **Microsoft Graph activity logs** provide an audit trail of all HTTP requests that the Microsoft Graph service receives and processes for a tenant. Tenant admins can turn on log collection and set up downstream destinations by using diagnostic settings in Azure Monitor. The logs go to Log Analytics for analysis. You can export them to Azure Storage for long-term storage, or stream them with Azure Event Hubs to external SIEM tools for alerting, analysis, or archiving.
 
-You get logs for API requests from line-of-business apps, API clients, SDKs, AI Clients querying the [Microsoft MCP Server for Enterprise](https://learn.microsoft.com/en-us/graph/mcp-server/overview), and Microsoft apps like Outlook, Microsoft Teams, or the Microsoft admin portals.
+You get logs for API requests from line-of-business apps, API clients, SDKs, AI clients querying [Microsoft MCP Server for IT Admins](https://learn.microsoft.com/en-us/graph/mcp-server/overview), and Microsoft apps like Outlook, Microsoft Teams, or the Microsoft admin portals.
 
 This service is available in these [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 
@@ -31,7 +31,7 @@ This article shows the data about API requests that's available for Microsoft Gr
 
 Tip
 
-Requests to the [Microsoft MCP Server for Enterprise](https://learn.microsoft.com/en-us/graph/mcp-server/overview) have a **RequestUri** that includes `/enterprise`.
+Requests made through [Microsoft MCP Server for IT Admins](https://learn.microsoft.com/en-us/graph/mcp-server/overview) have the **AppId** `e8c77dc2-69b3-43f4-bc51-3213c9d915b4`. For a sample query, see [Logs](https://learn.microsoft.com/en-us/graph/mcp-server/overview#logs).
 
 Warning
 
@@ -48,6 +48,7 @@ Don't store secrets or other sensitive information—such as passwords, credenti
 | \_BilledSize | real | The record size in bytes |
 | ClientAuthMethod | int | Indicates how the client was authenticated. For a public client, the value is 0. If client ID and client secret are used, the value is 1. If a client certificate was used for authentication, the value is 2. |
 | ClientRequestId | string | Optional. The client request identifier when sent. If no client request identifier is sent, the value will be equal to the operation identifier. |
+| ConditionalAccessStatus | string | The Conditional Access status recorded by Microsoft Graph for the request. Empty when no status was recorded. |
 | DeviceId | string | The identifier of the device from which the authentication request originated. |
 | DurationMs | int | The duration of the request in milliseconds. |
 | IdentityProvider | string | The identity provider that authenticated the subject of the token. |
@@ -82,7 +83,7 @@ Don't store secrets or other sensitive information—such as passwords, credenti
 - Build detections and behavioral analysis to spot suspicious or unusual use of Microsoft Graph APIs.
 - Investigate unexpected or suspicious privileged assignment of application permissions.
 - Spot problematic or unexpected behaviors for client applications, like extreme call volumes.
-- Monitor AI client interactions with Microsoft Graph APIs, including requests from AI applications and the [Microsoft MCP Server for Enterprise](https://learn.microsoft.com/en-us/graph/mcp-server/overview).
+- Monitor AI client interactions with Microsoft Graph APIs, including requests from AI applications and [Microsoft MCP Server for IT Admins](https://learn.microsoft.com/en-us/graph/mcp-server/overview).
 - Correlate Microsoft Graph requests made by a user or app with sign-in information.
 
 ## Set up Microsoft Graph activity logs

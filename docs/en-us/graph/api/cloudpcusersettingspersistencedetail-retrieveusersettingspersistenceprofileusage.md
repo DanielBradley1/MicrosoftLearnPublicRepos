@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/cloudpcusersettingspersistencedetail-retrieveusersettingspersistenceprofileusage?view=graph-rest-beta -->
-<!-- Sitemap-Last-Modified: 2025-11-18 -->
+<!-- Sitemap-Last-Modified: 2026-05-12 -->
 
 # cloudPCUserSettingsPersistenceDetail: retrieveUserSettingsPersistenceProfileUsage
 
@@ -10,6 +10,8 @@ Important
 APIs under the `/beta` version in Microsoft Graph are subject to change. Use of these APIs in production applications is not supported. To determine whether an API is available in v1.0, use the **Version** selector.
 
 Retrieve the usage of Cloud PC [user settings persistence](https://learn.microsoft.com/en-us/graph/api/resources/cloudpcusersettingspersistencedetail?view=graph-rest-beta) in the selected Cloud PC policy assignment.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

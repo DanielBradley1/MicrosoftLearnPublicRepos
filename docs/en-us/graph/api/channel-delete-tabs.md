@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/channel-delete-tabs?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-09-16 -->
+<!-- Sitemap-Last-Modified: 2025-07-23 -->
 
 # Delete tab from channel
 
 Namespace: microsoft.graph
 
 Removes \(unpins\) a tab from the specified [channel](https://learn.microsoft.com/en-us/graph/api/resources/channel?view=graph-rest-1.0) within a [team](https://learn.microsoft.com/en-us/graph/api/resources/team?view=graph-rest-1.0).
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

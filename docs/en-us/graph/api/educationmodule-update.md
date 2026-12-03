@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/educationmodule-update?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-05-28 -->
+<!-- Sitemap-Last-Modified: 2025-07-23 -->
 
 # Update educationModule
 
@@ -8,6 +8,8 @@ Namespace: microsoft.graph
 Update an [educationModule](https://learn.microsoft.com/en-us/graph/api/resources/educationmodule?view=graph-rest-1.0) object in a [class](https://learn.microsoft.com/en-us/graph/api/resources/educationclass?view=graph-rest-1.0).
 
 Only teachers in the class can perform this operation. You can't use a PATCH request to change the status of a module. Use the [publish](https://learn.microsoft.com/en-us/graph/api/educationmodule-publish?view=graph-rest-1.0) action to change the module status.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

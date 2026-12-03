@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/presence-clearlocation?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2026-03-21 -->
+<!-- Sitemap-Last-Modified: 2026-07-23 -->
 
 # presence: clearLocation
 
 Namespace: microsoft.graph
 
 Clear the work location signals for a [user](https://learn.microsoft.com/en-us/graph/api/resources/user?view=graph-rest-1.0), including both the manual and automatic layers for the current date.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

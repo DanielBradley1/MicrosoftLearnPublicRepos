@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/printer-post-tasktriggers?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-07-23 -->
+<!-- Sitemap-Last-Modified: 2025-11-08 -->
 
 # Create printTaskTrigger
 
@@ -8,6 +8,8 @@ Namespace: microsoft.graph
 Create a new [task trigger](https://learn.microsoft.com/en-us/graph/api/resources/printtasktrigger?view=graph-rest-1.0) on the specified [printer](https://learn.microsoft.com/en-us/graph/api/resources/printer?view=graph-rest-1.0). Currently, only **one** task trigger can be specified per printer, but this limit might be removed in the future.
 
 > **Note:** The appId used to generate an access token for creating a task trigger should be the same appId that was used to create the corresponding task definition.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

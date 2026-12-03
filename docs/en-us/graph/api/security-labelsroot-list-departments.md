@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/security-labelsroot-list-departments?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2026-05-21 -->
+<!-- Sitemap-Last-Modified: 2026-06-03 -->
 
 # List departmentTemplates
 
 Namespace: microsoft.graph.security
 
 Get a list of the [departmentTemplate](https://learn.microsoft.com/en-us/graph/api/resources/security-departmenttemplate?view=graph-rest-1.0) objects and their properties.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

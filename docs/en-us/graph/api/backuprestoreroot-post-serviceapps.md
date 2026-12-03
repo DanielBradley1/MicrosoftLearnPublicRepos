@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/backuprestoreroot-post-serviceapps?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-12-19 -->
+<!-- Sitemap-Last-Modified: 2026-03-21 -->
 
 # Create serviceApp
 
@@ -10,6 +10,8 @@ Create a new [serviceApp](https://learn.microsoft.com/en-us/graph/api/resources/
 Note
 
 These APIs are intended for use by registered Backup Controller applications. If this API is called via Microsoft Graph PowerShell, it returns a `403 Forbidden` response code because the Microsoft Graph PowerShell SDK isn't a supported client for these operations.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

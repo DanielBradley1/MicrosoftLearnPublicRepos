@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/educationassignment-activate?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-04-19 -->
+<!-- Sitemap-Last-Modified: 2025-10-30 -->
 
 # educationAssignment: activate
 
 Namespace: microsoft.graph
 
 Activate an `inactive` [educationAssignment](https://learn.microsoft.com/en-us/graph/api/resources/educationassignment?view=graph-rest-1.0) to signal that the assignment has further action items for teachers or students. This action can only be performed by a teacher on currently inactive assignments.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

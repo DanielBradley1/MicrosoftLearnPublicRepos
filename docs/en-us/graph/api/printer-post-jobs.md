@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/printer-post-jobs?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-07-23 -->
+<!-- Sitemap-Last-Modified: 2025-11-08 -->
 
 # Create printJob
 
@@ -10,6 +10,8 @@ Create a new [printJob](https://learn.microsoft.com/en-us/graph/api/resources/pr
 Also creates a new [printDocument](https://learn.microsoft.com/en-us/graph/api/resources/printdocument?view=graph-rest-1.0) associated with the printJob.
 
 > **Note:** A user can submit up to ~10000 print jobs in 12 days.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

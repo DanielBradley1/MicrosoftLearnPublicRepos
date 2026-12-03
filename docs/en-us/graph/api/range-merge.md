@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/range-merge?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-08-23 -->
+<!-- Sitemap-Last-Modified: 2026-05-14 -->
 
 # Range: merge
 
 Namespace: microsoft.graph
 
 Merge the range cells into one region in the worksheet.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

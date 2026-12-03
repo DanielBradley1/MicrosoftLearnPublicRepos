@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/networkaccess-branchsite-delete?view=graph-rest-beta -->
-<!-- Sitemap-Last-Modified: 2024-08-13 -->
+<!-- Sitemap-Last-Modified: 2026-10-22 -->
 
 # Delete branchSite \(deprecated\)
 
@@ -15,11 +15,13 @@ Deprecated and to be retired soon. Use the [remoteNetwork resource type](https:/
 
 Delete a specific branch.
 
+## API availability
+
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 
 | Global service | US Government L4 | US Government L5 \(DOD\) | China operated by 21Vianet |
 | --- | --- | --- | --- |
-| ✅ | ❌ | ❌ | ❌ |
+| ✅ | ✅ | ✅ | ❌ |
 
 ## Permissions
 

@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/availableaccesspackage-list-resourcerolescopes?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2026-07-08 -->
+<!-- Sitemap-Last-Modified: 2026-08-05 -->
 
 # List resourceRoleScopes
 
 Namespace: microsoft.graph
 
 Get a list of the [accessPackageResourceRoleScope](https://learn.microsoft.com/en-us/graph/api/resources/accesspackageresourcerolescope?view=graph-rest-1.0) objects associated with an [availableAccessPackage](https://learn.microsoft.com/en-us/graph/api/resources/availableaccesspackage?view=graph-rest-1.0).
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

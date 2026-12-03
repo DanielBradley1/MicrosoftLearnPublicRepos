@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/chart-image?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-06-04 -->
+<!-- Sitemap-Last-Modified: 2026-08-28 -->
 
 # Chart: Image
 
 Namespace: microsoft.graph
 
 Renders the chart as a base64-encoded image by scaling the chart to fit the specified dimensions.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

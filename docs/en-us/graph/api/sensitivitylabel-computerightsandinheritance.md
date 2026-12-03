@@ -1,11 +1,18 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/sensitivitylabel-computerightsandinheritance?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-08-20 -->
+<!-- Sitemap-Last-Modified: 2026-11-20 -->
 
 # sensitivityLabel: computeRightsAndInheritance
 
 Namespace: microsoft.graph
 
 Computes the rights and inheritance for sensitivity labels based on the input content and labels.
+
+Before calling this API, ensure that your organization meets the following requirements:
+
+- **Conditional Access configuration:** If your organization uses Microsoft Entra Conditional Access policies that restrict access to cloud applications, exclude **Microsoft Information Protection Sync Service** \(MIP Sync Service\), application ID `870c4f2e-85b6-4d43-bdda-6ed9a579b725`, from the applicable policies. Otherwise, these policies can block sensitivity label and usage rights evaluation, resulting in authorization failures.
+- **Rights Management activation:** Ensure that Azure Rights Management \(Azure RMS\) is activated for your organization. Azure RMS is required for sensitivity label protection and rights evaluation.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

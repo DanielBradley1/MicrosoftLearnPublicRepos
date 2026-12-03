@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/educationuser-list-rubrics?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-07-24 -->
+<!-- Sitemap-Last-Modified: 2025-07-23 -->
 
 # List rubrics
 
 Namespace: microsoft.graph
 
 Retrieve a list of [educationRubric](https://learn.microsoft.com/en-us/graph/api/resources/educationrubric?view=graph-rest-1.0) objects.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

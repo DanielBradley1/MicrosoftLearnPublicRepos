@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/notebook-post-sectiongroups?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-07-23 -->
+<!-- Sitemap-Last-Modified: 2026-05-14 -->
 
 # Create sectionGroup
 
 Namespace: microsoft.graph
 
 Create a new [section group](https://learn.microsoft.com/en-us/graph/api/resources/sectiongroup?view=graph-rest-1.0) in the specified notebook.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

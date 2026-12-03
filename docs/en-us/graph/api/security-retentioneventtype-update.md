@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/security-retentioneventtype-update?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-04-05 -->
+<!-- Sitemap-Last-Modified: 2025-11-08 -->
 
 # Update retentionEventType
 
 Namespace: microsoft.graph.security
 
 Update the properties of a [retentionEventType](https://learn.microsoft.com/en-us/graph/api/resources/security-retentioneventtype?view=graph-rest-1.0) object.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 
@@ -56,12 +58,11 @@ If successful, this method returns a `200 OK` response code and an updated [micr
 ```http
 PATCH https://graph.microsoft.com/v1.0/security/labels/retentionLabels/{retentionLabelId}/eventType
 Content-Type: application/json
-Content-length: 199
 
 {
   "@odata.type": "#microsoft.graph.security.retentionEventType",
   "displayName": "String",
-  "description": "String",
+  "description": "String"
 }
 ```
 
@@ -77,6 +78,6 @@ Content-Type: application/json
   "@odata.type": "#microsoft.graph.security.retentionEventType",
   "id": "dd689e79-9e79-dd68-799e-68dd799e68dd",
   "displayName": "String",
-  "description": "String",
+  "description": "String"
 }
 ```

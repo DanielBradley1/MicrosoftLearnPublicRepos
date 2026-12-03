@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/networkaccess-logs-list-remotenetworks?view=graph-rest-beta -->
-<!-- Sitemap-Last-Modified: 2025-04-18 -->
+<!-- Sitemap-Last-Modified: 2025-12-02 -->
 
 # List remoteNetworkHealthEvent objects
 
@@ -10,6 +10,8 @@ Important
 APIs under the `/beta` version in Microsoft Graph are subject to change. Use of these APIs in production applications is not supported. To determine whether an API is available in v1.0, use the **Version** selector.
 
 Get a list of the [remoteNetworkHealthEvent](https://learn.microsoft.com/en-us/graph/api/resources/networkaccess-remotenetworkhealthevent?view=graph-rest-beta) objects and their properties.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/protectionunitbase-get?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-07-23 -->
+<!-- Sitemap-Last-Modified: 2026-09-29 -->
 
 # Get protectionUnitBase
 
 Namespace: microsoft.graph
 
 Read the properties and relationships of a [protectionUnitBase](https://learn.microsoft.com/en-us/graph/api/resources/protectionunitbase?view=graph-rest-1.0) object.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 
@@ -189,6 +191,8 @@ HTTP/1.1 200 OK
     }
   },
   "lastModifiedDateTime": "2015-06-19T12:01:03.45Z",
-  "offboardRequestedDateTime": "0001-01-01T00:00:00.0000000Z"
+  "offboardRequestedDateTime": "0001-01-01T00:00:00.0000000Z",
+  "backupRetentionPeriodInDays": 365,
+  "pendingRetentionPeriodChange": null
 }
 ```

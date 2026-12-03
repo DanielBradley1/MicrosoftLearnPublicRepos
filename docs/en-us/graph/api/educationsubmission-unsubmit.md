@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/educationsubmission-unsubmit?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-05-21 -->
+<!-- Sitemap-Last-Modified: 2025-07-23 -->
 
 # educationSubmission: unsubmit
 
@@ -10,6 +10,8 @@ Indicate that a student wants to work on the submission of the assignment after 
 This method changes the status of the submission from `submitted` to `working`. During the submit process, all the resources are copied from **submittedResources** to **workingResources**. The teacher will be looking at the working resources list for grading.
 
 A teacher can also unsubmit a student's assignment on their behalf.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

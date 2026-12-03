@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/networkaccess-networkaccessroot-post-cloudfirewallpolicies?view=graph-rest-beta -->
-<!-- Sitemap-Last-Modified: 2026-04-15 -->
+<!-- Sitemap-Last-Modified: 2026-10-22 -->
 
 # Create cloudFirewallPolicy
 
@@ -11,11 +11,13 @@ APIs under the `/beta` version in Microsoft Graph are subject to change. Use of 
 
 Create a new [cloudFirewallPolicy](https://learn.microsoft.com/en-us/graph/api/resources/networkaccess-cloudfirewallpolicy?view=graph-rest-beta) object.
 
+## API availability
+
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 
 | Global service | US Government L4 | US Government L5 \(DOD\) | China operated by 21Vianet |
 | --- | --- | --- | --- |
-| ✅ | ❌ | ❌ | ❌ |
+| ✅ | ✅ | ✅ | ❌ |
 
 ## Permissions
 

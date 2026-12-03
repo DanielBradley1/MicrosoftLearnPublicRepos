@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/cloudpc-resize?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-08-14 -->
+<!-- Sitemap-Last-Modified: 2026-05-12 -->
 
 # cloudPC: resize
 
 Namespace: microsoft.graph
 
 Upgrade or downgrade an existing [Cloud PC](https://learn.microsoft.com/en-us/graph/api/resources/cloudpc?view=graph-rest-1.0) to a configuration with a new virtual CPU \(vCPU\) and storage size.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/educationmodule-delete?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-06-21 -->
+<!-- Sitemap-Last-Modified: 2025-07-23 -->
 
 # Delete educationModule
 
 Namespace: microsoft.graph
 
 Delete an existing [module](https://learn.microsoft.com/en-us/graph/api/resources/educationmodule?view=graph-rest-1.0) in a [class](https://learn.microsoft.com/en-us/graph/api/resources/educationclass?view=graph-rest-1.0). Only teachers within a class can delete modules.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

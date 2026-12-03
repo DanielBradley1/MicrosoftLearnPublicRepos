@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/authenticationeventlistener-get?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2026-03-24 -->
+<!-- Sitemap-Last-Modified: 2026-06-19 -->
 
 # Get authenticationEventListener
 
@@ -18,6 +18,8 @@ Read the properties and relationships of an [authenticationEventListener](https:
 - [onFraudProtectionLoadStartListener](https://learn.microsoft.com/en-us/graph/api/resources/onfraudprotectionloadstartlistener?view=graph-rest-1.0) resource type
 - [onPasswordSubmitListener](https://learn.microsoft.com/en-us/graph/api/resources/onpasswordsubmitlistener?view=graph-rest-1.0) resource type
 - [onVerifiedIdClaimValidationListener](https://learn.microsoft.com/en-us/graph/api/resources/onverifiedidclaimvalidationlistener?view=graph-rest-1.0) resource type
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

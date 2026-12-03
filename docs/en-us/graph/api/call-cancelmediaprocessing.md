@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/call-cancelmediaprocessing?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-07-23 -->
+<!-- Sitemap-Last-Modified: 2026-05-14 -->
 
 # call: cancelMediaProcessing
 
@@ -8,6 +8,8 @@ Namespace: microsoft.graph
 Cancels processing for any in-progress media operations.
 
 Media operations refer to the IVR operations [playPrompt](https://learn.microsoft.com/en-us/graph/api/call-playprompt?view=graph-rest-1.0) and [recordResponse](https://learn.microsoft.com/en-us/graph/api/call-record?view=graph-rest-1.0), which are by default queued to process in order. The **cancelMediaProcessing** method cancels any operation that is in-process as well as operations that are queued. For example, this method can be used to clean up the IVR operation queue for a new media operation. However, it will not cancel a **subscribeToTone** operation because it operates independent of any operation queue.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

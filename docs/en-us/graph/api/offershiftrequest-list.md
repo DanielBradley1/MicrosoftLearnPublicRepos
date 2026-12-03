@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/offershiftrequest-list?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-06-26 -->
+<!-- Sitemap-Last-Modified: 2025-07-23 -->
 
 # List offerShiftRequest
 
 Namespace: microsoft.graph
 
 Retrieve the properties and relationships of all [offerShiftRequest](https://learn.microsoft.com/en-us/graph/api/resources/offershiftrequest?view=graph-rest-1.0) objects in a team.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

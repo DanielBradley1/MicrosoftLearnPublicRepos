@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/bookingbusiness-post-bookingbusinesses?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-08-13 -->
+<!-- Sitemap-Last-Modified: 2026-05-19 -->
 
 # Create bookingBusiness
 
@@ -8,6 +8,8 @@ Namespace: microsoft.graph
 Create a new [Microsoft Bookings business](https://learn.microsoft.com/en-us/graph/api/resources/bookingbusiness?view=graph-rest-1.0) in a tenant.
 
 This is the first step in setting up a Bookings business where you must specify the business display name. You can include other information such as business address, web site address, and scheduling policy, or set that information later by [updating](https://learn.microsoft.com/en-us/graph/api/bookingbusiness-update?view=graph-rest-1.0) the **bookingBusiness**.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

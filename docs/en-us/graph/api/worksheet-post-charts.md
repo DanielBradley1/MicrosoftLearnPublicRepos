@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/worksheet-post-charts?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-05-10 -->
+<!-- Sitemap-Last-Modified: 2026-05-19 -->
 
 # Create Chart
 
 Namespace: microsoft.graph
 
 Use this API to create a new Chart.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

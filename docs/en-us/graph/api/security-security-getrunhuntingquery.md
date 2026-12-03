@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/security-security-getrunhuntingquery?view=graph-rest-beta -->
-<!-- Sitemap-Last-Modified: 2026-07-08 -->
+<!-- Sitemap-Last-Modified: 2026-11-21 -->
 
 # security: getRunHuntingQuery
 
@@ -20,6 +20,14 @@ For information on using advanced hunting in the [Microsoft Defender portal](htt
 Note
 
 Because the query is passed in the URL, callers whose query string exceeds infrastructure URI limits receive a `414 URI Too Long` response. Use the [runHuntingQuery](https://learn.microsoft.com/en-us/graph/api/security-security-runhuntingquery?view=graph-rest-beta) POST action for long queries.
+
+## API availability
+
+This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
+
+| Global service | US Government L4 | US Government L5 \(DOD\) | China operated by 21Vianet |
+| --- | --- | --- | --- |
+| ✅ | ❌ | ❌ | ❌ |
 
 ## Permissions
 

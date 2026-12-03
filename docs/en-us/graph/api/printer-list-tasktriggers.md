@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/printer-list-tasktriggers?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-07-23 -->
+<!-- Sitemap-Last-Modified: 2025-11-13 -->
 
 # List taskTriggers
 
@@ -8,6 +8,8 @@ Namespace: microsoft.graph
 Retrieve a list of [task triggers](https://learn.microsoft.com/en-us/graph/api/resources/printtasktrigger?view=graph-rest-1.0) associated with the [printer](https://learn.microsoft.com/en-us/graph/api/resources/printer?view=graph-rest-1.0). The list of task triggers defines which tasks will be triggered as a result of events that occur during printing.
 
 For details about how to use this API to add pull printing support to Universal Print, see [Extending Universal Print to support pull printing](https://learn.microsoft.com/en-us/graph/universal-print-concept-overview#extending-universal-print-to-support-pull-printing).
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

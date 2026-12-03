@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/security-ediscoveryholdpolicy-retrypolicy?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2026-02-26 -->
+<!-- Sitemap-Last-Modified: 2026-08-26 -->
 
 # ediscoveryHoldPolicy: retryPolicy
 
 Namespace: microsoft.graph.security
 
 Trigger a retry of an [eDiscovery hold policy](https://learn.microsoft.com/en-us/graph/api/resources/security-ediscoveryholdpolicy?view=graph-rest-1.0).
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

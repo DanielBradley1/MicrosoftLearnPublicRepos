@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/cloudpcusersetting-delete?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2026-03-03 -->
+<!-- Sitemap-Last-Modified: 2026-05-12 -->
 
 # Delete cloudPcUserSetting
 
 Namespace: microsoft.graph
 
 Delete a [cloudPcUserSetting](https://learn.microsoft.com/en-us/graph/api/resources/cloudpcusersetting?view=graph-rest-1.0) object.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

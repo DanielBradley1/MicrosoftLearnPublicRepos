@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/bookingstaffmember-update?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-06-26 -->
+<!-- Sitemap-Last-Modified: 2025-12-03 -->
 
 # Update bookingstaffmember
 
 Namespace: microsoft.graph
 
 Update the properties of a [bookingStaffMember](https://learn.microsoft.com/en-us/graph/api/resources/bookingstaffmember?view=graph-rest-1.0) in the specified [bookingBusiness](https://learn.microsoft.com/en-us/graph/api/resources/bookingbusiness?view=graph-rest-1.0).
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

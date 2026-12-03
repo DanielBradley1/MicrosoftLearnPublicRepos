@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/tenantrelationship-put-multitenantorganization?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-11-08 -->
+<!-- Sitemap-Last-Modified: 2026-07-03 -->
 
 # Create multiTenantOrganization
 
 Namespace: microsoft.graph
 
 Create a new multitenant organization. By default, the creator tenant becomes an owner tenant upon successful creation. Only owner tenants can manage a multitenant organization.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

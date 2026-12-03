@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/security-sensor-getdeploymentaccesskey?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-07-23 -->
+<!-- Sitemap-Last-Modified: 2025-11-13 -->
 
 # sensor: getDeploymentAccessKey
 
 Namespace: microsoft.graph.security
 
 Get the deployment access key for Microsoft Defender for Identity that is required to install sensors associated with the workspace.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/fido2authenticationmethod-creationoptions?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2026-06-12 -->
+<!-- Sitemap-Last-Modified: 2026-11-21 -->
 
 # fido2AuthenticationMethod: creationOptions
 
@@ -14,6 +14,8 @@ This API applies a system-defined challenge timeout of 5 minutes. Unlike the bet
 This API has a [known issue](https://learn.microsoft.com/en-us/graph/known-issues#fido2-provisioning-api-requires-self-service-setup-to-be-enabled) that requires **Allow self-service setup** to be enabled in the FIDO2 authentication method policy.
 
 Self-service operations aren't currently supported.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

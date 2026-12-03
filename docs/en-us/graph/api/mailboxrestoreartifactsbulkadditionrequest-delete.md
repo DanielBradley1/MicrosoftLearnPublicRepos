@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/mailboxrestoreartifactsbulkadditionrequest-delete?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-05-28 -->
+<!-- Sitemap-Last-Modified: 2025-11-08 -->
 
 # Delete mailboxRestoreArtifactsBulkAdditionRequest
 
 Namespace: microsoft.graph
 
 Delete a [mailboxRestoreArtifactsBulkAdditionRequest](https://learn.microsoft.com/en-us/graph/api/resources/mailboxrestoreartifactsbulkadditionrequest?view=graph-rest-1.0) object associated with an [exchangeRestoreSession](https://learn.microsoft.com/en-us/graph/api/resources/exchangerestoresession?view=graph-rest-1.0).
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

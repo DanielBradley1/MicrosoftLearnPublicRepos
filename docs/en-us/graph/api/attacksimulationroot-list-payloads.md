@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/attacksimulationroot-list-payloads?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-07-24 -->
+<!-- Sitemap-Last-Modified: 2025-07-23 -->
 
 # List payloads
 
 Namespace: microsoft.graph
 
 Get a list of payloads for attack simulation campaigns. This operation expects the mandatory parameter **source** to filter and query the respective data source.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

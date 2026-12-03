@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/educationoutcome-update?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-08-20 -->
+<!-- Sitemap-Last-Modified: 2025-07-23 -->
 
 # Update educationOutcome
 
 Namespace: microsoft.graph
 
 Update the properties of an [educationOutcome](https://learn.microsoft.com/en-us/graph/api/resources/educationoutcome?view=graph-rest-1.0) object. Only teachers can perform this operation.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

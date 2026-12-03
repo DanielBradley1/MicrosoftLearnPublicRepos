@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/mailboxprotectionunitsbulkadditionjobs-get?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-06-03 -->
+<!-- Sitemap-Last-Modified: 2025-11-13 -->
 
 # Get mailboxProtectionUnitsBulkAdditionJob
 
 Namespace: microsoft.graph
 
 Get a [mailboxProtectionUnitsBulkAdditionJob](https://learn.microsoft.com/en-us/graph/api/resources/mailboxprotectionunitsbulkadditionjob?view=graph-rest-1.0) object by the ID associated with an [exchangeProtectionPolicy](https://learn.microsoft.com/en-us/graph/api/resources/exchangeprotectionpolicy?view=graph-rest-1.0).
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/associatedteaminfo-list?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-07-25 -->
+<!-- Sitemap-Last-Modified: 2026-06-19 -->
 
 # List associatedTeamInfo
 
@@ -9,6 +9,8 @@ Get the list of [teams](https://learn.microsoft.com/en-us/graph/api/resources/as
 
 - A [user](https://learn.microsoft.com/en-us/graph/api/resources/user?view=graph-rest-1.0) can be a direct member of a [team](https://learn.microsoft.com/en-us/graph/api/resources/team?view=graph-rest-1.0).
 - A [user](https://learn.microsoft.com/en-us/graph/api/resources/user?view=graph-rest-1.0) can be a member of a shared [channel](https://learn.microsoft.com/en-us/graph/api/resources/channel?view=graph-rest-1.0) that is hosted inside a [team](https://learn.microsoft.com/en-us/graph/api/resources/team?view=graph-rest-1.0).
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

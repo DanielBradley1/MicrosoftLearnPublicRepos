@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/printserviceendpoint-get?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-07-23 -->
+<!-- Sitemap-Last-Modified: 2025-11-13 -->
 
 # Get printServiceEndpoint
 
@@ -10,6 +10,8 @@ Retrieve the properties and relationships of a print service endpoint.
 Note
 
 In order to use the Universal Print service, the user or app's tenant must have an active Universal Print subscription.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

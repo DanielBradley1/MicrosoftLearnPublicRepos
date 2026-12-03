@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/chartseriescollection-itemat?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-07-23 -->
+<!-- Sitemap-Last-Modified: 2026-08-28 -->
 
 # ChartSeriesCollection: ItemAt
 
 Namespace: microsoft.graph
 
 Retrieves a series based on its position in the collection
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

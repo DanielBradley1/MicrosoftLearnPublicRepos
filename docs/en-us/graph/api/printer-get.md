@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/printer-get?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-04-05 -->
+<!-- Sitemap-Last-Modified: 2025-11-13 -->
 
 # Get printer
 
 Namespace: microsoft.graph
 
 Retrieve the properties and relationships of a [printer](https://learn.microsoft.com/en-us/graph/api/resources/printer?view=graph-rest-1.0) object.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

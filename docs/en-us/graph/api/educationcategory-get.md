@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/educationcategory-get?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-08-30 -->
+<!-- Sitemap-Last-Modified: 2025-07-23 -->
 
 # Get educationCategory
 
 Namespace: microsoft.graph
 
 Retrieve an [educationCategory](https://learn.microsoft.com/en-us/graph/api/resources/educationcategory?view=graph-rest-1.0) object. Only teachers, students, and applications with application permissions can perform this operation.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

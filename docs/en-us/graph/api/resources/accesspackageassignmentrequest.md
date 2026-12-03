@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/resources/accesspackageassignmentrequest?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2026-04-11 -->
+<!-- Sitemap-Last-Modified: 2026-11-24 -->
 
 # accessPackageAssignmentRequest resource type
 
@@ -30,6 +30,7 @@ In [Microsoft Entra Entitlement Management](https://learn.microsoft.com/en-us/gr
 | createdDateTime | DateTimeOffset | The Timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is `2014-01-01T00:00:00Z`. Read-only. Supports `$filter`. |
 | id | String | Read-only. |
 | justification | String | The requestor's supplied justification. |
+| parameters | [accessPackageAssignmentRequestParameters](https://learn.microsoft.com/en-us/graph/api/resources/accesspackageassignmentrequestparameters?view=graph-rest-1.0) | Additional parameters that control how the request is processed, such as bypassing the approval requirement configured on the access package policy. |
 | requestType | accessPackageRequestType | The type of the request. The possible values are: `notSpecified`, `userAdd`, `userUpdate`, `userRemove`, `adminAdd`, `adminUpdate`, `adminRemove`, `systemAdd`, `systemUpdate`, `systemRemove`, `onBehalfAdd` \(not supported\), `unknownFutureValue`. Use the `Prefer: include-unknown-enum-members` request header to get the following values in this [evolvable enum](https://learn.microsoft.com/en-us/graph/best-practices-concept#handling-future-members-in-evolvable-enumerations): `approverRemove`. Requests from the user have a **requestType** of `userAdd`, `userUpdate`, or `userRemove`. This property can't be changed once set. |
 | schedule | [entitlementManagementSchedule](https://learn.microsoft.com/en-us/graph/api/resources/entitlementmanagementschedule?view=graph-rest-1.0) | The range of dates that access is to be assigned to the requestor. This property can't be changed once set, but a new schedule for an assignment can be included in another `userUpdate` or `adminUpdate` assignment request. |
 | state | accessPackageRequestState | The state of the request. The possible values are: `submitted`, `pendingApproval`, `delivering`, `delivered`, `deliveryFailed`, `denied`, `scheduled`, `canceled`, `partiallyDelivered`, `unknownFutureValue`. Read-only. Supports `$filter` \(`eq`\). |
@@ -55,6 +56,7 @@ The following JSON representation shows the resource type.
   "id": "String (identifier)",
   "requestType": "String",
   "justification": "String",
+  "parameters": {"@odata.type": "microsoft.graph.accessPackageAssignmentRequestParameters"},
   "schedule": {
     "@odata.type": "microsoft.graph.entitlementManagementSchedule"
   },

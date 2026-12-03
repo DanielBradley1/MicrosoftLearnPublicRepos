@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/call-redirect?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-07-23 -->
+<!-- Sitemap-Last-Modified: 2026-06-06 -->
 
 # call: redirect
 
@@ -8,6 +8,8 @@ Namespace: microsoft.graph
 Redirect an incoming call that hasn't been [answered](https://learn.microsoft.com/en-us/graph/api/call-answer?view=graph-rest-1.0) or [rejected](https://learn.microsoft.com/en-us/graph/api/call-reject?view=graph-rest-1.0) yet. The terms "redirecting" and "forwarding" a call are used interchangeably.
 
 The bot is expected to redirect the call before the call times out. The current timeout value is 15 seconds.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/customdataprovidedresourceuploadsession-uploadfile?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2026-08-03 -->
+<!-- Sitemap-Last-Modified: 2026-08-12 -->
 
 # customDataProvidedResourceUploadSession: uploadFile
 
 Namespace: microsoft.graph
 
 Upload a file in a [customDataProvidedResourceUploadSession](https://learn.microsoft.com/en-us/graph/api/resources/customdataprovidedresourceuploadsession?view=graph-rest-1.0) created for an [accessPackageResource](https://learn.microsoft.com/en-us/graph/api/resources/accesspackageresource?view=graph-rest-1.0).
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

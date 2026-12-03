@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/educationassignment-get-rubric?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-08-01 -->
+<!-- Sitemap-Last-Modified: 2025-07-23 -->
 
 # Get educationRubric attached to educationAssignment
 
 Namespace: microsoft.graph
 
 Get the [educationRubric](https://learn.microsoft.com/en-us/graph/api/resources/educationrubric?view=graph-rest-1.0) object attached to an [educationAssignment](https://learn.microsoft.com/en-us/graph/api/resources/educationassignment?view=graph-rest-1.0), if one exists. Only teachers, students, and applications with application permissions can perform this operation.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

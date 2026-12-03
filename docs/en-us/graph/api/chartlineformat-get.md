@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/chartlineformat-get?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-04-08 -->
+<!-- Sitemap-Last-Modified: 2026-05-19 -->
 
 # Get ChartLineFormat
 
 Namespace: microsoft.graph
 
 Retrieve the properties and relationships of chartlineformat object.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

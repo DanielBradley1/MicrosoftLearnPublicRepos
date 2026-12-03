@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/educationsubmission-post-resources?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-05-21 -->
+<!-- Sitemap-Last-Modified: 2025-07-23 -->
 
 # Create educationSubmissionResource
 
@@ -14,6 +14,8 @@ To create a new file-based resource, upload the file to the resources folder ass
 Important
 
 Before you can upload an assignment resource, you must [set up the resources folder](https://learn.microsoft.com/en-us/graph/api/educationassignment-setupresourcesfolder?view=graph-rest-1.0) for the [educationAssignment](https://learn.microsoft.com/en-us/graph/api/resources/educationassignment?view=graph-rest-1.0) to upload the files to.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/educationuser-get-user?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-07-31 -->
+<!-- Sitemap-Last-Modified: 2026-05-14 -->
 
 # Get educationUser
 
@@ -8,6 +8,8 @@ Namespace: microsoft.graph
 Retrieve the simple directory **user** that corresponds to this **educationUser**.
 
 > **Note:** If the delegated token is used, members can only see information about their own schools. Use the `...v1.0/education/me/schools` resource in this case.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

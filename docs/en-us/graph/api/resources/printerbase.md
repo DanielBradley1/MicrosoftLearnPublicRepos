@@ -1,11 +1,11 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/resources/printerbase?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-12-03 -->
+<!-- Sitemap-Last-Modified: 2026-11-20 -->
 
 # printerBase resource type
 
 Namespace: microsoft.graph
 
-Represents the base type for the [printer](https://learn.microsoft.com/en-us/graph/api/resources/printer?view=graph-rest-1.0) and [printerShare](https://learn.microsoft.com/en-us/graph/api/resources/printershare?view=graph-rest-1.0) entity types. Inherits from [printerBase](https://learn.microsoft.com/en-us/graph/api/resources/printerbase?view=graph-rest-1.0).
+Represents the base type for the [printer](https://learn.microsoft.com/en-us/graph/api/resources/printer?view=graph-rest-1.0), [printerShare](https://learn.microsoft.com/en-us/graph/api/resources/printershare?view=graph-rest-1.0), and [pullPrintPrinter](https://learn.microsoft.com/en-us/graph/api/resources/pullprintprinter?view=graph-rest-1.0) entity types.
 
 ## Properties
 

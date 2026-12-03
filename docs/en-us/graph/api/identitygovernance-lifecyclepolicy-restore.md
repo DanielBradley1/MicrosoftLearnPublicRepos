@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/identitygovernance-lifecyclepolicy-restore?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2026-11-17 -->
+<!-- Sitemap-Last-Modified: 2026-11-24 -->
 
 # lifecyclePolicy: restore
 
@@ -19,21 +19,11 @@ This API is available in the following [national cloud deployments](https://lear
 
 Choose the permission or permissions marked as least privileged for this API. Use a higher privileged permission or permissions [only if your app requires it](https://learn.microsoft.com/en-us/graph/permissions-overview#best-practices-for-using-microsoft-graph-permissions). For details about delegated and application permissions, see [Permission types](https://learn.microsoft.com/en-us/graph/permissions-overview#permission-types). To learn more about these permissions, see the [permissions reference](https://learn.microsoft.com/en-us/graph/permissions-reference).
 
-### Agent identity policies
-
 | Permission type | Least privileged permissions | Higher privileged permissions |
 | :--- | :--- | :--- |
-| Delegated \(work or school account\) | LifecyclePolicies-AgentId.ReadWrite.All | Not available. |
+| Delegated \(work or school account\) | LifecyclePolicies-AgentId.ReadWrite.All | LifecyclePolicies-Guests.ReadWrite.All |
 | Delegated \(personal Microsoft account\) | Not supported. | Not supported. |
-| Application | LifecyclePolicies-AgentId.ReadWrite.All | Not available. |
-
-### Guest policies
-
-| Permission type | Least privileged permissions | Higher privileged permissions |
-| :--- | :--- | :--- |
-| Delegated \(work or school account\) | LifecyclePolicies-Guests.ReadWrite.All | Not available. |
-| Delegated \(personal Microsoft account\) | Not supported. | Not supported. |
-| Application | LifecyclePolicies-Guests.ReadWrite.All | Not available. |
+| Application | LifecyclePolicies-AgentId.ReadWrite.All | LifecyclePolicies-Guests.ReadWrite.All |
 
 Important
 

@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/learningcourseactivity-list?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-05-30 -->
+<!-- Sitemap-Last-Modified: 2025-11-13 -->
 
 # List learningCourseActivities
 
 Namespace: microsoft.graph
 
 Get a list of the [learningCourseActivity](https://learn.microsoft.com/en-us/graph/api/resources/learningcourseactivity?view=graph-rest-1.0) objects \(assigned or self-initiated\) for a user.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

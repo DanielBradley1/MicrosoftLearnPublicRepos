@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/ediscovery-tag-update?view=graph-rest-beta -->
-<!-- Sitemap-Last-Modified: 2024-06-25 -->
+<!-- Sitemap-Last-Modified: 2025-12-10 -->
 
 # Update tag
 
@@ -14,6 +14,8 @@ Caution
 The eDiscovery APIs in the microsoft.graph.eDiscovery subnamespace are deprecated. Use the new [eDiscovery APIs under microsoft.graph.security subnamespace](https://learn.microsoft.com/en-us/graph/api/resources/security-api-overview#ediscovery).
 
 Update the properties of a [tag](https://learn.microsoft.com/en-us/graph/api/resources/ediscovery-tag?view=graph-rest-beta) object.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

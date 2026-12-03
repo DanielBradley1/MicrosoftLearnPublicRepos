@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/printusagebyuser-get?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-04-05 -->
+<!-- Sitemap-Last-Modified: 2025-11-13 -->
 
 # Get printUsageByUser
 
 Namespace: microsoft.graph
 
 Retrieve a user's usage summary for a particular time period. For descriptions of each endpoint, see [printUsageByUser](https://learn.microsoft.com/en-us/graph/api/resources/printusagebyuser?view=graph-rest-1.0).
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

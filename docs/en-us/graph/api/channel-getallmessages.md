@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/channel-getallmessages?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2026-04-03 -->
+<!-- Sitemap-Last-Modified: 2026-09-05 -->
 
 # channel: getAllMessages
 
@@ -8,6 +8,8 @@ Namespace: microsoft.graph
 Retrieve [messages](https://learn.microsoft.com/en-us/graph/api/resources/chatmessage?view=graph-rest-1.0) across all [channels](https://learn.microsoft.com/en-us/graph/api/resources/channel?view=graph-rest-1.0) in a [team](https://learn.microsoft.com/en-us/graph/api/resources/team?view=graph-rest-1.0), including text, audio, and video conversations.
 
 To learn more about how to use the Microsoft Teams export APIs to export content, see [Export content with the Microsoft Teams export APIs](https://learn.microsoft.com/en-us/microsoftteams/export-teams-content).
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

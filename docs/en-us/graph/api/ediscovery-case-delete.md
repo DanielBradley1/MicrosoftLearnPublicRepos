@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/ediscovery-case-delete?view=graph-rest-beta -->
-<!-- Sitemap-Last-Modified: 2024-06-11 -->
+<!-- Sitemap-Last-Modified: 2025-12-10 -->
 
 # Delete case
 
@@ -14,6 +14,8 @@ Caution
 The eDiscovery APIs in the microsoft.graph.eDiscovery subnamespace are deprecated. Use the new [eDiscovery APIs under microsoft.graph.security subnamespace](https://learn.microsoft.com/en-us/graph/api/resources/security-api-overview#ediscovery).
 
 Delete a [case](https://learn.microsoft.com/en-us/graph/api/resources/ediscovery-case?view=graph-rest-beta) object.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

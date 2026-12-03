@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/sharedwithchannelteaminfo-get?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-07-23 -->
+<!-- Sitemap-Last-Modified: 2026-06-19 -->
 
 # Get sharedWithChannelTeamInfo
 
 Namespace: microsoft.graph
 
 Get a [team](https://learn.microsoft.com/en-us/graph/api/resources/sharedwithchannelteaminfo?view=graph-rest-1.0) that has been shared with a specified [channel](https://learn.microsoft.com/en-us/graph/api/resources/channel?view=graph-rest-1.0). This operation is allowed only for channels with a **membershipType** value of `shared`.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 

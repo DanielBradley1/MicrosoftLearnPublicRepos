@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/datapolicyoperation-get?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2024-07-31 -->
+<!-- Sitemap-Last-Modified: 2026-05-14 -->
 
 # Get dataPolicyOperation
 
 Namespace: microsoft.graph
 
 Retrieve the properties of a **dataPolicyOperation** object.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 
