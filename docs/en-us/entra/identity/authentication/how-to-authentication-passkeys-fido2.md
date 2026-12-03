@@ -272,7 +272,7 @@ Administrator provisioning of security keys is in preview. See [Microsoft Graph 
 
 ### Guest users
 
-Registration of passkey \(FIDO2\) credentials isn't supported for internal or external guest users, including B2B collaboration users in the resource tenant.
+Registration of passkey \(FIDO2\) credentials is supported for internal guest users. Registration isn't supported for external users in the resource tenant.
 
 ### UPN changes
 

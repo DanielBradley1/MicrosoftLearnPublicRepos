@@ -77,7 +77,9 @@ Azure AD B2C is out of scope and isn't affected. For Microsoft Entra External ID
 
 ## When will passkey support be available for B2B users?
 
-Passkey support for B2B users and internal guest users is planned to be available by the end of calendar year 2026. These users are included in the scope of the retirement of Microsoft-provided SMS and voice authentication.
+Passkey \(FIDO2\) registration and authentication are generally available for internal guest users. Passkey support for B2B external users \(guests and members\) is planned to be available in Q1 of calendar year 2027.
+
+These users are included in the scope of the retirement of Microsoft-provided SMS and voice authentication.
 
 External users follow the July 1, 2027 retirement date. Internal guest users still follow the February 1, 2027 retirement date.
 

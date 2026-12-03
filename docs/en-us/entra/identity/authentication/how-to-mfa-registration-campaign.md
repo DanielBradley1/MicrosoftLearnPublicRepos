@@ -511,7 +511,11 @@ No. The nudge works only for users who are doing MFA by using Microsoft Entra MF
 
 ### Are guest users in my tenant nudged?
 
-They're nudged if they're included in a registration campaign for Authenticator. They're not nudged if they're included in a registration campaign for passkeys because passkey support for guest users isn't currently available.
+Guest users are nudged if they're included in a registration campaign for Authenticator and meet its eligibility requirements.
+
+Internal guest users whose credentials are managed in the tenant can also be nudged to register a passkey \(FIDO2\). They must be included in the campaign, enabled for **Passkey \(FIDO2\)** in the Authentication methods policy, and meet the campaign's other eligibility requirements.
+
+External users aren't nudged to register a passkey in the resource tenant because passkey support for external users isn't currently available.
 
 ### What if the user closes the browser?
 

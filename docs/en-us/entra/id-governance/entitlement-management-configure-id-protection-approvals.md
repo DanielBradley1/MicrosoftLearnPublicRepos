@@ -7,11 +7,19 @@ Making sure risky users don’t gain access to sensitive resources is an importa
 
 ## License requirements
 
-Using this feature requires Microsoft Entra ID Governance or Microsoft Entra Suite licenses. To find the right license for your requirements, see [Microsoft Entra ID Governance licensing fundamentals](https://learn.microsoft.com/en-us/entra/id-governance/licensing-fundamentals).
+This feature requires one of the following license combinations:
+
+- Microsoft Entra Suite or Microsoft 365 E7, with the prerequisites for the selected offering.
+- Both Microsoft Entra ID P2 \(required for Microsoft Entra ID Protection user risk signals\) and Microsoft Entra ID Governance.
+
+Note
+
+If a tenant enables this setting and later no longer has Microsoft Entra ID P2, user risk can't be evaluated and the risk-based approval stage won't be added to requests. Requests then follow the standard access package approval policy.
 
 ## Prerequisites
 
-To use ID-protection with Entitlement management, you must first [deploy ID protection](https://learn.microsoft.com/en-us/entra/id-protection/how-to-deploy-identity-protection).
+- [Microsoft Entra ID Protection deployed](https://learn.microsoft.com/en-us/entra/id-protection/how-to-deploy-identity-protection) and user risk detection active.
+- At least one user assigned the [Security Administrator](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference#security-administrator) role to review requests from risky users.
 
 ## How risk-based approvals work
 

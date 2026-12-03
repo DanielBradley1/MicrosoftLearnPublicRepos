@@ -362,7 +362,11 @@ Microsoft includes `x509` in the `amr` claim for both single-factor Certificate-
 
 Note
 
-The `amr` claim is sent by default for Salesforce applications, so no configuration change is required for those apps. For all other SAML applications, the application administrator must add the optional `amr` claim with the `include_granular_amr` additional property to the app registration to request AMR claims. The `multipleauthn` and `mfa` values are emitted only when the user has completed MFA.
+Microsoft Entra ID automatically includes detailed granular authentication information when it issues SAML assertions for the Salesforce and Salesforce Sandbox gallery apps. For other Salesforce integrations, Microsoft Entra ID can also recognize the app by its **Identifier \(Entity ID\)** if the identifier uses HTTPS and its hostname ends in `.my.salesforce.com`, such as `https://contoso.my.salesforce.com`. Microsoft Entra ID doesn't use the **Reply URL \(Assertion Consumer Service URL\)** or the **Sign-on URL** for this check.
+
+If your SAML integration doesn't receive this information automatically, open the application manifest for its app registration. Under `optionalClaims.saml2Token`, add or update the `amr` claim and include `include_granular_amr` in the claim's `additionalProperties` array. Preserve any existing optional claims. For a manifest example, see [Configure granular AMR values for a SAML application](https://learn.microsoft.com/en-us/entra/identity-platform/optional-claims#configure-granular-amr-values-for-a-saml-application).
+
+The `multipleauthn` and `mfa` values are emitted only when the user has completed MFA.
 
 Note
 

@@ -122,6 +122,14 @@ Yes. By default, guest objects aren't visible in your organization's global addr
 
 If a guest user accepts your invitation and they later change their email address, the new email doesn't automatically sync to the guest user object in your directory. The mail property is created via [Microsoft Graph API](https://learn.microsoft.com/en-us/graph/api/resources/user). You can update the mail property via the Microsoft Graph API, the Exchange admin center, or [Exchange Online PowerShell](https://learn.microsoft.com/en-us/powershell/module/exchange/set-mailuser). The change is reflected in the Microsoft Entra guest user object.
 
+## Passkeys for internal guest users
+
+Passkey \(FIDO2\) registration and authentication are generally available for internal guest users. These users have **UserType** set to **Guest**, and their credentials are managed in your Microsoft Entra tenant.
+
+To use passkeys, internal guest users must be enabled for **Passkey \(FIDO2\)** in the Authentication methods policy and meet the applicable registration requirements. For setup instructions and requirements, see [Enable passkeys \(FIDO2\) for your organization](https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-authentication-passkeys-fido2).
+
+External users, whether guests or members, currently can't register passkeys in the resource tenant—the tenant hosting the apps and resources they access.
+
 ## Related content
 
 - [B2B collaboration for hybrid organizations](https://learn.microsoft.com/en-us/entra/external-id/hybrid-organizations)

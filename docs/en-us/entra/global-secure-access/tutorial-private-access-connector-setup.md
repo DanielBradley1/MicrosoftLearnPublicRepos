@@ -56,7 +56,7 @@ You need both components before proceeding: \(1\) a connector server and \(2\) a
 
    - You can launch of the Connector Diagnostics from the system tray or directly from `C:/Program Files/Microsoft Entra Private Network Connector/ConnectorDiagnosticsTool.exe`.
 
-![Screenshot that shows connector health check results with successful connectivity.](https://learn.microsoft.com/en-us/entra/global-secure-access/media/tutorial-private-access-connector-setup/connector-health-check.png)
+[![Screenshot of the Connector Diagnostics Health Check tab showing that all eight checks passed.](https://learn.microsoft.com/en-us/entra/global-secure-access/media/tutorial-private-access-connector-setup/connector-health-check.png)](https://learn.microsoft.com/en-us/entra/global-secure-access/media/tutorial-private-access-connector-setup/connector-health-check.png#lightbox)
 
 ### Step 3: Verify connector registration in the Microsoft Entra admin center
 

@@ -71,6 +71,10 @@ Note
 
 You might notice that some of the additional requestor information has pre-populated values. This generally occurs if your account already has attribute information set, either from a previous request or other process. These values can be editable or not depending on the settings of the policy selected.
 
+## Request an extension
+
+If the access package policy allows extensions, you can request an extension only during the 14 days before your access package assignment expires. You can't request an extension earlier than this.
+
 ## Resubmit a request
 
 When you request access to an access package, your request might be denied or your request might expire if approvers don't respond in time. If you need access, you can try again and resubmit your request. The following procedure explains how to resubmit an access request:

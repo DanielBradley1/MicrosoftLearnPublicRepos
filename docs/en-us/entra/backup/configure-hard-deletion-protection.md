@@ -22,7 +22,7 @@ If you enable protection unintentionally, soft delete the object and wait seven 
 
 Hard Deletion Protection supports:
 
-- Users \(on-premises synchronized users aren't supported\).
+- Users.
 - Cloud-only groups.
 - Applications.
 - Service principals.

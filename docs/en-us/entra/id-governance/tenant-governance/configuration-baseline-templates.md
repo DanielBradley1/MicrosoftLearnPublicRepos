@@ -9,8 +9,6 @@ Configuration management supports operations in the home tenant and in other ten
 
 The **Templates** page separates configuration baseline templates from governance policy templates and shows each baseline template's version.
 
-[![Screenshot of configuration baseline templates with descriptions and version numbers.](https://learn.microsoft.com/en-us/entra/id-governance/media/tenant-governance-configuration-management/configuration-baseline-templates.png)](https://learn.microsoft.com/en-us/entra/id-governance/media/tenant-governance-configuration-management/configuration-baseline-templates.png#lightbox)
-
 ## Templates, baselines, and snapshots
 
 A baseline is the JSON definition of resources and their expected property values. A snapshot captures actual resource settings at a point in time. A template lets you reuse a reviewed baseline when you create monitors or deployments.
