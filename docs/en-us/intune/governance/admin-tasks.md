@@ -7,7 +7,6 @@ In the Microsoft Intune admin center, the **admin tasks** node provides a centra
 
 Admin tasks supports tasks from the following Intune capabilities:
 
-- [Device Offboarding tasks](https://learn.microsoft.com/en-us/intune/copilot/agents/device-offboarding-agent) - Found in the admin center at *Agents > Device Offboarding Agent*.
 - [Endpoint Privilege Management file elevation requests](https://learn.microsoft.com/en-us/intune/epm/manage-support-approvals#manage-pending-elevation-requests) – Found in the admin center at *Endpoint security > Endpoint Privilege Management*.
 - [Microsoft Defender security tasks](https://learn.microsoft.com/en-us/intune/device-security/microsoft-defender/remediate-vulnerabilities#work-with-security-tasks) - Found in the admin center at *Endpoint security > Security Tasks*.
 - [Multi Admin Approval requests](https://learn.microsoft.com/en-us/intune/fundamentals/role-based-access-control/multi-admin-approval#approve-requests) - Found in the admin center at *Tenant administration > Multi Admin Approval*.
@@ -20,7 +19,6 @@ Access to tasks in the admin tasks node is based on your Intune role-based acces
 
 When viewing Admin tasks, you can only see and manage tasks permitted by your assigned roles within the task's original source node. For RBAC requirements and related prerequisites specific to each capability, see:
 
-- [Device Offboarding tasks](https://learn.microsoft.com/en-us/intune/copilot/agents/device-offboarding-agent#prerequisites)
 - [Endpoint Privilege Management file elevation requests](https://learn.microsoft.com/en-us/intune/epm/manage-support-approvals#rbac-permissions-for-elevation-requests)
 - [Microsoft Defender security tasks](https://learn.microsoft.com/en-us/intune/device-security/microsoft-defender/remediate-vulnerabilities#prerequisites)
 - [Multi Admin Approval requests](https://learn.microsoft.com/en-us/intune/fundamentals/role-based-access-control/multi-admin-approval#prerequisites-for-access-policies-and-approvers)
@@ -61,4 +59,3 @@ Tasks are removed from this view when they are removed from their source node.
 - [Use Endpoint Privilege Management with Microsoft Intune](https://learn.microsoft.com/en-us/intune/epm/overview)
 - [Microsoft Defender security tasks](https://learn.microsoft.com/en-us/intune/device-security/microsoft-defender/remediate-vulnerabilities)
 - [Use Multi Admin Approval in Intune](https://learn.microsoft.com/en-us/intune/fundamentals/role-based-access-control/multi-admin-approval)
-- [Device Offboarding Agent](https://learn.microsoft.com/en-us/intune/copilot/agents/device-offboarding-agent)

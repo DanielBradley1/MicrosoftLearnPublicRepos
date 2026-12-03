@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/intune/app-management/deployment/manage-vpp-apple -->
-<!-- Sitemap-Last-Modified: 2026-04-14 -->
+<!-- Sitemap-Last-Modified: 2026-10-29 -->
 
 # How to Manage iOS and macOS Apps Purchased Through Apple Business Manager with Microsoft Intune
 
@@ -27,7 +27,7 @@ Purchased apps can be assigned to groups using two types of licenses that Apple 
 
 Note
 
-Device-licensed VPP apps must be installed and updated through the MDM channel only. Users can't go the store directly to manually install or update a VPP app.
+Device-licensed VPP apps must be installed and updated through device management. Users can't use the App Store directly to manually install or update a VPP app.
 
 | Action | Device Licensing | User Licensing |
 | --- | --- | --- |
@@ -123,10 +123,6 @@ Migrate existing purchased VPP content and tokens to Apps and Books in Apple Bus
    - **Take control of token from another MDM** - Setting this option to **yes** allows the token to be reassigned to Intune from another MDM solution.
    - **Country/Region** - Select the VPP country/region store. Intune synchronizes VPP apps for all locales from the specified VPP country/region store.
    - **Management type** - Select MDM \(default\) or DDM to choose how the app is managed on the device. Declarative Device Management \(DDM\) uses Apple's policy-based management model for app deployment and configuration on devices running iOS/iPadOS 18 and later. DDM provides efficient app delivery, real-time app status reporting, and expanded app attribute options for per-app associated domains. For devices running earlier versions of iOS/iPadOS, select MDM.
-
-     Note
-
-     DDM doesn't yet support available app assignments, setting DDM as the management type will only allow for VPP apps to be assigned as Required or Uninstall. Do not re-upload a token with existing available app assignments as these will be lost.
 
      Warning
 
@@ -327,7 +323,11 @@ No. This will cause existing available app assignments to be lost. We recommend 
 
 ### What's available in DDM vs. MDM apps?
 
-DDM apps include near real time app status reporting along with new settings for managing automatic app updates, controlling downloads over cellular, among many others. You should continue to use MDM for managing apps assigned as available and for those that rely on app configuration policies, until these workloads are available for DDM apps.
+DDM apps include near real time app status reporting along with new settings for managing automatic app updates, controlling downloads over cellular, among many others. The iOS/iPadOS Company Portal app supports both VPP and line-of-business \(LOB\) apps managed through DDM and assigned as **Available for enrolled devices**. Continue to use MDM for apps that rely on Intune app configuration policies.
+
+Important
+
+The iOS/iPadOS Company Portal app itself must be configured as a DDM-managed app to display available DDM app assignments. This requirement applies to both VPP and line-of-business \(LOB\) apps.
 
 ## Next steps
 

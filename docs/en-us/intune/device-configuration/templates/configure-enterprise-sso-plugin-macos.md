@@ -14,22 +14,22 @@ This feature applies to:
 
 - macOS
 
-  For iOS/iPadOS, go to [Use the Microsoft Enterprise SSO plug-in on iOS/iPadOS devices](https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/configure-enterprise-sso-plugin-ios).
+  For iOS/iPadOS, see [Use the Microsoft Enterprise SSO plug-in on iOS/iPadOS devices](https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/configure-enterprise-sso-plugin-ios).
 
 On macOS devices, you can configure SSO app extension settings in two places in Intune:
 
-- **Device features template** \(**this article**\) - This option configures only the SSO app extension and uses your MDM provider, like Intune, to deploy the settings to devices.
+- **Device features template** \(**this article**\). This option configures only the SSO app extension and uses your MDM provider, like Intune, to deploy the settings to devices.
 
   Use this article if you only want to configure the SSO app extension settings and don't want to also configure Platform SSO.
-- **[Settings Catalog](https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/configure-platform-sso-macos)** - This option configures Platform SSO and the SSO app extension together. You use Intune to deploy the settings to your devices.
+- **[Settings Catalog](https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/configure-platform-sso-macos)**. This option configures Platform SSO and the SSO app extension together. Use Intune to deploy the settings to your devices.
 
-  Use the settings catalog settings if you want to configure both the Platform SSO and SSO app extension settings. For more information, go to [Configure platform SSO for macOS devices in Microsoft Intune](https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/configure-platform-sso-macos).
+  Use the settings catalog settings if you want to configure both the Platform SSO and SSO app extension settings. For more information, see [Configure platform SSO for macOS devices in Microsoft Intune](https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/configure-platform-sso-macos).
 
-For an overview of your SSO options on Apple devices, go to [SSO overview and options for Apple devices in Microsoft Intune](https://learn.microsoft.com/en-us/intune/device-configuration/enterprise-sso-plugin).
+For more information, see [SSO overview and options for Apple devices in Microsoft Intune](https://learn.microsoft.com/en-us/intune/device-configuration/enterprise-sso-plugin).
 
-This article shows how to create an SSO app extension configuration policy for macOS Apple devices with Intune, Jamf Pro, and other MDM solutions.
+This article shows you how to create an SSO app extension configuration policy for macOS Apple devices with Intune, Jamf Pro, and other MDM solutions.
 
-If you want to configure Platform SSO and SSO app extension settings together, then go to [Configure platform SSO for macOS devices in Microsoft Intune](https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/configure-platform-sso-macos).
+If you want to configure Platform SSO and SSO app extension settings together, see [Configure platform SSO for macOS devices in Microsoft Intune](https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/configure-platform-sso-macos).
 
 ## App support
 
@@ -57,21 +57,21 @@ To use the Microsoft Enterprise SSO plug-in on macOS devices:
 - [Other MDMs](#tabpanel_1_prereq-other-mdm)
 
 - The device is MDM managed by Intune.
-- The device must support the plug-in:
+- The device supports the plug-in:
 
   - macOS 10.15 and newer
 
-- The Microsoft Company Portal app must be installed and configured on the device.
+- The Microsoft Company Portal app is installed and configured on the device.
 - The Enterprise SSO plug-in requirements are configured, including the [Apple network configuration URLs](https://learn.microsoft.com/en-us/entra/identity-platform/apple-sso-plugin#requirements).
 
 - The device is managed by Jamf Pro.
-- The device must support the plug-in:
+- The device supports the plug-in:
 
   - macOS 10.15 and newer
 
-- The Microsoft Company Portal app must be installed on the device.
+- The Microsoft Company Portal app is installed on the device.
 
-  Users can install the Company Portal app manually. Or, admins can deploy the app using Jamf Pro. For a list of options on how to install the Company Portal app, go to [Package Management - Adding a Package to Jamf Admin](https://learn.jamf.com/bundle/jamf-pro-documentation-current/page/Package_Management.html#ariaid-title4) \(opens Jamf Pro's web site\).
+  Users can install the Company Portal app manually. Or, admins can deploy the app by using Jamf Pro. For options on how to install, see [Package Management - Adding a Package to Jamf Admin](https://learn.jamf.com/bundle/jamf-pro-documentation-current/page/Package_Management.html#ariaid-title4) \(opens Jamf Pro's web site\).
 
   Note
 
@@ -79,18 +79,18 @@ To use the Microsoft Enterprise SSO plug-in on macOS devices:
 - The Enterprise SSO plug-in requirements are configured, including the [Apple network configuration URLs](https://learn.microsoft.com/en-us/entra/identity-platform/apple-sso-plugin#requirements).
 
 - The device is managed by a mobile device management \(MDM\) provider solution.
-- The MDM solution must support configuring the [Single Sign-on MDM payload settings for Apple devices](https://support.apple.com/guide/deployment/extensible-single-sign-on-payload-settings-depfd9cdf845/web) \(opens Apple's web site\) with a device policy.
-- The device must support the plug-in:
+- The MDM solution supports configuring the [Single Sign-on MDM payload settings for Apple devices](https://support.apple.com/guide/deployment/extensible-single-sign-on-payload-settings-depfd9cdf845/web) \(opens Apple's web site\) with a device policy.
+- The device supports the plug-in:
 
   - macOS 10.15 and newer
 
-- The Microsoft Company Portal app must be installed on the device.
+- The Microsoft Company Portal app is installed on the device.
 
-  Users can install the Company Portal app manually. Or, admins can deploy the app using an MDM policy. You can [download the Company Portal app installer package](https://go.microsoft.com/fwlink/?linkid=853070).
+  Users can install the Company Portal app manually. Or, admins can deploy the app by using an MDM policy. You can [download the Company Portal app installer package](https://go.microsoft.com/fwlink/?linkid=853070).
 
   Note
 
-  On macOS devices, Apple requires the Company Portal app be installed. Users don't need to use or configure the Company Portal app, it just needs to be installed on the device.
+  On macOS devices, Apple requires the Company Portal app be installed. Users don't need to use or configure the Company Portal app. It just needs to be installed on the device.
 - The Enterprise SSO plug-in requirements are configured, including the [Apple network configuration URLs](https://learn.microsoft.com/en-us/entra/identity-platform/apple-sso-plugin#requirements).
 
 ## Microsoft Enterprise SSO plug-in vs. Kerberos SSO extension
@@ -101,18 +101,16 @@ The Microsoft Enterprise SSO plug-in uses the **SSO** Payload Type with **Redire
 
 To determine the correct SSO extension type for your scenario, use the following table:
 
----
-
 | Microsoft Enterprise SSO plug-in for Apple Devices | Single sign-on app extension with Kerberos |
 | --- | --- |
 | Uses the **Microsoft Entra ID** SSO app extension type | Uses the **Kerberos** SSO app extension type |
 | Supports the following apps:  <br>- Microsoft 365  <br>- Apps, websites or services integrated with Microsoft Entra ID | Supports the following apps:  <br>- Apps, websites or services integrated with AD  <br>  <br> |
 
-For more information on the SSO app extension, go to [SSO overview and options for Apple devices in Microsoft Intune](https://learn.microsoft.com/en-us/intune/device-configuration/enterprise-sso-plugin).
+For more information about the SSO app extension, see [SSO overview and options for Apple devices in Microsoft Intune](https://learn.microsoft.com/en-us/intune/device-configuration/enterprise-sso-plugin).
 
 ## Create a single sign-on app extension configuration policy
 
-This section shows how to create an SSO app extension policy. For information on platform SSO, go to [Configure platform SSO for macOS devices in Microsoft Intune](https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/configure-platform-sso-macos).
+This section shows you how to create an SSO app extension policy. For more information, see [Configure platform SSO for macOS devices in Microsoft Intune](https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/configure-platform-sso-macos).
 
 - [Intune](#tabpanel_2_create-profile-intune)
 - [Jamf Pro](#tabpanel_2_create-profile-jamf-pro)
@@ -129,7 +127,7 @@ In the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2
 
 4. Select **Create**:
 
-   ![Screenshot that shows how to create a device features configuration profile for macOS in Intune.](https://learn.microsoft.com/en-us/intune/device-configuration/media/enterprise-sso-plugin/macos-create-device-features.png)
+   [![Screenshot that shows how to create a device features configuration profile for macOS in Intune.](https://learn.microsoft.com/en-us/intune/device-configuration/media/enterprise-sso-plugin/macos-create-device-features.png)](https://learn.microsoft.com/en-us/intune/device-configuration/media/enterprise-sso-plugin/macos-create-device-features.png#lightbox)
 5. In **Basics**, enter the following properties:
 
    - **Name**: Enter a descriptive name for the policy. Name your policies so you can easily identify them later. For example, a good policy name is **macOS-SSO app extension**.
@@ -140,9 +138,9 @@ In the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2
 
    - **SSO app extension type**: Select **Microsoft Entra ID**:
 
-     ![Screenshot that shows the SSO app extension type and Microsoft Entra ID for macOS in Intune](https://learn.microsoft.com/en-us/intune/device-configuration/media/enterprise-sso-plugin/macos-device-features-sso-extension-type.png)
-   - **App bundle ID**: Enter a list of bundle IDs for apps that don't support MSAL **and** are allowed to use SSO. For more information, go to [Applications that don't use MSAL](https://learn.microsoft.com/en-us/entra/identity-platform/apple-sso-plugin#enable-sso-for-apps-that-dont-use-a-microsoft-identity-platform-library).
-   - **Additional configuration**: To customize the end user experience, you can add the following properties. These properties are the default values used by the SSO app extension, but they can be customized for your organization needs:
+     [![Screenshot that shows the SSO app extension type and Microsoft Entra ID for macOS in Intune](https://learn.microsoft.com/en-us/intune/device-configuration/media/enterprise-sso-plugin/macos-device-features-sso-extension-type.png)](https://learn.microsoft.com/en-us/intune/device-configuration/media/enterprise-sso-plugin/macos-device-features-sso-extension-type.png#lightbox)
+   - **App bundle ID**: Enter a list of bundle IDs for apps that don't support MSAL *and* are allowed to use SSO. For more information, see [Applications that don't use MSAL](https://learn.microsoft.com/en-us/entra/identity-platform/apple-sso-plugin#enable-sso-for-apps-that-dont-use-a-microsoft-identity-platform-library).
+   - **Additional configuration**: To customize the end user experience, add the following properties. These properties are the default values used by the SSO app extension. You can customize them for your needs:
      | Key | Type | Description |
      | --- | --- | --- |
      | **AppPrefixAllowList** | String | **Recommended value**: `com.microsoft.,com.apple.`  <br>  <br>Enter a list of prefixes for apps that don't support MSAL **and** are allowed to use SSO. For example, enter `com.microsoft.,com.apple.` to allow all Microsoft and Apple apps.  <br>  <br>Be sure these apps [meet the allowlist requirements](https://learn.microsoft.com/en-us/entra/identity-platform/apple-sso-plugin#enable-sso-for-apps-that-dont-use-msal). |
@@ -156,31 +154,31 @@ In the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2
      For more information on these properties, and other properties you can configure, go to [Microsoft Enterprise SSO plug-in for Apple devices](https://learn.microsoft.com/en-us/entra/identity-platform/apple-sso-plugin#more-configuration-options).
 
 
-     When you're done configuring the recommended settings, the settings look similar to the following values in your Intune configuration profile:
+     When you finish configuring the recommended settings, the settings look similar to the following values in your Intune configuration profile:
 
 
      ![Screenshot that shows the end user experience configuration options for the Enterprise SSO app extension plug-in on macOS devices in Microsoft Intune.](https://learn.microsoft.com/en-us/intune/device-configuration/media/enterprise-sso-plugin/macos-sso-extension-additional-configuration.png)
 
-8. Continue creating the profile, and assign the profile to the users or groups that receive these settings. For the specific steps, go to [Create the profile](https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-device-features-apple#create-the-profile).
+8. Continue creating the profile, and assign the profile to the users or groups that receive these settings. See [Create the profile](https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-device-features-apple#create-the-profile).
 
-   For guidance on assigning profiles, go to [Assign user and device profiles](https://learn.microsoft.com/en-us/intune/device-configuration/assign-device-profile).
+   For guidance on assigning profiles, see [Assign user and device profiles](https://learn.microsoft.com/en-us/intune/device-configuration/assign-device-profile).
 
-When the policy is ready, you assign the policy to your users. Microsoft recommends you assign the policy when the device enrolls in Intune. But, it can be assigned at any time, including on existing devices. When the device checks in with the Intune service, it receives this profile. For more information, go to [Policy refresh intervals](https://learn.microsoft.com/en-us/intune/device-configuration/troubleshoot-device-profiles#policy-refresh-intervals).
+When the policy is ready, assign the policy to your users. You can assign the policy at any time, including on existing devices. We recommend you assign the policy when the device enrolls in Intune. When the device checks in with the Intune service, it receives this profile. For more information, see [Policy refresh intervals](https://learn.microsoft.com/en-us/intune/device-configuration/troubleshoot-device-profiles#policy-refresh-intervals).
 
-To check that the profile deployed correctly, in the Intune admin center, go to **Devices** > **Manage devices** > **Configuration** > select the profile you created and generate a report:
+To check that the profile deployed correctly, in the Intune admin center, go to **Devices** > **Manage devices** > **Configuration**, and then select the profile you created and generate a report:
 
 ![Screenshot that shows the macOS device configuration profile deployment report in Microsoft Intune.](https://learn.microsoft.com/en-us/intune/device-configuration/media/enterprise-sso-plugin/macos-enterprise-sso-profile-report.png)
 
-In the Jamf Pro portal, you create a Computer configuration profile. This profile includes the settings to configure the SSO app extension on devices.
+In the Jamf Pro portal, create a Computer configuration profile. This profile includes the settings to configure the SSO app extension on devices.
 
 1. Sign in to the Jamf Pro portal.
 2. To create a macOS profile, select **Computers** > **Configuration profiles** > **New**:
 
-   ![Screenshot that shows the Jamf Pro portal and how to create a configuration profile for macOS devices.](https://learn.microsoft.com/en-us/intune/device-configuration/media/enterprise-sso-plugin/jamf-pro-configuration-profiles.png)
+   [![Screenshot that shows the Jamf Pro portal and how to create a configuration profile for macOS devices.](https://learn.microsoft.com/en-us/intune/device-configuration/media/enterprise-sso-plugin/jamf-pro-configuration-profiles.png)](https://learn.microsoft.com/en-us/intune/device-configuration/media/enterprise-sso-plugin/jamf-pro-configuration-profiles.png#lightbox)
 3. In **Name**, enter a descriptive name for the policy. Name your policies so you can easily identify them later. For example, a good policy name is: **macOS-Microsoft Enterprise SSO plug-in**.
-4. In the **Options** column, scroll down and select **Single Sign-On Extensions** > **Add**:
+4. In the **Options** column, scroll down and select **Single Sign-On Extensions** > **Add**.
 
-   ![Screenshot that shows the Jamf Pro portal. Select the configuration profiles SSO option and select add for macOS devices.](https://learn.microsoft.com/en-us/intune/device-configuration/media/enterprise-sso-plugin/sso-extension-creation.png)
+   [![Screenshot that shows the Jamf Pro portal. Select the configuration profiles SSO option and select add for macOS devices.](https://learn.microsoft.com/en-us/intune/device-configuration/media/enterprise-sso-plugin/sso-extension-creation.png)](https://learn.microsoft.com/en-us/intune/device-configuration/media/enterprise-sso-plugin/sso-extension-creation.png#lightbox)
 5. Enter the following properties:
 
    - **Payload Type**: Select **SSO**.
@@ -198,12 +196,12 @@ In the Jamf Pro portal, you create a Computer configuration profile. This profil
      - `https://login-us.microsoftonline.com`
 
 
-   ![Screenshot that shows the Jamf Pro portal and the payload type, extension identifier, team identifier, and SSO type settings for macOS devices.](https://learn.microsoft.com/en-us/intune/device-configuration/media/enterprise-sso-plugin/sso-extension-basic-settings-1.png)
+   [![Screenshot that shows the Jamf Pro portal and the payload type, extension identifier, team identifier, and SSO type settings for macOS devices.](https://learn.microsoft.com/en-us/intune/device-configuration/media/enterprise-sso-plugin/sso-extension-basic-settings-1.png)](https://learn.microsoft.com/en-us/intune/device-configuration/media/enterprise-sso-plugin/sso-extension-basic-settings-1.png#lightbox)
 
 
-   ![Screenshot that shows the Jamf Pro portal and the SSO URLs for macOS devices.](https://learn.microsoft.com/en-us/intune/device-configuration/media/enterprise-sso-plugin/sso-extension-basic-settings-2.png)
+   [![Screenshot that shows the Jamf Pro portal and the SSO URLs for macOS devices.](https://learn.microsoft.com/en-us/intune/device-configuration/media/enterprise-sso-plugin/sso-extension-basic-settings-2.png)](https://learn.microsoft.com/en-us/intune/device-configuration/media/enterprise-sso-plugin/sso-extension-basic-settings-2.png#lightbox)
 
-6. In **Custom Configuration**, you define other required properties. Jamf Pro requires that these properties are configured using an uploaded PLIST file. To see the full list of configurable properties, go to [Microsoft Enterprise SSO plug-in for Apple devices documentation](https://learn.microsoft.com/en-us/entra/identity-platform/apple-sso-plugin#manual-configuration-for-other-mdm-services).
+6. In **Custom Configuration**, define other required properties. Jamf Pro requires that you configure these properties by uploading a PLIST file. To see the configurable properties, see [Microsoft Enterprise SSO plug-in for Apple devices documentation](https://learn.microsoft.com/en-us/entra/identity-platform/apple-sso-plugin#manual-configuration-for-other-mdm-services).
 
    The following example is a recommended PLIST file that meets the needs of most organizations:
 
@@ -222,10 +220,10 @@ In the Jamf Pro portal, you create a Computer configuration profile. This profil
    ```
 
 
-   ![Screenshot that shows a sample custom configuration with a PLIST file for Jamf Pro.](https://learn.microsoft.com/en-us/intune/device-configuration/media/enterprise-sso-plugin/sso-extension-custom-configuration-plist.png)
+   [![Screenshot that shows a sample custom configuration with a PLIST file for Jamf Pro.](https://learn.microsoft.com/en-us/intune/device-configuration/media/enterprise-sso-plugin/sso-extension-custom-configuration-plist.png)](https://learn.microsoft.com/en-us/intune/device-configuration/media/enterprise-sso-plugin/sso-extension-custom-configuration-plist.png#lightbox)
 
 
-   These PLIST settings configure the following SSO Extension options. These properties are the default values used by the SSO app extension, but they can be customized for your organization needs:
+   These PLIST settings configure the following SSO Extension options. These properties are the default values used by the SSO app extension. You can customize them for your needs:
 
 
    | Key | Type | Description |
@@ -239,14 +237,14 @@ In the Jamf Pro portal, you create a Computer configuration profile. This profil
 
    For more information on these properties, and other properties you can configure, go to [Microsoft Enterprise SSO plug-in for Apple devices](https://learn.microsoft.com/en-us/entra/identity-platform/apple-sso-plugin#more-configuration-options).
 
-7. Select the **Scope** tab. Enter the computers or devices that should be targeted to receive the SSO Extension MDM profile.
+7. Select the **Scope** tab. Enter the computers or devices that should receive the SSO Extension MDM profile.
 8. Select **Save**.
 
 When the device checks in with the Jamf Pro service, it receives this profile.
 
 Tip
 
-If you use Jamf Connect, it is recommended that you follow the [latest Jamf guidance on integrating Jamf Connect with Microsoft Entra ID](https://learn.jamf.com/bundle/jamf-connect-documentation-current/page/Jamf_Connect_and_Microsoft_Conditional_Access.html) \(opens Jamf Pro's web site\). The recommended integration pattern ensures that Jamf Connect works properly with your Conditional Access policies and Microsoft Entra ID Protection.
+If you use Jamf Connect, follow the [latest Jamf guidance on integrating Jamf Connect with Microsoft Entra ID](https://learn.jamf.com/bundle/jamf-connect-documentation-current/page/Jamf_Connect_and_Microsoft_Conditional_Access.html) \(opens Jamf Pro's web site\). The recommended integration pattern ensures that Jamf Connect works properly with your Conditional Access policies and Microsoft Entra ID Protection.
 
 In the MDM portal, create a device configuration profile. This profile includes the settings to configure the SSO app extension on devices.
 
@@ -261,7 +259,7 @@ In the MDM portal, create a device configuration profile. This profile includes 
    | Team Identifier | `UBF8T346G9` |
    | Sign-On Type | Redirect |
    | URLs | - `https://login.microsoftonline.com`  <br>- `https://login.microsoft.com`  <br>- `https://sts.windows.net`  <br>- `https://login.partner.microsoftonline.cn`  <br>- `https://login.chinacloudapi.cn`  <br>- `https://login.microsoftonline.us`  <br>- `https://login-us.microsoftonline.com` |
-5. Optionally, you can configure other properties. These properties are the default values used by the SSO app extension, but they can be customized for your organization needs:
+5. Optionally, configure other properties. These properties are the default values used by the SSO app extension. You can customize them for your needs:
    | Key | Type | Description |
    | --- | --- | --- |
    | **AppPrefixAllowList** | String | **Recommended value**: `com.microsoft.,com.apple.`  <br>  <br>Enter a list of prefixes for apps that don't support MSAL **and** are allowed to use SSO. For example, enter `com.microsoft.,com.apple.` to allow all Microsoft and Apple apps.  <br>  <br>Be sure these apps [meet the allowlist requirements](https://learn.microsoft.com/en-us/entra/identity-platform/apple-sso-plugin#enable-sso-for-apps-that-dont-use-msal). |
@@ -274,7 +272,7 @@ In the MDM portal, create a device configuration profile. This profile includes 
 
    For more information on these properties, and other properties you can configure, go to [Microsoft Enterprise SSO plug-in for Apple devices](https://learn.microsoft.com/en-us/entra/identity-platform/apple-sso-plugin#more-configuration-options).
 
-6. Assign the new policy to the devices that should be targeted to receive the SSO Extension MDM profile.
+6. Assign the new policy to the devices that should receive the SSO Extension MDM profile.
 
 When the device checks in with the MDM service, it receives this profile.
 
@@ -298,10 +296,10 @@ Users can also manage their SSO preferences in the Company Portal app for macOS.
 
 Tip
 
-Learn more about how the SSO plug-in works and how to troubleshoot the Microsoft Enterprise SSO Extension with the [SSO troubleshooting guide for Apple devices](https://learn.microsoft.com/en-us/entra/identity/devices/troubleshoot-mac-sso-extension-plugin).
+To learn more about how the SSO plug-in works and how to troubleshoot the Microsoft Enterprise SSO Extension, see the [SSO troubleshooting guide for Apple devices](https://learn.microsoft.com/en-us/entra/identity/devices/troubleshoot-mac-sso-extension-plugin).
 
-## Related articles
+## Related content
 
-- For information about the Microsoft Enterprise SSO plug-in, go to [Microsoft Enterprise SSO plug-in for Apple devices](https://learn.microsoft.com/en-us/entra/identity-platform/apple-sso-plugin).
-- For information from Apple on the single sign-on extension payload, go to [single sign-on extensions payload settings](https://support.apple.com/guide/deployment/extensible-single-sign-on-payload-settings-depfd9cdf845/web) \(opens Apple's web site\).
-- For information on troubleshooting the Microsoft Enterprise SSO Extension, go to [Troubleshooting the Microsoft Enterprise SSO Extension plugin on Apple devices](https://learn.microsoft.com/en-us/entra/identity/devices/troubleshoot-mac-sso-extension-plugin).
+- [Microsoft Enterprise SSO plug-in for Apple devices](https://learn.microsoft.com/en-us/entra/identity-platform/apple-sso-plugin)
+- [Single sign-on extensions payload settings](https://support.apple.com/guide/deployment/extensible-single-sign-on-payload-settings-depfd9cdf845/web) \(opens Apple's web site\).
+- [Troubleshooting the Microsoft Enterprise SSO Extension plugin on Apple devices](https://learn.microsoft.com/en-us/entra/identity/devices/troubleshoot-mac-sso-extension-plugin)

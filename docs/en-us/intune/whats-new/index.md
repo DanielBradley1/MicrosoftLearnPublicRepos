@@ -26,6 +26,24 @@ For new information about Windows Autopilot solutions, see:
 
 You can use RSS to be notified when this page is updated. For more information, see [How to use the docs](https://learn.microsoft.com/en-us/intune/fundamentals/use-docs#notifications).
 
+## Week of November 30, 2026
+
+### App management
+
+#### Install available declarative VPP and LOB apps in Company Portal
+
+The iOS/iPadOS Company Portal app now supports apps managed through declarative device management \(DDM\) and assigned as **Available for enrolled devices**, including both Apple volume-purchased \(VPP\) apps and line-of-business \(LOB\) apps. Admins can assign these apps to user groups so users can choose and install them from the **Apps** tab on their enrolled iPhone or iPad.
+
+Important
+
+The iOS/iPadOS Company Portal app itself must be configured as a DDM-managed app to display available DDM app assignments. This requirement applies to both VPP and line-of-business \(LOB\) apps.
+
+For more information, see [Manage Apple volume-purchased apps](https://learn.microsoft.com/en-us/intune/app-management/deployment/manage-vpp-apple#assign-a-volume-purchased-app) and [Add an iOS/iPadOS line-of-business app](https://learn.microsoft.com/en-us/intune/app-management/deployment/add-lob-ios#step-3---assignments).
+
+Applies to:
+
+- iOS/iPadOS
+
 ## Week of November 16, 2026 \(Service release 2611\)
 
 ### Microsoft Intune Suite

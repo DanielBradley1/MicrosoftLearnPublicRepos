@@ -91,9 +91,6 @@ Security Copilot agents in Intune are AI-powered assistants that help strengthen
 
 Intune includes specialized agents for the following scenarios:
 
-- **[Change Review Agent](https://learn.microsoft.com/en-us/intune/copilot/agents/change-review-agent)** – Evaluates Multi Admin Approval requests and recommends actions.
-- **[Device Offboarding Agent](https://learn.microsoft.com/en-us/intune/copilot/agents/device-offboarding-agent)** – Identifies stale or misaligned devices and provides insights before offboarding the devices.
-- **[Policy Configuration Agent](https://learn.microsoft.com/en-us/intune/copilot/agents/policy-configuration-agent)** – Converts plain-language documents and common industry baselines into recommended settings and policies.
 - **[Vulnerability Remediation Agent](https://learn.microsoft.com/en-us/intune/copilot/agents/vulnerability-remediation-agent)** – Uses Defender data to monitor vulnerabilities and prioritize remediation with AI-driven risk assessments.
 
 These agents can help IT teams quickly address vulnerabilities, policy gaps, and emerging threats.

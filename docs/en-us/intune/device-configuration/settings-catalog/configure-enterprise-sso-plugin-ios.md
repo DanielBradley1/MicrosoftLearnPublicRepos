@@ -85,8 +85,6 @@ The Microsoft Enterprise SSO plug-in uses the **SSO** Payload Type with **Redire
 
 To determine the correct SSO extension type for your scenario, use the following table:
 
----
-
 | Microsoft Enterprise SSO plug-in for Apple Devices | Single sign-on app extension with Kerberos |
 | --- | --- |
 | Uses the **Microsoft Entra ID** SSO app extension type | Uses the **Kerberos** SSO app extension type |

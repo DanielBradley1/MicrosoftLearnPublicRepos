@@ -11,30 +11,6 @@ Agents are built on Microsoft Security Copilot's generative AI and automation ca
 
 Microsoft Intune includes specialized Security Copilot agents, each designed for a specific security scenario. The following agents are available:
 
-#### Change Review Agent
-
-![](https://learn.microsoft.com/en-us/intune/copilot/agents/icons/change-review-agent.svg)
-
-> The *Change Review Agent* evaluates the effect of approval requests in Intune and makes recommendations for the actions you can take.
-> 
-> [Learn more](https://learn.microsoft.com/en-us/intune/copilot/agents/change-review-agent)
-
-#### Device Offboarding Agent
-
-![](https://learn.microsoft.com/en-us/intune/copilot/agents/icons/device-offboarding-agent.svg)
-
-> The *Device Offboarding Agent* identifies stale or misaligned devices across Intune and Microsoft Entra ID, providing actionable insights and requiring admin approval before offboarding any devices.
-> 
-> [Learn more](https://learn.microsoft.com/en-us/intune/copilot/agents/device-offboarding-agent)
-
-#### Policy Configuration Agent
-
-![](https://learn.microsoft.com/en-us/intune/copilot/agents/icons/policy-configuration-agent.svg)
-
-> With the *Policy Configuration Agent*, you import documents or write instructions in plain language. The agent uses this information to find matching settings in the Intune settings catalog and recommends values for these settings. You can then use the agent to create a policy with those settings and their values.
-> 
-> [Learn more](https://learn.microsoft.com/en-us/intune/copilot/agents/policy-configuration-agent)
-
 #### Vulnerability Remediation Agent
 
 ![](https://learn.microsoft.com/en-us/intune/copilot/agents/icons/vulnerability-remediation-agent.svg)

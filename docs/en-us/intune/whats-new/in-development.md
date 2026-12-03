@@ -23,16 +23,6 @@ You can use RSS to be notified when this article is updated. For more informatio
 
 We're fixing how scope tags work with Endpoint Privilege Management \(EPM\) reports. With this change, EPM reports will respect the report viewer's assigned scope and display the details for only the users and devices that the report user is scoped to view.
 
-## App management
-
-### Declarative VPP app download in Company Portal
-
-The iOS/iPadOS Company Portal will support Declarative Volume-Purchased Program \(VPP\) app downloads from the Apps tab. Declarative VPP apps provide an improved end-user experience by reducing app installation latency, allowing for automatic overnight app updates, and providing the end user with a live status of an app installation. If you choose not to use Declarative VPP apps, there will be no changes to the admin and user experience.
-
-Applies to:
-
-- iOS/iPadOS
-
 ## Device configuration
 
 ### View eSIM profiles and deployment status for Windows devices
@@ -95,12 +85,6 @@ Advanced Analytics will extend device query for multiple devices to cover app in
 Applies to:
 
 - Windows
-
-### Agentic identity for the Policy Configuration Agent \(public preview\)
-
-The Intune Policy Configuration Agent will update to use a Microsoft Entra agentic identity instead of a human user identity. This enables the agent to run policy configuration actions securely and independently.
-
-For existing agents, admins will be able to transition to an agentic identity from the agent's **Settings** tab by selecting **Create new identity**. After the identity is provisioned, the agent will now run on behalf of the logged-in user and the information will be scoped by the permissions of that account. For new agents, an agentic identity will be auto provisioned at setup.
 
 ## Device security
 

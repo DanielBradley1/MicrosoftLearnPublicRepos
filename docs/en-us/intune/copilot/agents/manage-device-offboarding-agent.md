@@ -1,169 +1,55 @@
 <!-- Source: https://learn.microsoft.com/en-us/intune/copilot/agents/manage-device-offboarding-agent -->
 <!-- Sitemap-Last-Modified: 2026-04-01 -->
 
-# Use the Device Offboarding Agent
+# Security Copilot agents in Intune overview
 
-Important
+Security Copilot agents in Intune are AI-powered assistants that enhance enterprise security. They automate tasks for endpoint protection, identity management, threat intelligence, and device configuration. They help IT teams quickly address vulnerabilities, policy gaps, and emerging threats.
 
-**Starting June 1, 2026, the Device Offboarding Agent will no longer be available.**
+Agents are built on Microsoft Security Copilot's generative AI and automation capabilities. They observe, reason, and act with oversight and review from your administrators. Each agent is tailored to a specific use case, operates within the Intune admin center, and uses role-based access controls.
 
-Review your existing offboarding processes and transition to previously used device lifecycle and remediation options in Microsoft Intune before this date.
+## Available agents
 
-**Device Offboarding Agent timeline**
+Microsoft Intune includes specialized Security Copilot agents, each designed for a specific security scenario. The following agents are available:
 
-- **April 30, 2026**: You can't set up the Device Offboarding Agent.
-- **June 1, 2026**: The Device Offboarding Agent is removed from the Intune admin center and isn't available.
+#### Vulnerability Remediation Agent
 
-**What this change means for you**
+![](https://learn.microsoft.com/en-us/intune/copilot/agents/icons/vulnerability-remediation-agent.svg)
 
-- You can continue using the Device Offboarding Agent until **June 1, 2026** if it's already set up.
-- If you delete the agent between **April 30, 2026** and **June 1, 2026**, you can't set it up again.
-- After **June 1, 2026**, the Device Offboarding Agent isn't accessible.
+> The *Vulnerability Remediation Agent* uses Defender data to monitor vulnerabilities and prioritize remediation with AI-driven risk assessments.
+> 
+> [Learn more](https://learn.microsoft.com/en-us/intune/copilot/agents/vulnerability-remediation-agent)
 
-**Recommended actions**
+## Getting started with agents
 
-- Complete any active offboarding actions before **June 1, 2026**.
-- Avoid creating new dependencies on the Device Offboarding Agent.
-- Transition existing offboarding workflows to previously used device lifecycle and remediation options in Intune.
+### Prerequisites
 
-The *Device Offboarding Agent* identifies stale or misaligned devices across Intune and Entra ID, providing actionable insights and requiring admin approval before offboarding any devices. The Device Offboarding Agent complements existing Intune automation by surfacing insights and handling ambiguous cases where automated cleanup may not suffice.
+Before you begin, make sure you have:
 
-This article provides sample responses to show how the agent helps with device offboarding.
+- [Security compute units \(SCU\)](https://learn.microsoft.com/en-us/copilot/security/manage-usage) available
+- Reviewed the [Privacy and data security in Microsoft Security Copilot](https://learn.microsoft.com/en-us/copilot/security/privacy-data-security) to understand how your data is handled.
 
-## Before you begin
+### Setup process
 
-- This feature is in [public preview](https://learn.microsoft.com/en-us/intune/fundamentals/public-preview).
-- Confirm that your environment meets the prerequisites described in [Get started with the Device Offboarding Agent](https://learn.microsoft.com/en-us/intune/copilot/agents/device-offboarding-agent).
-- The agent won't run if no retire, wipe, or deletion actions occurred in the past 30 days.
+1. Enable Security Copilot using the [Security Copilot setup guide](https://learn.microsoft.com/en-us/copilot/security/get-started-security-copilot).
+2. Sign in to the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431) using the least privileged role required for the agent you want to configure.
+3. Browse to **Agents** and select **View details** for the agent you want to configure.
 
-## Explore the agent options
+[![Screenshot of the security copilot feature in the Intune admin center.](https://learn.microsoft.com/en-us/intune/copilot/agents/media/index/security-copilot-agents.png)](https://learn.microsoft.com/en-us/intune/copilot/agents/media/index/security-copilot-agents.png#lightbox)
 
-After configuration, manage the agent from the Device Offboarding Agent pane.
+## Agents in the Microsoft ecosystem
 
-In the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431), select **Agents** > **Device Offboarding Agent \(preview\)**:
+While this article focuses on Intune agents, similar agents are available across other Microsoft security products. For more information, see:
 
-- On the **Overview** tab, view the suggestions of devices to offboard, and get more details and remediation steps.
-- On the **Suggestions** tab, view the full list of suggestions of devices to offboard, including the completed suggestions.
-- On the **Settings** tab, review details about the agent's configuration.
+- [Microsoft Entra](https://learn.microsoft.com/en-us/entra/security-copilot/entra-agents)
+- [Microsoft Defender](https://learn.microsoft.com/en-us/defender-xdr/security-copilot-agents-defender)
+- [Microsoft Purview](https://learn.microsoft.com/en-us/purview/copilot-in-purview-agents)
 
-Select a tab to learn more about its purpose and available options.
+## Related content
 
-- [**Overview**](#tabpanel_1_overview)
-- [**Suggestions**](#tabpanel_1_suggestions)
-- [**Settings**](#tabpanel_1_settings)
+- [Microsoft Security Copilot agents overview](https://learn.microsoft.com/en-us/copilot/security/agents-overview)
 
-After the Device Offboarding Agent completes a run, the **Overview** tab updates with the agent's list of top suggestions for devices to offboard. The **Overview** tab only displays the suggestions that are *not started* or *in progress*.
+## ![](https://learn.microsoft.com/en-us/intune/media/icons/32/feedback.svg) Help shape the future of Intune agents
 
-The following information is available on this tab:
+Join our **Intune Agents Feedback Forum** to share insights and influence upcoming capabilities in Microsoft Intune.
 
-- The agent's availability and run status.
-- Agent suggestions, which are the list of devices to offboard that are *not started* or *in progress*.
-- Activity section that tracks the current and past run activity of the agent.
-
-[![Screenshot of the overview pane of the Device Offboarding Agent.](https://learn.microsoft.com/en-us/intune/copilot/agents/media/device-offboarding-agent/overview.png)](https://learn.microsoft.com/en-us/intune/copilot/agents/media/device-offboarding-agent/overview.png#lightbox)
-
-Agent suggestions are a list of the top devices to offboard. Suggestions are generated after each agent run based on the latest data. In this tab, you can use search and filters to find specific suggestions.
-
-A suggestion displays the following details:
-
-- Summary of the suggestions.
-- Factors that the agent considered when suggesting offboarding these devices.
-- Details about the associated suggestions, including the number of devices to offboard, their ownership, and their platform.
-- Recommended actions to offboard securely.
-
-[![Screenshot of the suggestions tab of the Device Offboarding Agent.](https://learn.microsoft.com/en-us/intune/copilot/agents/media/device-offboarding-agent/suggestions.png)](https://learn.microsoft.com/en-us/intune/copilot/agents/media/device-offboarding-agent/suggestions.png#lightbox)
-
-Important
-
-Follow the recommended actions in the order they're listed to prevent orphaned devices and ensure secure offboarding.
-
-After an admin reviews and completes the recommended actions, they can self-attest to applying those actions by updating the **Manage Suggestions** to complete. Marking a suggestion as complete doesn't trigger any device changes by the agent.
-
-Use the **Settings** tab to view the agent's current configuration. You can view details about the agent's identity and tailor the agent outputs to your needs by using the optional **Instructions** field.
-
-[![Screenshot of the settings tab of the Device Offboarding Agent.](https://learn.microsoft.com/en-us/intune/copilot/agents/media/device-offboarding-agent/settings.png)](https://learn.microsoft.com/en-us/intune/copilot/agents/media/device-offboarding-agent/settings.png#lightbox)
-
-## Run the agent
-
-To start using the Device Offboarding Agent, first run an evaluation of your device inventory. This action resets the agent's suggestions and status. The agent doesn't persist suggestions across runs; re-running clears previous recommendations.
-
-To manually run the Device Offboarding Agent:
-
-1. In the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431), select **Agents** > **Device Offboarding Agent \(preview\)**.
-2. Select **Run**.
-
-The agent runs until it completes its evaluation. You can't stop or pause the process.
-
-Note
-
-Each time the agent runs, it uses the identity and permissions of the Intune administrator it's configured to use.
-
-## Refresh agent view
-
-Select **Refresh** to update the agent's view with the latest data from its most recent run. This action doesn't trigger a new evaluation; it only refreshes the displayed information to reflect any changes since the last run.
-
-## View and act on suggestions
-
-After running the agent, review its findings to see which devices may need offboarding.
-
-1. In the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431), go to **Agents** > **Device Offboarding Agent \(preview\)**.
-2. View the agent's suggestions in the **Overview** or **Suggestions** tab.
-
-[![Screenshot of the suggestions tab of the Device Offboarding Agent.](https://learn.microsoft.com/en-us/intune/copilot/agents/media/device-offboarding-agent/suggestions.png)](https://learn.microsoft.com/en-us/intune/copilot/agents/media/device-offboarding-agent/suggestions.png#lightbox)
-
-Each offboarding suggestionincludes detailed context and recommended actions. To manage these suggestions:
-
-- View details and take action: Select a suggestion to review its rationale and initiate offboarding steps.
-- Update status: Choose **Manage suggestion** to mark the offboarding action as *In progress* or *Completed*.
-
-[![Screenshot of a suggestion of the Device Offboarding Agent showing the details and options.](https://learn.microsoft.com/en-us/intune/copilot/agents/media/device-offboarding-agent/suggestion.png)](https://learn.microsoft.com/en-us/intune/copilot/agents/media/device-offboarding-agent/suggestion.png#lightbox)
-
-## Device Offboarding Agent logs
-
-You can track agent activity and troubleshoot issues using the available logs.
-
-All agent management actions \(create, delete, run\) and any permission failures are available in [Security Copilot logs](https://learn.microsoft.com/en-us/copilot/security/audit-log). Logs don't include which devices were offboarded or when recommended actions were completed.
-
-## Common errors
-
-While the agent run might fail due to insufficient SCUs, there are other possible errors that can occur. This section lists some common error messages you might encounter while using the agent, along with explanations and suggested actions.
-
-### The agent doesn't provide accurate suggestions
-
-In this case, the agent may not have enough data to generate accurate suggestions, or its settings might not fully align with your organization's environment.
-
-To help improve future suggestions, use the like/dislike buttons ![](https://learn.microsoft.com/en-us/intune/media/icons/16/like.svg) ![](https://learn.microsoft.com/en-us/intune/media/icons/16/dislike.svg) available on each suggestion to share your feedback.
-
-### You don't have access to this agent - Licenses
-
-**Details:** You don't have the licenses needed to access this agent.
-
-Check the licensing and plugins requirements for this agent, and make sure the necessary licenses and configurations are assigned in your tenant.
-
-### You don't have access to this agent - Workspace
-
-**Details:** You aren't part of the workspace needed to access this agent.
-
-This message indicates that your account doesn't have permission to view or use the [Security Copilot workspace](https://learn.microsoft.com/en-us/copilot/security/workspaces-overview), which is configured at the time Security Copilot is added to your Tenant. Contact the administrator who installed or manages your Security Copilot subscription for assistance in gaining access, and see [Understand authentication in Microsoft Security Copilot](https://learn.microsoft.com/en-us/copilot/security/authentication).
-
-### You don't have access to this agent - Permissions
-
-**Details:** You don't have the permissions needed to access this agent.
-
-Review the roles requirements to use the agent. Work with an Intune Administrator to assign your account the required permissions.
-
-### The agent encountered an error and didn't finish the run. Try running the agent again.
-
-**Details:** The agent instance failed to start or successfully complete its run. Details of the failure can't be identified. Despite failing to run or complete, admins can continue to view and manage the agent suggestions from past runs.
-
-If the agent continues to fail, it's possible that its lost authorization for its identity account and can't run until it's reauthorized. Possible reasons for a loss of authorization include but aren't limited to:
-
-- The agent's authorization period of 90 days was reached.
-- The user account that the agent was installed with is subject to a policy that requires periodic reauthentication.
-- An access token has been revoked.
-
-Agent reauthorization requires that the agent is removed and then set up again.
-
-Warning
-
-When an agent is removed, all existing agent suggestions are deleted. This includes details about suggestions that were marked as *Applied*.
+Sign up and learn more: [https://aka.ms/IntuneAgentsForum](https://aka.ms/IntuneAgentsForum)

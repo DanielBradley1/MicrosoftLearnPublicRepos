@@ -3,22 +3,22 @@
 
 # Create a device configuration profile in Microsoft Intune
 
-Device configuration profiles allow you to add and configure device settings, and then push these settings to devices in your organization. You have some options when creating policies:
+Device configuration profiles allow you to add and configure device settings, and then push these settings to devices in your organization. You have options when creating policies:
 
-- **Baselines**: On Windows devices, these baselines include preconfigured security settings. If you want to create security policy using recommendations by Microsoft security teams, then use security baselines.
+- **Baselines**: On Windows devices, these baselines include preconfigured security settings. If you want to create security policy using recommendations by Microsoft security teams, use security baselines.
 
-  For more information, go to [Security baselines](https://learn.microsoft.com/en-us/intune/device-security/security-baselines/overview).
-- **Settings catalog**: On your Apple, Android, and Windows devices, you can use the settings catalog to configure device features and settings. The settings catalog has all the available settings, and in one location. For example, you can see all the settings that apply to BitLocker, and create a policy that just focuses on BitLocker. On macOS devices, use the settings catalog to configure Microsoft Edge version 77 and settings.
+  For more information, see [Security baselines](https://learn.microsoft.com/en-us/intune/device-security/security-baselines/overview).
+- **Settings catalog**: On your Apple, Android, and Windows devices, you can use the settings catalog to configure device features and settings. The settings catalog has all the available settings in one location. For example, you can see all the settings that apply to BitLocker and create a policy that just focuses on BitLocker. On macOS devices, use the settings catalog to configure Microsoft Edge version 77 and settings.
 
-  More settings are continually being added to the settings catalog. For more information, go to [Settings catalog](https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/).
-- **Templates**: On your devices, you can use the built-in templates. Each template includes a logical grouping of settings that configure a feature or concept, such as VPN, email, kiosk devices, and more. If you're familiar with creating device configuration policies in Microsoft Intune, then you're already using these templates.
+  More settings are continually being added to the settings catalog. For more information, see [Settings catalog](https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/).
+- **Templates**: On your devices, you can use the built-in templates. Each template includes a logical grouping of settings that configure a feature or concept, such as VPN, email, kiosk devices, and more. If you're familiar with creating device configuration policies in Microsoft Intune, you're already using these templates.
 
-  For more information, including the available templates, go to [Apply features and settings on your devices using device profiles](https://learn.microsoft.com/en-us/intune/device-configuration/overview).
+  For more information, including the available templates, see [Apply features and settings on your devices using device profiles](https://learn.microsoft.com/en-us/intune/device-configuration/overview).
 
 This article:
 
 - Lists the steps to create a profile.
-- Shows you how to add a scope tag to "filter" your policies.
+- Shows you how to add a scope tag to *filter* your policies.
 - Describes applicability rules on Windows client devices, and shows you how to create a rule.
 - Has more information on the check-in refresh cycle times when devices receive profiles and any profile updates.
 
@@ -31,7 +31,7 @@ This feature applies to:
 
 ## Prerequisites
 
-- At a minimum, sign in to the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431) with the **Policy and Profile manager** role. For information on the built-in roles in Intune, and what they can do, go to [Role-based access control \(RBAC\) with Microsoft Intune](https://learn.microsoft.com/en-us/intune/fundamentals/role-based-access-control/overview).
+- At a minimum, sign in to the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431) with the **Policy and Profile manager** role. For more information, see [Role-based access control \(RBAC\) with Microsoft Intune](https://learn.microsoft.com/en-us/intune/fundamentals/role-based-access-control/overview).
 - Enroll your devices in Intune. To learn more about your enrollment options, see [Microsoft Intune enrollment guide](https://learn.microsoft.com/en-us/intune/device-enrollment/guide).
 
 ## Create the profile
@@ -42,7 +42,7 @@ In the [Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431), s
 
 - **Overview**: Lists the status of some of your profiles, and provides more details on the profiles you assigned to users and devices.
 - **Monitor**: Lists all device monitoring reports. Use these reports to check configuration policy assignment failures, incomplete user enrollments, noncompliant devices, update installation failures, and more.
-- **By platform**: Expand this option to get a list of supported platforms, like Android and Linux. When you select a platform, you can create and view policies and profiles for the platform you choose.
+- **By platform**: Expand this option to see supported platforms, like Android and Linux. When you select a platform, you can create and view policies and profiles for that platform.
 
   This view can also show features specific to the platform. For example, select **Windows**. You see Windows-specific features, like **Scripts and remediations** and **Group policy analytics**.
 - **Manage devices**: Expand this option to see the policies you can create, like compliance and configuration policies.
@@ -63,9 +63,9 @@ Then, choose your profile type. Depending on the platform you choose, the profil
 - [Properties catalog](#tabpanel_1_prop)
 - [Templates](#tabpanel_1_templates)
 
-- [Settings catalog](https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/) - Includes a list of all available settings for Android Enterprise, iOS/iPadOS, macOS, and Windows. You can search and filter on specific settings and areas, like OneDrive or Microsoft Edge.
+- [Settings catalog](https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/). Includes a list of all available settings for Android Enterprise, iOS/iPadOS, macOS, and Windows. You can search and filter on specific settings and areas, like OneDrive or Microsoft Edge.
 
-- [Properties catalog](https://learn.microsoft.com/en-us/intune/device-configuration/collect-device-properties) - Includes a list of available device properties for Windows devices, like CPU manufacturer, network adapter identifier, and more.
+- [Properties catalog](https://learn.microsoft.com/en-us/intune/device-configuration/collect-device-properties): Includes a list of available device properties for Windows devices, such as CPU manufacturer, network adapter identifier, and more.
 
 Each template is a logical group of settings grouped together, like Email, VPN, and Wi-Fi.
 
@@ -99,15 +99,15 @@ Each template is a logical group of settings grouped together, like Email, VPN, 
 - [Windows health monitoring](https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-health-monitoring-windows)
 - [Wired networks](https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-wired-networks)
 
-For example, if you select Windows for the platform, your options look similar to the following profile:
+If you select Windows for the platform, your options look similar to the following profile:
 
 ![Screenshot that shows how to create a Windows device configuration policy and profile in Microsoft Intune.](https://learn.microsoft.com/en-us/intune/device-configuration/media/create-device-profile/windows-create-device-profile.png)
 
 ## Scope tags
 
-After you add the settings, you can also add a scope tag to the profile. Scope tags filter profiles to specific IT groups, such as `US-NC IT Team` or `JohnGlenn_ITDepartment`. And, are used in distributed IT.
+After you add the settings, add a scope tag to the profile. Scope tags filter profiles to specific IT groups, such as `US-NC IT Team` or `JohnGlenn_ITDepartment`. Use scope tags in distributed IT.
 
-For more information about scope tags, and what you can do, go to [Use RBAC and scope tags for distributed IT](https://learn.microsoft.com/en-us/intune/fundamentals/role-based-access-control/scope-tags).
+For more information about scope tags, see [Use RBAC and scope tags for distributed IT](https://learn.microsoft.com/en-us/intune/fundamentals/role-based-access-control/scope-tags).
 
 ## Applicability rules
 
@@ -129,8 +129,8 @@ To approach these scenarios, you:
   When the profile is assigned, it applies to devices between the minimum and maximum versions you enter. For devices that aren't between the minimum and maximum versions you enter, their status shows as **Not applicable**.
 - Create a users group that includes all users in Human Resources \(HR\) at Contoso. In the profile, add an applicability rule so it applies to devices running Windows Professional or Enterprise. Assign this profile to the HR users group.
 
-  When the profile is assigned, it applies to devices running Windows Professional or Enterprise. For devices that aren't running these editions, their status shows as **Not applicable**.
-- If there are two profiles with the exact same settings, then the profile without an applicability rule is applied.
+  When the profile is assigned, it applies to devices that run Windows Professional or Enterprise. For devices that aren't running these editions, their status shows as **Not applicable**.
+- If there are two profiles with the exact same settings, the profile without an applicability rule is applied.
 
   For example, ProfileA targets the Windows devices group, enables BitLocker, and doesn't have an applicability rule. ProfileB targets the same Windows devices group, enables BitLocker, and has an applicability rule to only apply the profile to the Windows Enterprise edition.
 
@@ -142,7 +142,7 @@ When you assign the profile to the groups, the applicability rules act as a filt
 
 Use the following steps to create an applicability rule.
 
-1. In your policy, select **Applicability Rules**. You can choose the **Rule**, and **Property**:
+1. In your policy, select **Applicability Rules**. Choose the **Rule**, and **Property**:
 
    [![Screenshot that shows how to add an applicability rule to a Windows device configuration profile in Microsoft Intune.](https://learn.microsoft.com/en-us/intune/device-configuration/media/create-device-profile/applicability-rules.png)](https://learn.microsoft.com/en-us/intune/device-configuration/media/create-device-profile/applicability-rules.png#lightbox)
 2. In **Rule**, choose if you want to include or exclude users or groups. Your options:
@@ -152,12 +152,12 @@ Use the following steps to create an applicability rule.
 
 3. In **Property**, choose your filter. Your options:
 
-   - **OS edition**: In the list, check the Windows client editions you want to include \(or exclude\) in your rule.
-   - **OS version**: Enter the **min** and **max** Windows client version numbers of you want to include \(or exclude\) in your rule. Both values are required.
+   - **OS edition**: In the list, check the Windows client editions you want to include or exclude in your rule.
+   - **OS version**: Enter the **min** and **max** Windows client version numbers of you want to include or exclude in your rule. Both values are required.
 
      For example, you can enter `10.0.16299.0` \(RS3 or 1709\) for minimum version and `10.0.17134.0` \(RS4 or 1803\) for maximum version. Or, you can be more granular and enter `10.0.16299.001` for minimum version and `10.0.17134.319` for maximum version.
 
-     For more version numbers, go to [Windows client release information](https://learn.microsoft.com/en-us/windows/release-health/release-information).
+     For more version numbers, see [Windows client release information](https://learn.microsoft.com/en-us/windows/release-health/release-information).
 
 4. Select **Add** to save your changes.
 
@@ -169,7 +169,7 @@ At any time, users can open the Company Portal app, and sync the device to immed
 
 ## Recommendations
 
-When creating profiles, consider the following recommendations:
+When you create profiles, consider the following recommendations:
 
 - Name your policies so you know what they are, and what they do. All [compliance policies](https://learn.microsoft.com/en-us/intune/device-security/compliance/create-policy) and [configuration profiles](https://learn.microsoft.com/en-us/intune/device-configuration/create-device-profile) have an optional **Description** property. In **Description**, be specific and include information so others know what the policy does.
 
@@ -180,7 +180,7 @@ When creating profiles, consider the following recommendations:
 
   **Profile name**: VPN profile for all iOS/iPadOS users  
   **Profile description**: VPN profile that includes the minimum and base settings for all iOS/iPadOS users to connect to Contoso VPN. Created by `user@contoso.com` so users automatically authenticate to VPN, instead of prompting users for their username and password.
-- Create your profile by its task, such as configure Microsoft Edge settings, enable Microsoft Defender anti-virus settings, block iOS/iPadOS jailbroken devices, and so on.
+- Create your profile by its task, such as configure Microsoft Edge settings, enable Microsoft Defender antivirus settings, block iOS/iPadOS jailbroken devices, and so on.
 - Create profiles that apply to specific groups, such as Marketing, Sales, IT Administrators, or by location or school system. Use the built-in features, including:
 
   - [Use role-based access control \(RBAC\) and scope tags for distributed IT in Intune](https://learn.microsoft.com/en-us/intune/fundamentals/role-based-access-control/scope-tags)
@@ -194,9 +194,9 @@ When creating profiles, consider the following recommendations:
   The following image shows an example of some settings that can apply to users, apply to devices, or apply to both:
 
   [![Screenshot that shows an Intune admin template that applies to user and devices in Microsoft Intune.](https://learn.microsoft.com/en-us/intune/device-configuration/media/create-device-profile/setting-applies-to-user-and-device.png)](https://learn.microsoft.com/en-us/intune/device-configuration/media/create-device-profile/setting-applies-to-user-and-device.png#lightbox)
-- Use Microsoft Copilot in Intune to evaluate your policies, learn more about a policy setting & its effect on your users & security, and compare policies between two devices.
+- Use Microsoft Copilot in Intune to evaluate your policies, learn more about a policy setting and its effect on your users and security, and compare policies between two devices.
 
-  For more information, go to [Microsoft Copilot in Intune](https://learn.microsoft.com/en-us/intune/copilot/).
+  For more information, see [Microsoft Copilot in Intune](https://learn.microsoft.com/en-us/intune/copilot/).
 - Every time you create a restrictive policy, communicate this change to your users. For example, if you're changing the passcode requirement from four \(4\) characters to six \(6\) characters, let your users know before your assign the policy.
 
 ## Related content

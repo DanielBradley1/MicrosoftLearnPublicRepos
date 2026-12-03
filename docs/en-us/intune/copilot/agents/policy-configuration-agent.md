@@ -1,211 +1,55 @@
 <!-- Source: https://learn.microsoft.com/en-us/intune/copilot/agents/policy-configuration-agent -->
 <!-- Sitemap-Last-Modified: 2026-08-19 -->
 
-# Policy Configuration Agent in Microsoft Intune
+# Security Copilot agents in Intune overview
 
-Important
+Security Copilot agents in Intune are AI-powered assistants that enhance enterprise security. They automate tasks for endpoint protection, identity management, threat intelligence, and device configuration. They help IT teams quickly address vulnerabilities, policy gaps, and emerging threats.
 
-**Starting August 31, 2026, the Policy Configuration Agent \(PCA\) and Change Review Agent \(CRA\) will no longer be available in the Microsoft Intune admin center.**
+Agents are built on Microsoft Security Copilot's generative AI and automation capabilities. They observe, reason, and act with oversight and review from your administrators. Each agent is tailored to a specific use case, operates within the Intune admin center, and uses role-based access controls.
 
-Review any existing processes that use these agents and complete any active agent runs before this date. Avoid creating new dependencies on these agents.
+## Available agents
 
-**What this change means for you**:
+Microsoft Intune includes specialized Security Copilot agents, each designed for a specific security scenario. The following agents are available:
 
-- You can continue using existing Policy Configuration Agent \(PCA\) and Change Review Agent \(CRA\) experiences until August 31, 2026.
-- After August 31, 2026, these agents and their associated experiences are no longer accessible in the Microsoft Intune admin center.
-- If your organization relies on these agents, review and update affected operational processes before the retirement date.
+#### Vulnerability Remediation Agent
 
-**Recommended actions**:
+![](https://learn.microsoft.com/en-us/intune/copilot/agents/icons/vulnerability-remediation-agent.svg)
 
-- Complete any active Policy Configuration Agent \(PCA\) and Change Review Agent \(CRA\) activities before **August 31, 2026.**
-- Avoid creating new workflows or dependencies that rely on these agents.
-- Review existing administrative processes that depend on these agents and plan alternative approaches before the retirement date
-
-The Intune Policy Configuration Agent uses the generative AI-powered features in Security Copilot. It helps IT admins translate complex requirements and industry standard documents into actionable Intune settings.
-
-Admins can quickly generate Intune [settings catalog](https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/) policies that align with organizational or regulatory baselines, including any hardening initiatives.
-
-With the agent, you:
-
-- Upload a document or industry benchmark, and the agent identifies relevant and matching Intune settings.
-
-  You can upload compliance standards and common industry benchmarks, like Security Technical Implementation Guides \(STIGs\) and National Institute of Standards and Technology \(NIST\) guidelines.
-- Can upload internal policy documents and baselines, like your organization's security policies or compliance requirements.
-- Get relevant configuration settings and actionable suggestions based on your uploaded documents.
-- Can customize the suggestions to create a baseline that fits your environment. For example, if your organization has an exception to a CIS rule, you can remove that rule from the final policy.
-
-The agent also guides you through creating a policy using the suggestions and helps configure each setting based on your organization's needs. You can review and save these suggestions.
-
-This article:
-
-- Lists the prerequisites to use the agent
-- Explains how the agent works
-- Shows you how to set up the agent
-- Shows you how to renew or remove the agent
-
-To learn how to use the agent, see [Use the Policy Configuration Agent](https://learn.microsoft.com/en-us/intune/copilot/agents/manage-policy-configuration-agent).
-
-## Prerequisites
-
-![](https://learn.microsoft.com/en-us/intune/media/icons/16/cloud.svg) **Cloud requirements**
-
-> The agent is supported on the public cloud only. It isn't supported on government clouds.
-
-![](https://learn.microsoft.com/en-us/intune/media/icons/16/licensing.svg) **Licensing requirements**
-
-> To use Security Copilot agents in Microsoft Intune, the following licenses are required:
+> The *Vulnerability Remediation Agent* uses Defender data to monitor vulnerabilities and prioritize remediation with AI-driven risk assessments.
 > 
-> - [Microsoft Intune Plan 1 subscription](https://learn.microsoft.com/en-us/intune/fundamentals/licensing)
-> - [Microsoft Security Copilot](https://learn.microsoft.com/en-us/copilot/security/get-started-security-copilot) with sufficient security compute units \(SCUs\)
+> [Learn more](https://learn.microsoft.com/en-us/intune/copilot/agents/vulnerability-remediation-agent)
 
-![](https://learn.microsoft.com/en-us/intune/media/icons/16/plugin.svg) **Plugins requirements**
+## Getting started with agents
 
-> Plugins enable Security Copilot agents to connect with Microsoft services and perform specialized actions. This agent requires the following plugin:
-> 
-> - ![](https://learn.microsoft.com/en-us/intune/media/icons/16/intune.svg) [Microsoft Intune](https://learn.microsoft.com/en-us/intune/copilot/security-copilot)
-> 
-> If you use Copilot in Intune, then the Intune plugin is already enabled. [Learn more about plugins](https://go.microsoft.com/fwlink/?linkid=2316474).
+### Prerequisites
 
-![](https://learn.microsoft.com/en-us/intune/media/icons/16/devices.svg) **Device platform requirements**
+Before you begin, make sure you have:
 
-> This feature supports the following platforms:
-> 
-> - Windows
+- [Security compute units \(SCU\)](https://learn.microsoft.com/en-us/copilot/security/manage-usage) available
+- Reviewed the [Privacy and data security in Microsoft Security Copilot](https://learn.microsoft.com/en-us/copilot/security/privacy-data-security) to understand how your data is handled.
 
-![](https://learn.microsoft.com/en-us/intune/media/icons/16/rbac.svg) **Roles requirements**
+### Setup process
 
-> To **enable and configure** the agent, use an account with the following roles:
-> 
-> ![](https://learn.microsoft.com/en-us/intune/media/icons/16/copilot.svg) Security Copilot roles:
-> 
-> - [Copilot owner](https://learn.microsoft.com/en-us/copilot/security/authentication#security-copilot-roles)
-> 
->   To learn about the Security Copilot roles, see [Security Copilot roles and permissions](https://learn.microsoft.com/en-us/copilot/security/authentication).
-> 
-> ![](https://learn.microsoft.com/en-us/intune/media/icons/16/intune.svg) Intune roles:
-> 
-> - [Read only operator](https://learn.microsoft.com/en-us/intune/fundamentals/role-based-access-control/ref-built-in-roles#read-only-operator) or a [Custom role](https://learn.microsoft.com/en-us/intune/fundamentals/role-based-access-control/overview#custom-roles) with the following permissions:
-> 
->   - Device configurations/Read
-> 
-> \---
-> 
-> To **use the agent**, **generate suggestions**, and **get policy recommendations**, use an account with the following roles:
-> 
-> ![](https://learn.microsoft.com/en-us/intune/media/icons/16/copilot.svg) Security Copilot roles:
-> 
-> - [Copilot Contributor](https://learn.microsoft.com/en-us/copilot/security/authentication#security-copilot-roles)
-> 
-> ![](https://learn.microsoft.com/en-us/intune/media/icons/16/intune.svg) Intune roles:
-> 
-> - [Read only operator](https://learn.microsoft.com/en-us/intune/fundamentals/role-based-access-control/ref-built-in-roles#read-only-operator) or a [Custom role](https://learn.microsoft.com/en-us/intune/fundamentals/role-based-access-control/overview#custom-roles) with the following permissions:
-> 
->   - Device configurations/Read
-> 
-> \---
-> 
-> To **use the agent**, **generate suggestions**, **get policy recommendations**, and **create policies**, use an account with the following roles:
-> 
-> ![](https://learn.microsoft.com/en-us/intune/media/icons/16/copilot.svg) Security Copilot roles:
-> 
-> - [Copilot Contributor](https://learn.microsoft.com/en-us/copilot/security/authentication#security-copilot-roles)
-> 
-> ![](https://learn.microsoft.com/en-us/intune/media/icons/16/intune.svg) Intune roles:
-> 
-> - [Policy and Profile manager](https://learn.microsoft.com/en-us/intune/fundamentals/role-based-access-control/ref-built-in-roles#policy-and-profile-manager) or a [Custom role](https://learn.microsoft.com/en-us/intune/fundamentals/role-based-access-control/overview#custom-roles) with the following permissions:
-> 
->   - Device configurations/Create
->   - Device configurations/Update
+1. Enable Security Copilot using the [Security Copilot setup guide](https://learn.microsoft.com/en-us/copilot/security/get-started-security-copilot).
+2. Sign in to the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431) using the least privileged role required for the agent you want to configure.
+3. Browse to **Agents** and select **View details** for the agent you want to configure.
 
-## How the agent works
+[![Screenshot of the security copilot feature in the Intune admin center.](https://learn.microsoft.com/en-us/intune/copilot/agents/media/index/security-copilot-agents.png)](https://learn.microsoft.com/en-us/intune/copilot/agents/media/index/security-copilot-agents.png#lightbox)
 
-[![Diagram that shows different steps and stages of the policy configuration agent workflow in Microsoft Intune.](https://learn.microsoft.com/en-us/intune/copilot/agents/media/policy-configuration-agent/policy-agent-workflow-svg.png)](https://learn.microsoft.com/en-us/intune/copilot/agents/media/policy-configuration-agent/policy-agent-workflow-svg.png#lightbox)
+## Agents in the Microsoft ecosystem
 
-At a high level, the agent does the following steps.
+While this article focuses on Intune agents, similar agents are available across other Microsoft security products. For more information, see:
 
-1. **Input ingestion**: You give the agent an input that has your policy requirements. It can be a document you upload or direct text input, like `All laptops must have BitLocker enabled with AES-256 encryption`.
+- [Microsoft Entra](https://learn.microsoft.com/en-us/entra/security-copilot/entra-agents)
+- [Microsoft Defender](https://learn.microsoft.com/en-us/defender-xdr/security-copilot-agents-defender)
+- [Microsoft Purview](https://learn.microsoft.com/en-us/purview/copilot-in-purview-agents)
 
-   The agent supports custom documents and bulleted lists of requirements.
-2. **Natural language processing and parsing**: When you run the agent against your input, the agent uses Security Copilot to parse and map the input. It reads through the language and identifies individual settings that the text describes.
+## Related content
 
-   For example, if the document says "Disallow use of USB storage devices", then the agent interprets the text as a requirement about external storage policy.
-
-   Security Copilot is tuned to recognize common policy statements and technical controls from textual descriptions. It can handle complex wording or varied formats.
-3. **Maps rules to Intune settings**: For each parsed requirement, the agent attempts to find a corresponding settings catalog setting that achieves that goal. The agent uses built-in knowledge of Intune's capabilities to choose the correct setting and the setting value that meets the requirement.
-4. **Generates policy suggestions**: The agent compiles the mapping results into a draft Intune configuration profile with the recommended settings.
-5. **Admin review and confirmation**: Before anything is applied, you review the agent's output. In the admin center, select the agent's suggestion to see the details. You might see a list of recommended settings \(supported mappings\) and separate lists for unsupported or unmapped items.
-
-   At this stage, you should:
-
-   - **View Details** - You can drill into each recommended setting to read the rationale and adjust. For instance, the agent might suggest a password length of 14 characters because the baseline said `at least 12`.
-   - **Remove or Exclude** - If there are certain suggestions you don't want to implement, then you can remove them when you tell the agent to create the device configuration policy.
-   - **Acknowledge Unsupported Items** - For any requirements that Intune can't enforce, document how you plan to handle them, or acknowledge them. The agent's role is informational and to make sure you're aware of any gaps.
-
-6. **Policy creation**: After you confirm the suggestions, you can choose to create a new configuration profile with all the recommended settings. This settings catalog policy isn't enforced until you assign it, just like any Intune policy you manually create.
-
-   At this stage, the policy is a normal Intune policy. You can assign it to the appropriate groups and rename the policy.
-7. **Deploy and monitor**: Once the policy is assigned, devices start reporting with the new settings. The agent's job is done until you run it again.
-
-## Agent identity
-
-The agent runs under the identity and permissions of the account used during this setup. Actions are limited to the permissions of that account, and the identity refreshes with each run. So, any changes to the account's permissions affect the agent's capabilities during its next run.
-
-We recommend you sign in with the **Security Copilot Owner** role to set up the agent. Some roles might automatically have the required permissions. To learn more, see [Security Copilot roles](https://learn.microsoft.com/en-us/copilot/security/authentication#security-copilot-roles).
-
-## Set up the agent
-
-**Before you enable the agent**:
-
-- An admin must manually start the agent. Once started, there's no option to stop or pause the agent.
-- The agent can only be started from the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431).
-- Session details in the [Microsoft Security Copilot portal](https://go.microsoft.com/fwlink/?linkid=2247989) are visible only to the user who set up the agent.
-- Only one agent instance is supported per tenant.
-
-**Use the following steps to set up the agent**:
-
-1. In the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431), select **Agents** > **Policy Configuration Agent**.
-2. In **Overview**, select **Set up agent**.
-
-   The **Set up Policy Configuration Agent** pane lists the required permissions to set up the agent, and provides more information about the setup requirements.
-3. Select **Set up agent**.
-
-When it completes, the agent is ready to use. To learn more about using the agent, see [Use the Policy Configuration Agent](https://learn.microsoft.com/en-us/intune/copilot/agents/manage-policy-configuration-agent).
-
-## Renew the agent
-
-If you don't use an agent for 90 days, the agent authorization expires and agent runs fail until reauthentication. You can renew the agent authentication anytime.
-
-As the expiration gets closer, Intune shows a warning on the agent overview page that each **Copilot owner** and **Copilot contributor** can see. The warning prompts to renew the agent identity.
-
-To reauthorize the agent identity, select **Renew authentication**. When you renew the agent authentication, the agent automatically uses the signed-in credentials. If you don't want to use the signed-in credentials, then select the agent > **Settings** tab > **Choose another identity**.
-
-After renewal, the warning banner disappears, and a toast notification validates that the renewal is successful.
-
-[![Screenshot of the Policy Configuration Agent change identity screen in Microsoft Intune.](https://learn.microsoft.com/en-us/intune/copilot/agents/media/policy-configuration-agent/change-identity.png)](https://learn.microsoft.com/en-us/intune/copilot/agents/media/policy-configuration-agent/change-identity.png#lightbox)
-
-## Remove the agent
-
-When you remove an agent, all associated data generated including suggestions and activities are deleted. Previously applied suggestions remain unchanged.
-
-Steps to remove an agent instance:
-
-1. In the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431), select **Agents**.
-2. Select the agent instance you want to remove.
-3. Select **Remove agent** and confirm the removal.
-
-After removal:
-
-- The agent pane returns to its original state.
-- An admin can reinstall the agent later by repeating the setup process.
+- [Microsoft Security Copilot agents overview](https://learn.microsoft.com/en-us/copilot/security/agents-overview)
 
 ## ![](https://learn.microsoft.com/en-us/intune/media/icons/32/feedback.svg) Help shape the future of Intune agents
 
 Join our **Intune Agents Feedback Forum** to share insights and influence upcoming capabilities in Microsoft Intune.
 
 Sign up and learn more: [https://aka.ms/IntuneAgentsForum](https://aka.ms/IntuneAgentsForum)
-
-## Related content
-
-- [Use the Policy Configuration Agent](https://learn.microsoft.com/en-us/intune/copilot/agents/manage-policy-configuration-agent)
-- [Security Copilot agents in Intune - An overview](https://learn.microsoft.com/en-us/intune/copilot/agents/)
-- [Security Copilot in Intune - An overview](https://learn.microsoft.com/en-us/intune/copilot/)
