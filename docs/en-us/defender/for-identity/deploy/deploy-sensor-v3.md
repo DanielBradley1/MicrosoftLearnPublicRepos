@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-for-identity/deploy/deploy-sensor-v3 -->
-<!-- Sitemap-Last-Modified: 2026-10-19 -->
+<!-- Sitemap-Last-Modified: 2026-11-11 -->
 
 # Deploy the Microsoft Defender for Identity sensor v3.x
 
@@ -48,7 +48,7 @@ Manual activation of Defender for Identity sensor v3.x on eligible AD FS, AD CS,
 
 Important
 
-If you deploy the Defender for Identity sensor v3.x only on AD FS, AD CS, or Microsoft Entra Connect servers, you must also install at least one v3.x sensor on a domain controller.
+When deploying v3.x sensors on AD FS, AD CS, or Microsoft Entra Connect servers that aren't domain controllers, also deploy at least one v3.x sensor on a domain controller in the same AD domain to synchronize Active Directory data.
 
 ### Licensing requirements
 

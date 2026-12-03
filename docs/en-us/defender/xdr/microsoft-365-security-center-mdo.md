@@ -63,6 +63,30 @@ Tip
 
 **Email & collaboration alerts** at [https://security.microsoft.com/viewalertsv2](https://security.microsoft.com/viewalertsv2) is available in Defender for Office 365 Plan 1 only.
 
+##### Access historical alerts after upgrading from Defender for Office 365 Plan 1 to Plan 2
+
+When you upgrade from Microsoft Defender for Office 365 Plan 1 to Plan 2, historical alerts generated while using Plan 1 might not appear in the Microsoft Defender XDR alerts and incidents queues.
+
+This behavior occurs because Plan 1 and Plan 2 use different alert processing pipelines, and historical Plan 1 alerts aren't automatically migrated into the Plan 2 experience.
+
+###### View historical Plan 1 alerts
+
+If you need to access historical alerts generated before upgrading to Plan 2, you can use the legacy **Email & collaboration** **View alerts** page.
+
+To access a historical alert:
+
+1. Sign in to the Microsoft Defender portal at [https://security.microsoft.com](https://security.microsoft.com).
+2. Open the following URL in your browser, replacing the alert and tenant identifiers with the appropriate values:
+
+   `https://security.microsoft.com/viewalertsv2?id={Alert-ID}&tid={Tenant-ID}`
+3. Review the historical alert details.
+
+Important
+
+- You need the original Alert ID and Tenant ID to access the historical alert.
+- Historical alert availability is subject to applicable data retention periods.
+- This method provides access to individual historical alerts but doesn't migrate them into the Plan 2 alerts and incidents queues.
+
 #### Hunting
 
 Proactively search for threats, malware, and malicious activity across your endpoints, Microsoft 365 mailboxes, and more by using [advanced hunting queries](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-overview). You can use these powerful queries to locate and review threat indicators and entities for known and potential threats.

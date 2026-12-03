@@ -158,7 +158,7 @@ To resolve or close an incident case:
 8. Add resolution notes or closing notes to document the outcome.
 9. Select **Save**.
 
-When you resolve or close an incident case, the status change is synced to the related incident. Related alerts keep their own status and aren't automatically resolved when the incident case is resolved or closed.
+When you resolve or close an incident case, the status change is synced to the related incident. Resolving an incident case also automatically resolves all active alerts linked to the incident case.
 
 Classification, determination, and closing notes are stored on both the incident case and the related incident.
 

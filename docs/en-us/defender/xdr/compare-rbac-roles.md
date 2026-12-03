@@ -21,8 +21,8 @@ Use the tables in the following sections to learn more about how your existing i
 
 - [Microsoft Defender for Endpoint and Defender Vulnerability Management](#microsoft-defender-for-endpoint-and-defender-vulnerability-management)
 - [Microsoft Defender for Office 365](#microsoft-defender-for-office-365)
-- [Microsoft Defender for Identity](#microsoft-defender-for-identity)
-- [Microsoft Defender for Cloud Apps](#microsoft-defender-for-cloud-apps)
+- [Identity Security](#microsoft-defender-for-identity)
+- [SaaS Security](#microsoft-defender-for-cloud-apps)
 - [Microsoft Defender for Cloud](#microsoft-defender-for-cloud)
 - [Microsoft Sentinel](#microsoft-sentinel)
 - [Microsoft Entra Global roles access](#microsoft-entra-global-roles-access)
@@ -144,27 +144,27 @@ Use the following table to learn how your existing permissions for Microsoft Def
 
 Note
 
-Defender for Identity experiences also adhere to permissions granted from [Microsoft Defender for Cloud Apps](https://security.microsoft.com/cloudapps/permissions/roles). For more information, see [Microsoft Defender for Identity role groups](https://go.microsoft.com/fwlink/?linkid=2202729). Exception: If you configured [Scoped deployment](https://learn.microsoft.com/en-us/defender-cloud-apps/scoped-deployment) for Microsoft Defender for Identity alerts in Microsoft Defender for Cloud Apps, these permissions don't carry over. You need to explicitly grant the Security operations \\ Security data \\ Security data basics \(read\) permissions for the relevant portal users.
+Identity security experiences also adhere to permissions granted from [SaaS Security](https://security.microsoft.com/cloudapps/permissions/roles). For more information, see [Identity security role groups](https://go.microsoft.com/fwlink/?linkid=2202729). Exception: If you configured [Scoped deployment](https://learn.microsoft.com/en-us/defender-cloud-apps/scoped-deployment) for Identity security alerts in SaaS security these permissions don't carry over. You need to explicitly grant the Security operations \\ Security data \\ Security data basics \(read\) permissions for the relevant portal users.
 
-## Microsoft Defender for Cloud Apps
+## SaaS Security
 
 Important
 
-- Virtually all app governance experiences are controlled by Microsoft Entra ID roles **only**. The only exception is the [OAuthAppInfo table in advanced hunting](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-oauthappinfo-table). Unified RBAC permissions in Defender for Cloud Apps grant access to the app governance data in this specific table.
+- Virtually all app governance experiences are controlled by Microsoft Entra ID roles **only**. The only exception is the [OAuthAppInfo table in advanced hunting](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-oauthappinfo-table). Unified RBAC permissions in SaaS Security grant access to the app governance data in this specific table.
 - In the [unified alerts and incidents experiences in Defender](https://learn.microsoft.com/en-us/defender-xdr/investigate-alerts), access to app governance data is controlled by Microsoft Entra ID **only**.
 
   For more information about permissions in app governance, see [App governance roles](https://learn.microsoft.com/en-us/defender-cloud-apps/app-governance-get-started#roles).
-- [Activating Defender for Cloud Apps integration with Defender unified RBAC](https://learn.microsoft.com/en-us/defender-xdr/activate-defender-rbac) has the following results:
+- [Activating SaaS Security integration with Defender unified RBAC](https://learn.microsoft.com/en-us/defender-xdr/activate-defender-rbac) has the following results:
 
-  - Microsoft Entra ID roles continue to function as normal.
-  - The following [built-in scoped roles in Defender for Cloud Apps](https://learn.microsoft.com/en-us/defender-cloud-apps/manage-admins#roles-and-permissions) are no longer supported:
+  - After activating Defender for Cloud Apps integration with Defender unified RBAC, most Microsoft Entra ID roles continue to function as before. Compliance Administrator and Compliance Data Administrator are exceptions and no longer retain tuning permissions.
+  - The following [built-in scoped roles in SaaS Security](https://learn.microsoft.com/en-us/defender-cloud-apps/manage-admins#roles-and-permissions) are no longer supported:
 
     - **App/instance admin**
     - **User group admin**
     - **Cloud Discovery global admin**
     - **Cloud Discovery report admin**
 
-| Defender for Cloud Apps permission | Defender unified RBAC permission |
+| SaaS Security permission | Defender unified RBAC permission |
 | --- | --- |
 | Local Global administrator | Security operations \\ Security data \\ Security data basics \(read\)  <br>Security operations \\ Security data \\ Alerts \(manage\)  <br>Authorization and settings \\ Authorization \(all permissions\)  <br>Authorization and settings \\ Security settings \(all permissions\)  <br>Authorization and settings \\ System settings \(all permissions\) |
 | Local Security operator | Security operations \\ Security data \\ Security data basics \(read\)  <br>Security operations \\ Security data \\ Alerts \(manage\)  <br>Authorization and settings \\ Authorization \(read\)  <br>Authorization and settings \\ Security setting \(all permissions\)  <br>Authorization and settings \\ System setting \(read\) |

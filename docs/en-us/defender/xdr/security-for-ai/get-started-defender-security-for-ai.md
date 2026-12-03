@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/get-started-defender-security-for-ai -->
-<!-- Sitemap-Last-Modified: 2026-10-30 -->
+<!-- Sitemap-Last-Modified: 2026-11-10 -->
 
 # Enable security for AI agents using Microsoft Defender
 
@@ -15,7 +15,6 @@ Before you onboard cloud agents, make sure you have:
 
 - [Onboard to Microsoft Agent 365](https://learn.microsoft.com/en-us/microsoft-agent-365/overview).
 - Security Administrator role or higher in Microsoft Entra ID.
-- For Copilot Studio real-time protection, you need collaboration with a Power Platform administrator.
 
 ## Connect data sources
 
