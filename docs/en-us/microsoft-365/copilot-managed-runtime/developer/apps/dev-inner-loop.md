@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/microsoft-365/copilot-managed-runtime/developer/apps/dev-inner-loop?view=o365-worldwide -->
-<!-- Sitemap-Last-Modified: 2026-11-13 -->
+<!-- Sitemap-Last-Modified: 2026-11-18 -->
 
 # Build, preview, and deploy Microsoft Copilot Managed Runtime apps
 
@@ -21,6 +21,8 @@ A few behaviors shape the whole experience. Knowing them up front makes the rest
 ## Repository modes
 
 Every app uses one of three repository modes. You choose the mode at [`ms app create`](https://learn.microsoft.com/en-us/microsoft-365/copilot-managed-runtime/developer/apps/ms-cli-command-reference?view=o365-worldwide#ms-app-create) or [`ms app init`](https://learn.microsoft.com/en-us/microsoft-365/copilot-managed-runtime/developer/apps/ms-cli-command-reference?view=o365-worldwide#ms-app-init). The mode is fixed for the life of the app, and switching modes requires creating a new app.
+
+For the GitHub App prerequisite, permissions, and setup walkthrough, see [Integrate Copilot Managed Runtime apps with GitHub](https://learn.microsoft.com/en-us/microsoft-365/copilot-managed-runtime/developer/apps/github-integration?view=o365-worldwide).
 
 | Mode | Trigger | Source of truth | When to use |
 | --- | --- | --- | --- |

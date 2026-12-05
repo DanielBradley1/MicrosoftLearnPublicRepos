@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/microsoft-365/copilot-managed-runtime/developer/apps/?view=o365-worldwide -->
-<!-- Sitemap-Last-Modified: 2026-11-12 -->
+<!-- Sitemap-Last-Modified: 2026-11-18 -->
 
 # Microsoft Copilot Managed Runtime SDK overview
 
@@ -15,7 +15,7 @@ Learn how developers build apps from a command line.
 
 - Microsoft Entra authentication and authorization out of the box
 - Access to more than 1,500 connectors, callable directly from JavaScript and TypeScript
-- A native Git inner loop with either a platform-managed repository or your own external GitHub repository
+- A native Git inner loop with either a platform-managed repository or [your own GitHub repository](https://learn.microsoft.com/en-us/microsoft-365/copilot-managed-runtime/developer/apps/github-integration?view=o365-worldwide)
 - Adherence by default to your organization's IT policies, including sharing limits, Conditional Access, Advanced Connector Policies, and Data Loss Prevention
 - The [Copilot Managed Runtime plugin](https://github.com/microsoft/Copilot-Managed-Runtime/tree/main/plugins/copilot-managed-runtime) so you can get the most from your coding agent that helps you build and edit your business apps
 
@@ -32,7 +32,7 @@ Use these tools to build apps locally:
 - [Git](https://git-scm.com/) >= v2.27.0.
 - [Git Credential Manager](https://github.com/git-ecosystem/git-credential-manager). If you install Git on Windows, you might already have GCM installed and can skip this step. Run `git credential-manager --version` to verify.
 - The Microsoft Copilot Managed Runtime CLI. Install it globally with `npm install -g @microsoft/cmr-cli` and verify with `ms --version`.
-- If using a remote GitHub repository \(optional\), use a repository owned by an organization on GitHub Enterprise Cloud and install [Microsoft Managed Apps](https://github.com/marketplace/microsoft-managed-apps) in the organization and repositories you'll use.
+- If using a remote GitHub repository \(optional\), use a repository owned by an organization on GitHub Enterprise Cloud and install **Microsoft Copilot Managed Runtime** in the organization and repositories you'll use. The installation location differs for `github.com` and `ghe.com`; see [Microsoft first-party GitHub App installation links and steps](https://learn.microsoft.com/en-us/microsoft-365/copilot-managed-runtime/developer/apps/github-integration?view=o365-worldwide#install-the-microsoft-first-party-github-app).
 
 ### License end users
 
@@ -71,6 +71,8 @@ You can edit code in any IDE. There's no required editor and no required templat
 ## Repository options
 
 Every app uses one of three repository modes, including a mode with no repository binding. You choose the mode when you create the app, and you can't change the choice later.
+
+For a comparison, administrator installation steps, and a complete developer walkthrough, see [Integrate Copilot Managed Runtime apps with GitHub](https://learn.microsoft.com/en-us/microsoft-365/copilot-managed-runtime/developer/apps/github-integration?view=o365-worldwide).
 
 | Option | Description |
 | --- | --- |

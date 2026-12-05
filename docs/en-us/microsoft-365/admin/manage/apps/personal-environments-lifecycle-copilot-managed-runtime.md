@@ -269,6 +269,7 @@ Learn more in [Copilot Managed Runtime licensing FAQ](https://learn.microsoft.co
 
 ## Related content
 
+- [Reassign app owners](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/apps/reassign-app-owners?view=o365-worldwide)
 - [What is a personal environment?](https://learn.microsoft.com/en-us/power-platform/admin/personal-environments-overview)
 - [Lifecycle and operations for personal environments](https://learn.microsoft.com/en-us/power-platform/admin/personal-environments-overview#lifecycle-and-operations)
 - [Environment routing for Copilot Managed Runtime](https://learn.microsoft.com/en-us/power-platform/admin/default-environment-routing-copilot-managed-runtime)

@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/microsoft-365/copilot-managed-runtime/developer/apps/share-app?view=o365-worldwide -->
-<!-- Sitemap-Last-Modified: 2026-11-06 -->
+<!-- Sitemap-Last-Modified: 2026-11-18 -->
 
 # Share a Microsoft Copilot Managed Runtime app with users and groups
 
@@ -20,7 +20,7 @@ When you share an app, choose one of two access levels:
 
 The two levels are independent, and granting or revoking one doesn't affect the other.
 
-For GitHub-backed apps, collaborators need both the applicable app permissions and access to the external repository. Grant and revoke repository access separately in GitHub; app sharing commands don't manage GitHub permissions.
+For GitHub-backed apps, collaborators need both the applicable app permissions and read and write access to the external repository. Grant and revoke repository access separately in GitHub; app sharing commands don't manage GitHub permissions. See [GitHub integration prerequisites and permissions](https://learn.microsoft.com/en-us/microsoft-365/copilot-managed-runtime/developer/apps/github-integration?view=o365-worldwide#prerequisites).
 
 ## Grant access to users or groups
 

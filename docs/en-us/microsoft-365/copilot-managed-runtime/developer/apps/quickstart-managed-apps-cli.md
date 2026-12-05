@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/microsoft-365/copilot-managed-runtime/developer/apps/quickstart-managed-apps-cli?view=o365-worldwide -->
-<!-- Sitemap-Last-Modified: 2026-11-13 -->
+<!-- Sitemap-Last-Modified: 2026-11-18 -->
 
 # Quickstart: Create an app with the Copilot Managed Runtime SDK
 
@@ -172,6 +172,8 @@ Use these optional paths if you want to connect a different source repository, o
 To build and deploy your app automatically from a GitHub Actions workflow instead of the terminal, create the app for external artifact deployment with [`ms app create`](https://learn.microsoft.com/en-us/microsoft-365/copilot-managed-runtime/developer/apps/ms-cli-command-reference?view=o365-worldwide#ms-app-create) `--repo none`, then follow [Deploy Microsoft Copilot Managed Runtime apps with GitHub Actions](https://learn.microsoft.com/en-us/microsoft-365/copilot-managed-runtime/developer/apps/deploy-managed-apps-github-actions?view=o365-worldwide). External artifact deployment is disallowed by default. See [External artifact deployment](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/apps/governance?view=o365-worldwide#external-artifact-deployment).
 
 ### Bring your own GitHub repository
+
+Before you begin, complete the GitHub App installation and repository permissions in [Integrate Copilot Managed Runtime apps with GitHub](https://learn.microsoft.com/en-us/microsoft-365/copilot-managed-runtime/developer/apps/github-integration?view=o365-worldwide). That guide includes a complete administrator and developer walkthrough.
 
 If your team uses GitHub, create an empty external repository, then bind your app to it at create time by passing `--repo`. The repository must contain no tracked files, including a README or license. The local target directory must also be empty, with no hidden files:
 

@@ -20,6 +20,8 @@ This article explains the entry points where you can **create** apps, the unifie
 
 All four paths produce the same kind of artifact: an app that runs in Copilot Managed Runtime, inherits your tenant's default governance policy \(approved connectors, sharing rules, content security policy\), and shows up in the admin inventory described below.
 
+Teams that use GitHub Enterprise Cloud can keep their source, reviews, and repository policies in GitHub while using platform-managed builds. See [Integrate Copilot Managed Runtime apps with GitHub](https://learn.microsoft.com/en-us/microsoft-365/copilot-managed-runtime/developer/apps/github-integration?view=o365-worldwide) for repository choices and administrator and developer setup.
+
 ## One place to find and run your apps
 
 Regardless of how an app was created, people go to one place to see the apps they have access to and open them: the **Copilot Managed Runtime portal** at [`https://managedapps.cloud.microsoft`](https://managedapps.cloud.microsoft/). This portal is the day-to-day landing page for app users, separate from the developer tools used to build an app and separate from the admin center used to govern it.

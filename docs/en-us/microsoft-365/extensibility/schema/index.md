@@ -15,7 +15,8 @@ November 2026
 https://developer.microsoft.com/json-schemas/teams/v1.31/MicrosoftTeams.schema.json
 ```
 
-- Added [`openApiConnector`](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-agent-connectors-tool-source-open-api-connector?view=m365-app-1.31) support for OpenAPI-based connectors backed by HTTP APIs described by OpenAPI. The OpenAPI description is resolved at runtime using the connector identity in the authorization `referenceId`.
+- Added [nestedAppAuthInfo](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-web-application-info-nested-app-auth-info?view=m365-app-1.31) field to enable prefetching the [Nested App Authentication](https://learn.microsoft.com/en-us/microsoftteams/platform/concepts/authentication/nested-authentication) token.
+- Added [`ConnectionVault`](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-agent-connectors-tool-source-local-mcp-server-authorization?view=m365-app-1.31) as an authorization type for MCP server agent connectors. Configure `authorization.type` as `ConnectionVault` and provide the connection’s `referenceId`. For details, see [`ConnectionVault`](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/configure-plugin-mcp-servers#use-connection-vault-authentication).
 - Added new property [`displayName`](https://learn.microsoft.com/en-us/microsoft-365/extensibility/schema/root-activities-activity-types?view=m365-app-1.31#displayname) for supporting activity display name guidance. Use `displayName` for a concise, localized noun label in sentence case, without host commands or ending punctuation.
 
 ## All generally available versions

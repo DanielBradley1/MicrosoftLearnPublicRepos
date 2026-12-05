@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/microsoft-365/admin/manage/apps/?view=o365-worldwide -->
-<!-- Sitemap-Last-Modified: 2026-11-10 -->
+<!-- Sitemap-Last-Modified: 2026-11-17 -->
 
 # Microsoft Copilot Managed Runtime overview for admins
 
@@ -52,7 +52,8 @@ Because these protections are in place from the start, you can begin with the de
 
 1. **Review the default environment group settings.** Check what's in place and customize the settings if your organization needs different rules. See [Review and customize default settings](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/apps/governance?view=o365-worldwide). Optionally, add security and compliance controls beyond the default environment group settings. See [Manage security and compliance for Copilot Managed Runtime](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/apps/security-compliance?view=o365-worldwide).
 2. **Choose who can build apps, and with which tools.** Decide whether every maker can build apps from day one or whether to start with a pilot group. See [App building options](#app-building-options).
-3. **Set up licensing and billing.** Make sure makers can build and that the people apps are shared with can run them. See [Licensing and billing](#licensing-and-billing).
+3. **Review source-control requirements.** If your team uses GitHub Enterprise Cloud, coordinate with a GitHub organization owner to install the first-party App and configure repository access. See [Set up GitHub integration](https://learn.microsoft.com/en-us/microsoft-365/copilot-managed-runtime/developer/apps/github-integration?view=o365-worldwide#set-up-github-integration-as-an-administrator).
+4. **Set up licensing and billing.** Make sure makers can build and that the people apps are shared with can run them. See [Licensing and billing](#licensing-and-billing).
 
 ### Operate
 

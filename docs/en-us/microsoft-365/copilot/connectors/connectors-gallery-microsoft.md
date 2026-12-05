@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/connectors-gallery-microsoft -->
-<!-- Sitemap-Last-Modified: 2026-09-30 -->
+<!-- Sitemap-Last-Modified: 2026-11-30 -->
 
 # Microsoft-built connectors gallery
 
@@ -59,7 +59,6 @@ The following table lists the collaboration and communication connectors that ar
 | Office 365 Outlook | Microsoft | Manage email, calendar events, and contacts. | [Federated connectors overview](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview) |
 | SendGrid | Microsoft | Send email and maintain recipient records. | [Federated connectors overview](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview) |
 | Shortcut Story | Microsoft | Enables teams to manage agile software development projects with Shortcut. | [Shortcut Story connector](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/shortcut-story-overview) |
-| Slack | Microsoft | Access Slack data in real time through a federated connector. | [Federated connectors overview](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview) |
 | TeleSign SMS | Microsoft | Send global text messages. | [Federated connectors overview](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview) |
 | Trello | Microsoft | Allows organizations to enhance their project management by connecting with Trello's visual project management tools. | [Trello connector](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/trello-overview) |
 | Trello | Microsoft | Search your Trello boards, lists, cards, and workspaces. | [Federated connectors overview](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview) |

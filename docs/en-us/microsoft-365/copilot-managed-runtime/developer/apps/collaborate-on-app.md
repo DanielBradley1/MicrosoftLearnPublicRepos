@@ -13,6 +13,7 @@ Before you begin, make sure you have:
 - [Git](https://git-scm.com/downloads) installed with Git Credential Manager configured.
 - Access to the tenant that contains the app.
 - Edit access to the app. The app owner must grant this access before you can find and clone the app. For more information, see [Share a Microsoft Copilot Managed Runtime app with users and groups](https://learn.microsoft.com/en-us/microsoft-365/copilot-managed-runtime/developer/apps/share-app?view=o365-worldwide).
+- For a GitHub-backed app, read and write access to the associated GitHub repository. Grant this access separately in GitHub and confirm that the first-party App installation includes the repository. See [GitHub integration prerequisites](https://learn.microsoft.com/en-us/microsoft-365/copilot-managed-runtime/developer/apps/github-integration?view=o365-worldwide#prerequisites).
 
 Sign in to the Copilot Managed Runtime CLI with [`ms auth login`](https://learn.microsoft.com/en-us/microsoft-365/copilot-managed-runtime/developer/apps/ms-cli-command-reference?view=o365-worldwide#ms-auth-login):
 
@@ -53,7 +54,7 @@ The `[directory]` argument is optional. If you omit it, the CLI creates a folder
 
 Note
 
-- `ms app clone` supports platform-managed Git repositories. If the app uses an external GitHub or GitHub Enterprise Cloud repository, you must have access to that repository and use `git clone <repository-url>` instead. You can't clone an app that doesn't have a source-control binding.
+- `ms app clone` supports platform-managed Git repositories. If the app uses an external GitHub repository, you must have read and write access to that repository and use `git clone <repository-url>` instead. See [Set up GitHub integration as a developer](https://learn.microsoft.com/en-us/microsoft-365/copilot-managed-runtime/developer/apps/github-integration?view=o365-worldwide#set-up-github-integration-as-a-developer). You can't clone an app that doesn't have a source-control binding.
 - On macOS, `ms app clone` might fail with a libcurl error. See [`ms app clone` fails on macOS because libcurl rejects the TLS 1.3 setting](#ms-app-clone-fails-on-macos-because-libcurl-rejects-the-tls-13-setting).
 
 ## Start developing

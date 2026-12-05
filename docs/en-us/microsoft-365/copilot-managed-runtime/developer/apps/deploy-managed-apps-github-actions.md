@@ -1,9 +1,11 @@
 <!-- Source: https://learn.microsoft.com/en-us/microsoft-365/copilot-managed-runtime/developer/apps/deploy-managed-apps-github-actions?view=o365-worldwide -->
-<!-- Sitemap-Last-Modified: 2026-11-13 -->
+<!-- Sitemap-Last-Modified: 2026-11-17 -->
 
 # Deploy Microsoft Copilot Managed Runtime apps with GitHub Actions
 
 You can deploy Copilot Managed Runtime apps with GitHub Actions without going through the platform-managed build pipeline. Build each app with your own toolchain and deploy the external artifact directly through the Microsoft Copilot Managed Runtime CLI \(`ms`\).
+
+To keep your source in GitHub and use platform-managed builds instead, see [Integrate Copilot Managed Runtime apps with GitHub](https://learn.microsoft.com/en-us/microsoft-365/copilot-managed-runtime/developer/apps/github-integration?view=o365-worldwide). That integration uses `--repo <url>`; this article covers externally built artifacts with `--repo none`.
 
 Three GitHub Actions in the [`microsoft/Copilot-Managed-Runtime`](https://github.com/microsoft/Copilot-Managed-Runtime) repository \(under the `github-actions/` path\) do the work:
 

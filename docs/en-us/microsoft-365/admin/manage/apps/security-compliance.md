@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/microsoft-365/admin/manage/apps/security-compliance?view=o365-worldwide -->
-<!-- Sitemap-Last-Modified: 2026-11-13 -->
+<!-- Sitemap-Last-Modified: 2026-11-17 -->
 
 # Manage security and compliance for Copilot Managed Runtime
 
@@ -10,6 +10,8 @@ This article covers security and compliance for Copilot Managed Runtime across t
 Apps in Copilot Managed Runtime are line-of-business applications built with the Copilot Managed Runtime SDK. You configure security settings primarily in the **Microsoft 365 admin center**, with additional environment-level controls available in the **Power Platform admin center**.
 
 This article focuses on security capabilities that are specific to apps in Copilot Managed Runtime. For general Power Platform security, see [Security overview](https://learn.microsoft.com/en-us/power-platform/admin/security/security-overview).
+
+For source-control permissions, GitHub security workflows, and additional platform-managed build checks such as credential scanning, see [GitHub integration security and supply-chain controls](https://learn.microsoft.com/en-us/microsoft-365/copilot-managed-runtime/developer/apps/github-integration?view=o365-worldwide#retain-your-security-and-supply-chain-controls).
 
 ## Prerequisites
 

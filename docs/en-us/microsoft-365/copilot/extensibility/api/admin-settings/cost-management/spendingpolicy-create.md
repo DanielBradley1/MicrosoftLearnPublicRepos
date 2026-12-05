@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/cost-management/spendingpolicy-create -->
-<!-- Sitemap-Last-Modified: 2026-10-15 -->
+<!-- Sitemap-Last-Modified: 2026-11-18 -->
 
 # Create spendingPolicy
 
@@ -13,7 +13,7 @@ A new policy is created `disabled`. For a group-scoped policy, follow the safe-c
 
 Note
 
-At runtime, creating a policy also requires the Billing Administrator or Global Administrator directory role.
+For delegated access, the signed-in user must have the Billing Administrator or Global Administrator directory role. Application calls must pass the [application authorization checks](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/cost-management/overview#permission-availability-and-authorization).
 
 ## Permissions
 
@@ -23,9 +23,9 @@ Choose the permission or permissions marked as least privileged for this API. Us
 | :--- | :--- | :--- |
 | Delegated \(work or school account\) | CopilotCostManagement-Policy.ReadWrite.All | Not supported. |
 | Delegated \(personal Microsoft account\) | Not supported. | Not supported. |
-| Application | Not supported. | Not supported. |
+| Application | CopilotCostManagement-Policy.ReadWrite.All | Not supported. |
 
-Creating a policy without an initial audience \(`assignedGroups` omitted or empty\) requires only `CopilotCostManagement-Policy.ReadWrite.All`. Supplying a nonempty `assignedGroups` collection at creation additionally requires `CopilotCostManagement-Assignment.ReadWrite.All`. These permission requirements are separate from the directory-role requirement noted earlier in this article.
+For both access types, creating a policy without an initial audience \(`assignedGroups` omitted or empty\) requires only `CopilotCostManagement-Policy.ReadWrite.All`. Supplying a nonempty `assignedGroups` collection at creation also requires `CopilotCostManagement-Assignment.ReadWrite.All`. These permissions don't replace the authorization checks noted earlier in this article.
 
 ## HTTP request
 

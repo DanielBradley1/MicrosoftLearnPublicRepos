@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/microsoft-365/admin/manage/apps/governance?view=o365-worldwide -->
-<!-- Sitemap-Last-Modified: 2026-11-03 -->
+<!-- Sitemap-Last-Modified: 2026-11-17 -->
 
 # Copilot Managed Runtime default governance settings
 
@@ -251,6 +251,8 @@ For environment groups, you can instead use the group-management experience:
 ## Configure source and deployment controls
 
 Copilot Managed Runtime supports external repositories owned by GitHub Enterprise Cloud organizations. Configure repository visibility and other repository management policies in GitHub Enterprise Cloud. For more information, see [Enforcing repository management policies in your enterprise](https://docs.github.com/enterprise-cloud@latest/admin/enforcing-policies/enforcing-policies-for-your-enterprise/enforcing-repository-management-policies-in-your-enterprise#about-policies-for-repository-management-in-your-enterprise).
+
+For the first-party GitHub App installation, permissions, and the current limitation on requiring a specific GitHub organization, see [Integrate Copilot Managed Runtime apps with GitHub](https://learn.microsoft.com/en-us/microsoft-365/copilot-managed-runtime/developer/apps/github-integration?view=o365-worldwide).
 
 Copilot Managed Runtime provides a separate control for externally built artifacts. This setting is disabled by default and can be configured for an environment or environment group. When an environment group has a published rule, it supersedes and locks the corresponding environment setting. Per-environment exceptions aren't supported. For more information, see [Environment groups](https://learn.microsoft.com/en-us/power-platform/admin/environment-groups#rules).
 
