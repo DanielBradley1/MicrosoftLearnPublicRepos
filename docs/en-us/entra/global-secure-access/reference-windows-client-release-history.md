@@ -1,11 +1,11 @@
 <!-- Source: https://learn.microsoft.com/en-us/entra/global-secure-access/reference-windows-client-release-history -->
-<!-- Sitemap-Last-Modified: 2026-10-19 -->
+<!-- Sitemap-Last-Modified: 2026-11-16 -->
 
 # Global Secure Access client for Windows release notes
 
 IT administrators can use these release notes to track new features, fixes, minimum versions, and upgrade behavior for the Global Secure Access client for Windows.
 
-Starting in November 2026, the client also receives upgrades through Windows Update. For details, see [Automatic upgrades from Windows Update](#automatic-upgrades-from-windows-update).
+Starting in January 2027, the client also receives upgrades through Windows Update. For details, see [Automatic upgrades from Windows Update](#automatic-upgrades-from-windows-update).
 
 ## Download the latest version
 
@@ -25,7 +25,7 @@ You can download the current version of the Global Secure Access client from the
 
 Important
 
-Starting in November 2026, the Global Secure Access client automatically receives upgrades through Windows Update.
+Starting in January 2027, the Global Secure Access client automatically receives upgrades through Windows Update.
 
 Devices receive these upgrades when they run the following client versions or later:
 

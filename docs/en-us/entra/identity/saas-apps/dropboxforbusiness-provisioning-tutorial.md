@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/entra/identity/saas-apps/dropboxforbusiness-provisioning-tutorial -->
-<!-- Sitemap-Last-Modified: 2026-04-27 -->
+<!-- Sitemap-Last-Modified: 2026-10-30 -->
 
 # Configure Dropbox for Business for automatic user provisioning with Microsoft Entra ID
 
@@ -7,7 +7,7 @@ The objective of this article is to demonstrate the steps to be performed in Dro
 
 Important
 
-In the future, Microsoft and Dropbox are deprecating the old Dropbox integration. This was originally planned for 4/1/2021, but has been postponed indefinitely. However, to avoid disruption of service, we recommend migrating to the new SCIM 2.0 Dropbox integration which supports Groups. To migrate to the new Dropbox integration, add and configure a new instance of Dropbox for Provisioning in your Microsoft Entra tenant using the steps below. Once you have configured the new Dropbox integration, disable Provisioning on the old Dropbox integration to avoid Provisioning conflicts. For more detailed steps on migrating to the new Dropbox integration, see [Update to the newest Dropbox for Business application using Microsoft Entra ID](https://help.dropbox.com/installs-integrations/third-party/update-dropbox-azure-ad-connector) and [Connect Dropbox with Microsoft Entra ID](https://help.dropbox.com/integrations/microsoft-entra-id).
+To improve the security posture of application provisioning, Microsoft is retiring the **OAuth 2.0 Authorization Code Grant** for this application. **Migrate affected provisioning jobs to Workload Identity based authentication by March 31, 2027**, to avoid disruption to provisioning. After this date, provisioning jobs that continue to use Authorization Code Grant might stop working and could eventually be removed from the service. **This change doesn't affect SSO.** Existing provisioned users can continue signing in, but new users won't be provisioned and changes to existing users and groups won't be synchronized while provisioning isn't functioning.
 
 Note
 
@@ -53,13 +53,23 @@ Before configuring and enabling automatic user provisioning, you should decide w
 
 ## Configuring automatic user provisioning to Dropbox for Business
 
-This section guides you through the steps to configure the Microsoft Entra provisioning service to create, update, and disable users and/or groups in Dropbox for Business based on user and/or group assignments in Microsoft Entra ID.
+1. Sign in to Dropbox as a team admin and open the **Admin console**.
+2. Under **Team**, select **Settings**, then go to **Security > Provisioning**.
+3. Turn on **SCIM**.
+
+   ![Screenshot of showing Dropbox configuration.](https://learn.microsoft.com/en-us/entra/identity/saas-apps/media/dropboxforbusiness-provisioning-tutorial/dropbox-configuration.png)
+
+4. In the **Add SCIM configuration** dialog, paste the **Token Issuer**, **JWKS URL**, **Audience**, and **Authorized Party** values from the Entra configuration and click **Save**.
+5. The **Provisioning** section displays the **Client ID**, **Token URL** and **SCIM URL**.
+6. Return to the provisioning configuration in Microsoft Entra and enter the values displayed in Dropbox.
+7. Select **Test connection**. After the test succeeds, save the provisioning configuration.
+8. Review the user and group mappings and provisioning scope. Use **Provision on demand** to verify that an assigned test user provisions successfully in Dropbox. When you’re ready to enable automatic provisioning, select **Start provisioning** from **Overview**.
 
 Tip
 
 You may also choose to enable SAML-based single sign-on for Dropbox for Business, following the instructions provided in the [Dropbox for Business single sign-on article](https://learn.microsoft.com/en-us/entra/identity/saas-apps/dropboxforbusiness-tutorial). Single sign-on can be configured independently of automatic user provisioning, though these two features complement each other.
 
-### To configure automatic user provisioning for Dropbox for Business in Microsoft Entra ID:
+### Configure automatic user provisioning for Dropbox for Business in Microsoft Entra ID
 
 1. Sign in to the [Azure portal](https://portal.azure.com) as at least a [Cloud Application Administrator](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference#cloud-application-administrator).
 2. Browse to **Microsoft Entra ID** > **Enterprise applications**.
@@ -78,46 +88,61 @@ You may also choose to enable SAML-based single sign-on for Dropbox for Business
 
    ![Screenshot of Provisioning tab automatic.](https://learn.microsoft.com/en-us/entra/identity/saas-apps/common/application-provisioning.png)
 
-6. In the **Tenant URL** field, input your Dropbox Tenant URL and Secret Token. Select **Test Connection** to ensure Microsoft Entra ID can connect to Dropbox. If the connection fails, ensure your Dropbox account has the required admin permissions and try again.
+6. Under **Authentication** method, select the authentication type from dropdown.
 
-   ![Screenshot of Provisioning test connection.](https://learn.microsoft.com/en-us/entra/identity/saas-apps/common/provisioning-test-connection.png)
+   1. For the **workload identity based authentication** method, perform the following steps:
+
+      ![Screenshot of showing the workload identity based authentication.](https://learn.microsoft.com/en-us/entra/identity/saas-apps/media/dropboxforbusiness-provisioning-tutorial/authentication.png)
 
 
-   Important
+      a. In the **Application API URL**, paste the application API URL value.
 
 
-   Configure OAuth-based provisioning admin credentials that require interactive consent in the [Azure portal](https://portal.azure.com). The Microsoft Entra admin center doesn't currently support this authorization flow. In the Azure portal, go to **Microsoft Entra ID** > **Enterprise applications**, select your application, and then select **Provisioning** before you authorize access.
+      b. Register a new workload identity or select one already configured for this integration.
 
-7. On the **Sign-in to Dropbox for Business to link with Microsoft Entra ID** dialog, sign in to your Dropbox for Business tenant and verify your identity.
 
-   ![Screenshot of Dropbox for Business sign-in.](https://learn.microsoft.com/en-us/entra/identity/saas-apps/media/dropboxforbusiness-provisioning-tutorial/dropbox01.png)
+      c. Keep the Entra configuration open. Copy the **Token Issuer**, **JWKS URL**, **Subject** **Audience**, and **Authorized Party** values from it into Dropbox.
 
-8. Select **Test Connection** to ensure Microsoft Entra ID can connect to Dropbox for Business. If the connection fails, ensure your Dropbox for Business account has Admin permissions and try again.
 
-   ![Screenshot of Token.](https://learn.microsoft.com/en-us/entra/identity/saas-apps/common/provisioning-testconnection-oauth.png)
+      d. In the **OAuth token endpoint** and **Client identifier** fields, please input their respective values, please refer to the [Microsoft’s workload identity setup guide](https://github.com/AzureAD/SCIMReferenceCode/blob/master/Workload-Identity-Federation-for-SCIM-Provisioning.md#wif-configuration-flow-3-step-admin-setup).
 
-9. Select **Create** to create your configuration.
-10. Select **Properties** on the **Overview** page.
-11. Select the **Edit** icon to edit the properties. Enable notification emails and provide an email to receive quarantine notifications. Enable **Accidental deletions prevention**. Select **Apply** to save the changes.
-12. In the **Notification Email** field, enter the email address of a person who should receive the provisioning error notifications and select the **Send an email notification when a failure occurs** check box.
+   2. For **Oauth2 code grant** authentication method, please select the **Authorize** button to complete the authorization.
+
+      ![Screenshot of showing Oauth2 code grant method.](https://learn.microsoft.com/en-us/entra/identity/saas-apps/media/dropboxforbusiness-provisioning-tutorial/oauth.png)
+
+
+      Note
+
+
+      For existing configurations, OAuth 2.0 Authorization Code Grant remains available as a fallback until April 1, 2027. After this date, the option will be removed. Migrate to Workload Identity Federation by March 31, 2027, to avoid provisioning disruption.
+
+7. Select **Test Connection** to ensure Microsoft Entra ID can connect to Dropbox for Business. If the connection fails, ensure your Dropbox for Business account has Admin permissions and try again.
+8. Select **Create** to create your configuration.
+9. Select **Properties** on the **Overview** page.
+10. Select the **Edit** icon to edit the properties. Enable notification emails and provide an email to receive quarantine notifications. Enable **Accidental deletions prevention**. Select **Apply** to save the changes.
+11. In the **Notification Email** field, enter the email address of a person who should receive the provisioning error notifications and select the **Send an email notification when a failure occurs** check box.
 
     ![Screenshot of Provisioning properties.](https://learn.microsoft.com/en-us/entra/identity/saas-apps/common/provisioning-properties.png)
 
-13. Select **Attribute Mapping** in the left panel and select **users**.
-14. Review the user attributes that are synchronized from Microsoft Entra ID to Dropbox in the **Attribute Mapping** section. The attributes selected as **Matching** properties are used to match the user accounts in Dropbox for update operations. Select the **Save** button to commit any changes.
+12. Select **Attribute Mapping** in the left panel and select **users**.
+13. Review the user attributes that are synchronized from Microsoft Entra ID to Dropbox in the **Attribute Mapping** section. The attributes selected as **Matching** properties are used to match the user accounts in Dropbox for update operations. Select the **Save** button to commit any changes.
 
     ![Screenshot of Dropbox User Attributes.](https://learn.microsoft.com/en-us/entra/identity/saas-apps/media/dropboxforbusiness-provisioning-tutorial/dropbox-user-attributes.png)
 
-15. Select **Attribute Mapping** in the left panel and select **Groups**.
-16. Review the group attributes that are synchronized from Microsoft Entra ID to Dropbox in the **Attribute Mapping** section. The attributes selected as **Matching** properties are used to match the groups in Dropbox for update operations. Select the **Save** button to commit any changes.
+14. Select **Attribute Mapping** in the left panel and select **Groups**.
+15. Review the group attributes that are synchronized from Microsoft Entra ID to Dropbox in the **Attribute Mapping** section. The attributes selected as **Matching** properties are used to match the groups in Dropbox for update operations. Select the **Save** button to commit any changes.
 
     ![Screenshot of Dropbox Group Attributes.](https://learn.microsoft.com/en-us/entra/identity/saas-apps/media/dropboxforbusiness-provisioning-tutorial/dropbox-group-attributes.png)
 
-17. To configure scoping filters, refer to the instructions provided in the [Scoping filter article](https://learn.microsoft.com/en-us/entra/identity/app-provisioning/define-conditional-rules-for-provisioning-user-accounts).
-18. Use [on-demand provisioning](https://learn.microsoft.com/en-us/entra/identity/app-provisioning/provision-on-demand) to validate sync with a small number of users before deploying more broadly in your organization.
-19. When you're ready to provision, select **Start Provisioning** from the **Overview** page.
+16. To configure scoping filters, refer to the instructions provided in the [Scoping filter article](https://learn.microsoft.com/en-us/entra/identity/app-provisioning/define-conditional-rules-for-provisioning-user-accounts).
+17. Use [on-demand provisioning](https://learn.microsoft.com/en-us/entra/identity/app-provisioning/provision-on-demand) to validate sync with a small number of users before deploying more broadly in your organization.
+18. When you're ready to provision, select **Start Provisioning** from the **Overview** page.
 
 For more information on how to read the Microsoft Entra provisioning logs, see [Reporting on automatic user account provisioning](https://learn.microsoft.com/en-us/entra/identity/app-provisioning/check-status-user-account-provisioning).
+
+Important
+
+In the future, Microsoft and Dropbox are deprecating the old Dropbox integration. This was originally planned for 4/1/2021, but has been postponed indefinitely. However, to avoid disruption of service, we recommend migrating to the new SCIM 2.0 Dropbox integration which supports Groups. To migrate to the new Dropbox integration, add and configure a new instance of Dropbox for Provisioning in your Microsoft Entra tenant using the steps below. Once you have configured the new Dropbox integration, disable Provisioning on the old Dropbox integration to avoid Provisioning conflicts. For more detailed steps on migrating to the new Dropbox integration, see [Update to the newest Dropbox for Business application using Microsoft Entra ID](https://help.dropbox.com/installs-integrations/third-party/update-dropbox-azure-ad-connector) and [Connect Dropbox with Microsoft Entra ID](https://help.dropbox.com/integrations/microsoft-entra-id).
 
 ## Connector Limitations
 
