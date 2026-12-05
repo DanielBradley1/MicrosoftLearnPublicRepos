@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-cloud-apps/protect-github -->
-<!-- Sitemap-Last-Modified: 2026-07-03 -->
+<!-- Sitemap-Last-Modified: 2026-11-17 -->
 
 # How Defender for Cloud Apps helps protect your GitHub Enterprise environment
 
@@ -73,8 +73,19 @@ Before you connect GitHub Enterprise Cloud to Defender for Cloud Apps, make sure
 
 - Your organization must have a **GitHub Enterprise Cloud** license.
 - Decide which connection level you'll use: **Organization** or **Enterprise**.
-- For **Organization-level** connection, the GitHub account used for connecting to Defender for Cloud Apps must have Owner permissions for your organization. For SSPM capabilities, the provided account must be the owner of the enterprise account.
-- For **Enterprise-level** connection, the GitHub account used for connecting to Defender for Cloud Apps must have Enterprise owner permissions on the enterprise.
+- The GitHub account used to connect to Defender for Cloud Apps must have the following roles, based on the connection level and whether you need SaaS security posture management \(SSPM\) capabilities:
+  | Connection level | Required roles for the connecting account |
+  | --- | --- |
+  | Organization | Organization owner |
+  | Organization with SSPM | Organization owner **and** Enterprise owner |
+  | Enterprise | Enterprise owner |
+
+
+  Important
+
+
+  The GitHub connector depends on the account used to connect it. To keep the connector working, keep that account active and retain all roles required for the selected connection level. If the account is removed, suspended, or loses a required role, the connector stops working.
+
 - To verify owners of your organization, browse to your organization's page, select **People**, and then filter by *Owner*.
 - To verify owners of your enterprise, browse to your enterprise page, select **People**, and then filter by *Owner*.
 

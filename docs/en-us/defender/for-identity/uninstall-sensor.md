@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-for-identity/uninstall-sensor -->
-<!-- Sitemap-Last-Modified: 2026-10-06 -->
+<!-- Sitemap-Last-Modified: 2026-10-20 -->
 
 # Remove the Microsoft Defender for Identity sensor
 
@@ -7,14 +7,14 @@ Remove the Microsoft Defender for Identity sensor when you need to decommission 
 
 ## Offboard a server without Defender for Endpoint deployment
 
-For a server onboarded without Defender for Endpoint deployment, run the offboarding package on the server before removing the v3.x sensor from the portal. Removing the portal entry alone doesn't uninstall the v3.x sensor component. The v3.x sensor can continue sending data and reactivate.
+For a server onboarded without Defender for Endpoint deployment, run the deployment tool with an `.offboarding` file before removing the v3.x sensor from the portal. Removing the portal entry alone doesn't uninstall the v3.x sensor component. The v3.x sensor can continue sending data and reactivate.
 
-1. On the **Sensor management** tab of the **On-premises** page in the Microsoft Defender portal at [https://security.microsoft.com/securitysettings/identities](https://security.microsoft.com/securitysettings/identities), select the v3.x sensor, and then select **Delete**.
+1. On the **Sensor management** tab of the **On-premises** page in the Microsoft Defender portal at [https://security.microsoft.com/securitysettings/identities](https://security.microsoft.com/securitysettings/identities), select the sensor you would like to offboard, and then select **Delete**.
 2. In the removal dialog, select **Download offboarding package**.
 
-   [![Screenshot of the Remove sensor dialog with the Download offboarding package option highlighted.](https://learn.microsoft.com/en-us/defender-for-identity/media/remove-sensor-without-defender-for-endpoint-deployment.png)](https://learn.microsoft.com/en-us/defender-for-identity/media/remove-sensor-without-defender-for-endpoint-deployment.png#lightbox)
-3. Copy the downloaded offboarding package to the server.
-4. Open PowerShell as an administrator, and change to the folder that contains the offboarding package.
+   [![Screenshot of the sensor removal dialog with Download offboarding package and Remove sensor options.](https://learn.microsoft.com/en-us/defender-for-identity/media/remove-sensor-without-defender-for-endpoint-deployment.png)](https://learn.microsoft.com/en-us/defender-for-identity/media/remove-sensor-without-defender-for-endpoint-deployment.png#lightbox)
+3. Copy the downloaded ZIP file to the server, and extract its contents.
+4. Open PowerShell as an administrator, and change to the extracted package folder.
 5. Run the deployment tool with the full path to the `.offboarding` file:
 
    ```powershell
@@ -32,7 +32,7 @@ For a server onboarded without Defender for Endpoint deployment, run the offboar
 
 Important
 
-For a v3.x sensor onboarded without Defender for Endpoint deployment, complete [Offboard a server without Defender for Endpoint deployment](#offboard-a-server-without-defender-for-endpoint-deployment) before deleting the sensor entry.
+For a v3.x sensor onboarded without Defender for Endpoint deployment, selecting **Delete** only opens the removal dialog. Complete the [server offboarding steps](#offboard-a-server-without-defender-for-endpoint-deployment) before selecting **Remove sensor** to delete its portal entry.
 
 To delete a v3.x sensor from the Microsoft Defender portal, follow these steps:
 

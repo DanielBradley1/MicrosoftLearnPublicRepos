@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-cloud-apps/release-notes -->
-<!-- Sitemap-Last-Modified: 2026-10-05 -->
+<!-- Sitemap-Last-Modified: 2026-11-17 -->
 
 # What's new in Microsoft Defender for Cloud Apps
 
@@ -14,6 +14,14 @@ For more information on what's new with other Microsoft Defender security produc
 - [What's new in Microsoft Defender for Identity](https://learn.microsoft.com/en-us/defender-for-identity/whats-new)
 
 For news about earlier releases, see [Archive of past updates for Microsoft Defender for Cloud Apps](https://learn.microsoft.com/en-us/defender-cloud-apps/release-note-archive).
+
+## December 2026
+
+### App governance supports unified RBAC \(Preview\)
+
+App governance now supports Microsoft Defender unified role-based access control \(RBAC\), in addition to supported Microsoft Entra ID roles. You can use unified RBAC custom roles to delegate app governance access based on your team's responsibilities and manage permissions centrally in Microsoft Defender.
+
+For more information, see [Configure SaaS security admin access in Microsoft Defender](https://learn.microsoft.com/en-us/defender-cloud-apps/manage-admins).
 
 ## November 2026
 

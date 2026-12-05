@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-cloud-apps/manage-admins -->
-<!-- Sitemap-Last-Modified: 2026-10-04 -->
+<!-- Sitemap-Last-Modified: 2026-11-08 -->
 
 # Configure SaaS security admin access in Microsoft Defender in Defender for Cloud Apps
 
@@ -33,9 +33,9 @@ By default, the following Microsoft 365 and [Microsoft Entra ID](https://learn.m
 
 Note
 
-Virtually all app governance experiences are controlled by Microsoft Entra ID roles **only**. The only exception is the [OAuthAppInfo table in advanced hunting](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-oauthappinfo-table). [Unified RBAC permissions in Defender for Cloud Apps](https://learn.microsoft.com/en-us/defender-xdr/compare-rbac-roles#map-microsoft-defender-for-cloud-apps-permissions-to-the-microsoft-defender-xdr-unified-rbac-permissions-preview) grant access to the app governance data in this specific table.
+App governance supports Microsoft Entra ID roles and [Microsoft Defender unified role-based access control \(RBAC\)](https://learn.microsoft.com/en-us/defender-xdr/manage-rbac) \(Preview\). In addition to supported Microsoft Entra ID roles, you can use unified RBAC custom roles to grant access to app governance.
 
-In the [unified alerts and incidents experiences in Defender XDR](https://learn.microsoft.com/en-us/defender-xdr/investigate-alerts), access to app governance data is controlled by Microsoft Entra ID **only**.
+[Unified RBAC permissions in Defender for Cloud Apps](https://learn.microsoft.com/en-us/defender-xdr/compare-rbac-roles#map-microsoft-defender-for-cloud-apps-permissions-to-the-microsoft-defender-xdr-unified-rbac-permissions-preview) also grant access to app governance data in the [OAuthAppInfo table in advanced hunting](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-oauthappinfo-table) and the [unified alerts and incidents experiences in Defender XDR](https://learn.microsoft.com/en-us/defender-xdr/investigate-alerts).
 
 For more information about permissions in app governance, see [App governance roles](https://learn.microsoft.com/en-us/defender-cloud-apps/app-governance-get-started#roles).
 

@@ -83,11 +83,9 @@ For troubleshooting steps, see [Troubleshoot cloud connectivity issues for Micro
 
 Note
 
-**Microsoft Defender for Endpoint now extends support to Linux desktops \(Public Preview\).** All Linux distributions currently supported on servers are also supported on Linux desktops. Defender support is based on the underlying distribution and kernel version, irrespective of the desktop environment running on top of the distribution. Deployment packages, methods and security capabilities remain the same across both Linux servers and desktops.
+**Microsoft Defender for Endpoint now extends support to Linux desktops \(GA\) with Defender version** **101.26102.0001 and above**\*\*.\*\* All Linux distributions currently supported on servers are also supported on Linux desktops. Defender support is based on the underlying distribution and kernel version, irrespective of the desktop environment running on top of the distribution. Deployment packages, methods and security capabilities remain the same across both Linux servers and desktops.
 
-Microsoft Defender for Endpoint determines whether a Linux device should be classified as a Server or Workstation by evaluating multiple system and environment attributes in a predefined order. These signals include operating system metadata, distribution-specific product information, subscription and licensing details, system purpose declarations, cloud and vendor metadata, image SKUs, Ubuntu Pro contracts, VMware guest properties, installation records, and other distribution-specific attributes.
-
-> When the available signals do not conclusively identify a device as a Workstation, Microsoft Defender for Endpoint classifies the device as a Server by default. This behaviour is by design and ensures a deterministic classification when workstation-specific indicators are not present.
+Microsoft Defender for Endpoint determines whether a Linux device should be classified as a Server or Workstation by evaluating multiple system and environment attributes in a predefined order. These signals include operating system metadata, distribution-specific product information, subscription and licensing details, system purpose declarations, cloud and vendor metadata, image SKUs, Ubuntu Pro contracts, VMware guest properties, installation records, and other distribution-specific attributes. When the available signals do not conclusively identify a device as a Workstation, Microsoft Defender for Endpoint classifies the device as a Server by default. This behaviour is by design and ensures a deterministic classification when workstation-specific indicators are not present. **All Linux devices auto provisioned through Defender for Servers Plan 1 or Plan 2 license, are also classified as servers**.
 
 The following Linux server distributions are supported on servers and desktops:
 
@@ -97,13 +95,13 @@ The following Linux server distributions are supported on servers and desktops:
 | CentOS | 7.2+, 8.x | - |
 | CentOS Stream | 8.x, 9.x, 10.x | 8.x, 9.x, 10.x |
 | Ubuntu LTS | 16.04, 18.04, 20.04, 22.04, 24.04, 26.04 | 20.04, 22.04, 24.04, 26.04 |
-| Ubuntu Pro | 22.04, 24.04 | 22.04, 24.04 |
+| Ubuntu Pro | 22.04, 24.04, 26.04 | 22.04, 24.04, 26.04 |
 | Debian | 9–13 | 11, 12, 13 |
 | SUSE Linux Enterprise Server | 12.x, 15.x, 16.x | 15 \(SP5, SP6\), 16.x |
 | openSUSE Leap | 15.6, 16.x | 15.6, 16.x |
 | Oracle Linux | 7.2+, 8.x, 9.x, 10.x | 8.x, 9.x, 10.x |
 | Amazon Linux | 2, 2023 | 2023 |
-| Fedora | 33–44 | 40–44 |
+| Fedora | 33–45 | 40–45 |
 | Rocky Linux | 8.7+, 9.2+, 10.x | 8.7+, 9.2+, 10.x |
 | Alma Linux | 8.4+, 9.2+, 10.x | 8.4+, 9.2+, 10.x |
 | Mariner | 2 | 2 |

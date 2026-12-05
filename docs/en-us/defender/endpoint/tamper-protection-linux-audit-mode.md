@@ -3,10 +3,6 @@
 
 # Use tamper protection in audit mode for Microsoft Defender for Endpoint on Linux
 
-Important
-
-Some information in this article relates to a prereleased product which may be substantially modified before it's commercially released. Microsoft makes no warranties, expressed or implied, with respect to the information provided here.
-
 Tamper protection in audit mode for Microsoft Defender for Endpoint on Linux detects unauthorized modifications to Defender for Endpoint assets, including configuration files, directories, processes, and services. It detects changes made by any user, including the root user, and generates alerts without blocking the activity.
 
 Use this article to review prerequisites, verify audit mode, investigate alerts, and test tamper detection. For an explanation of tamper protection and how its modes differ by operating system, see [Tamper protection overview](https://learn.microsoft.com/en-us/defender-endpoint/tamper-protection-overview).
@@ -24,7 +20,7 @@ Audit mode provides visibility into tampering attempts through alerts and advanc
 
 Before you use tamper protection in audit mode, make sure your device meets the following requirements:
 
-- Defender for Endpoint version `101.26072.0004` \(September 2026\) or later from the Insiders-Slow ring.
+- Defender for Endpoint version `101.26102.0001` \(Dec 2026\) or later. Tamper protection in audit mode will be enabled by default, with a gradual rollout beginning in early December 2026..
 - Allow access to `https://config.edge.skype.com/config/v1`. For more information, see [Microsoft Defender for Endpoint streamlined connectivity URLs - commercial](https://learn.microsoft.com/en-us/defender-endpoint/streamlined-device-connectivity-urls-commercial#urls-used-for-core-functionality).
 - Tamper protection requires a Linux kernel that supports extended Berkeley Packet Filter \(eBPF\) with BPF Type Format \(BTF\). BTF provides the file and process context that Defender for Endpoint uses to detect tampering attempts. The following Linux distributions and kernel versions are supported:
   | Distribution | Supported version | Minimum kernel version |
@@ -71,9 +67,7 @@ Before you use tamper protection in audit mode, make sure your device meets the 
 
 ## Enable tamper protection in audit mode
 
-During Preview, tamper protection in audit mode is enabled by default. No configuration is required.
-
-The feature rolls out gradually over two weeks to eligible devices in the Insiders-Slow ring that meet the prerequisites.
+Tamper protection in audit mode is enabled by default. Customer configuration is not required.
 
 ## Verify audit mode enablement
 
@@ -117,6 +111,8 @@ sudo vim /etc/opt/microsoft/mdatp/managed/mdatp_managed.json
 ```
 
 Modify and save the file. The attempt generates a tampering alert in the Microsoft Defender portal. The alert includes information about the initiating process and target file.
+
+## Tune alerts for legitimate tampering activity
 
 To reduce alert noise from known and approved activity, see [Tune alerts for legitimate tampering activity](https://learn.microsoft.com/en-us/defender-endpoint/tamper-protection-overview#tune-alerts-for-legitimate-tampering-activity).
 
