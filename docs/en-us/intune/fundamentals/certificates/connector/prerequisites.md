@@ -13,15 +13,15 @@ Requirements for the computer where you install the connector software:
 
   Caution
 
-  Microsoft recommends enabling BitLocker \(or an equivalent disk encryption solution\) on the drive where the Certificate connector is installed. To learn more, see [BitLocker Overview:](https://learn.microsoft.com/en-us/windows/security/operating-system-security/data-protection/bitlocker/).
+  Microsoft recommends enabling BitLocker or an equivalent disk encryption solution on the drive where you install the Certificate connector. For more information, see [BitLocker Overview](https://learn.microsoft.com/en-us/windows/security/operating-system-security/data-protection/bitlocker/).
 
   Note
 
-  The Windows Server must be configured with the Desktop Experience, and for versions 2019 or earlier, the Microsoft Edge browser must be installed manually prior to initiating the connector setup. For more information, see [Install Server with Desktop Experience](https://learn.microsoft.com/en-us/windows-server/get-started/getting-started-with-server-with-desktop-experience) in the Windows Server 2016 documentation.
+  Configure the Windows Server with the Desktop Experience. For versions 2019 or earlier, manually install the Microsoft Edge browser before you start the connector setup. For more information, see [Install Server with Desktop Experience](https://learn.microsoft.com/en-us/windows-server/get-started/getting-started-with-server-with-desktop-experience) in the Windows Server 2016 documentation.
 
   Important
 
-  Strong mapping in the Microsoft Intune Certificate Connector is only supported for Windows Server version 2019 or later. For more information, see [Support tip: Implementing strong mapping in Microsoft Intune certificates](https://techcommunity.microsoft.com/blog/intunecustomersuccess/support-tip-implementing-strong-mapping-in-microsoft-intune-certificates/4053376).
+  Strong mapping in the Microsoft Intune Certificate Connector only supports Windows Server version 2019 or later. For more information, see [Support tip: Implementing strong mapping in Microsoft Intune certificates](https://techcommunity.microsoft.com/blog/intunecustomersuccess/support-tip-implementing-strong-mapping-in-microsoft-intune-certificates/4053376).
 - .NET 4.7.2
 - Transport Layer Security \(TLS\) 1.2. For more information, see [Enable support for TLS 1.2 in your environment](https://learn.microsoft.com/en-us/troubleshoot/azure/active-directory/enable-support-tls-environment) in the Microsoft Entra documentation.
 - The server must meet the same network requirements as managed devices. See [Network endpoints for Microsoft Intune](https://learn.microsoft.com/en-us/intune/fundamentals/endpoints).
@@ -30,30 +30,30 @@ Requirements for the computer where you install the connector software:
   - Port: **443**
   - Endpoint: **autoupdate.msappproxy.net**
 
-- The **Enhanced Security Configuration** must be deactivated.
+- Deactivate the **Enhanced Security Configuration**.
 
 ## PKCS
 
 Requirements for private and public key pair \(PKCS\) certificate templates:
 
-- Certificate templates that you use for PKCS requests must be configured with permissions that allow the certificate connector service account to enroll the certificate.
-- The certificate templates must be added to the Certification Authority \(CA\).
+- Configure certificate templates that you use for PKCS requests with permissions that allow the certificate connector service account to enroll the certificate.
+- Add the certificate templates to the Certification Authority \(CA\).
 
 Note
 
-Any instance of the connector that supports PKCS can be used to retrieve pending PKCS requests from the Intune Service queue, process Imported certificates, and handle revocation requests. It's not possible to define which connector handles each request.  
-  
-Therefore, each connector that supports PKCS must have the same permissions and be able to connect with all the certification authorities defined later in the PKCS profiles.
+Any instance of the connector that supports PKCS can retrieve pending PKCS requests from the Intune Service queue, process imported certificates, and handle revocation requests.
+
+Because you can't define which connector handles each request, each connector that supports PKCS must have the same permissions. Each connector must connect with all the certification authorities defined later in the PKCS profiles.
 
 ## PKCS imported certificates
 
-To support PKCS imported certificates, the server that hosts the connector requires additional configurations, such as configuring a Key storage provider access to allow the Connector Service User to retrieve keys.
+To support PKCS imported certificates, configure the server that hosts the connector with additional settings, such as configuring a Key storage provider access to allow the Connector Service User to retrieve keys.
 
-For information about support for PKCS imported certificates, see [Configure and use imported PKCS certificates with Intune](https://learn.microsoft.com/en-us/intune/device-configuration/certificates/imported-pfx-profiles).
+For more information, see [Configure and use imported PKCS certificates with Intune](https://learn.microsoft.com/en-us/intune/device-configuration/certificates/imported-pfx-profiles).
 
-## Revocation Prerequisites
+## Revocation prerequisites
 
-- The Certification Authority must be configured to allow the [connector service account](#certificate-connector-service-account) to revoke certificates.
+Configure the Certification Authority to allow the [connector service account](#certificate-connector-service-account) to revoke certificates.
 
 ## SCEP
 
@@ -81,7 +81,7 @@ On the Windows Server, select to add the following Server Roles and Features:
 
 - **AD CS > Role Services**:
 
-  - Network Device Enrollment Service - For the connector SCEP when you use a Microsoft CA, [install, and configure](https://learn.microsoft.com/en-us/intune/fundamentals/certificates/scep-infrastructure#set-up-ndes) the **Network Device Enrollment Service** \(NDES\) server role. When you configure NDES, you need to assign a user account for use by the [NDES application pool](#ndes-application-pool-user). NDES also has its own requirements.
+  - Network Device Enrollment Service. For the connector SCEP when you use a Microsoft CA, [install and configure](https://learn.microsoft.com/en-us/intune/fundamentals/certificates/scep-infrastructure#set-up-ndes) the **Network Device Enrollment Service** \(NDES\) server role. When you configure NDES, you need to assign a user account for use by the [NDES application pool](#ndes-application-pool-user). NDES also has its own requirements.
 
 - **Web Server Role \(IIS\) > Role Services**:
 
@@ -103,7 +103,7 @@ On the Windows Server, select to add the following Server Roles and Features:
       - IIS 6 WMI Compatibility
 
 
-  In addition, NDES requires the following.NET Framework 3.5 Features:
+  In addition, NDES requires the following .NET Framework 3.5 Features:
 
 
   - .NET Framework 3.5
@@ -120,15 +120,15 @@ Prepare the following accounts before you install the certificate connector soft
 
 ### Installation account
 
-You can use any user account that has local administrative permissions on the Windows Server to install the connector software. You can use this same account to configure the Windows Server with the NDES Windows server role should you use SCEP and a Microsoft CA.
+Use any user account that has local administrative permissions on the Windows Server to install the connector software. Use this same account to configure the Windows Server with the NDES Windows server role if you use SCEP and a Microsoft CA.
 
 ### Certificate connector service account
 
-The certificate connector requires an account to use as a service account. This account is used by the connector to access the Windows Server, communicate with Intune, and access the Certification Authority to service PKI requests.
+The certificate connector requires an account to use as a service account. The connector uses this account to access the Windows Server, communicate with Intune, and access the Certification Authority to service PKI requests.
 
 The connector service account must have the following permissions:
 
-- [**Logon as Service**](https://learn.microsoft.com/en-us/system-center/scsm/enable-service-log-on-sm?view=sc-sm-2019&preserve-view=true)
+- [**Logon as Service**](https://learn.microsoft.com/en-us/system-center/scsm/enable-service-log-on-sm?view=sc-sm-2019&preserve-view=true).
 - **Issue and Manage Certificates** permissions on the Certification Authority \(required only for revocation scenarios\).
 - **Read** and **Enroll** permissions on any certificate template that you use to issue certificates.
 - Permissions to the **Key Storage Provider** \(KSP\) that's used by PFX Import. See [Import PFX Certificates to Intune](https://learn.microsoft.com/en-us/intune/device-configuration/certificates/imported-pfx-profiles#import-pfx-certificates).
@@ -136,7 +136,7 @@ The connector service account must have the following permissions:
 The following options are supported for use as the certificate connector service account:
 
 - **SYSTEM**
-- **Domain user** - Use any domain user account that is an administrator on the Windows Server.
+- **Domain user**. Use any domain user account that's an administrator on the Windows Server.
 
 For more information, see [Install the Certificate Connector for Microsoft Intune](https://learn.microsoft.com/en-us/intune/fundamentals/certificates/connector/setup-connector).
 
@@ -147,12 +147,12 @@ To use SCEP with a Microsoft CA, you need to add NDES to the server that hosts t
 - **Read** and **Enroll** permissions on each SCEP certificate template you use to issue certificates.
 - Member of the **IIS\_IUSRS** group.
 
-For guidance on configuring the NDES server role for the Certificate Connector for Microsoft Intune, see [Set up NDES](https://learn.microsoft.com/en-us/intune/fundamentals/certificates/scep-infrastructure#set-up-ndes) in **Configure infrastructure to support SCEP with Intune**.
+For guidance on configuring the NDES server role for the Certificate Connector for Microsoft Intune, see [Set up NDES](https://learn.microsoft.com/en-us/intune/fundamentals/certificates/scep-infrastructure#set-up-ndes) in Configure infrastructure to support SCEP with Intune.
 
 ### Microsoft Entra user
 
-When configuring the connector, use a user account that is the built-in **[Intune Administrator](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference#intune-administrator)** Microsoft Entra role and has an Intune license assigned.
+When configuring the connector, use a user account that is the built-in [Intune Administrator](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference#intune-administrator) Microsoft Entra role and has an Intune license assigned.
 
-## Next steps
+## Next step
 
 [Install the Certificate Connector for Microsoft Intune](https://learn.microsoft.com/en-us/intune/fundamentals/certificates/connector/setup-connector)

@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/intune/device-configuration/endpoint-security/firewall -->
-<!-- Sitemap-Last-Modified: 2026-04-15 -->
+<!-- Sitemap-Last-Modified: 2026-11-11 -->
 
 # Firewall policy for endpoint security in Intune
 
@@ -151,6 +151,10 @@ This view provides:
 
 - An aggregate count of devices that have the firewall turned off.
 - A list of your Firewall policies, including the name, type, if it's assigned, and when it was last modified.
+
+Important
+
+Per-setting reporting is available for most Endpoint Security policies. For Firewall Rules and Attack Surface Reduction \(ASR\) Rules policies managed through MDM, reporting is limited to policy-level status and doesn't include per-setting reporting statuses. To view per-setting status for Firewall Rules and ASR Rules policies, devices must be enrolled with [Defender for Endpoint security settings management](https://learn.microsoft.com/en-us/intune/device-security/microsoft-defender/security-settings-management).
 
 ### MDM devices running Windows with firewall off
 

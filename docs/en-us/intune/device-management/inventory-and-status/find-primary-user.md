@@ -73,6 +73,10 @@ For Windows devices that are Microsoft Entra joined or Microsoft Entra hybrid jo
 
 After the primary user is updated, it will also be updated in Intune and Microsoft Entra device blades.
 
+Note
+
+Changes to a device's primary user might not immediately appear across all Intune experiences. The updated primary user might appear on the device details page before being reflected in the **All devices** list or Microsoft Graph results. If you notice inconsistent information, allow time for the changes to propagate and check again.
+
 ### What you need to know
 
 - Supported on Windows devices only. Enrollment is required to assign a new primary user on iOS/iPadOS and Android devices.

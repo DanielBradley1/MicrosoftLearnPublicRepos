@@ -66,7 +66,7 @@ The following Windows desktop device remote actions aren't supported/recommended
 
 ### Retirement
 
-Deleting VMs from Azure leaves orphaned device records in Intune. They'll be automatically [cleaned up](https://learn.microsoft.com/en-us/intune/governance/configure-cleanup-rules) according to the cleanup rules configured for the tenant.
+When you delete VMs from Azure, the Microsoft Intune admin center retains orphaned device records. Intune tries to permanently delete device records for devices that have been inactive for 60 days or more. This process is separate from admin-configured device cleanup rules. Device record deletion isn't guaranteed at 60 days and can take longer.
 
 ### Known issues
 
