@@ -31,7 +31,7 @@ If you have a qualifying subscription or program membership and decide to sign u
 5. Select **Set up subscription**. Specify the region where you want to create your new tenant, create a username and domain, and enter a password. This step creates a new tenant and the first administrator of the tenant.
 6. Enter the security information needed to protect the administrator account of your new tenant. This step sets up multifactor authentication for the account.
 
-At this point, you've created a tenant with 25 E5 user licenses. The E5 licenses include Microsoft Entra ID P2 licenses. Optionally, you can add sample data packs with users, groups, mail, and SharePoint to help you test in your development environment. For the verifiable credential issuing service, these data packs aren't required.
+Optionally, you can add sample data packs with users, groups, mail, and SharePoint to help you test in your development environment. For the verifiable credential issuing service, these data packs aren't required.
 
 ## Next steps
 
