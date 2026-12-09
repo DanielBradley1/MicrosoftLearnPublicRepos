@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/intune/cloud-pki/ -->
-<!-- Sitemap-Last-Modified: 2026-06-11 -->
+<!-- Sitemap-Last-Modified: 2026-09-08 -->
 
 # Overview of Microsoft Cloud PKI for Microsoft Intune
 
@@ -159,4 +159,4 @@ For the latest changes and additions, see [What's new in Microsoft Intune](https
   - Cloud PKI Issuing CA
   - BYOCA Issuing CA
 
-- A [data residency option](https://learn.microsoft.com/en-us/intune/privacy/data-handling/data-storage-processing#data-residency-option) is currently not available to customers using Cloud PKI.
+- Additional considerations apply for existing Cloud PKI customers who want to take part in the [data residency option](https://learn.microsoft.com/en-us/intune/privacy/data-handling/data-storage-processing#data-residency-option). These considerations don't apply to customers whose tenant is already in a local geography.

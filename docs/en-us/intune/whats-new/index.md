@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/intune/whats-new/ -->
-<!-- Sitemap-Last-Modified: 2026-11-02 -->
+<!-- Sitemap-Last-Modified: 2026-11-30 -->
 
 # What's new in Microsoft Intune
 
@@ -245,14 +245,13 @@ Applies to:
 
 - Windows
 
-#### Configure evaluation frequency for custom compliance scripts on Windows and macOS
+#### Configure evaluation frequency for custom compliance scripts on Windows
 
-Microsoft Intune now supports configurable evaluation intervals for custom compliance scripts on managed Windows and macOS devices. You can choose intervals of 15 minutes, 30 minutes, or one to eight hours to match your compliance and operational requirements. This flexibility helps you balance compliance responsiveness with device resource use.
+Microsoft Intune now supports configurable evaluation intervals for custom compliance scripts on managed Windows devices. You can choose intervals of 15 minutes, 30 minutes, or one to eight hours to match your compliance and operational requirements. This flexibility helps you balance compliance responsiveness with device resource use.
 
 Applies to:
 
 - Windows
-- macOS
 
 #### Manage Windows Server devices with Microsoft Intune \(Insider preview\)
 
@@ -935,7 +934,7 @@ Applies to:
 
 #### Activate an eSIM on a corporate-owned Android device
 
-Microsoft Intune now supports single-device eSIM activation for corporate-owned Android Enterprise devices running Android 15 and later. Turn on **Preview new device view**, select the device, then select **Activate eSIM** and enter the carrier activation code. Intune sends the request without first blocking it based on reported eSIM slot capacity and surfaces errors returned by Google. Personally owned work profile devices aren't supported.
+Microsoft Intune now supports single-device eSIM activation for corporate-owned Android Enterprise devices running Android 15 and later. Turn on **Preview new device view**, select the device, then select **Update cellular data plan** and enter the carrier activation code in GSMA SGP.22 format. Intune sends the request without first blocking it based on reported eSIM slot capacity and surfaces errors returned by Google. Personally owned work profile devices aren't supported.
 
 Applies to:
 

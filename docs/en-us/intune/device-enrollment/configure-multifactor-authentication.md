@@ -3,13 +3,13 @@
 
 # Require multifactor authentication for Intune device enrollments
 
-You can use Intune together with Microsoft Entra Conditional Access policies to require multifactor authentication \(MFA\) during device enrollment. If you require MFA, employees and students wanting to enroll devices must first authenticate with a second device and two forms of credentials. MFA requires them to authenticate using two or more of these verification methods:
+Use Intune with Microsoft Entra Conditional Access policies to require multifactor authentication \(MFA\) during device enrollment. If you require MFA, employees and students who want to enroll devices must authenticate by using a second device and two forms of credentials. MFA requires them to use two or more of these verification methods:
 
 - Something they know, such as a password or PIN.
 - Something they have that can't be duplicated, such as a trusted device or phone.
 - Something they are, such as a fingerprint.
 
-If a device isn't compliant, the device user is prompted to make the device compliant before enrolling in Microsoft Intune.
+After enrollment and compliance evaluation, if a device isn't compliant, direct the device user to resolve compliance issues before accessing resources protected by a Conditional Access policy that requires device compliance.
 
 ## Requirements
 
@@ -50,27 +50,26 @@ Don't configure **Device based access rules** for Microsoft Intune enrollment.
    3. Browse and select the Microsoft Entra users or groups you want to include in the policy. Then choose **Select**.
    4. To exclude users or groups from the policy, select the **Exclude** tab and add those users or groups like you did in the previous step.
 
-7. Select the next category, **Target resources**. In this step, you select the resources that the policy applies to. In this case, we want the policy to apply to events where users or groups try to access the Microsoft Intune Enrollment app.
+7. Select the next category, **Target resources**. In this step, you select the resources that the policy applies to. In this case, you want the policy to apply to events where users or groups try to access the Microsoft Intune Enrollment app.
 
    1. Under **Select what this policy applies to**, choose **Resources \(formerly cloud apps\)**.
    2. Select the **Include** tab.
    3. Choose **Select resources**. Additional options appear.
-   4. Under **Select**, choose **None**. A list of resources open.
+   4. Under **Select**, choose **None**. A list of resources opens.
    5. Search for **Microsoft Intune Enrollment**. Then choose **Select** to add the app.
 
+      For Apple automated device enrollments by using Setup Assistant with modern authentication, you have two options to choose from. The following table describes the difference between the *Microsoft Intune* option and *Microsoft Intune Enrollment* option.
 
-   For Apple automated device enrollments using Setup Assistant with modern authentication, you have two options to choose from. The following table describes the difference between the *Microsoft Intune* option and *Microsoft Intune Enrollment* option.
-
-   | Cloud app | MFA prompt location | Automated Device Enrollment notes |
-   | --- | --- | --- |
-   | **Microsoft Intune** | Setup Assistant,  <br>Company Portal app | With this option, MFA is required during enrollment and each time the user signs into the Company Portal app or website. The MFA prompts appear on the Company Portal sign-in page. |
-   | **Microsoft Intune Enrollment** | Setup Assistant | With this option, MFA is required during device enrollment and appears as a one-time MFA prompt on the Company Portal sign-in page. |
-
-
-   Note
+      | Cloud app | MFA prompt location | Automated Device Enrollment notes |
+      | --- | --- | --- |
+      | **Microsoft Intune** | Setup Assistant,  <br>Company Portal app | By using this option, MFA is required during enrollment and each time the user signs into the Company Portal app or website. The MFA prompts appear on the Company Portal sign-in page. |
+      | **Microsoft Intune Enrollment** | Setup Assistant | By using this option, MFA is required during device enrollment and appears as a one-time MFA prompt on the Company Portal sign-in page. |
 
 
-   The Microsoft Intune Enrollment cloud app isn't created automatically for new tenants. To add the app for new tenants, a Microsoft Entra administrator must create a service principal object, with app ID d4ebce55-015a-49b5-a083-c84d1797ae8c, in PowerShell or Microsoft Graph.
+      Note
+
+
+      The Microsoft Intune Enrollment cloud app isn't created automatically for new tenants. To add the app for new tenants, a Microsoft Entra administrator must create a service principal object, with app ID d4ebce55-015a-49b5-a083-c84d1797ae8c, in PowerShell or Microsoft Graph.
 
 8. Select the **Grant** category. In this step, you grant or block access to the Microsoft Intune Enrollment app.
 
@@ -97,7 +96,7 @@ A second device or a Temporary Access Pass is required to complete the MFA chall
 
 - Android Enterprise fully managed devices
 - Android Enterprise corporate-owned devices with a work profile
-- iOS/iPadOS devices enrolled via Apple automated device enrollment
-- macOS devices enrolled via Apple automated device enrollment
+- iOS/iPadOS devices enrolled by using Apple automated device enrollment
+- macOS devices enrolled by using Apple automated device enrollment
 
-The second device is required because the primary device can't receive calls or text messages during the provisioning process.
+You need the second device because the primary device can't receive calls or text messages during the provisioning process.

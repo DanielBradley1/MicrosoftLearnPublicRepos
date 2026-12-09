@@ -3,7 +3,7 @@
 
 # Understand Intune and Microsoft Entra device limit restrictions
 
-There are two ways to limit the number of devices an employee or student can use for work or school. You can:
+You can limit the number of devices an employee or student uses for work or school in two ways. You can:
 
 - Configure device limit restrictions in the Microsoft Intune admin center.
 - Configure a device limit in the Microsoft Entra admin center.
@@ -19,7 +19,7 @@ This article provides an overview of each limitation, and describes the device c
 
 Configure Intune device limit restrictions to limit the number of devices a user can enroll in Microsoft Intune. You can allow a user to enroll up to 15 devices. To create a device limit restriction, sign in to the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431) and go to **Devices** > **Enrollment**. For more information, see [Create a device limit restriction](https://learn.microsoft.com/en-us/intune/device-enrollment/create-device-limit-restrictions).
 
-Intune device limit restrictions don't apply to devices enrolled via:
+Intune device limit restrictions don't apply to devices enrolled by using:
 
 - Android device administrator + device enrollment manager
 - Android Enterprise dedicated device
@@ -27,10 +27,10 @@ Intune device limit restrictions don't apply to devices enrolled via:
 - Automatic enrollment + group policy
 - Automatic enrollment + device enrollment manager
 - Automatic enrollment + bulk device enrollment
-- Automatic enrollment initiated by user through desktop \(for example, when they [connect a work or school account in the Windows Settings app](https://support.microsoft.com/windows/manage-user-accounts-in-windows-104dc19f-6430-4b49-6a2b-e4dbd1dcdf32)\)
+- Automatic enrollment initiated by user through desktop, for example, when they [connect a work or school account in the Windows Settings app](https://support.microsoft.com/windows/manage-user-accounts-in-windows-104dc19f-6430-4b49-6a2b-e4dbd1dcdf32)
 - Windows Autopilot
 
-Devices enrolled via these methods are enrolled automatically or by an Intune admin, not by an employee or student, and are considered shared devices. Instead, you can apply the Microsoft Entra limit, where supported.
+Devices enrolled by using these methods are enrolled automatically or by an Intune admin, not by an employee or student, and are considered shared devices. Instead, you can apply the Microsoft Entra limit, where supported.
 
 ## Microsoft Entra device limit
 
@@ -39,13 +39,13 @@ Configure the *maximum number of devices per user* in Microsoft Entra to limit t
 1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com/).
 2. Go to **Identity** > **Devices** > **Device settings**.
 
-The limit applies to devices that are Microsoft Entra joined or Microsoft Entra registered, with some exceptions. It isn't applicable to Microsoft Entra hybrid joined devices, and devices enrolled via:
+The limit applies to devices that are Microsoft Entra joined or Microsoft Entra registered, with some exceptions. It doesn't apply to Microsoft Entra hybrid joined devices, and devices enrolled by using:
 
 - Android Enterprise dedicated device
 - Windows automatic enrollment + bulk device enrollment
 - Windows automatic enrollment + group policy
 
-For more information about configuring these setting in Microsoft Entra ID, see [Configure device settings](https://learn.microsoft.com/en-us/azure/active-directory/devices/device-management-azure-portal).
+For more information about configuring these settings in Microsoft Entra ID, see [Configure device settings](https://learn.microsoft.com/en-us/azure/active-directory/devices/device-management-azure-portal).
 
 ## Applicable scenarios
 
@@ -82,14 +82,14 @@ Support and help documentation remain available for some Android 15 and earlier 
 - The Microsoft Entra **Maximum number of devices per user** setting is set to 3.
 - The Intune **Device limit** setting is set to 5.
 
-**Outcome:** You can enroll up to 3 devices, because the Microsoft Entra ID limits users to a maximum of 3 devices. If you try to enroll more than three devices in Intune, enrollment fails because the fourth device is blocked from registering in Microsoft Entra ID.
+**Outcome:** You can enroll up to three devices, because Microsoft Entra ID limits users to a maximum of three devices. If you try to enroll more than three devices in Intune, enrollment fails because the fourth device is blocked from registering in Microsoft Entra ID.
 
 ### iOS or Android devices example 2
 
 - The Microsoft Entra **Maximum number of devices per user** setting is set to 20.
 - The Intune **Device limit** setting is set to 2.
 
-**Outcome:** You can successfully register and enroll two devices. Intune enrollment will be blocked for any additional devices. The Microsoft Entra limit only applies to Apple automated device enrollment when devices are configured with user affinity.
+**Outcome:** You can successfully register and enroll two devices. Intune enrollment is blocked for any additional devices. The Microsoft Entra limit only applies to Apple automated device enrollment when devices are configured with user affinity.
 
 ## Windows devices
 
@@ -109,7 +109,7 @@ Support and help documentation remain available for some Android 15 and earlier 
 
 **Outcome:** You can only enroll two devices before they're blocked. You can register up to five devices.
 
-## Next steps
+## Related content
 
-- [Create a device limit restriction in Azure.](https://learn.microsoft.com/en-us/azure/active-directory/devices/device-management-azure-portal#configure-device-settings)
-- [Learn more about registration and domain joined.](https://learn.microsoft.com/en-us/azure/active-directory/devices/overview#getting-devices-in-azure-ad)
+- [Create a device limit restriction in Azure](https://learn.microsoft.com/en-us/azure/active-directory/devices/device-management-azure-portal#configure-device-settings)
+- [Learn more about registration and domain joined](https://learn.microsoft.com/en-us/azure/active-directory/devices/overview#getting-devices-in-azure-ad)

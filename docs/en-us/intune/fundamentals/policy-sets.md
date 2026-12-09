@@ -62,6 +62,7 @@ Policy sets support Windows, Android, macOS, and iOS/iPadOS settings, and can be
 Policy sets, new to 1910, have the following known issues.
 
 - When creating a policy set, if a scoped admin tries to create a policy set without any scope tags selected, upon reaching the **Review + Create** page, validation will fail and an error will be displayed on the status bar. The admin must switch to a different page in the process, then return to the **Review + Create** page. This will enable the **Create** option.
+- Policy sets don't support Multi Admin Approval \(MAA\). Creating or updating a policy set that includes an app or policy protected by an MAA access policy is blocked, and an error is displayed. If you use MAA, move apps and policies managed through policy sets to supported assignments outside policy sets.
 - The following app types are currently supported by policy sets:
 
   - iOS/iPadOS store app

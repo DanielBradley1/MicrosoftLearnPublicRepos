@@ -235,7 +235,7 @@ Select one of the following tabs to learn more about the available bulk device a
 
 | Bulk action | Description |
 | --- | --- |
-| [Activate eSIM](https://learn.microsoft.com/en-us/intune/device-management/actions/update-cellular-data-plan#activate-esims-on-multiple-android-enterprise-devices) | Activates eSIMs on supported corporate-owned Android Enterprise devices. |
+| [Update cellular data plan](https://learn.microsoft.com/en-us/intune/device-management/actions/update-cellular-data-plan#activate-esims-on-multiple-android-enterprise-devices) | Activates eSIMs on supported corporate-owned Android Enterprise devices. |
 | [Delete](https://learn.microsoft.com/en-us/intune/device-management/actions/delete) | Removes a device from Intune management, removes any company data, and retires the device. |
 | [Rename](https://learn.microsoft.com/en-us/intune/device-management/inventory-and-status/rename-device#bulk-rename-devices) | Changes the device name in Intune. |
 | [Restart](https://learn.microsoft.com/en-us/intune/device-management/actions/restart) | Restarts a device. |

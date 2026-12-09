@@ -1,9 +1,9 @@
 <!-- Source: https://learn.microsoft.com/en-us/intune/device-management/actions/update-cellular-data-plan -->
-<!-- Sitemap-Last-Modified: 2026-08-26 -->
+<!-- Sitemap-Last-Modified: 2026-09-25 -->
 
 # Manage eSIM cellular plans with Microsoft Intune device actions
 
-The *update cellular data plan* action lets you remotely activate an eSIM cellular plan on supported iOS/iPadOS devices, making it easier to manage connectivity for users without physical SIM cards. You can also activate eSIMs on one or more supported Android Enterprise devices and remove an eSIM from a single supported Android Enterprise device.
+The **Update cellular data plan** action lets you remotely activate an eSIM cellular plan on supported iOS/iPadOS and Android Enterprise devices. You can activate eSIMs on one or more supported Android Enterprise devices and use **Remove eSIM** to remove an eSIM from a single supported Android Enterprise device.
 
 ## Prerequisites
 
@@ -32,7 +32,14 @@ Android Enterprise eSIM actions support corporate-owned devices only. Personally
 | Activate eSIMs on multiple devices | Android 15 or later | Android 15 or later | Android 15 or later |
 | Remove an eSIM from one device | Android 15 or later | Android 15 or later | Android 17 or later |
 
-The devices must support eSIM. Get the activation code or activation server URL from your carrier before you activate an eSIM. For bulk activation, we recommend using Google's literal `$url$` format for the carrier activation server URL.
+The devices must support eSIM. Get the activation code from your carrier before you activate an eSIM.
+
+The Android `activationCode` must follow the GSMA SGP.22 format, not an `https://` URL. Use one of the following formats:
+
+- **With a Matching ID \(standard\):** `LPA:1$<SM-DP+_address>$<Matching_ID>`. For example, `LPA:1$smdp.example.com$<Matching_ID>`.
+- **Without a Matching ID:** `LPA:1$<SM-DP+_address>$`. For example, `LPA:1$smdp.example.com$`.
+
+Don't include `https://` in the SM-DP+ address. Keep the `LPA:1$` prefix and `$` delimiters, including the trailing `$` when there's no Matching ID. Use this format for both single-device and bulk activation.
 
 To remove an eSIM, its ICCID must be available in the [device hardware inventory](https://learn.microsoft.com/en-us/intune/device-management/inventory-and-status/device-details#hardware-device-details). Use the ICCID to identify the eSIM that you want to remove.
 
@@ -59,22 +66,22 @@ The single-device action is available only in the new device view.
 
 1. In the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431), select [**Devices**](https://go.microsoft.com/fwlink/?linkid=2109431#view/Microsoft_Intune_DeviceSettings/DevicesMenu/%7E/overview) > [**All devices**](https://go.microsoft.com/fwlink/?linkid=2109431#view/Microsoft_Intune_DeviceSettings/DevicesMenu/%7E/allDevices).
 2. Set **Preview new device view** to **On**, and then select a supported Android Enterprise device.
-3. At the top of the device overview pane, select **Activate eSIM**.
-4. Enter the carrier-provided activation code, and confirm the action.
+3. At the top of the device overview pane, select **Update cellular data plan**.
+4. Enter the carrier-provided activation code in GSMA SGP.22 format as described in [Prerequisites](#prerequisites), and confirm the action.
 
 Intune sends the activation request without first blocking it based on reported eSIM slot capacity. If Google can't complete the activation, Intune surfaces the error returned by Google.
 
 ## Activate eSIMs on multiple Android Enterprise devices
 
-Use a bulk device action to activate eSIMs on up to 100 supported devices with the same carrier activation server URL.
+Use the **Update cellular data plan** bulk device action to activate eSIMs on up to 100 supported devices with the same carrier-provided activation code.
 
 Note
 
 Bulk eSIM activation is available only in the updated bulk device actions experience. It isn't available in the legacy experience.
 
 1. In the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431), select [**Devices**](https://go.microsoft.com/fwlink/?linkid=2109431#view/Microsoft_Intune_DeviceSettings/DevicesMenu/%7E/overview) > [**All devices**](https://go.microsoft.com/fwlink/?linkid=2109431#view/Microsoft_Intune_DeviceSettings/DevicesMenu/%7E/allDevices) > [**Bulk device actions**](https://go.microsoft.com/fwlink/?linkid=2109431#view/Microsoft_Intune_Devices/BulkActionWizardBlade).
-2. On the **Basics** page, select **Android** for the operating system and **Activate eSIM** for the device action.
-3. In **Enter carrier activation server URL**, enter the URL provided by your carrier. We recommend using Google's literal `$url$` format. Select **Next**.
+2. On the **Basics** page, select **Android** for the operating system and **Update cellular data plan** for the device action.
+3. In **Enter carrier activation server URL**, enter the carrier-provided activation code in GSMA SGP.22 format as described in [Prerequisites](#prerequisites), not an `https://` URL. Select **Next**.
 4. On the **Devices** page, select up to 100 supported corporate-owned Android Enterprise devices. Select **Next**.
 5. On the **Review + create** page, review the action, and then select **Create**.
 
@@ -99,7 +106,7 @@ For more information about devices that support eSIM, see the Apple support arti
 
 ## User experience
 
-When you activate an eSIM on a supported corporate-owned Android Enterprise device, the eSIM is downloaded and activated automatically. A bulk activation uses the same carrier activation server URL for all selected devices. When you remove an eSIM, the device removes the eSIM identified by the ICCID that you entered.
+When you activate an eSIM on a supported corporate-owned Android Enterprise device, the eSIM is downloaded and activated automatically. A bulk activation uses the same carrier-provided activation code for all selected devices. When you remove an eSIM, the device removes the eSIM identified by the ICCID that you entered.
 
 ## Reference links
 
