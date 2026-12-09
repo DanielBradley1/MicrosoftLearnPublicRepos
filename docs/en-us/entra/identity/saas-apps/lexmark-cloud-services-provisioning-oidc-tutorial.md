@@ -29,7 +29,7 @@ The scenario outlined in this article assumes that you already have the followin
 
 1. Learn about [how the provisioning service works](https://learn.microsoft.com/en-us/entra/identity/app-provisioning/user-provisioning).
 2. Determine who is in [scope for provisioning](https://learn.microsoft.com/en-us/entra/identity/app-provisioning/define-conditional-rules-for-provisioning-user-accounts).
-3. Determine what data to [map between Microsoft Entra ID and Adobe Identity Management \(OIDC\)](https://learn.microsoft.com/en-us/entra/identity/app-provisioning/customize-application-attributes).
+3. Determine what data to [map between Microsoft Entra ID and Lexmark Cloud Services \(OIDC\)](https://learn.microsoft.com/en-us/entra/identity/app-provisioning/customize-application-attributes).
 
 ## Step 2: Configure Lexmark Cloud Services \(OIDC\) to support provisioning with Microsoft Entra ID
 

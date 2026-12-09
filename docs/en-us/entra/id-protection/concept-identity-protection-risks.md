@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/entra/id-protection/concept-identity-protection-risks -->
-<!-- Sitemap-Last-Modified: 2026-04-22 -->
+<!-- Sitemap-Last-Modified: 2026-10-21 -->
 
 # What are risk detections?
 
@@ -58,6 +58,7 @@ Select a risk detection from the list to view the description of the risk detect
 | [Microsoft Entra threat intelligence \(user\)](#microsoft-entra-threat-intelligence-user) | Real-time or Offline | Nonpremium | investigationsThreatIntelligence |
 | [Possible attempt to access Primary Refresh Token \(PRT\)](#possible-attempt-to-access-primary-refresh-token-prt) | Offline | Premium | attemptedPrtAccess |
 | [Suspicious API Traffic](#suspicious-api-traffic) | Offline | Premium | suspiciousAPITraffic |
+| [Suspicious authentication identifier reuse](#suspicious-authentication-identifier-reuse) | Offline | Nonpremium | suspiciousAuthenticationIdentifierReuse |
 | [Suspicious credential addition](#suspicious-credential-addition) | Real-time | Premium | suspiciousCredentialAddition |
 | [Suspicious sending patterns](#suspicious-sending-patterns) | Offline | Premium | suspiciousSendingPatterns |
 | [User reported suspicious activity](#user-reported-suspicious-activity) | Offline | Premium | userReportedSuspiciousActivity |
@@ -302,6 +303,13 @@ This risk detection is reported when abnormal GraphAPI traffic or directory enum
 
 - Calculated offline
 - License requirement: Microsoft Entra ID P2
+
+### Suspicious authentication identifier reuse
+
+This risk detection identifies sign-ins associated with authentication identifiers, such as a correlation ID, browser ID, or nonce, that show unusual reuse across multiple users or tenants. These identifiers aren't normally shared, so reuse might indicate that an attacker is using the same identifier across multiple accounts and that the user's account is compromised.
+
+- Calculated offline.
+- License requirement: Microsoft Entra ID Free or Microsoft Entra ID P1.
 
 ### Suspicious credential addition
 

@@ -13,6 +13,7 @@ Before you begin, check your Verified ID and Face Check setup and the permission
 
 - Microsoft Entra ID P1 or an eligible higher license. See [Identity verification licensing](https://learn.microsoft.com/en-us/entra/fundamentals/licensing#identity-verification).
 - A tenant in the Microsoft public cloud. This preview isn't available in national or sovereign clouds.
+- Users who meet the [high assurance user eligibility requirements](https://learn.microsoft.com/en-us/entra/verified-id/high-assurance#user-eligibility). Invited or external guest users and users who authenticate through federation aren't supported during preview.
 - [Verified ID](https://learn.microsoft.com/en-us/entra/verified-id/verifiable-credentials-configure-tenant-quick) enabled and [Face Check](https://learn.microsoft.com/en-us/entra/verified-id/using-facecheck) configured in your tenant.
 - The [Authentication Policy Administrator](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference#authentication-policy-administrator) or [Global Administrator](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference#global-administrator) role in the tenant. Use Authentication Policy Administrator for least privilege. Use Global Administrator only if no other role combination meets your needs.
 - The Contributor or Billing Administrator role for your Azure subscription \(required for identity verification provider subscription\).

@@ -38,6 +38,9 @@ Follow these steps:
 
    When you're using Microsoft Entra ID, Microsoft Entra ID autogenerates a temporary password for the user. When using Active Directory on-premises, you create the password for the user.
 5. Copy the password and give it to the user. The user must change the password during the next sign-in process.
+6. If you also need to revoke the user's existing sessions, go to the user's **Overview** page and select **Revoke sessions**. A password reset alone doesn't revoke all refresh tokens, including those issued to confidential clients.
+
+   Revoking sessions affects all of the user's refresh tokens, including tokens issued through non-password authentication. For more information and other steps to protect a compromised account, see [Revoke user access](https://learn.microsoft.com/en-us/entra/identity/users/users-revoke-access).
 
 Note
 

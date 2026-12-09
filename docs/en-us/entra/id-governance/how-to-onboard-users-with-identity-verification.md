@@ -5,7 +5,7 @@
 
 Use Lifecycle Workflows in Microsoft Entra ID Governance to initiate identity verification before onboarding and configure credential registration when users start. This guide covers pre-hire and new-hire identity-verification templates, inline passkey registration, and a Temporary Access Pass \(TAP\) alternative with recommended Conditional Access protection.
 
-The identity-verification and passkey-registration walkthrough uses employee onboarding as its example. Guest onboarding is covered separately through the existing TAP flow; TAP support doesn't enable passkey registration for guest accounts.
+The identity-verification and passkey-registration walkthrough uses employee onboarding as its example. Invited or external guest users and users who authenticate through federation aren't supported for these identity-verified onboarding journeys during preview. Existing TAP-based guest access is separate from these journeys.
 
 Before you start, review the roles, policies, and pilot-account settings in [Prerequisites](#prerequisites).
 
@@ -28,9 +28,13 @@ Before testing onboarding, review [Configure an onboarding and recovery policy](
 
 Review the [global onboarding and recovery exclusion](https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-require-identity-verification#enable-the-global-onboarding-and-recovery-exclusion-preview) with your Conditional Access policy owner. This tenant-wide setting excludes the combined user action from **All resources** policies. Policies targeting the user action still apply, and ordinary application access remains subject to resource-access policies. Configure and test the intended user-action policy rather than using the exclusion as a replacement for protecting onboarding.
 
-## Check guest-account eligibility
+## Check user eligibility
 
-Lifecycle Workflows supports [member and guest accounts](https://learn.microsoft.com/en-us/entra/id-governance/workflows-faqs#can-i-create-custom-workflows-for-guests), but authentication-method eligibility is separate from workflow support. Keep the guest TAP flow separate from the employee passkey-registration walkthrough. Selecting **User** and **otherMails** as email delivery settings doesn't change TAP eligibility.
+Confirm [high assurance user eligibility](https://learn.microsoft.com/en-us/entra/verified-id/high-assurance#user-eligibility) before including users in an identity-verification workflow. Invited or external guest users, including B2B collaboration guests, and users who authenticate through federation aren't supported during preview.
+
+Lifecycle Workflows supports [member and guest accounts](https://learn.microsoft.com/en-us/entra/id-governance/workflows-faqs#can-i-create-custom-workflows-for-guests) for other workflows. That support doesn't establish eligibility for the identity-verification journeys in this guide. Selecting **User** and **otherMails** as email delivery settings doesn't change account or TAP eligibility.
+
+For existing TAP-based guest access outside these identity-verified journeys:
 
 1. Determine whether the guest account is internal or external. For the account-type distinctions, see [B2B guest user properties](https://learn.microsoft.com/en-us/entra/external-id/user-properties).
 2. Review the [TAP guest-access requirements](https://learn.microsoft.com/en-us/entra/identity/authentication/howto-authentication-temporary-access-pass#guest-access).
@@ -40,7 +44,7 @@ Lifecycle Workflows supports [member and guest accounts](https://learn.microsoft
    | **External guest** | You can't issue a TAP to the external guest account in the resource tenant. A TAP issued by the user's home tenant can support sign-in under the documented home-tenant and cross-tenant trust conditions. This isn't the resource-tenant TAP task described in this guide. |
 3. Use the existing [TAP setup and sign-in guidance](https://learn.microsoft.com/en-us/entra/identity/authentication/howto-authentication-temporary-access-pass) for eligible internal guests. Don't apply the employee passkey-registration walkthrough to guest accounts. [Passkey \(FIDO2\) registration isn't supported for internal or external guests](https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-authentication-passkeys-fido2#guest-users), and the current preview doesn't add an exception.
 
-The procedures below don't define a guest-specific Verified ID presentation journey.
+The standalone TAP guidance isn't a workaround for the high assurance guest or federation restrictions.
 
 ## Choose a Day 1 registration path
 

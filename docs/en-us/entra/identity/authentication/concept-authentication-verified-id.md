@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-verified-id -->
-<!-- Sitemap-Last-Modified: 2026-05-07 -->
+<!-- Sitemap-Last-Modified: 2026-11-17 -->
 
 # Verified ID identity verification overview
 
@@ -10,6 +10,8 @@ Identity verification profiles control which users can participate in these flow
 ## Prerequisites
 
 During preview, identity verification profiles and their integrated journeys are available only in the Microsoft public cloud, not in national or sovereign clouds.
+
+The integrated onboarding, recovery, and access-verification journeys don't support invited or external guest users, including B2B collaboration guests, or users who authenticate through federation. Review [high assurance user eligibility](https://learn.microsoft.com/en-us/entra/verified-id/high-assurance#user-eligibility) before choosing users for a profile. Group assignment doesn't override these restrictions.
 
 To view users' identity verification status and history, enable tenant-wide **Collect identity verification history** in the authentication methods policy under **Authentication methods** > **Verified ID** > **Configure** > **Data collection**.
 

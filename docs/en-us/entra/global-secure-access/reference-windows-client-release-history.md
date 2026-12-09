@@ -46,7 +46,7 @@ Important
 
 If you opt out of automatic upgrades, you're responsible for keeping the Global Secure Access client up to date on those devices. Devices that run older client versions don't receive the latest features, fixes, and security updates.
 
-## Version 2.35.136 \(preview\)
+## Version 2.35.136
 
 Released for download on November 16, 2026.
 

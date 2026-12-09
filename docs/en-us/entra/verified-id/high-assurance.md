@@ -7,6 +7,17 @@ Microsoft Entra high assurance is a scenario across Microsoft Entra products tha
 
 This overview describes the preview scope and connects you to the product-owned configuration guides. Identity verification supports these journeys; it isn't itself an authentication method or a replacement for sign-in, MFA, or self-service password reset.
 
+## User eligibility
+
+During preview, the high assurance journeys described in this article don't support:
+
+- Invited or external guest users, including B2B collaboration guests.
+- Users who authenticate through federation.
+
+These restrictions apply to identity-verified onboarding, verification for resource access, risk remediation through identity verification, and account recovery. Inviting a user or adding them to a group targeted by an identity verification profile doesn't make them eligible.
+
+These limits apply to the integrated high assurance journeys, not to all Microsoft Entra Verified ID uses or Lifecycle Workflows tasks. Existing [TAP guest access](https://learn.microsoft.com/en-us/entra/identity/authentication/howto-authentication-temporary-access-pass#guest-access) is separate and doesn't establish support for these journeys.
+
 ## Supported journeys
 
 Use the journey to choose its configuration and policy owner.
@@ -23,6 +34,8 @@ Onboarding and recovery establish or restore credentials. They aren't substitute
 ### Protect sensitive Teams meetings
 
 Microsoft Teams extends the verification-for-resource-access journey to individual meetings. Administrators can associate a Conditional Access policy that requires identity verification with an authentication context, then make that context available to meeting organizers. Organizers can select the requirement for sensitive meetings.
+
+The same [user eligibility restrictions](#user-eligibility) apply to meeting participants.
 
 Granular Conditional Access for Teams meetings is currently in preview. For setup and supported meeting settings, see [Use Conditional Access to protect Microsoft Teams meetings](https://learn.microsoft.com/en-us/microsoftteams/granular-conditional-access-meetings).
 

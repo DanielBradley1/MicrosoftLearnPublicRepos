@@ -7,6 +7,8 @@ Use Conditional Access to require identity verification for protected resource a
 
 ## Prerequisites
 
+During preview, these identity verification journeys don't support invited or external guest users, including B2B collaboration guests, or users who authenticate through federation. Scope identity verification policies to [eligible users](https://learn.microsoft.com/en-us/entra/verified-id/high-assurance#user-eligibility). Keep existing resource-access protections for unsupported users; don't exclude them from unrelated policies to work around this limitation.
+
 Prepare the following before configuring a pilot:
 
 - A test environment with the identity verification control and intended target available.
