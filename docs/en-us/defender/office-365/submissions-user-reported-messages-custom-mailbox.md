@@ -360,7 +360,7 @@ The [Phishing Triage Agent](https://learn.microsoft.com/en-us/defender-xdr/phish
   - Configure the reporting mailbox as a SecOps mailbox so reports aren't filtered. For instructions, see [Use the Microsoft Defender portal to configure SecOps mailboxes in the advanced delivery policy](https://learn.microsoft.com/en-us/defender-office-365/advanced-delivery-policy-configure#use-the-microsoft-defender-portal-to-configure-secops-mailboxes-in-the-advanced-delivery-policy).
   - The non-Microsoft tool must submit the original email as an uncompressed .EML or .MSG attachment with required headers preserved \(including `X-Ms-Exchange-Organization-Network-Message-Id`\). The Subject line must use the expected format \(`3|` or `Phishing:` prefix\). For details, see [Message submission format for non-Microsoft reporting tools](#message-submission-format-for-non-microsoft-reporting-tools).
   - The alert policy **Email reported by user as malware or phish** must be turned on. For more information, see [Alert policies in the Microsoft Defender portal](https://learn.microsoft.com/en-us/defender-xdr/alert-policies).
-  - Disable the built-in alert tuning rule **Auto-Resolve - Email reported by user as malware or phish** and any custom tuning rules that resolve this alert. For more information, see [Tune an alert](https://learn.microsoft.com/en-us/defender-xdr/investigate-alerts#tune-an-alert).
+  - Disable the built-in alert tuning rule **Auto-Resolve - Email reported by user as malware or phish** and any custom tuning rules that resolve this alert. For more information, see [Tune an alert](https://learn.microsoft.com/en-us/defender-xdr/alert-tuning).
 
 - **Avoid common configuration mistakes**:
 

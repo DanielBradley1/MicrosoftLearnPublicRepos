@@ -44,7 +44,7 @@ To run the Phishing Triage Agent in your environment, you need:
 | Products | - Security Copilot and provisioned capacity in Security Compute Units \(SCU\). See [Get started with Security Copilot](https://learn.microsoft.com/en-us/copilot/security/get-started-security-copilot) or check whether you're entitled to SCUs as part of the [Microsoft Security Copilot inclusion model](https://learn.microsoft.com/en-us/copilot/security/security-copilot-inclusion)  <br>- Microsoft Defender for Office 365 Plan 2 deployed |
 | Microsoft Defender required features | - Unified role-based access control \(URBAC\) enabled for Defender for Office 365. See [Activate URBAC settings](#activate-urbac-settings) for more information.  <br>- Enable **Monitor reported messages in Outlook** in **User reported settings**. See [User reported settings](#configure-user-reported-settings) for more information  <br>- The alert policy **Email reported by user as malware or phish** must be turned on. See [Alert policies in the Microsoft Defender portal](https://learn.microsoft.com/en-us/defender-xdr/alert-policies) for more information |
 | Plugins | The Phishing Triage Agent automatically activates these Security Copilot plugins:  <br>- Microsoft Defender XDR  <br>- Microsoft Threat Intelligence  <br>- Phishing Triage Agent |
-| Alert-tuning rules | The Phishing Triage Agent doesn't triage alerts that are resolved by [alert tuning](https://learn.microsoft.com/en-us/defender-xdr/investigate-alerts#tune-an-alert). Make sure to disable the **Auto-Resolve - Email reported by user as malware or phish** built-in alert tuning rule and any custom tuning rules that resolve this alert. |
+| Alert-tuning rules | The Phishing Triage Agent doesn't triage alerts that are resolved by [alert tuning](https://learn.microsoft.com/en-us/defender-xdr/alert-tuning). Make sure to disable the **Auto-Resolve - Email reported by user as malware or phish** built-in alert tuning rule and any custom tuning rules that resolve this alert. |
 
 ### Activate URBAC settings
 
@@ -70,7 +70,7 @@ The Phishing Triage Agent addresses phishing incidents that include alerts with 
 
 Important
 
-The Phishing Triage Agent doesn't triage alerts resolved by [alert tuning](https://learn.microsoft.com/en-us/defender-xdr/investigate-alerts#tune-an-alert). Make sure to disable the **Auto-Resolve - Email reported by user as malware or phish** built-in alert tuning rule and any custom tuning rules that resolve this alert.
+The Phishing Triage Agent doesn't triage alerts resolved by [alert tuning](https://learn.microsoft.com/en-us/defender-xdr/alert-tuning). Make sure to disable the **Auto-Resolve - Email reported by user as malware or phish** built-in alert tuning rule and any custom tuning rules that resolve this alert.
 
 ## Permissions required
 

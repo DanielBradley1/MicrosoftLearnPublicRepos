@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-cloud-apps/release-notes -->
-<!-- Sitemap-Last-Modified: 2026-11-17 -->
+<!-- Sitemap-Last-Modified: 2026-12-03 -->
 
 # What's new in Microsoft Defender for Cloud Apps
 
@@ -16,6 +16,12 @@ For more information on what's new with other Microsoft Defender security produc
 For news about earlier releases, see [Archive of past updates for Microsoft Defender for Cloud Apps](https://learn.microsoft.com/en-us/defender-cloud-apps/release-note-archive).
 
 ## December 2026
+
+### SSPM enabled by default for supported app connectors
+
+Starting in December 2026, Microsoft Defender for Cloud Apps is enabling SaaS security posture management \(SSPM\) by default for supported app connectors. This applies both to apps you connect going forward and to supported apps you've already connected. As the change rolls out, security posture recommendations for these apps will begin appearing in Microsoft Secure Score and Microsoft Security Exposure Management.
+
+Learn more: [SaaS security posture management](https://learn.microsoft.com/en-us/defender-cloud-apps/posture-overview) and [Protect connected apps](https://learn.microsoft.com/en-us/defender-cloud-apps/protect-connected-apps).
 
 ### App governance supports unified RBAC \(Preview\)
 

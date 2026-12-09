@@ -7,7 +7,7 @@ Identity security alerts in the Microsoft Defender portal can appear in two diff
 
 To learn more about how to understand the structure, and common components of identity security alerts, see [View and manage alerts](https://learn.microsoft.com/en-us/defender-for-identity/understanding-security-alerts).
 
-Some vulnerability-related alerts can still trigger after you install the relevant security update because the activity matches a suspicious pattern. If every affected system has the update, applicable alerts have Low severity. Patch status appears in the evidence when the alert supports it. Review the alert, and use [Microsoft Defender alert tuning rules](https://learn.microsoft.com/en-us/microsoft-365/security/defender/investigate-alerts#tune-an-alert) only if you confirm that repeated activity is expected or benign.
+Some vulnerability-related alerts can still trigger after you install the relevant security update because the activity matches a suspicious pattern. If every affected system has the update, applicable alerts have Low severity. Patch status appears in the evidence when the alert supports it. Review the alert, and use [Microsoft Defender alert tuning rules](https://learn.microsoft.com/en-us/defender-xdr/alert-tuning) only if you confirm that repeated activity is expected or benign.
 
 ## Microsoft Defender for Identity classic alert categories
 

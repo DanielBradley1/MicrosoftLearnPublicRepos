@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-xdr/security-alert-triage-agent -->
-<!-- Sitemap-Last-Modified: 2026-07-02 -->
+<!-- Sitemap-Last-Modified: 2026-11-18 -->
 
 # Microsoft Security Copilot Security Alert Triage Agent in Microsoft Defender \(Preview\)
 
@@ -41,7 +41,7 @@ These prerequisites apply regardless of the alert types you want the agent to tr
 | :--- | :--- |
 | **Security Copilot** | Provisioned capacity in **Security Compute Units \(SCU\)**. See [Get started with Security Copilot](https://learn.microsoft.com/en-us/copilot/security/get-started-security-copilot) or check whether you're entitled to SCUs as part of the [Microsoft Security Copilot inclusion model](https://learn.microsoft.com/en-us/copilot/security/security-copilot-inclusion). |
 | **Security Copilot plugins** | The Security Alert Triage Agent automatically activates these plugins: Microsoft Defender XDR, Microsoft Threat Intelligence, and Security Alert Triage Agent. For more information, see [Plugins overview - Microsoft Security Copilot](https://learn.microsoft.com/en-us/copilot/security/plugin-overview). |
-| **Alert-tuning rules** | Disable tuning rules that resolve the alerts you want the agent to triage. The agent doesn't triage resolved alerts. For more information, see [Tune an alert](https://learn.microsoft.com/en-us/defender-xdr/investigate-alerts#tune-an-alert). |
+| **Alert-tuning rules** | Disable tuning rules that resolve the alerts you want the agent to triage. The agent doesn't triage resolved alerts. For more information, see [Tune an alert](https://learn.microsoft.com/en-us/defender-xdr/alert-tuning). |
 | **Unified RBAC** | Enable unified role-based access control and activate the relevant workloads for the alert types you want to triage. For more information, see [Workload-specific prerequisites](#workload-specific-prerequisites). |
 | **Products and licenses** | You need specific products and licenses based on the alert types you want the agent to triage. For more information, see [Workload-specific prerequisites](#workload-specific-prerequisites). |
 
@@ -86,8 +86,7 @@ For more information, see [Alert policies in the Microsoft Defender portal](http
 
 Important
 
-The Security Alert Triage Agent doesn't triage alerts resolved by [alert tuning](https://learn.microsoft.com/en-us/defender-xdr/investigate-alerts#tune-an-alert).  
-Make sure to disable the **Auto-Resolve – Email reported by user as malware or phish** built-in alert tuning rule and any custom tuning rules that resolve this alert.
+The Security Alert Triage Agent doesn't triage alerts resolved by [alert tuning](https://learn.microsoft.com/en-us/defender-xdr/alert-tuning). Make sure to disable the **Auto-Resolve – Email reported by user as malware or phish** built-in alert tuning rule and any custom tuning rules that resolve this alert.
 
 The following prerequisites apply when you enable cloud alert triage.
 

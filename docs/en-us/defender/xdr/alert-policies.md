@@ -326,7 +326,7 @@ Here are some tasks you can perform to manage alerts.
   - The name \(and link\) of the corresponding alert policy.
   - The incident where the alert is aggregated.
 
-- **[Tune an alert](https://learn.microsoft.com/en-us/defender-xdr/investigate-alerts#tune-an-alert)**: You can set properties, conditions, and actions to hide or resolve an alert.
+- **[Tune an alert](https://learn.microsoft.com/en-us/defender-xdr/alert-tuning)**: You can set properties, conditions, and actions to hide or resolve an alert.
 - **Change the severity level for an alert policy**
 
   1. Sign in to the [Microsoft Defender portal](https://security.microsoft.com/) using credentials for an administrator account in your Microsoft 365 organization.

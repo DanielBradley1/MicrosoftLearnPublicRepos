@@ -270,7 +270,7 @@ The actions that are available at the top of the alert details flyout depend on 
 
   When you're finished in the **Link alert to another incident** flyout, select **Save**
 
-- ![](https://learn.microsoft.com/en-us/defender-office-365/media/defender-portal-icon-more-actions.png) **More actions** > ![](https://learn.microsoft.com/en-us/defender-office-365/media/defender-portal-icon-wrench.png) **Tune alert**: Opens a **Tune alert** flyout. For more information, see Step 3 and later in [Create rule conditions to tune alerts](https://learn.microsoft.com/en-us/defender-xdr/investigate-alerts#create-rule-conditions-to-tune-alerts).
+- ![](https://learn.microsoft.com/en-us/defender-office-365/media/defender-portal-icon-more-actions.png) **More actions** > ![](https://learn.microsoft.com/en-us/defender-office-365/media/defender-portal-icon-wrench.png) **Tune alert**: Opens a **Tune alert** flyout. For more information, see Step 3 and later in [Create rule conditions to tune alerts](https://learn.microsoft.com/en-us/defender-xdr/alert-tuning#create-rule-conditions-to-tune-alerts).
 - ![](https://learn.microsoft.com/en-us/defender-office-365/media/defender-portal-icon-more-actions.png) **More actions** > ![](https://learn.microsoft.com/en-us/defender-office-365/media/defender-portal-icon-question-mark.png) **Ask Defender Experts**. Opens an **Ask Defender Experts** flyout. For more information, see [Collaborate with experts on demand](https://learn.microsoft.com/en-us/defender-xdr/experts-on-demand).
 
 ### Mailboxes tab in the investigation details

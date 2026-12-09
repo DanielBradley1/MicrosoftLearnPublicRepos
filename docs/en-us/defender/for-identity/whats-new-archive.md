@@ -959,7 +959,7 @@ The identity **Timeline** tab now contains new and enhanced features! With the u
 
 Alert tuning, now available in Microsoft Defender XDR, allows you to adjust your alerts and optimize them. Alert tuning reduces false positives, allows your SOC teams to focus on high-priority alerts, and improves threat detection coverage across your system.
 
-In Microsoft Defender XDR, create rule conditions based on evidence types, and then apply your rule on any rule type that matches your conditions. For more information, see [Tune an alert](https://learn.microsoft.com/en-us/microsoft-365/security/defender/investigate-alerts#public-preview-tune-an-alert).
+In Microsoft Defender XDR, create rule conditions based on evidence types, and then apply your rule on any rule type that matches your conditions. For more information, see [Tune an alert](https://learn.microsoft.com/en-us/defender-xdr/alert-tuning).
 
 ## April 2023
 

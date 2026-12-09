@@ -19,7 +19,7 @@ You can submit or resubmit false positive and false negative items to Microsoft.
 
 The instructions depend on the available subscriptions in your organization:
 
-- **Microsoft Defender XDR**: [Tune an alert](https://learn.microsoft.com/en-us/defender-xdr/investigate-alerts#tune-an-alert)
+- **Microsoft Defender XDR**: [Tune an alert](https://learn.microsoft.com/en-us/defender-xdr/alert-tuning)
 - **Defender for Endpoint**: Create **Allow** actions for files, IP addresses URLs or domains that are misidentified as malware on devices. For instructions, see [Create indicators](https://learn.microsoft.com/en-us/defender-endpoint/manage-indicators).
 
 ## Prerequisites

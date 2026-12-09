@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-for-identity/alerts-overview -->
-<!-- Sitemap-Last-Modified: 2026-08-11 -->
+<!-- Sitemap-Last-Modified: 2026-11-18 -->
 
 # Security alerts in Microsoft Defender for Identity
 
@@ -23,7 +23,7 @@ Classic and Defender-format alerts aren't tied to sensor version. A v2.x or v3.x
 
 During the transition to the Defender-format alert experience, some detections might appear in both the classic alert list and the Defender-format alert list with different names. Use **Detection source** to confirm which format generated the alert.
 
-Tuning is format-specific. Exclusions configured under **Settings** > **Identities** > **Excluded entities** apply to Defender for Identity detection exclusions. Defender-format alerts should be tuned with [Microsoft Defender alert tuning rules](https://learn.microsoft.com/en-us/microsoft-365/security/defender/investigate-alerts#tune-an-alert).
+Tuning is format-specific. Exclusions configured under **Settings** > **Identities** > **Excluded entities** apply to Defender for Identity detection exclusions. Defender-format alerts should be tuned with [Microsoft Defender alert tuning rules](https://learn.microsoft.com/en-us/defender-xdr/alert-tuning).
 
 To learn more about how to understand the structure, and common components of identity security alerts, see [View and manage alerts](https://learn.microsoft.com/en-us/defender-for-identity/understanding-security-alerts).
 

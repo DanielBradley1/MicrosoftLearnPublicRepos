@@ -65,10 +65,6 @@ For configuration methods and precedence information, see [Configure tamper prot
 
 ### Tamper protection mode on Linux devices
 
-Important
-
-Tamper protection on Linux devices is currently in Preview.
-
 On Linux devices, tamper protection is currently available only in **Audit** mode. Audit mode detects and reports unauthorized changes to Defender for Endpoint assets, even when the root user makes the changes. It doesn't block the activity.
 
 Audit mode detects the following tampering attempts:
@@ -217,7 +213,7 @@ Adjust the `Timestamp` value in either query as needed.
 
 ### Tune alerts for legitimate tampering activity
 
-To reduce alert noise from known and approved activity, create alert tuning rules in the Microsoft Defender portal. For more information, see [Tune an alert](https://learn.microsoft.com/en-us/defender-xdr/investigate-alerts#tune-an-alert).
+To reduce alert noise from known and approved activity, create alert tuning rules in the Microsoft Defender portal. For more information, see [Tune an alert](https://learn.microsoft.com/en-us/defender-xdr/alert-tuning).
 
 ## Review your security recommendations
 

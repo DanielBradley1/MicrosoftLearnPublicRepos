@@ -53,7 +53,7 @@ If you find either benign true positives or outright false positives, we recomme
 
 We recommend creating new rules as needed as your network grows to make sure that your alert tuning remains relevant and effective.
 
-For more information, see [Tune an alert](https://learn.microsoft.com/en-us/microsoft-365/security/defender/investigate-alerts#tune-an-alert).
+For more information, see [Tune an alert](https://learn.microsoft.com/en-us/defender-xdr/alert-tuning).
 
 ## Proactively hunt
 

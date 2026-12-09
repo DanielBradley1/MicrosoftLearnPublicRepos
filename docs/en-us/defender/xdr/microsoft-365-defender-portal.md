@@ -97,7 +97,7 @@ You can manage settings for Microsoft Defender in the **Settings > Microsoft Def
 - [Permissions and roles](https://learn.microsoft.com/en-us/defender-xdr/m365d-permissions)
 - [Streaming API](https://learn.microsoft.com/en-us/defender-xdr/streaming-api)
 - [Asset rule management](https://learn.microsoft.com/en-us/defender-xdr/configure-asset-rules)
-- [Alert tuning](https://learn.microsoft.com/en-us/defender-xdr/investigate-alerts#tune-an-alert)
+- [Alert tuning](https://learn.microsoft.com/en-us/defender-xdr/alert-tuning)
 - Critical asset management
 
 ## Unified search and notifications

@@ -1,9 +1,9 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-endpoint/tamper-protection-troubleshoot -->
-<!-- Sitemap-Last-Modified: 2026-09-09 -->
+<!-- Sitemap-Last-Modified: 2026-12-05 -->
 
 # Troubleshoot problems with tamper protection
 
-Resolve common tamper protection problems on Windows and macOS and with the Preview feature on Linux. For an overview of protected settings, see [Tamper protection overview](https://learn.microsoft.com/en-us/defender-endpoint/tamper-protection-overview). For setup instructions, see [Configure tamper protection on Windows devices](https://learn.microsoft.com/en-us/defender-endpoint/tamper-protection-windows-configure), [Configure tamper protection for Microsoft Defender for Endpoint on macOS](https://learn.microsoft.com/en-us/defender-endpoint/tamper-protection-macos-configure), or [Tamper protection in audit mode for Microsoft Defender for Endpoint on Linux](https://learn.microsoft.com/en-us/defender-endpoint/tamper-protection-linux-audit-mode). For general questions, see [Frequently asked questions about tamper protection](https://learn.microsoft.com/en-us/defender-endpoint/tamper-protection-faq).
+Resolve common tamper protection problems on Windows, macOS, and Linux. For an overview of protected settings, see [Tamper protection overview](https://learn.microsoft.com/en-us/defender-endpoint/tamper-protection-overview). For setup instructions, see [Configure tamper protection on Windows devices](https://learn.microsoft.com/en-us/defender-endpoint/tamper-protection-windows-configure), [Configure tamper protection for Microsoft Defender for Endpoint on macOS](https://learn.microsoft.com/en-us/defender-endpoint/tamper-protection-macos-configure), or [Tamper protection in audit mode for Microsoft Defender for Endpoint on Linux](https://learn.microsoft.com/en-us/defender-endpoint/tamper-protection-linux-audit-mode). For general questions, see [Frequently asked questions about tamper protection](https://learn.microsoft.com/en-us/defender-endpoint/tamper-protection-faq).
 
 ## Tamper protection is blocking a required change on a managed Windows device. What should I do?
 
@@ -75,11 +75,7 @@ sudo grep -F '[{tamperProtection}]: Feature state:' /Library/Logs/Microsoft/mdat
 
 ## Tamper protection audit mode is reported as disabled on a Linux device. How do I troubleshoot it?
 
-Important
-
-Tamper protection for Linux is currently in Preview.
-
-During Preview, audit mode is enabled by default on eligible devices in the Insiders-Slow ring. The feature rolls out gradually over two weeks. Verify that the device meets the [Linux tamper protection prerequisites](https://learn.microsoft.com/en-us/defender-endpoint/tamper-protection-linux-audit-mode#prerequisites), including the Defender for Endpoint version, distribution, and kernel requirements.
+Verify that the device meets the [Linux tamper protection prerequisites](https://learn.microsoft.com/en-us/defender-endpoint/tamper-protection-linux-audit-mode#prerequisites), including the Defender for Endpoint version, distribution, and kernel requirements.
 
 Run the following command to check the tamper protection status and errors:
 
@@ -99,7 +95,6 @@ If `tamper_protection_enforcement_level` is `disabled`, use `tamper_protection_e
 | Error | Description |
 | --- | --- |
 | `tamper_protection_unsupported_kernel_version` | The device kernel version doesn't support tamper protection. |
-| `not_supported_in_the_current_configuration` | Tamper protection can't be enabled because a required internal configuration isn't available. |
 
 If the device meets the prerequisites but audit mode remains disabled, run the following command to check the cloud configuration:
 

@@ -51,7 +51,7 @@ Note
 
 The [Microsoft Security Copilot Phishing Triage Agent](https://learn.microsoft.com/en-us/defender-xdr/phishing-triage-agent) doesn't classify alerts suppressed by [alert tuning](https://learn.microsoft.com/en-us/defender-xdr/investigate-alerts#tune-an-alert). Be sure to disable the **Auto-Resolve - Email reported by user as malware or phish** built-in alert tuning rule and any custom tuning rules that suppress this alert.
 
-### Disable a built-in alert tuning rule
+#### Disable a built-in alert tuning rule
 
 To disable a built-in alert tuning rule, follow these steps:
 
