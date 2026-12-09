@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/team-post?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-07-23 -->
+<!-- Sitemap-Last-Modified: 2026-12-05 -->
 
 # Create team
 
@@ -61,15 +61,6 @@ Here's an example of a minimal request. By omitting other properties, the client
 
 #### Request
 
-- [HTTP](#tabpanel_1_http)
-- [C#](#tabpanel_1_csharp)
-- [Go](#tabpanel_1_go)
-- [Java](#tabpanel_1_java)
-- [JavaScript](#tabpanel_1_javascript)
-- [PHP](#tabpanel_1_php)
-- [PowerShell](#tabpanel_1_powershell)
-- [Python](#tabpanel_1_python)
-
 ```http
 POST https://graph.microsoft.com/v1.0/teams
 Content-Type: application/json
@@ -78,164 +69,9 @@ Content-Type: application/json
   "template@odata.bind": "https://graph.microsoft.com/v1.0/teamsTemplates('standard')",
   "displayName": "My Sample Team",
   "description": "My sample team’s description",
-  "firstChannelName": "My first channel of the sample team",
+  "firstChannelName": "My first channel of the sample team"
 }
 ```
-
-```csharp
-
-// Code snippets are only available for the latest version. Current version is 5.x
-
-// Dependencies
-using Microsoft.Graph.Models;
-
-var requestBody = new Team
-{
-	DisplayName = "My Sample Team",
-	Description = "My sample team’s description",
-	FirstChannelName = "My first channel of the sample team",
-	AdditionalData = new Dictionary<string, object>
-	{
-		{
-			"template@odata.bind" , "https://graph.microsoft.com/v1.0/teamsTemplates('standard')"
-		},
-	},
-};
-
-// To initialize your graphClient, see https://learn.microsoft.com/en-us/graph/sdks/create-client?from=snippets&tabs=csharp
-var result = await graphClient.Teams.PostAsync(requestBody);
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```go
-
-
-// Code snippets are only available for the latest major version. Current major version is $v1.*
-
-// Dependencies
-import (
-	  "context"
-	  msgraphsdk "github.com/microsoftgraph/msgraph-sdk-go"
-	  graphmodels "github.com/microsoftgraph/msgraph-sdk-go/models"
-	  //other-imports
-)
-
-requestBody := graphmodels.NewTeam()
-displayName := "My Sample Team"
-requestBody.SetDisplayName(&displayName) 
-description := "My sample team’s description"
-requestBody.SetDescription(&description) 
-firstChannelName := "My first channel of the sample team"
-requestBody.SetFirstChannelName(&firstChannelName) 
-additionalData := map[string]interface{}{
-	"template@odata.bind" : "https://graph.microsoft.com/v1.0/teamsTemplates('standard')", 
-}
-requestBody.SetAdditionalData(additionalData)
-
-// To initialize your graphClient, see https://learn.microsoft.com/en-us/graph/sdks/create-client?from=snippets&tabs=go
-teams, err := graphClient.Teams().Post(context.Background(), requestBody, nil)
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```java
-
-// Code snippets are only available for the latest version. Current version is 6.x
-
-GraphServiceClient graphClient = new GraphServiceClient(requestAdapter);
-
-Team team = new Team();
-team.setDisplayName("My Sample Team");
-team.setDescription("My sample team’s description");
-team.setFirstChannelName("My first channel of the sample team");
-HashMap<String, Object> additionalData = new HashMap<String, Object>();
-additionalData.put("template@odata.bind", "https://graph.microsoft.com/v1.0/teamsTemplates('standard')");
-team.setAdditionalData(additionalData);
-Team result = graphClient.teams().post(team);
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```javascript
-
-const options = {
-	authProvider,
-};
-
-const client = Client.init(options);
-
-const team = {
-  'template@odata.bind': 'https://graph.microsoft.com/v1.0/teamsTemplates(\'standard\')',
-  displayName: 'My Sample Team',
-  description: 'My sample team’s description',
-  firstChannelName: 'My first channel of the sample team',
-};
-
-await client.api('/teams')
-	.post(team);
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```php
-
-<?php
-use Microsoft\Graph\GraphServiceClient;
-use Microsoft\Graph\Generated\Models\Team;
-
-
-$graphServiceClient = new GraphServiceClient($tokenRequestContext, $scopes);
-
-$requestBody = new Team();
-$requestBody->setDisplayName('My Sample Team');
-$requestBody->setDescription('My sample team’s description');
-$requestBody->setFirstChannelName('My first channel of the sample team');
-$additionalData = [
-	'template@odata.bind' => 'https://graph.microsoft.com/v1.0/teamsTemplates(\'standard\')',
-];
-$requestBody->setAdditionalData($additionalData);
-
-$result = $graphServiceClient->teams()->post($requestBody)->wait();
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```powershell
-
-Import-Module Microsoft.Graph.Teams
-
-$params = @{
-	"template@odata.bind" = "https://graph.microsoft.com/v1.0/teamsTemplates('standard')"
-	displayName = "My Sample Team"
-	description = "My sample team’s description"
-	firstChannelName = "My first channel of the sample team"
-}
-
-New-MgTeam -BodyParameter $params
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```python
-
-# Code snippets are only available for the latest version. Current version is 1.x
-from msgraph import GraphServiceClient
-from msgraph.generated.models.team import Team
-# To initialize your graph_client, see https://learn.microsoft.com/en-us/graph/sdks/create-client?from=snippets&tabs=python
-request_body = Team(
-	display_name = "My Sample Team",
-	description = "My sample team’s description",
-	first_channel_name = "My first channel of the sample team",
-	additional_data = {
-			"template@odata_bind" : "https://graph.microsoft.com/v1.0/teamsTemplates('standard')",
-	}
-)
-
-result = await graph_client.teams.post(request_body)
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
 
 #### Response
 
@@ -253,14 +89,14 @@ Here's an example of a minimal request using application permissions. By omittin
 
 #### Request
 
-- [HTTP](#tabpanel_2_http)
-- [C#](#tabpanel_2_csharp)
-- [Go](#tabpanel_2_go)
-- [Java](#tabpanel_2_java)
-- [JavaScript](#tabpanel_2_javascript)
-- [PHP](#tabpanel_2_php)
-- [PowerShell](#tabpanel_2_powershell)
-- [Python](#tabpanel_2_python)
+- [HTTP](#tabpanel_1_http)
+- [C#](#tabpanel_1_csharp)
+- [Go](#tabpanel_1_go)
+- [Java](#tabpanel_1_java)
+- [JavaScript](#tabpanel_1_javascript)
+- [PHP](#tabpanel_1_php)
+- [PowerShell](#tabpanel_1_powershell)
+- [Python](#tabpanel_1_python)
 
 ```http
 POST https://graph.microsoft.com/v1.0/teams
@@ -541,14 +377,14 @@ Here's a request with a full payload. The client can override values in the base
 
 #### Request
 
-- [HTTP](#tabpanel_3_http)
-- [C#](#tabpanel_3_csharp)
-- [Go](#tabpanel_3_go)
-- [Java](#tabpanel_3_java)
-- [JavaScript](#tabpanel_3_javascript)
-- [PHP](#tabpanel_3_php)
-- [PowerShell](#tabpanel_3_powershell)
-- [Python](#tabpanel_3_python)
+- [HTTP](#tabpanel_2_http)
+- [C#](#tabpanel_2_csharp)
+- [Go](#tabpanel_2_go)
+- [Java](#tabpanel_2_java)
+- [JavaScript](#tabpanel_2_javascript)
+- [PHP](#tabpanel_2_php)
+- [PowerShell](#tabpanel_2_powershell)
+- [Python](#tabpanel_2_python)
 
 ```http
 POST https://graph.microsoft.com/v1.0/teams
@@ -1481,14 +1317,14 @@ A few things to note about this call:
 
 #### Request
 
-- [HTTP](#tabpanel_4_http)
-- [C#](#tabpanel_4_csharp)
-- [Go](#tabpanel_4_go)
-- [Java](#tabpanel_4_java)
-- [JavaScript](#tabpanel_4_javascript)
-- [PHP](#tabpanel_4_php)
-- [PowerShell](#tabpanel_4_powershell)
-- [Python](#tabpanel_4_python)
+- [HTTP](#tabpanel_3_http)
+- [C#](#tabpanel_3_csharp)
+- [Go](#tabpanel_3_go)
+- [Java](#tabpanel_3_java)
+- [JavaScript](#tabpanel_3_javascript)
+- [PHP](#tabpanel_3_php)
+- [PowerShell](#tabpanel_3_powershell)
+- [Python](#tabpanel_3_python)
 
 ```http
 POST https://graph.microsoft.com/v1.0/teams
@@ -1658,14 +1494,14 @@ To learn more about supported base template types and supported properties, see 
 
 #### Request
 
-- [HTTP](#tabpanel_5_http)
-- [C#](#tabpanel_5_csharp)
-- [Go](#tabpanel_5_go)
-- [Java](#tabpanel_5_java)
-- [JavaScript](#tabpanel_5_javascript)
-- [PHP](#tabpanel_5_php)
-- [PowerShell](#tabpanel_5_powershell)
-- [Python](#tabpanel_5_python)
+- [HTTP](#tabpanel_4_http)
+- [C#](#tabpanel_4_csharp)
+- [Go](#tabpanel_4_go)
+- [Java](#tabpanel_4_java)
+- [JavaScript](#tabpanel_4_javascript)
+- [PHP](#tabpanel_4_php)
+- [PowerShell](#tabpanel_4_powershell)
+- [Python](#tabpanel_4_python)
 
 ```http
 POST https://graph.microsoft.com/v1.0/teams
@@ -2101,14 +1937,14 @@ It can take up to 24 hours for Teams users to see a custom template change in th
 
 #### Request
 
-- [HTTP](#tabpanel_6_http)
-- [C#](#tabpanel_6_csharp)
-- [Go](#tabpanel_6_go)
-- [Java](#tabpanel_6_java)
-- [JavaScript](#tabpanel_6_javascript)
-- [PHP](#tabpanel_6_php)
-- [PowerShell](#tabpanel_6_powershell)
-- [Python](#tabpanel_6_python)
+- [HTTP](#tabpanel_5_http)
+- [C#](#tabpanel_5_csharp)
+- [Go](#tabpanel_5_go)
+- [Java](#tabpanel_5_java)
+- [JavaScript](#tabpanel_5_javascript)
+- [PHP](#tabpanel_5_php)
+- [PowerShell](#tabpanel_5_powershell)
+- [Python](#tabpanel_5_python)
 
 ```http
 POST https://graph.microsoft.com/v1.0/teams
@@ -2286,14 +2122,14 @@ To learn more about supported base template types and supported properties, see 
 
 #### Request
 
-- [HTTP](#tabpanel_7_http)
-- [C#](#tabpanel_7_csharp)
-- [Go](#tabpanel_7_go)
-- [Java](#tabpanel_7_java)
-- [JavaScript](#tabpanel_7_javascript)
-- [PHP](#tabpanel_7_php)
-- [PowerShell](#tabpanel_7_powershell)
-- [Python](#tabpanel_7_python)
+- [HTTP](#tabpanel_6_http)
+- [C#](#tabpanel_6_csharp)
+- [Go](#tabpanel_6_go)
+- [Java](#tabpanel_6_java)
+- [JavaScript](#tabpanel_6_javascript)
+- [PHP](#tabpanel_6_php)
+- [PowerShell](#tabpanel_6_powershell)
+- [Python](#tabpanel_6_python)
 
 ```http
 POST https://graph.microsoft.com/v1.0/teams
@@ -2773,14 +2609,14 @@ Here's an example of a minimal request using application permissions. By omittin
 
 #### Request
 
-- [HTTP](#tabpanel_8_http)
-- [C#](#tabpanel_8_csharp)
-- [Go](#tabpanel_8_go)
-- [Java](#tabpanel_8_java)
-- [JavaScript](#tabpanel_8_javascript)
-- [PHP](#tabpanel_8_php)
-- [PowerShell](#tabpanel_8_powershell)
-- [Python](#tabpanel_8_python)
+- [HTTP](#tabpanel_7_http)
+- [C#](#tabpanel_7_csharp)
+- [Go](#tabpanel_7_go)
+- [Java](#tabpanel_7_java)
+- [JavaScript](#tabpanel_7_javascript)
+- [PHP](#tabpanel_7_php)
+- [PowerShell](#tabpanel_7_powershell)
+- [Python](#tabpanel_7_python)
 
 ```http
 POST https://graph.microsoft.com/v1.0/teams

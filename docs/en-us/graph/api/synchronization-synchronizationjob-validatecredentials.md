@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/synchronization-synchronizationjob-validatecredentials?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2026-07-03 -->
+<!-- Sitemap-Last-Modified: 2026-12-03 -->
 
 # synchronizationJob: validateCredentials
 
@@ -62,41 +62,17 @@ If validation is successful, this method returns a `204, No Content` response co
 
 The following example shows a request.
 
-- [HTTP](#tabpanel_1_http)
-- [JavaScript](#tabpanel_1_javascript)
-
 ```http
 POST https://graph.microsoft.com/v1.0/servicePrincipals/{id}/synchronization/jobs/{id}/validateCredentials
 Content-type: application/json
 
 { 
-    credentials: [ 
-        { key: "UserName", value: "user@domain.com" },
-        { key: "Password", value: "password-value" }
+    "credentials": [ 
+        { "key": "UserName", "value": "user@domain.com" },
+        { "key": "Password", "value": "password-value" }
     ]
 }
 ```
-
-```javascript
-
-const options = {
-	authProvider,
-};
-
-const client = Client.init(options);
-
-const validateCredentials = {
-    credentials: [ 
-        { key: 'UserName', value: 'user@domain.com' },
-        { key: 'Password', value: 'password-value' }
-    ]
-};
-
-await client.api('/servicePrincipals/{id}/synchronization/jobs/{id}/validateCredentials')
-	.post(validateCredentials);
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
 
 ### Response
 

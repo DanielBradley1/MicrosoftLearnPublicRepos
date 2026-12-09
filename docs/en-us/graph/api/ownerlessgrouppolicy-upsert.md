@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/ownerlessgrouppolicy-upsert?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2026-05-19 -->
+<!-- Sitemap-Last-Modified: 2026-12-03 -->
 
 # Create or update ownerlessGroupPolicy
 
@@ -8,6 +8,8 @@ Namespace: microsoft.graph
 Create or update the [ownerlessGroupPolicy](https://learn.microsoft.com/en-us/graph/api/resources/ownerlessgrouppolicy?view=graph-rest-1.0) for the tenant. If the policy doesn't exist, it creates a new one; if the policy exists, it updates the existing policy.
 
 To disable the policy, set **isEnabled** to `false`. Setting **isEnabled** to `false` clears the values of all other policy parameters.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 
@@ -71,18 +73,11 @@ If successful, this method returns a `200 OK` response code and an updated [owne
 
 ### Example 1: Create or update the ownerless group policy
 
+The following example shows how to create or update the ownerless group policy.
+
 #### Request
 
 The following example shows a request.
-
-- [HTTP](#tabpanel_1_http)
-- [C#](#tabpanel_1_csharp)
-- [Go](#tabpanel_1_go)
-- [Java](#tabpanel_1_java)
-- [JavaScript](#tabpanel_1_javascript)
-- [PHP](#tabpanel_1_php)
-- [PowerShell](#tabpanel_1_powershell)
-- [Python](#tabpanel_1_python)
 
 ```http
 PATCH https://graph.microsoft.com/v1.0/policies/ownerlessGroupPolicy
@@ -107,83 +102,10 @@ Content-Type: application/json
   "emailInfo": {
     "senderEmailAddress": "admin@contoso.com",
     "subject": "Need your help with $Group.Name group",
-    "body": "Hi $User.DisplayName, \n\nYou'\''re receiving this email because you'\''ve been an active member of the $Group.Name group. This group currently does not have an owner. \n\nPer your organization'\''s policy, the group requires an owner.\n\nThank you"
+    "body": "Hi $User.DisplayName, \n\nYou're receiving this email because you've been an active member of the $Group.Name group. This group currently does not have an owner. \n\nPer your organization's policy, the group requires an owner.\n\nThank you"
   }
 }
 ```
-
-```
-Snippet not available
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```
-Snippet not available
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```
-Snippet not available
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```javascript
-
-const options = {
-	authProvider,
-};
-
-const client = Client.init(options);
-
-const ownerlessGroupPolicy = {
-  isEnabled: true,
-  notificationDurationInWeeks: 3,
-  maxMembersToNotify: 40,
-  policyWebUrl: 'https://contoso.com/policies/ownerless-groups',
-  targetOwners: {
-    notifyMembers: 'allowSelected',
-    securityGroups: [
-      'security-group1@contoso.com',
-      'security-group2@contoso.com'
-    ]
-  },
-  enabledGroupIds: [
-    'b14e5eb2-a0a1-4c8f-b83e-940526219200',
-    '454dde77-ac2b-421b-a6ab-165be910e0fc'
-  ],
-  emailInfo: {
-    senderEmailAddress: 'admin@contoso.com',
-    subject: 'Need your help with $Group.Name group',
-    body: 'Hi $User.DisplayName, \n\nYou\'\\'\'re receiving this email because you\'\\'\'ve been an active member of the $Group.Name group. This group currently does not have an owner. \n\nPer your organization\'\\'\'s policy, the group requires an owner.\n\nThank you'
-  }
-};
-
-await client.api('/policies/ownerlessGroupPolicy')
-	.update(ownerlessGroupPolicy);
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```
-Snippet not available
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```
-Snippet not available
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```
-Snippet not available
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
 
 #### Response
 
@@ -208,7 +130,7 @@ Content-Type: application/json
     "@odata.type": "microsoft.graph.emailDetails",
     "senderEmailAddress": "admin@contoso.com",
     "subject": "Need your help with $Group.Name group",
-    "body": "Hi $User.DisplayName, \n\nYou'\''re receiving this email because you'\''ve been an active member of the $Group.Name group. This group currently does not have an owner. \n\nPer your organization'\''s policy, the group requires an owner.\n\nThank you"
+    "body": "Hi $User.DisplayName, \n\nYou're receiving this email because you've been an active member of the $Group.Name group. This group currently does not have an owner. \n\nPer your organization's policy, the group requires an owner.\n\nThank you"
   },
   "policyWebUrl": "https://contoso.com/policies/ownerless-groups",
   "targetOwners": {
@@ -228,14 +150,14 @@ Content-Type: application/json
 
 The following example shows a request.
 
-- [HTTP](#tabpanel_2_http)
-- [C#](#tabpanel_2_csharp)
-- [Go](#tabpanel_2_go)
-- [Java](#tabpanel_2_java)
-- [JavaScript](#tabpanel_2_javascript)
-- [PHP](#tabpanel_2_php)
-- [PowerShell](#tabpanel_2_powershell)
-- [Python](#tabpanel_2_python)
+- [HTTP](#tabpanel_1_http)
+- [C#](#tabpanel_1_csharp)
+- [Go](#tabpanel_1_go)
+- [Java](#tabpanel_1_java)
+- [JavaScript](#tabpanel_1_javascript)
+- [PHP](#tabpanel_1_php)
+- [PowerShell](#tabpanel_1_powershell)
+- [Python](#tabpanel_1_python)
 
 ```http
 PATCH https://graph.microsoft.com/v1.0/policies/ownerlessGroupPolicy

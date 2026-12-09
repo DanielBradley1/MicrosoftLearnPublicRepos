@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/webapplicationfirewallprovider-verify?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2026-06-12 -->
+<!-- Sitemap-Last-Modified: 2026-12-03 -->
 
 # webApplicationFirewallProvider: verify
 
 Namespace: microsoft.graph
 
 Initiate a verification operation for a [webApplicationFirewallProvider](https://learn.microsoft.com/en-us/graph/api/resources/webapplicationfirewallprovider?view=graph-rest-1.0) object. This API triggers provider-specific verification logic and returns a [webApplicationFirewallVerificationModel](https://learn.microsoft.com/en-us/graph/api/resources/webapplicationfirewallverificationmodel?view=graph-rest-1.0) object describing the verification result.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 
@@ -267,76 +269,13 @@ Content-Type: application/json
 
 The following example shows a request.
 
-- [HTTP](#tabpanel_2_http)
-- [C#](#tabpanel_2_csharp)
-- [Go](#tabpanel_2_go)
-- [Java](#tabpanel_2_java)
-- [JavaScript](#tabpanel_2_javascript)
-- [PHP](#tabpanel_2_php)
-- [PowerShell](#tabpanel_2_powershell)
-- [Python](#tabpanel_2_python)
-
 ```http
 POST https://graph.microsoft.com/v1.0/identity/riskPrevention/webApplicationFirewallProviders/{webApplicationFirewallProviderId}/verify?$expand=provider
 
 {
-    hostName: "www.contoso.com"
+    "hostName": "www.contoso.com"
 }
 ```
-
-```
-Snippet not available
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```
-Snippet not available
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```
-Snippet not available
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```javascript
-
-const options = {
-	authProvider,
-};
-
-const client = Client.init(options);
-
-const webApplicationFirewallVerificationModel = {
-    hostName: 'www.contoso.com'
-};
-
-await client.api('/identity/riskPrevention/webApplicationFirewallProviders/{webApplicationFirewallProviderId}/verify')
-	.post(webApplicationFirewallVerificationModel);
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```
-Snippet not available
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```
-Snippet not available
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```
-Snippet not available
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
 
 #### Response
 

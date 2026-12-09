@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/authenticationfeaturetogglepolicy-update?view=graph-rest-beta -->
-<!-- Sitemap-Last-Modified: 2026-12-01 -->
+<!-- Sitemap-Last-Modified: 2026-12-08 -->
 
 # Update authenticationFeatureTogglePolicy
 
@@ -12,6 +12,14 @@ APIs under the `/beta` version in Microsoft Graph are subject to change. Use of 
 Update the **kerberosChannelBinding** setting of the [authenticationFeatureTogglePolicy](https://learn.microsoft.com/en-us/graph/api/resources/authenticationfeaturetogglepolicy?view=graph-rest-beta) for the authenticated tenant.
 
 This method updates the existing singleton policy; it doesn't create a policy or support upsert. Settings are scalar properties, not child resources.
+
+## API availability
+
+This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
+
+| Global service | US Government L4 | US Government L5 \(DOD\) | China operated by 21Vianet |
+| --- | --- | --- | --- |
+| ✅ | ❌ | ❌ | ❌ |
 
 ## Permissions
 

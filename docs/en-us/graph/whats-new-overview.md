@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/whats-new-overview -->
-<!-- Sitemap-Last-Modified: 2026-12-01 -->
+<!-- Sitemap-Last-Modified: 2026-12-03 -->
 
 # What's new in Microsoft Graph
 
@@ -13,10 +13,33 @@ Important
 
 Features in *preview* status are subject to change without notice, and might not be promoted to generally available \(GA\) status. Don't use preview features in production apps.
 
+## December 2026: New in preview only
+
+### Applications
+
+- Added **extendRefreshTokenLifetime** property on the [authenticationBehaviors](https://learn.microsoft.com/en-us/graph/api/resources/authenticationbehaviors?view=graph-rest-beta&preserve-view=true) resource to extend or shorten the maximum refresh token lifetime.
+
+### Identity and access \| Identity and sign-in
+
+- Added public-preview documentation for the existing [passwordAuthenticationMethodConfiguration](https://learn.microsoft.com/en-us/graph/api/resources/passwordauthenticationmethodconfiguration?view=graph-rest-beta&preserve-view=true) resource and related methods. Administrators in workforce tenants can read and update a tenant-wide setting that, when enabled, allows users registered only for passwordless authentication methods to change their password through My Sign-ins.
+
+### Mailbox import and export
+
+- Updated the [archive mailbox documentation](https://learn.microsoft.com/en-us/graph/work-with-archive-mailboxes?view=graph-rest-beta&preserve-view=true#are-immutable-ids-supported-in-archive-mailboxes) to clarify that immutable IDs aren't supported for archive content because items can move internally between the main and auxiliary archive mailboxes.
+
+### Teamwork and communications \| Messaging
+
+- Removed the **hasReplies** property of the [chatMessage](https://learn.microsoft.com/en-us/graph/api/resources/chatmessage?view=graph-rest-beta&preserve-view=true) resource in favor of the **@microsoft.graph.hasReplies** instance annotation. The annotation returns `true` or `false` when the existence of replies is known and is omitted when unknown.
+
+### Tenants \| Tenant governance
+
+- Added documentation for setting a relationship lifetime on a [governance policy template](https://learn.microsoft.com/en-us/graph/api/resources/tenantgovernanceservices-tenantgovernancepolicytemplate?view=graph-rest-beta&preserve-view=true) and requesting renewal through the [existing governance request flow](https://learn.microsoft.com/en-us/graph/api/tenantgovernanceservices-post-governancerequests?view=graph-rest-beta&preserve-view=true).
+
 ## November 2026: New and generally available
 
 ### Backup and recovery \| Microsoft 365 backup and storage
 
+- Added support for retrieving files and folders directly from a single-site, single-document-library artifact with the [sharePointBrowseSession: browse](https://learn.microsoft.com/en-us/graph/api/sharepointbrowsesession-browse) and [oneDriveForBusinessBrowseSession: browse](https://learn.microsoft.com/en-us/graph/api/onedriveforbusinessbrowsesession-browse) methods. Set **optimizedBrowse** to `true` to skip browsing sites and document libraries.
 - Added support for in-place granular restore when you create [SharePoint](https://learn.microsoft.com/en-us/graph/api/backuprestoreroot-post-sharepointrestoresessions) and [OneDrive for Business](https://learn.microsoft.com/en-us/graph/api/backuprestoreroot-post-onedriveforbusinessrestoresessions) restore sessions. Use the **@microsoft.graph.conflictBehavior** instance annotation to fail, replace, or rename restored items when items with the same name exist.
 - Added request guidance and examples for using **retentionSettings** when you create or update [Exchange](https://learn.microsoft.com/en-us/graph/api/resources/exchangeprotectionpolicy), [OneDrive for Business](https://learn.microsoft.com/en-us/graph/api/resources/onedriveforbusinessprotectionpolicy), and [SharePoint](https://learn.microsoft.com/en-us/graph/api/resources/sharepointprotectionpolicy) protection policies to configure how long backups are retained.
 - Added the **error** property to the [granularRestoreArtifactBase](https://learn.microsoft.com/en-us/graph/api/resources/granularrestoreartifactbase) resource and its derived types. Use this property to get error details when a granular restore operation for an individual artifact fails or completes with an error.
@@ -138,11 +161,19 @@ Added the **sharingLevel** property to the [calendar](https://learn.microsoft.co
 - [Use the mailbox import and export APIs with archive mailboxes](https://learn.microsoft.com/en-us/graph/work-with-archive-mailboxes). Learn how to discover an archive mailbox, manage its folders, and export and import archive mailbox items by using Microsoft Graph.
 - [Use mail APIs with Exchange archive mailboxes](https://learn.microsoft.com/en-us/graph/archive-mailbox-mail-api). Learn how to access Exchange archive folders and messages, follow redirects, create folders, and synchronize changes with Microsoft Graph beta mail APIs.
 
+### Reports \| Identity and access reports
+
+- Added the [resourcePolicyEvaluationEvent](https://learn.microsoft.com/en-us/graph/api/resources/resourcepolicyevaluationevent?view=graph-rest-beta&preserve-view=true) resource type and related read-only methods to audit Entra Resource Policy evaluations for Microsoft Graph requests. Use it to inspect net policy decisions and opt in to per-policy evaluation results for troubleshooting.
+
 ### Security
 
 - Added the **lookback** property to the [ruleSchedule](https://learn.microsoft.com/en-us/graph/api/resources/security-ruleschedule?view=graph-rest-beta&preserve-view=true) resource to control the time window evaluated by each scheduled custom detection rule run.
 - Added the **eventGroupingKind** property to the [alertTemplate](https://learn.microsoft.com/en-us/graph/api/resources/security-alerttemplate?view=graph-rest-beta&preserve-view=true) resource and the **eventGroupingKind** enumeration type. Use `singleAlert` to group matching events from one scheduled execution into a single alert, or `alertPerEvent` to create a separate alert for each matching event.
 - Added the [resourceQuota](https://learn.microsoft.com/en-us/graph/api/resources/resourcequota?view=graph-rest-beta&preserve-view=true) resource type and the **resourceQuotas** property on the [organization](https://learn.microsoft.com/en-us/graph/api/resources/organization?view=graph-rest-beta&preserve-view=true) resource to let administrators monitor and configure quota allocations for resource types in their Microsoft Entra organization.
+
+### Security \| Advanced hunting
+
+- Updated the [getHuntingSchema](https://learn.microsoft.com/en-us/graph/api/security-security-gethuntingschema?view=graph-rest-beta&preserve-view=true) documentation and permission mapping as part of its migration to the dedicated Hunting workload. Continue using the same API to retrieve the tables and functions available to the caller; the request URL and response format are unchanged.
 
 ### Security \| Case management
 
@@ -158,10 +189,6 @@ Added the **sharingLevel** property to the [calendar](https://learn.microsoft.co
 
 Added the [classificationGradingJobResponse](https://learn.microsoft.com/en-us/graph/api/resources/classificationgradingjobresponse?view=graph-rest-beta&preserve-view=true) resource type and [classificationGradingContentLocation](https://learn.microsoft.com/en-us/graph/api/resources/classificationgradingcontentlocation?view=graph-rest-beta&preserve-view=true) complex type to return matched text and surrounding context through the optional **contextText** property in classification grading results.
 
-### Reports \| Identity and access reports
-
-- Added the [resourcePolicyEvaluationEvent](https://learn.microsoft.com/en-us/graph/api/resources/resourcepolicyevaluationevent?view=graph-rest-beta&preserve-view=true) resource type and related read-only methods to audit Entra Resource Policy evaluations for Microsoft Graph requests. Use it to inspect net policy decisions and opt in to per-policy evaluation results for troubleshooting.
-
 ### Teamwork and communications \| Calls and online meetings
 
 Don't use the **capacity**, **isWaitlistEnabled**, and **isManualApprovalEnabled** properties of the [virtualEventTownhallRegistrationConfiguration](https://learn.microsoft.com/en-us/graph/api/resources/virtualeventtownhallregistrationconfiguration?view=graph-rest-beta&preserve-view=true) and [virtualEventWebinarRegistrationConfiguration](https://learn.microsoft.com/en-us/graph/api/resources/virtualeventwebinarregistrationconfiguration?view=graph-rest-beta&preserve-view=true) resources. These properties aren't currently supported and return `null` in responses.
@@ -176,8 +203,6 @@ Don't use the **capacity**, **isWaitlistEnabled**, and **isManualApprovalEnabled
 - Added support for [replying to a chat message](https://learn.microsoft.com/en-us/graph/api/chatmessage-post-replies?view=graph-rest-beta&preserve-view=true).
 - Added support for [updating](https://learn.microsoft.com/en-us/graph/api/chatmessage-update?view=graph-rest-beta&preserve-view=true), [soft-deleting](https://learn.microsoft.com/en-us/graph/api/chatmessage-softdelete?view=graph-rest-beta&preserve-view=true), and [restoring](https://learn.microsoft.com/en-us/graph/api/chatmessage-undosoftdelete?view=graph-rest-beta&preserve-view=true) replies to chat messages.
 - Added support for [listing hosted content](https://learn.microsoft.com/en-us/graph/api/chatmessage-list-hostedcontents?view=graph-rest-beta&preserve-view=true) and [getting hosted content or its raw bytes](https://learn.microsoft.com/en-us/graph/api/chatmessagehostedcontent-get?view=graph-rest-beta&preserve-view=true) in chat replies.
-- Added the [channelJoinRequest](https://learn.microsoft.com/en-us/graph/api/resources/channeljoinrequest?view=graph-rest-beta&preserve-view=true) resource type and related methods for channel owners to manage pending requests to join a private or shared channel.
-- Added the [teamJoinRequest](https://learn.microsoft.com/en-us/graph/api/resources/teamjoinrequest?view=graph-rest-beta&preserve-view=true) resource type and related methods for team owners to manage pending requests to join a team.
 
 ### Tenants \| Configuration management
 

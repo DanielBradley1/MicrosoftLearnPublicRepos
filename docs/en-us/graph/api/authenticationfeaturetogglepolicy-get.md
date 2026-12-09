@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/authenticationfeaturetogglepolicy-get?view=graph-rest-beta -->
-<!-- Sitemap-Last-Modified: 2026-12-01 -->
+<!-- Sitemap-Last-Modified: 2026-12-08 -->
 
 # Get authenticationFeatureTogglePolicy
 
@@ -12,6 +12,14 @@ APIs under the `/beta` version in Microsoft Graph are subject to change. Use of 
 Read the [authenticationFeatureTogglePolicy](https://learn.microsoft.com/en-us/graph/api/resources/authenticationfeaturetogglepolicy?view=graph-rest-beta) for the authenticated tenant.
 
 This method returns one policy object, not a collection. The **kerberosChannelBinding** setting is returned by default. When no tenant override exists, its value is `notConfigured`.
+
+## API availability
+
+This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
+
+| Global service | US Government L4 | US Government L5 \(DOD\) | China operated by 21Vianet |
+| --- | --- | --- | --- |
+| ✅ | ❌ | ❌ | ❌ |
 
 ## Permissions
 

@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/virtualeventsroot-post-webinars?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2026-07-29 -->
+<!-- Sitemap-Last-Modified: 2026-12-03 -->
 
 # Create virtualEventWebinar
 
 Namespace: microsoft.graph
 
 Create a new [virtualEventWebinar](https://learn.microsoft.com/en-us/graph/api/resources/virtualeventwebinar?view=graph-rest-1.0) object in draft mode.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 
@@ -63,32 +65,29 @@ If successful, this method returns a `201 Created` response code and a [virtualE
 
 The following example shows a request.
 
-- [HTTP](#tabpanel_1_http)
-- [JavaScript](#tabpanel_1_javascript)
-
 ```http
 POST https://graph.microsoft.com/v1.0/solutions/virtualEvents/webinars
 Content-Type: application/json
 
-{     
-    "displayName": "The Impact of Tech on Our Lives",
-    "description": {
+{
+    "displayName": "The Impact of Tech on Our Lives",
+    "description": {
       "contentType": "text",
       "content": "Discusses how technology has changed the way we communicate."
     },
-    "startDateTime": {
-      "dateTime": "2024-03-30T10:00:00", 
-      "timeZone": "Pacific Standard Time" 
+    "startDateTime": {
+      "dateTime": "2024-03-30T10:00:00", 
+      "timeZone": "Pacific Standard Time" 
     },
-    "endDateTime": {
-      "dateTime": "2024-03-30T17:00:00", 
-      "timeZone": "Pacific Standard Time" 
+    "endDateTime": {
+      "dateTime": "2024-03-30T17:00:00", 
+      "timeZone": "Pacific Standard Time" 
     },
-    "audience": "organization",
-    "coOrganizers": [
+    "audience": "organization",
+    "coOrganizers": [
       {
-        "id": "7b7e1acd-a3e0-4533-8c1d-c1a4ca0b2e2b", 
-        "tenantId": "77229959-e479-4a73-b6e0-ddac27be315c" 
+        "id": "7b7e1acd-a3e0-4533-8c1d-c1a4ca0b2e2b", 
+        "tenantId": "77229959-e479-4a73-b6e0-ddac27be315c" 
       }
     ],
     "settings": {
@@ -97,47 +96,6 @@ Content-Type: application/json
     "isRegistrationRequired": true
 }
 ```
-
-```javascript
-
-const options = {
-	authProvider,
-};
-
-const client = Client.init(options);
-
-const virtualEventWebinar = {
-    displayName:  'The Impact of Tech on Our Lives',
-    description:  {
-      contentType: 'text',
-      content: 'Discusses how technology has changed the way we communicate.'
-    },
-    startDateTime:  {
-      dateTime:  '2024-03-30T10:00:00', 
-      timeZone:  'Pacific Standard Time' 
-    },
-    endDateTime:  {
-      dateTime:  '2024-03-30T17:00:00', 
-      timeZone:  'Pacific Standard Time' 
-    },
-    audience:  'organization',
-    coOrganizers:  [
-      {
-        id:  '7b7e1acd-a3e0-4533-8c1d-c1a4ca0b2e2b', 
-        tenantId:  '77229959-e479-4a73-b6e0-ddac27be315c' 
-      }
-    ],
-    settings: {
-      isAttendeeEmailNotificationEnabled: false
-    },
-    isRegistrationRequired: true
-};
-
-await client.api('/solutions/virtualEvents/webinars')
-	.post(virtualEventWebinar);
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
 
 ### Response
 

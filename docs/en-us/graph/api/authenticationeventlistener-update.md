@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/authenticationeventlistener-update?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2026-05-06 -->
+<!-- Sitemap-Last-Modified: 2026-12-05 -->
 
 # Update authenticationEventListener
 
@@ -18,6 +18,8 @@ Update the properties of an [authenticationEventListener](https://learn.microsof
 - [onFraudProtectionLoadStartListener](https://learn.microsoft.com/en-us/graph/api/resources/onfraudprotectionloadstartlistener?view=graph-rest-1.0) resource type
 - [onPasswordSubmitListener](https://learn.microsoft.com/en-us/graph/api/resources/onpasswordsubmitlistener?view=graph-rest-1.0) resource type
 - [onVerifiedIdClaimValidationListener](https://learn.microsoft.com/en-us/graph/api/resources/onverifiedidclaimvalidationlistener?view=graph-rest-1.0) resource type
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 
@@ -81,15 +83,6 @@ If successful, this method returns a `204 No Content` response code.
 
 The following example shows a request to update an authentication event listener's trigger conditions.
 
-- [HTTP](#tabpanel_1_http)
-- [C#](#tabpanel_1_csharp)
-- [Go](#tabpanel_1_go)
-- [Java](#tabpanel_1_java)
-- [JavaScript](#tabpanel_1_javascript)
-- [PHP](#tabpanel_1_php)
-- [PowerShell](#tabpanel_1_powershell)
-- [Python](#tabpanel_1_python)
-
 ```msgraph
 PATCH https://graph.microsoft.com/v1.0/identity/authenticationEventListeners/990d94e5-cc8f-4c4b-97b4-27e2678aac28
 Content-Type: application/json
@@ -104,202 +97,9 @@ Content-Type: application/json
                 }
             ]
         }
-    },
+    }
 }
 ```
-
-```csharp
-
-// Code snippets are only available for the latest version. Current version is 5.x
-
-// Dependencies
-using Microsoft.Graph.Models;
-
-var requestBody = new OnTokenIssuanceStartListener
-{
-	OdataType = "#microsoft.graph.onTokenIssuanceStartListener",
-	Conditions = new AuthenticationConditions
-	{
-		Applications = new AuthenticationConditionsApplications
-		{
-			IncludeApplications = new List<AuthenticationConditionApplication>
-			{
-				new AuthenticationConditionApplication
-				{
-					AppId = "a13d0fc1-04ab-4ede-b215-63de0174cbb4",
-				},
-			},
-		},
-	},
-};
-
-// To initialize your graphClient, see https://learn.microsoft.com/en-us/graph/sdks/create-client?from=snippets&tabs=csharp
-var result = await graphClient.Identity.AuthenticationEventListeners["{authenticationEventListener-id}"].PatchAsync(requestBody);
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```go
-
-
-// Code snippets are only available for the latest major version. Current major version is $v1.*
-
-// Dependencies
-import (
-	  "context"
-	  msgraphsdk "github.com/microsoftgraph/msgraph-sdk-go"
-	  graphmodels "github.com/microsoftgraph/msgraph-sdk-go/models"
-	  //other-imports
-)
-
-requestBody := graphmodels.NewAuthenticationEventListener()
-conditions := graphmodels.NewAuthenticationConditions()
-applications := graphmodels.NewAuthenticationConditionsApplications()
-
-
-authenticationConditionApplication := graphmodels.NewAuthenticationConditionApplication()
-appId := "a13d0fc1-04ab-4ede-b215-63de0174cbb4"
-authenticationConditionApplication.SetAppId(&appId) 
-
-includeApplications := []graphmodels.AuthenticationConditionApplicationable {
-	authenticationConditionApplication,
-}
-applications.SetIncludeApplications(includeApplications)
-conditions.SetApplications(applications)
-requestBody.SetConditions(conditions)
-
-// To initialize your graphClient, see https://learn.microsoft.com/en-us/graph/sdks/create-client?from=snippets&tabs=go
-authenticationEventListeners, err := graphClient.Identity().AuthenticationEventListeners().ByAuthenticationEventListenerId("authenticationEventListener-id").Patch(context.Background(), requestBody, nil)
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```java
-
-// Code snippets are only available for the latest version. Current version is 6.x
-
-GraphServiceClient graphClient = new GraphServiceClient(requestAdapter);
-
-OnTokenIssuanceStartListener authenticationEventListener = new OnTokenIssuanceStartListener();
-authenticationEventListener.setOdataType("#microsoft.graph.onTokenIssuanceStartListener");
-AuthenticationConditions conditions = new AuthenticationConditions();
-AuthenticationConditionsApplications applications = new AuthenticationConditionsApplications();
-LinkedList<AuthenticationConditionApplication> includeApplications = new LinkedList<AuthenticationConditionApplication>();
-AuthenticationConditionApplication authenticationConditionApplication = new AuthenticationConditionApplication();
-authenticationConditionApplication.setAppId("a13d0fc1-04ab-4ede-b215-63de0174cbb4");
-includeApplications.add(authenticationConditionApplication);
-applications.setIncludeApplications(includeApplications);
-conditions.setApplications(applications);
-authenticationEventListener.setConditions(conditions);
-AuthenticationEventListener result = graphClient.identity().authenticationEventListeners().byAuthenticationEventListenerId("{authenticationEventListener-id}").patch(authenticationEventListener);
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```javascript
-
-const options = {
-	authProvider,
-};
-
-const client = Client.init(options);
-
-const authenticationEventListener = {
-    '@odata.type': '#microsoft.graph.onTokenIssuanceStartListener',
-    conditions: {
-        applications: {
-            includeApplications: [
-                {
-                    appId: 'a13d0fc1-04ab-4ede-b215-63de0174cbb4'
-                }
-            ]
-        }
-    },
-};
-
-await client.api('/identity/authenticationEventListeners/990d94e5-cc8f-4c4b-97b4-27e2678aac28')
-	.update(authenticationEventListener);
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```php
-
-<?php
-use Microsoft\Graph\GraphServiceClient;
-use Microsoft\Graph\Generated\Models\OnTokenIssuanceStartListener;
-use Microsoft\Graph\Generated\Models\AuthenticationConditions;
-use Microsoft\Graph\Generated\Models\AuthenticationConditionsApplications;
-use Microsoft\Graph\Generated\Models\AuthenticationConditionApplication;
-
-
-$graphServiceClient = new GraphServiceClient($tokenRequestContext, $scopes);
-
-$requestBody = new OnTokenIssuanceStartListener();
-$requestBody->setOdataType('#microsoft.graph.onTokenIssuanceStartListener');
-$conditions = new AuthenticationConditions();
-$conditionsApplications = new AuthenticationConditionsApplications();
-$includeApplicationsAuthenticationConditionApplication1 = new AuthenticationConditionApplication();
-$includeApplicationsAuthenticationConditionApplication1->setAppId('a13d0fc1-04ab-4ede-b215-63de0174cbb4');
-$includeApplicationsArray []= $includeApplicationsAuthenticationConditionApplication1;
-$conditionsApplications->setIncludeApplications($includeApplicationsArray);
-
-$conditions->setApplications($conditionsApplications);
-$requestBody->setConditions($conditions);
-
-$result = $graphServiceClient->identity()->authenticationEventListeners()->byAuthenticationEventListenerId('authenticationEventListener-id')->patch($requestBody)->wait();
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```powershell
-
-Import-Module Microsoft.Graph.Identity.SignIns
-
-$params = @{
-	"@odata.type" = "#microsoft.graph.onTokenIssuanceStartListener"
-	conditions = @{
-		applications = @{
-			includeApplications = @(
-				@{
-					appId = "a13d0fc1-04ab-4ede-b215-63de0174cbb4"
-				}
-			)
-		}
-	}
-}
-
-Update-MgIdentityAuthenticationEventListener -AuthenticationEventListenerId $authenticationEventListenerId -BodyParameter $params
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```python
-
-# Code snippets are only available for the latest version. Current version is 1.x
-from msgraph import GraphServiceClient
-from msgraph.generated.models.on_token_issuance_start_listener import OnTokenIssuanceStartListener
-from msgraph.generated.models.authentication_conditions import AuthenticationConditions
-from msgraph.generated.models.authentication_conditions_applications import AuthenticationConditionsApplications
-from msgraph.generated.models.authentication_condition_application import AuthenticationConditionApplication
-# To initialize your graph_client, see https://learn.microsoft.com/en-us/graph/sdks/create-client?from=snippets&tabs=python
-request_body = OnTokenIssuanceStartListener(
-	odata_type = "#microsoft.graph.onTokenIssuanceStartListener",
-	conditions = AuthenticationConditions(
-		applications = AuthenticationConditionsApplications(
-			include_applications = [
-				AuthenticationConditionApplication(
-					app_id = "a13d0fc1-04ab-4ede-b215-63de0174cbb4",
-				),
-			],
-		),
-	),
-)
-
-result = await graph_client.identity.authentication_event_listeners.by_authentication_event_listener_id('authenticationEventListener-id').patch(request_body)
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
 
 #### Response
 
@@ -315,14 +115,14 @@ HTTP/1.1 204 No Content
 
 The following example shows a request to add an application to an authentication event listener's trigger conditions.
 
-- [HTTP](#tabpanel_2_http)
-- [C#](#tabpanel_2_csharp)
-- [Go](#tabpanel_2_go)
-- [Java](#tabpanel_2_java)
-- [JavaScript](#tabpanel_2_javascript)
-- [PHP](#tabpanel_2_php)
-- [PowerShell](#tabpanel_2_powershell)
-- [Python](#tabpanel_2_python)
+- [HTTP](#tabpanel_1_http)
+- [C#](#tabpanel_1_csharp)
+- [Go](#tabpanel_1_go)
+- [Java](#tabpanel_1_java)
+- [JavaScript](#tabpanel_1_javascript)
+- [PHP](#tabpanel_1_php)
+- [PowerShell](#tabpanel_1_powershell)
+- [Python](#tabpanel_1_python)
 
 ```msgraph
 POST https://graph.microsoft.com/v1.0/identity/authenticationEventListeners/0313cc37-d421-421d-857b-87804d61e33e/conditions/applications/includeApplications
@@ -391,7 +191,7 @@ Snippet not available
 
 #### Response
 
-The following example shows the response to a request to add an application to an authentication event listener's trigger conditions:
+The following example shows the response to a request to add an application to the trigger conditions for an authentication event listener.
 
 ```http
 HTTP/1.1 201 Created

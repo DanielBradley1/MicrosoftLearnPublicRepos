@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/educationuser-update?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-12-03 -->
+<!-- Sitemap-Last-Modified: 2026-12-03 -->
 
 # Update educationUser
 
 Namespace: microsoft.graph
 
 Update the properties of an [educationUser](https://learn.microsoft.com/en-us/graph/api/resources/educationuser?view=graph-rest-1.0) object.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 
@@ -82,15 +84,6 @@ If successful, this method returns a `200 OK` response code and updated [educati
 
 The following example shows a request.
 
-- [HTTP](#tabpanel_1_http)
-- [C#](#tabpanel_1_csharp)
-- [Go](#tabpanel_1_go)
-- [Java](#tabpanel_1_java)
-- [JavaScript](#tabpanel_1_javascript)
-- [PHP](#tabpanel_1_php)
-- [PowerShell](#tabpanel_1_powershell)
-- [Python](#tabpanel_1_python)
-
 ```http
 PATCH https://graph.microsoft.com/v1.0/education/users/{user-id}
 Content-type: application/json
@@ -99,150 +92,9 @@ Content-type: application/json
   "displayName": "Rogelio Cazares",
   "givenName": "Rogelio",
   "middleName": "Fernando",
-  "surname": "Cazares",
+  "surname": "Cazares"
 }
 ```
-
-```csharp
-
-// Code snippets are only available for the latest version. Current version is 5.x
-
-// Dependencies
-using Microsoft.Graph.Models;
-
-var requestBody = new EducationUser
-{
-	DisplayName = "Rogelio Cazares",
-	GivenName = "Rogelio",
-	MiddleName = "Fernando",
-	Surname = "Cazares",
-};
-
-// To initialize your graphClient, see https://learn.microsoft.com/en-us/graph/sdks/create-client?from=snippets&tabs=csharp
-var result = await graphClient.Education.Users["{educationUser-id}"].PatchAsync(requestBody);
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```go
-
-
-// Code snippets are only available for the latest major version. Current major version is $v1.*
-
-// Dependencies
-import (
-	  "context"
-	  msgraphsdk "github.com/microsoftgraph/msgraph-sdk-go"
-	  graphmodels "github.com/microsoftgraph/msgraph-sdk-go/models"
-	  //other-imports
-)
-
-requestBody := graphmodels.NewEducationUser()
-displayName := "Rogelio Cazares"
-requestBody.SetDisplayName(&displayName) 
-givenName := "Rogelio"
-requestBody.SetGivenName(&givenName) 
-middleName := "Fernando"
-requestBody.SetMiddleName(&middleName) 
-surname := "Cazares"
-requestBody.SetSurname(&surname) 
-
-// To initialize your graphClient, see https://learn.microsoft.com/en-us/graph/sdks/create-client?from=snippets&tabs=go
-users, err := graphClient.Education().Users().ByEducationUserId("educationUser-id").Patch(context.Background(), requestBody, nil)
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```java
-
-// Code snippets are only available for the latest version. Current version is 6.x
-
-GraphServiceClient graphClient = new GraphServiceClient(requestAdapter);
-
-EducationUser educationUser = new EducationUser();
-educationUser.setDisplayName("Rogelio Cazares");
-educationUser.setGivenName("Rogelio");
-educationUser.setMiddleName("Fernando");
-educationUser.setSurname("Cazares");
-EducationUser result = graphClient.education().users().byEducationUserId("{educationUser-id}").patch(educationUser);
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```javascript
-
-const options = {
-	authProvider,
-};
-
-const client = Client.init(options);
-
-const educationUser = {
-  displayName: 'Rogelio Cazares',
-  givenName: 'Rogelio',
-  middleName: 'Fernando',
-  surname: 'Cazares',
-};
-
-await client.api('/education/users/{user-id}')
-	.update(educationUser);
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```php
-
-<?php
-use Microsoft\Graph\GraphServiceClient;
-use Microsoft\Graph\Generated\Models\EducationUser;
-
-
-$graphServiceClient = new GraphServiceClient($tokenRequestContext, $scopes);
-
-$requestBody = new EducationUser();
-$requestBody->setDisplayName('Rogelio Cazares');
-$requestBody->setGivenName('Rogelio');
-$requestBody->setMiddleName('Fernando');
-$requestBody->setSurname('Cazares');
-
-$result = $graphServiceClient->education()->users()->byEducationUserId('educationUser-id')->patch($requestBody)->wait();
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```powershell
-
-Import-Module Microsoft.Graph.Education
-
-$params = @{
-	displayName = "Rogelio Cazares"
-	givenName = "Rogelio"
-	middleName = "Fernando"
-	surname = "Cazares"
-}
-
-Update-MgEducationUser -EducationUserId $educationUserId -BodyParameter $params
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```python
-
-# Code snippets are only available for the latest version. Current version is 1.x
-from msgraph import GraphServiceClient
-from msgraph.generated.models.education_user import EducationUser
-# To initialize your graph_client, see https://learn.microsoft.com/en-us/graph/sdks/create-client?from=snippets&tabs=python
-request_body = EducationUser(
-	display_name = "Rogelio Cazares",
-	given_name = "Rogelio",
-	middle_name = "Fernando",
-	surname = "Cazares",
-)
-
-result = await graph_client.education.users.by_education_user_id('educationUser-id').patch(request_body)
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
 
 ### Response
 

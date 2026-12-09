@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/qrpin-update?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2026-02-13 -->
+<!-- Sitemap-Last-Modified: 2026-12-03 -->
 
 # Update qrPin
 
@@ -13,9 +13,9 @@ Choose the permission or permissions marked as least privileged for this API. Us
 
 | Permission type | Least privileged permissions | Higher privileged permissions |
 | :--- | :--- | :--- |
-| Delegated \(work or school account\) | UserAuthenticationMethod.ReadWrite.All | UserAuthMethod-QR.ReadWrite, UserAuthMethod-QR.ReadWrite.All, UserAuthenticationMethod.ReadWrite |
+| Delegated \(work or school account\) | UserAuthMethod-QR.ReadWrite | UserAuthMethod-QR.ReadWrite.All, UserAuthenticationMethod.ReadWrite, UserAuthenticationMethod.ReadWrite.All |
 | Delegated \(personal Microsoft account\) | Not supported. | Not supported. |
-| Application | UserAuthenticationMethod.ReadWrite.All | UserAuthMethod-QR.ReadWrite.All |
+| Application | UserAuthMethod-QR.ReadWrite.All | UserAuthenticationMethod.ReadWrite.All |
 
 Important
 
@@ -81,7 +81,7 @@ Content-Type: application/json
 
 {
   "@odata.type": "#microsoft.graph.qrPin",
-  "code": "09599786",
+  "code": "09599786"
 }
 ```
 
