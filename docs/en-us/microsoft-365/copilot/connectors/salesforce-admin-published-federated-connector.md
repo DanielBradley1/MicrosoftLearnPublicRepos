@@ -106,6 +106,7 @@ A Salesforce administrator creates an External Client App that Copilot uses for 
 | Callback URL | `https://teams.microsoft.com/api/platform/v1.0/oAuthRedirect` |
 | OAuth scopes | `mcp_api` and **Perform requests at any time \(refresh\_token, offline\_access\)** |
 | Security | **Require Proof Key for Code Exchange \(PKCE\) extension for supported authorization flows** |
+| JWT access tokens | Select **Issue JSON Web Token \(JWT\)-based access tokens for named users** under **Security**. |
 
 After saving the app, copy its consumer key \(client ID\) and consumer secret \(client secret\). You need these values when you create the connector.
 
