@@ -13,11 +13,37 @@ Important
 
 Features in *preview* status are subject to change without notice, and might not be promoted to generally available \(GA\) status. Don't use preview features in production apps.
 
+## December 2026: New and generally available
+
+### Device and app management \| Cloud printing
+
+- Use the [List jobs](https://learn.microsoft.com/en-us/graph/api/pullprintprinter-list-jobs) and [Get printJob](https://learn.microsoft.com/en-us/graph/api/printjob-get) methods to view the print jobs that are submitted to a [pullPrintPrinter](https://learn.microsoft.com/en-us/graph/api/resources/pullprintprinter) and held until they're released at a member printer.
+
+### Microsoft MCP Server for IT Admins
+
+- Updated the [Microsoft MCP Server for IT Admins](https://learn.microsoft.com/en-us/graph/mcp-server/get-started) setup. The server now requires only the `MCP.Server.Access` and `User.Read` delegated permissions, and `EntitlementMgmt-SubjectAccess.ReadWrite` is no longer needed. MCP clients that support Client ID Metadata Documents \(CIMD\), such as Claude Code, can connect without an app registration.
+
+### Security \| Advanced hunting
+
+Clarified that the optional **workspaceId** parameter for [runHuntingQuery](https://learn.microsoft.com/en-us/graph/api/security-security-runhuntingquery) is available only in the global service. This guidance also applies to the [beta action](https://learn.microsoft.com/en-us/graph/api/security-security-runhuntingquery?view=graph-rest-beta&preserve-view=true). The API contract is unchanged.
+
+### Teamwork and communications \| Messaging
+
+- Added private-channel support to the [add teamsApp](https://learn.microsoft.com/en-us/graph/api/channel-post-enabledapps) and [remove teamsApp](https://learn.microsoft.com/en-us/graph/api/channel-delete-enabledapps) operations.
+
 ## December 2026: New in preview only
 
 ### Applications
 
 - Added **extendRefreshTokenLifetime** property on the [authenticationBehaviors](https://learn.microsoft.com/en-us/graph/api/resources/authenticationbehaviors?view=graph-rest-beta&preserve-view=true) resource to extend or shorten the maximum refresh token lifetime.
+
+### Device and app management \| Cloud printing
+
+- Use the [List jobs](https://learn.microsoft.com/en-us/graph/api/pullprintprinter-list-jobs?view=graph-rest-beta&preserve-view=true) and [Get printJob](https://learn.microsoft.com/en-us/graph/api/printjob-get?view=graph-rest-beta&preserve-view=true) methods to view the print jobs that are submitted to a [pullPrintPrinter](https://learn.microsoft.com/en-us/graph/api/resources/pullprintprinter?view=graph-rest-beta&preserve-view=true) and held until they're released at a member printer.
+
+### Groups
+
+- Added guidance that **disableNesting** can be set only when you [create a security group](https://learn.microsoft.com/en-us/graph/api/group-post-groups?view=graph-rest-beta&preserve-view=true). Apps setting this property also need the `Group-NestingSupport.ReadWrite.All` permission.
 
 ### Identity and access \| Identity and sign-in
 
@@ -26,6 +52,18 @@ Features in *preview* status are subject to change without notice, and might not
 ### Mailbox import and export
 
 - Updated the [archive mailbox documentation](https://learn.microsoft.com/en-us/graph/work-with-archive-mailboxes?view=graph-rest-beta&preserve-view=true#are-immutable-ids-supported-in-archive-mailboxes) to clarify that immutable IDs aren't supported for archive content because items can move internally between the main and auxiliary archive mailboxes.
+
+### Security \| Advanced hunting
+
+- Added the [huntingSavedFunction](https://learn.microsoft.com/en-us/graph/api/resources/security-huntingsavedfunction?view=graph-rest-beta&preserve-view=true) resource type and related methods to list, create, get, update, and delete saved Microsoft Defender XDR hunting functions. Use caller-provided IDs and PATCH upsert for repeatable deployments. Application-only callers can manage shared organizational functions.
+
+### Security \| Content management
+
+- Added the `defenderAutomationRule`, `defenderAutomationPlaybook`, and `defenderAutomationIntegration` members to the **repositoryContentType** enumeration. Use them in the **contentTypes** property of [contentManagementRepository](https://learn.microsoft.com/en-us/graph/api/resources/security-contentmanagement-contentmanagementrepository?view=graph-rest-beta&preserve-view=true) to deploy Defender automation content as code.
+
+### Teamwork and communications \| Calls and online meetings
+
+- Deprecated the [call delegation APIs](https://learn.microsoft.com/en-us/graph/api/resources/calldelegation-api-overview?view=graph-rest-beta&preserve-view=true). The APIs will stop returning data on December 31, 2026. For administrative scenarios, use [Get-CsUserCallingSettings](https://learn.microsoft.com/en-us/powershell/module/microsoftteams/get-csusercallingsettings) in Microsoft Teams PowerShell to view delegates and delegators. This cmdlet isn't a drop-in replacement for applications that require a Microsoft Graph REST API. Call delegation in Microsoft Teams isn't deprecated.
 
 ### Teamwork and communications \| Messaging
 
@@ -48,6 +86,7 @@ Features in *preview* status are subject to change without notice, and might not
 
 ### Device and app management \| Cloud printing
 
+- Added change notifications support for print jobs on a [pullPrintPrinter](https://learn.microsoft.com/en-us/graph/api/resources/pullprintprinter). Subscribe to `print/pullPrintPrinters/{id}/jobs` to get notified when a print job is submitted to the pull print printer and is held for release. For more information, see [Subscribe to change notifications from cloud printing APIs](https://learn.microsoft.com/en-us/graph/universal-print-webhook-notifications).
 - Added the [pullPrintPrinter](https://learn.microsoft.com/en-us/graph/api/resources/pullprintprinter) resource type and related methods to create and manage virtual printers. Users can submit print jobs to a pull print printer and release them at a member printer.
 - Added support for secure release of print jobs. Set **holdJobsForSecureRelease** on a [printerShare](https://learn.microsoft.com/en-us/graph/api/resources/printershare) to hold submitted jobs, then use [release](https://learn.microsoft.com/en-us/graph/api/printjob-release) to release a job at a printer.
 
@@ -132,10 +171,12 @@ Added the **sharingLevel** property to the [calendar](https://learn.microsoft.co
 - Added the **isSingleInstance** property to the [application](https://learn.microsoft.com/en-us/graph/api/resources/application?view=graph-rest-beta&preserve-view=true) resource, inherited by [agentIdentityBlueprint](https://learn.microsoft.com/en-us/graph/api/resources/agentidentityblueprint?view=graph-rest-beta&preserve-view=true). Set it when creating a blueprint to support at most one active agent identity per tenant without an agent identity blueprint principal.
 - Added the **instanceMode** property to the [agentIdentity](https://learn.microsoft.com/en-us/graph/api/resources/agentidentity?view=graph-rest-beta&preserve-view=true) resource and the **instanceMode** enumeration to identify the single-instance or multi-instance topology.
 - Devices now support soft-deletion and restoration. When a device is deleted, it's moved to the [deleted items container](https://learn.microsoft.com/en-us/graph/api/resources/directory?view=graph-rest-beta&preserve-view=true) and can be restored within 30 days. After 30 days, it's permanently deleted.
+- Added the **sponsorOf** relationship to the [group](https://learn.microsoft.com/en-us/graph/api/resources/group?view=graph-rest-beta&preserve-view=true) resource. Use it to discover the directory objects that a group directly sponsors and filter the results by resource type.
 - Added the **isHardDeleteProtectionEnabled** property to the [user](https://learn.microsoft.com/en-us/graph/api/resources/user?view=graph-rest-beta&preserve-view=true) \(excluding on-premises synchronized users\), [group](https://learn.microsoft.com/en-us/graph/api/resources/group?view=graph-rest-beta&preserve-view=true), [application](https://learn.microsoft.com/en-us/graph/api/resources/application?view=graph-rest-beta&preserve-view=true), and [servicePrincipal](https://learn.microsoft.com/en-us/graph/api/resources/serviceprincipal?view=graph-rest-beta&preserve-view=true) resources. Enable hard deletion protection on existing objects to block permanent deletion for seven days after soft deletion. Once enabled, protection can't be disabled.
 
 ### Identity and access \| Governance
 
+- Added the `warning` member to the **lifecyclePolicyComplianceStatus** enumeration type used by [lifecyclePolicySubjectCompliance](https://learn.microsoft.com/en-us/graph/api/resources/identitygovernance-lifecyclepolicysubjectcompliance?view=graph-rest-beta&preserve-view=true) in lifecycle policy subject reports. Use the `Prefer: include-unknown-enum-members` request header to retrieve this value.
 - Added the **resourceRoleRiskAnalysisResults** property to the [accessPackageAssignmentRequest](https://learn.microsoft.com/en-us/graph/api/resources/accesspackageassignmentrequest?view=graph-rest-beta&preserve-view=true) resource to read separation of duties \(SoD\) findings for requested resource roles. Use eligible [caller-specific request views](https://learn.microsoft.com/en-us/graph/api/accesspackageassignmentrequest-filterbycurrentuser?view=graph-rest-beta&preserve-view=true) to retrieve findings, subject to caller authorization and feature availability.
 - Added three predefined tasks to the [Lifecycle Workflows task catalog](https://learn.microsoft.com/en-us/graph/api/resources/identitygovernance-lifecycleworkflows-overview?view=graph-rest-beta&preserve-view=true) to send identity-verification links, request Verified ID presentation, and email verification status to a manager.
 - Added the **Pre-hire identity verification initiation \(Preview\)** and **New Hire employee onboarding with identity verification \(Preview\)** Joiner templates to the [Lifecycle Workflows template catalog](https://learn.microsoft.com/en-us/graph/api/resources/identitygovernance-workflowtemplate?view=graph-rest-beta&preserve-view=true).

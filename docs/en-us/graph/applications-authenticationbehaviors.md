@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/applications-authenticationbehaviors -->
-<!-- Sitemap-Last-Modified: 2026-09-02 -->
+<!-- Sitemap-Last-Modified: 2026-12-09 -->
 
 # Manage application authenticationBehaviors
 
@@ -8,13 +8,14 @@ The [**authenticationBehaviors**](https://learn.microsoft.com/en-us/graph/api/re
 You can configure the following behaviors:
 
 - [Control Cross-Origin-Opener-Policy \(COOP\) enforcement on browser-based authentication responses](#control-cross-origin-opener-policy-enforcement).
+- [Control refresh token lifetime extension](#control-refresh-token-lifetime-extension).
 - [Allow or prevent the issuance of email claims with unverified domain owners](#prevent-the-issuance-of-email-claims-with-unverified-domain-owners).
 - [Enable or disable extended Azure AD Graph access until August 31, 2025](#allow-extended-azure-ad-graph-access-until-august-31-2025), when Azure AD Graph is fully retired.
 - Require multitenant applications to have a service principal in the resource tenant as part of authorization checks before they're granted access tokens.
 
 Note
 
-The **authenticationBehaviors** property \(including **coopEnforcement**\) is available in Microsoft Graph v1.0 and beta for the global service. **coopEnforcement** isn't available in national cloud deployments.
+The **authenticationBehaviors** property, including **coopEnforcement**, is available in Microsoft Graph v1.0 and beta for the global service and the supported national cloud deployments: US Government L4, US Government L5 \(DoD\), and China operated by 21Vianet.
 
 ## Read the authenticationBehaviors setting for an application
 
@@ -56,7 +57,7 @@ The property supports the following values:
 
 Note
 
-**coopEnforcement** is available only in the global service and isn't available in national cloud deployments.
+**coopEnforcement** is available in the global service and the supported national cloud deployments listed above.
 
 Important
 
@@ -179,6 +180,102 @@ If successful, these requests return a `204 No Content` response. To confirm the
 Note
 
 In the current beta, if **coopEnforcement** is already absent, another reset request might return `400 Request_BadRequest`. Read the application first and treat an omitted property as already reset.
+
+## Control refresh token lifetime extension
+
+The **extendRefreshTokenLifetime** property controls whether refresh token lifetimes can be extended through reissuance.
+
+The property supports the following values:
+
+- `true`: Allows refresh token lifetimes to be extended without an overall maximum lifetime. Each new refresh token issued from an existing refresh token receives a fresh 90-day lifetime.
+- `false`: Limits the maximum refresh token lifetime to 7 days from the issuance of the first refresh token. Reissued refresh tokens preserve the original request timestamp, so reissuance doesn't extend this 7-day limit.
+
+When the property isn't set, the default depends on the type:
+
+- For applications, refresh token lifetimes can be extended without an overall maximum lifetime.
+- For [agent identities](https://learn.microsoft.com/en-us/entra/agent-id/what-are-agent-identities), the maximum refresh token lifetime is 7 days.
+
+Note
+
+An unlimited maximum lifetime doesn't mean that an individual refresh token never expires. When extension is enabled, each reissued refresh token receives a fresh 90-day lifetime.
+
+A shorter lifetime may still apply in specific scenarios. For example, the maximum lifetime for [single-page application refresh tokens](https://learn.microsoft.com/en-us/entra/identity-platform/refresh-tokens#token-lifetime) is 1 day.
+
+### Enable refresh token lifetime extension
+
+The following examples enable refresh token lifetime extension for an application.
+
+#### Option 1
+
+This pattern for specifying the property in the request URL allows you to update *only* the specified property in the request.
+
+```http
+PATCH https://graph.microsoft.com/beta/applications/03ef14b0-ca33-4840-8f4f-d6e91916010e/authenticationBehaviors
+Content-Type: application/json
+
+{
+    "extendRefreshTokenLifetime": true
+}
+```
+
+---
+
+#### Option 2
+
+This pattern for specifying the property in the request body lets you update other peer properties in the same request.
+
+```http
+PATCH https://graph.microsoft.com/beta/applications/03ef14b0-ca33-4840-8f4f-d6e91916010e
+Content-Type: application/json
+
+{
+    "authenticationBehaviors": {
+        "extendRefreshTokenLifetime": true
+    }
+}
+```
+
+If successful, these requests return a `204 No Content` response.
+
+---
+
+### Limit refresh token lifetime to 7 days
+
+The following examples limit the maximum refresh token lifetime to 7 days from the issuance of the first refresh token.
+
+#### Option 1
+
+This pattern for specifying the property in the request URL allows you to update *only* the specified property in the request.
+
+```http
+PATCH https://graph.microsoft.com/beta/applications/03ef14b0-ca33-4840-8f4f-d6e91916010e/authenticationBehaviors
+Content-Type: application/json
+
+{
+    "extendRefreshTokenLifetime": false
+}
+```
+
+---
+
+#### Option 2
+
+This pattern for specifying the property in the request body lets you update other peer properties in the same request.
+
+```http
+PATCH https://graph.microsoft.com/beta/applications/03ef14b0-ca33-4840-8f4f-d6e91916010e
+Content-Type: application/json
+
+{
+    "authenticationBehaviors": {
+        "extendRefreshTokenLifetime": false
+    }
+}
+```
+
+If successful, these requests return a `204 No Content` response.
+
+---
 
 ## Prevent the issuance of email claims with unverified domain owners
 

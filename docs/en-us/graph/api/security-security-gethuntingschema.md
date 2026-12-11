@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/security-security-gethuntingschema?view=graph-rest-beta -->
-<!-- Sitemap-Last-Modified: 2026-08-26 -->
+<!-- Sitemap-Last-Modified: 2026-12-09 -->
 
 # security: getHuntingSchema
 
@@ -9,14 +9,20 @@ Important
 
 APIs under the `/beta` version in Microsoft Graph are subject to change. Use of these APIs in production applications is not supported. To determine whether an API is available in v1.0, use the **Version** selector.
 
-Retrieve the advanced hunting schema accessible to the signed-in user, including the tables and functions the user is authorized to query and invoke in [advanced hunting](https://learn.microsoft.com/en-us/microsoft-365/security/defender/advanced-hunting-overview?view=o365-worldwide&preserve-view=true) with Microsoft Defender XDR.
+Retrieve the advanced hunting schema accessible to the caller, including tables and functions available for [advanced hunting](https://learn.microsoft.com/en-us/microsoft-365/security/defender/advanced-hunting-overview?view=o365-worldwide&preserve-view=true) with Microsoft Defender XDR. This API supports delegated access on behalf of a signed-in user and application-only access without a signed-in user.
 
-The returned schema reflects the user's effective permissions. Each user within a tenant may have a different effective schema depending on their role and access level.
+For delegated access, the returned schema reflects the signed-in user's effective permissions. Each user within a tenant may have a different effective schema depending on their role and access level.
+
+For application-only access, the application must have the **ThreatHunting.Read.All** application permission granted for the tenant. The returned schema is evaluated in the tenant's application authorization context, rather than against a signed-in user's roles, and reflects the hunting tables and functions available to that context. Saved function metadata includes tenant-shared saved functions, not a user's private saved functions.
+
+This function returns both table and function metadata in a [huntingSchemaResult](https://learn.microsoft.com/en-us/graph/api/resources/security-huntingschemaresult?view=graph-rest-beta). To retrieve only table metadata as a collection, use [getHuntingSchemaTables](https://learn.microsoft.com/en-us/graph/api/security-security-gethuntingschematables?view=graph-rest-beta).
 
 Common use cases include:
 
-- **Preventing unauthorized queries**: Determine which tables and functions a user can access before executing Kusto queries, reducing the risk of authorization failures.
-- **Permission-aware query generation**: Enable applications and tools to construct queries dynamically based on the user's effective schema.
+- **Preventing unauthorized queries**: Determine which tables and functions the caller can access before executing Kusto queries, reducing the risk of authorization failures.
+- **Permission-aware query generation**: Enable applications and tools to construct queries dynamically based on the caller's effective schema.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 
@@ -28,15 +34,15 @@ This API is available in the following [national cloud deployments](https://lear
 
 Choose the permission or permissions marked as least privileged for this API. Use a higher privileged permission or permissions [only if your app requires it](https://learn.microsoft.com/en-us/graph/permissions-overview#best-practices-for-using-microsoft-graph-permissions). For details about delegated and application permissions, see [Permission types](https://learn.microsoft.com/en-us/graph/permissions-overview#permission-types). To learn more about these permissions, see the [permissions reference](https://learn.microsoft.com/en-us/graph/permissions-reference).
 
-| Permission type | Least privileged permission | Higher privileged permissions |
+| Permission type | Least privileged permissions | Higher privileged permissions |
 | :--- | :--- | :--- |
-| Delegated \(work or school account\) | Not supported. | Not supported. |
+| Delegated \(work or school account\) | ThreatHunting.Read.All | Not available. |
 | Delegated \(personal Microsoft account\) | Not supported. | Not supported. |
-| Application | Not supported. | Not supported. |
+| Application | ThreatHunting.Read.All | Not available. |
 
 Important
 
-The signed-in user must also be assigned a [Microsoft Defender XDR Unified RBAC role](https://learn.microsoft.com/en-us/microsoft-365/security/defender/manage-rbac) that grants permission to run advanced hunting queries, or one of the following Microsoft Entra ID roles which provide only the least privilege necessary: **Security Reader**, **Security Operator**, **Security Administrator**.
+For delegated access, the signed-in user must also be assigned a [Microsoft Defender XDR Unified RBAC role](https://learn.microsoft.com/en-us/microsoft-365/security/defender/manage-rbac) that grants permission to run advanced hunting queries, or one of the following Microsoft Entra ID roles which provide only the least privilege necessary: **Security Reader**, **Security Operator**, **Security Administrator**. This signed-in-user role requirement doesn't apply to application-only access, which is authorized using the application's granted application permission.
 
 ## HTTP request
 

@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/adhoccall-getallrecordings?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2026-03-23 -->
+<!-- Sitemap-Last-Modified: 2026-12-09 -->
 
 # adhocCall: getAllRecordings
 
@@ -7,11 +7,13 @@ Namespace: microsoft.graph
 
 Get the [callRecording](https://learn.microsoft.com/en-us/graph/api/resources/callrecording?view=graph-rest-1.0) objects from [ad hoc call](https://learn.microsoft.com/en-us/graph/api/resources/adhoccall?view=graph-rest-1.0) instances that a specific user initiates. This API enables you to programmatically access and analyze meeting recordings for calls organized by a given user, filtered by optional date ranges.
 
+## API availability
+
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 
 | Global service | US Government L4 | US Government L5 \(DOD\) | China operated by 21Vianet |
 | --- | --- | --- | --- |
-| ✅ | ❌ | ❌ | ❌ |
+| ✅ | ✅ | ✅ | ❌ |
 
 ## Permissions
 
@@ -23,10 +25,14 @@ Choose the permission or permissions marked as least privileged for this API. Us
 | Delegated \(personal Microsoft account\) | Not supported. | Not supported. |
 | Application | CallRecordings.Read.All | Not available. |
 
+Note
+
+Ad hoc calls aren't online meetings; therefore, [application access policies](https://learn.microsoft.com/en-us/graph/cloud-communication-online-meeting-application-access-policy) don't apply to this API. An app with the `CallRecordings.Read.All` application permission can call this API for any user in the tenant, even if an application access policy limits which users' online meetings the app can access. With application permissions, each response includes only recordings of ad hoc calls in which the user specified in the request started the recording.
+
 ## HTTP request
 
 ```http
-GET /users/{usersId}/adhocCalls/getAllRecordings
+GET /users/{usersId}/adhocCalls/getAllRecordings(userId={userId},startDateTime={startDateTime},endDateTime={endDateTime})
 ```
 
 ## Function parameters

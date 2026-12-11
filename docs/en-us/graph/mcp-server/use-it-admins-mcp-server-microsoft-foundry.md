@@ -19,7 +19,7 @@
   - **Application \(client\) ID**. Note this value for use during setup.
   - A **Web** redirect URI \(confidential client\), which you add in a later step.
   - **Client secret**. Go to **Certificates & secrets** > **Client secrets** and create a new secret. Copy the secret **value** for use during setup.
-  - The three [required Microsoft Graph delegated permissions](https://learn.microsoft.com/en-us/graph/mcp-server/get-started#required-permissions) and the Graph permissions for your scenarios, with admin consent.
+  - The two [required Microsoft Graph delegated permissions](https://learn.microsoft.com/en-us/graph/mcp-server/get-started#required-permissions) and the Graph permissions for your scenarios, with admin consent.
 
 - A Microsoft Foundry project with at least one agent configured.
 
@@ -42,7 +42,7 @@ Use the custom OAuth provider option to connect your app registration to the Mic
    | **Client ID** | The application \(client\) ID from your app registration. |
    | **Client Secret** | The client secret value from your app registration. |
    | **Token URL**, **Auth URL**, and **Refresh URL** | These fields are prepopulated. Replace `organizations` with your tenant ID if your Microsoft Foundry project and app registration are in different tenants. Otherwise, leave `organizations` as the default value. |
-   | **Scopes** | Prepopulated with `offline_access` and the three [required permissions](https://learn.microsoft.com/en-us/graph/mcp-server/get-started#required-permissions) as `https://mcp.svc.cloud.microsoft/admin/` scopes. Leave it unchanged. |
+   | **Scopes** | Prepopulated with `offline_access` and the two [required permissions](https://learn.microsoft.com/en-us/graph/mcp-server/get-started#required-permissions) as `https://mcp.svc.cloud.microsoft/admin/` scopes. Leave it unchanged. |
 
 
    ![Screenshot of the Connect the Microsoft MCP Server for IT Admins tool dialog with the Custom OAuth provider selected and the endpoint, URLs, and scopes prepopulated.](https://learn.microsoft.com/en-us/graph/images/mcp-server/foundry-connect-it-admins-tool.png)

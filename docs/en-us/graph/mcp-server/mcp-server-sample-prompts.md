@@ -12,7 +12,7 @@ The MCP-enabled AI agent shows you the Microsoft Graph API calls it runs for eac
 ## Prerequisites
 
 - Complete the setup in [Get started with Microsoft MCP Server for IT Admins](https://learn.microsoft.com/en-us/graph/mcp-server/get-started).
-- Your MCP client's app registration needs the three [required permissions](https://learn.microsoft.com/en-us/graph/mcp-server/get-started#required-permissions), plus the Microsoft Graph delegated permissions that each prompt lists, with admin consent.
+- Your MCP client needs the two [required permissions](https://learn.microsoft.com/en-us/graph/mcp-server/get-started#required-permissions), plus the Microsoft Graph delegated permissions that each prompt lists, with admin consent.
 - The signed-in user needs the Microsoft Entra roles for each operation. The MCP server runs every request with that user's permissions.
 - To show user names and emails in results, such as group members, owners, or role assignees, the app also needs `User.ReadBasic.All` or `User.Read.All`. Without it, Microsoft Graph returns only the object IDs of users.
 

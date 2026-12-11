@@ -17,7 +17,7 @@
 
   - **Application \(client\) ID**
   - A **Web** redirect URI \(confidential client\), which you add in a later step. Desktop clients use **Mobile and desktop applications** instead.
-  - The three [required Microsoft Graph delegated permissions](https://learn.microsoft.com/en-us/graph/mcp-server/get-started#required-permissions) and the Graph permissions for your scenarios, with admin consent.
+  - The two [required Microsoft Graph delegated permissions](https://learn.microsoft.com/en-us/graph/mcp-server/get-started#required-permissions) and the Graph permissions for your scenarios, with admin consent.
 
 - A Power Platform environment that isn't blocked by Data Loss Prevention \(DLP\) policies. Avoid using the default environment, as tenant-level DLP policies often restrict custom connectors there. Use a **Developer** or **Sandbox** environment instead. If needed, create one from the [Power Platform Admin Center](https://admin.powerplatform.microsoft.com) > **Environments** > **+ New**.
 - A Copilot Studio agent. If you don't have one, [create an agent in Copilot Studio](https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-get-started).
@@ -45,7 +45,7 @@ Create a connector to Microsoft MCP Server for IT Admins from Copilot Studio. Yo
    | **Authorization URL** | `https://login.microsoftonline.com/organizations/oauth2/v2.0/authorize` |
    | **Token URL template** | `https://login.microsoftonline.com/organizations/oauth2/v2.0/token` |
    | **Refresh URL** | `https://login.microsoftonline.com/organizations/oauth2/v2.0/token` |
-   | **Scopes** | Enter these three scopes, separated by spaces:  <br>`https://mcp.svc.cloud.microsoft/admin/MCP.Server.Access`  <br>`https://mcp.svc.cloud.microsoft/admin/User.Read`  <br>`https://mcp.svc.cloud.microsoft/admin/EntitlementMgmt-SubjectAccess.ReadWrite` |
+   | **Scopes** | Enter these two scopes, separated by a space:  <br>`https://mcp.svc.cloud.microsoft/admin/MCP.Server.Access`  <br>`https://mcp.svc.cloud.microsoft/admin/User.Read` |
 8. Select **Create**. Wait for the connector to initialize.
 9. Copy the **Redirect URL** from the confirmation page. You need this URL in the next step.
 

@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/cloud-communication-online-meeting-application-access-policy -->
-<!-- Sitemap-Last-Modified: 2024-11-07 -->
+<!-- Sitemap-Last-Modified: 2026-11-30 -->
 
 # Configure application access to online meetings or virtual events
 
@@ -82,6 +82,10 @@ Administrators can use ApplicationAccessPolicy cmdlets to control online meeting
 - OnlineMeetingTranscript.Read.All
 - OnlineMeetingRecording.Read.All
 - VirtualEvent.Read.All
+
+Note
+
+Application access policies apply only to online meetings and virtual events. They don't apply to [ad hoc calls](https://learn.microsoft.com/en-us/graph/api/resources/adhoccall), which aren't online meetings. An app that's granted the `CallTranscripts.Read.All` or `CallRecordings.Read.All` application permission can read the ad hoc call transcripts and recordings of any user in the tenant, one user per request, regardless of any application access policy assigned to those users. Each request returns only the transcripts or recordings that the user specified in the request started.
 
 For more information about configuring application access policy, see the [PowerShell cmdlet reference for New-ApplicationAccessPolicy](https://learn.microsoft.com/en-us/powershell/module/skype/new-csapplicationaccesspolicy).
 

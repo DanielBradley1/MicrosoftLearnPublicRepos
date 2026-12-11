@@ -24,6 +24,9 @@ APIs under the `/beta` version in Microsoft Graph are subject to change. Use of 
 | customDetection |
 | unknownFutureValue |
 | defenderWorkbook |
+| defenderAutomationRule |
+| defenderAutomationPlaybook |
+| defenderAutomationIntegration |
 
 ### repositoryDeploymentFetchStatus values
 
