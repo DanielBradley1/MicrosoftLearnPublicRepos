@@ -104,6 +104,14 @@ This management includes the following tasks:
 
 If an administrator with restricted management administrative unit scope changes jobs or leaves the organization, to regain access, a Global Administrator or Privileged Role Administrator can assign another administrator or themselves to the restricted management administrative unit.
 
+### Delegate membership management with a custom role
+
+You can also delegate membership management through a custom role containing `microsoft.directory/administrativeUnits/members/update`. A user assigned this role at tenant scope can add members to or remove members from restricted management administrative units. The user doesn't need to be a Global Administrator or Privileged Role Administrator.
+
+This permission applies to the membership of the administrative unit itself. It doesn't, by itself, grant permission to modify the protected properties of member objects or assign roles at the restricted management administrative unit scope.
+
+For more information, see [Administrative unit permissions for Microsoft Entra custom roles](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/custom-administrative-unit-permissions).
+
 ## Audit logs
 
 To help you track when changes are made to restricted management administrative units, these activities are recorded in the Microsoft Entra audit logs.

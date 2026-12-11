@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/entra/identity/saas-apps/datadog-provisioning-tutorial -->
-<!-- Sitemap-Last-Modified: 2026-07-14 -->
+<!-- Sitemap-Last-Modified: 2026-12-03 -->
 
 # Configure Datadog for automatic user provisioning with Microsoft Entra ID
 
@@ -83,7 +83,7 @@ The following procedure explains how to configure the Microsoft Entra provisioni
 8. Register a new workload identity or select one already configured for this integration.
 9. Keep the Entra configuration open. Copy the **Token Issuer**, **JWKS URL**, **Subject** **Audience**, and **Authorized Party** values from it into Datadog.
 10. In the **OAuth token endpoint** and **Client identifier** fields, please input their respective values, please refer to the [Microsoft’s workload identity setup guide](https://github.com/AzureAD/SCIMReferenceCode/blob/master/Workload-Identity-Federation-for-SCIM-Provisioning.md#wif-configuration-flow-3-step-admin-setup).
-11. Select **Test Connection** to ensure Microsoft Entra ID can connect to Datadog for Business. If the connection fails, ensure your Datadog for Business account has Admin permissions and try again.
+11. Select **Test Connection** to ensure Microsoft Entra ID can connect to Datadog. If the connection fails, ensure your Datadog account has Admin permissions and try again.
 12. For **Long lived bearer token** authentication method, in the **Tenant URL** field, input your Datadog Tenant URL and Secret Token. Select **Test Connection** to ensure Microsoft Entra ID can connect to Datadog. If the connection fails, ensure your Datadog account has the required admin permissions and try again.
 
     ![Screenshot of Provisioning test connection.](https://learn.microsoft.com/en-us/entra/identity/saas-apps/common/provisioning-test-connection.png)

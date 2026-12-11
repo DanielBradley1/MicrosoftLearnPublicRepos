@@ -43,8 +43,8 @@ The numbers in the table are a global total of Microsoft Entra authentications a
 | July | 99.999% | 99.999% | 99.999% | 99.999% | 99.999% | 99.999% |
 | August | 99.999% | 99.999% | 99.999% | 99.999% | 99.999% | 99.999% |
 | September | 99.999% | 99.998% | 99.999% | 99.999% | 99.999% | 99.999% |
-| October | 99.999% | 99.999% | 99.999% | 99.998% | 99.999% |  |
-| November | 99.998% | 99.999% | 99.999% | 99.998% | 99.999% |  |
+| October | 99.999% | 99.999% | 99.999% | 99.998% | 99.999% | 99.999% |
+| November | 99.998% | 99.999% | 99.999% | 99.998% | 99.999% | 99.999% |
 | December | 99.978% | 99.999% | 99.999% | 99.998% | 99.999% |  |
 
 \*Starting in April 2025, we updated our SLA performance calculations to provide a more complete view of the user experience with authentication availability. The new calculation includes authentication successes from Microsoft Entra's resilient infrastructure, such as when the [backup authentication system](https://learn.microsoft.com/en-us/entra/architecture/backup-authentication-system) succeeds on retry. Before April 2025, these successful sign-ins weren't included in the SLA calculation. With the addition of this new calculation, the SLA performance percentages will increase. For example, the April 2025 number using the previous calculation logic would have been 99.998%. With new logic, it's 99.999%.

@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/entra/external-id/customers/how-to-enable-password-reset-customers -->
-<!-- Sitemap-Last-Modified: 2026-02-27 -->
+<!-- Sitemap-Last-Modified: 2026-11-17 -->
 
 # Enable self-service password reset
 
@@ -113,3 +113,4 @@ To go through the self-service password reset flow:
 ## Related content
 
 - Add [Google](https://learn.microsoft.com/en-us/entra/external-id/customers/how-to-google-federation-customers), [Facebook](https://learn.microsoft.com/en-us/entra/external-id/customers/how-to-facebook-federation-customers), [Apple](https://learn.microsoft.com/en-us/entra/external-id/customers/how-to-apple-federation-customers), or a custom [OIDC federation](https://learn.microsoft.com/en-us/entra/external-id/customers/how-to-custom-oidc-federation-customers) federation.
+- [Synchronize password resets to a legacy identity provider with OnPasswordUpdate \(Preview\)](https://learn.microsoft.com/en-us/entra/external-id/customers/how-to-synchronize-password-resets-to-legacy-identity-provider).

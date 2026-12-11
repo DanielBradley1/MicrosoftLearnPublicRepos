@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/entra/identity/saas-apps/snowflake-tutorial -->
-<!-- Sitemap-Last-Modified: 2026-06-11 -->
+<!-- Sitemap-Last-Modified: 2026-10-27 -->
 
 # Configure Snowflake for Single sign-on with Microsoft Entra ID
 
@@ -14,6 +14,8 @@ Snowflake is available in the following [national cloud deployments](https://lea
 | Global service | US Government | China operated by 21Vianet |
 | :---: | :---: | :---: |
 | ✅ | ✅ |  |
+
+For information about governing access to Snowflake roles, see [Configure Snowflake access governance \(Preview\)](https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-snowflake-configure).
 
 ## Prerequisites
 
@@ -203,5 +205,6 @@ Once you've validated that SSO works and rolled it out in your organization, we 
 
 ## Related content
 
+- For information about governing access to Snowflake roles, see [Configure Snowflake access governance \(Preview\)](https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-snowflake-configure).
 - Snowflake supports [automated user provisioning and deprovisioning](https://learn.microsoft.com/en-us/entra/identity/saas-apps/snowflake-provisioning-tutorial).
 - Once you configure Snowflake you can enforce Session control, which protects exfiltration and infiltration of your organization’s sensitive data in real time. Session control extends from Conditional Access. [Learn how to enforce session control with Microsoft Defender for Cloud Apps](https://learn.microsoft.com/en-us/cloud-app-security/proxy-deployment-aad).

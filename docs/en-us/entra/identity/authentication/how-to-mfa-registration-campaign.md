@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-mfa-registration-campaign -->
-<!-- Sitemap-Last-Modified: 2026-11-22 -->
+<!-- Sitemap-Last-Modified: 2026-12-03 -->
 
 # Run a registration campaign to set up a passkey or Microsoft Authenticator
 
@@ -146,6 +146,10 @@ When you're targeted for an Authenticator registration campaign, you experience 
    ![Screenshot that shows the Skip for now option to snooze the registration campaign prompt.](https://learn.microsoft.com/en-us/entra/identity/authentication/media/how-to-mfa-registration-campaign/snooze.png)
 
 ### Passkey campaign
+
+Note
+
+The passkey registration campaign doesn't prompt users to register a passkey when they sign in to the Microsoft Authenticator app.
 
 When you're targeted for a passkey registration campaign, you experience the following flow:
 
@@ -465,6 +469,10 @@ Under Microsoft managed passkey targeting, a scoped user is nudged only if they'
 ### Can users be nudged within an application?
 
 Yes. Registration campaigns support embedded browser views in certain applications. The campaign doesn't nudge users in out-of-the-box experiences or in browser views embedded in Windows settings.
+
+### Are users nudged to register a passkey when they sign in to the Microsoft Authenticator app?
+
+No. The passkey registration campaign doesn't prompt users to register a passkey when they sign in to the Microsoft Authenticator app.
 
 ### Can users be nudged within an SSO session?
 

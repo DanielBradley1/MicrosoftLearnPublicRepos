@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/entra/external-id/customers/concept-custom-extensions -->
-<!-- Sitemap-Last-Modified: 2026-06-17 -->
+<!-- Sitemap-Last-Modified: 2026-11-17 -->
 
 # Custom authentication extensions in Microsoft Entra External ID
 
@@ -86,5 +86,6 @@ To learn more about custom authentication extensions, see the following articles
 - [Create a REST API with a token issuance start event](https://learn.microsoft.com/en-us/entra/identity-platform/custom-extension-tokenissuancestart-setup).
 - [Configure a custom claims provider for a token issuance event](https://learn.microsoft.com/en-us/entra/identity-platform/custom-extension-tokenissuancestart-configuration).
 - [Configure custom authentication extensions for attribute collection start and submit events](https://learn.microsoft.com/en-us/entra/identity-platform/custom-extension-attribute-collection) with a sample OpenID Connect application.
+- [Synchronize password resets to a legacy identity provider with OnPasswordUpdate \(Preview\)](https://learn.microsoft.com/en-us/entra/external-id/customers/how-to-synchronize-password-resets-to-legacy-identity-provider).
 
 See the [Microsoft Entra External ID Developer Center](https://aka.ms/ciam/dev) for the latest developer content and resources.

@@ -111,6 +111,15 @@ Agents using this flow are also considered autonomous agents as they don't invol
 
 Agents running on managed endpoints like [Windows 365 Cloud PCs for Agents](https://learn.microsoft.com/en-us/windows-365/agents/introduction-windows-365-for-agents) can also be subject to device compliance and compliant network controls. Use the **Agent execution environments \(Preview\)** condition to scope these policies to endpoint-based sessions only. For more information, see [Require a compliant device for agents' user accounts](https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-autonomous-agents#require-a-compliant-device-for-agents-user-accounts).
 
+### Example: Check which policy applies after browser sign-in
+
+A user signs in to an agent in a browser and asks it to read a SharePoint file. To determine which policy applies, check how the agent requests access to SharePoint, not just how the user signed in:
+
+- If the agent reads the file on behalf of the user, check the policies that target the **signed-in user** and the SharePoint resource.
+- If the agent reads the file using its own application identity, check the policies that target the **agent identity or its blueprint** and the SharePoint resource.
+
+If you're checking an existing connection, distinguish the initial browser sign-in from the request for a new or refreshed access token. See [When Conditional Access is evaluated](#when-conditional-access-is-evaluated).
+
 ## Conditional Access policies and agent identity blueprints
 
 In addition to the specific agent access patterns, you can also select [agent identity blueprints](https://learn.microsoft.com/en-us/entra/agent-id/agent-blueprint) to apply Conditional Access policies to a class of agents. An agent identity blueprint defines the configuration and governance model for agent identities created from it. A policy that targets a blueprint applies to all agent identities created from that blueprint, including agent identities created later.

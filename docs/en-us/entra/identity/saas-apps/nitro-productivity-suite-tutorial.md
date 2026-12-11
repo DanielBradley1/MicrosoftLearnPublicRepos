@@ -29,6 +29,10 @@ In this article, you configure and test Microsoft Entra SSO in a test environmen
 - Nitro Productivity Suite supports **SP** and **IDP** initiated SSO.
 - Nitro Productivity Suite supports **Just In Time** user provisioning.
 
+Note
+
+Nitro Productivity Suite also supports automatic user provisioning with SCIM. For setup steps, see the [SCIM set-up guide for Microsoft Entra ID](https://www.gonitro.com/user-guide/scim-set-up-guide-for-ms-entra).
+
 ## Add Nitro Productivity Suite from the gallery
 
 To configure the integration of Nitro Productivity Suite into Microsoft Entra ID, you need to add Nitro Productivity Suite from the gallery to your list of managed SaaS apps.

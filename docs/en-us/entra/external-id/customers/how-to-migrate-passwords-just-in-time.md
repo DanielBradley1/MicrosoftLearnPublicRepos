@@ -13,6 +13,8 @@ Note
 
 If you have access to user passwords, either at rest or runtime, in your legacy system, you can also proactively populate them. For more information, see [Migrate users and credentials to External ID](https://learn.microsoft.com/en-us/entra/external-id/customers/how-to-migrate-users).
 
+If you also need to synchronize password resets from External ID back to your legacy provider during coexistence, see [Synchronize password resets to a legacy identity provider \(Preview\)](https://learn.microsoft.com/en-us/entra/external-id/customers/how-to-synchronize-password-resets-to-legacy-identity-provider).
+
 Important
 
 Effective May 1, 2025, Azure AD B2C will no longer be available to purchase for new customers. To learn more, please see [Is Azure AD B2C still available to purchase?](https://learn.microsoft.com/en-us/azure/active-directory-b2c/faq?tabs=app-reg-ga#azure-ad-b2c-end-of-sale) in our FAQ.

@@ -1,9 +1,19 @@
 <!-- Source: https://learn.microsoft.com/en-us/entra/identity/saas-apps/facebook-work-accounts-provisioning-tutorial -->
-<!-- Sitemap-Last-Modified: 2026-03-12 -->
+<!-- Sitemap-Last-Modified: 2026-10-30 -->
 
 # Configure Meta Work Accounts for automatic user provisioning with Microsoft Entra ID
 
 This article describes the steps you need to perform in both Meta Work Accounts and Microsoft Entra ID to configure automatic user provisioning. When configured, Microsoft Entra ID automatically provisions and de-provisions users and groups to [Meta Work Accounts](https://work.meta.com) using the Microsoft Entra provisioning service. For important details on what this service does, how it works, and frequently asked questions, see [Automate user provisioning and deprovisioning to SaaS applications with Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/identity/app-provisioning/user-provisioning).
+
+Important
+
+To improve the security posture of application provisioning, Microsoft is retiring the **OAuth 2.0 Authorization Code Grant** for this application.
+
+**Migrate affected provisioning jobs to OAuth2 Client Credentials Grant by March 31, 2027**, to avoid disruption to provisioning. After this date, provisioning jobs that continue to use Authorization Code Grant might stop working and could eventually be removed from the service.
+
+**This change doesn't affect SSO.** Existing provisioned users can continue signing in, but new users won't be provisioned and changes to existing users and groups won't be synchronized while provisioning isn't functioning.
+
+Follow the [Meta Work Accounts SCIM migration guide](https://learn.microsoft.com/en-us/entra/identity/saas-apps/facebook-work-accounts-provisioning-tutorial#to-configure-automatic-user-provisioning-for-meta-work-accounts-in-microsoft-entra-id) to migrate to OAuth2 Client Credentials Grant.
 
 ## Capabilities supported
 
@@ -57,9 +67,14 @@ This section guides you through the steps to configure the Microsoft Entra provi
 
    Configure OAuth-based provisioning admin credentials that require interactive consent in the [Azure portal](https://portal.azure.com). The Microsoft Entra admin center doesn't currently support this authorization flow. In the Azure portal, go to **Microsoft Entra ID** > **Enterprise applications**, select your application, and then select **Provisioning** before you authorize access.
 
-6. Under the **Admin Credentials** section, select **Authorize**. You be redirected to **Meta Work Accounts**'s authorization page. Input your Meta Work Accounts username and select the **Continue** button. Select **Test Connection** to ensure Microsoft Entra ID can connect to Meta Work Accounts. If the connection fails, ensure your Meta Work Accounts account has Admin permissions and try again.
+6. Select **OAuth2 Client Credentials Grant** as the Authentication Method.
 
-   ![Screenshot shows the Meta Work Accounts authorization page.](https://learn.microsoft.com/en-us/entra/identity/saas-apps/media/facebook-work-accounts-provisioning-tutorial/azure-connect.png)
+   1. Enter the **Client ID** and **Client Secret** retrieved from Netskope.
+   2. Select **Test Connection** to ensure Microsoft Entra ID can connect to Meta Work Accounts.
+   3. If the connection fails, ensure your Meta Work Accounts account has Admin permissions and try again.
+
+      ![Screenshot of showing the test connection.](https://learn.microsoft.com/en-us/entra/identity/saas-apps/media/facebook-work-accounts-provisioning-tutorial/oauth2-entra-configuration.png)
+
 7. Select **Create** to create your configuration.
 8. Select **Properties** in the **Overview** page.
 9. Select the pencil to edit the properties. Enable notification emails and provide an email to receive quarantine emails. Enable accidental deletions prevention. Select **Apply** to save the changes.

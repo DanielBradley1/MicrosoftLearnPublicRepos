@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference -->
-<!-- Sitemap-Last-Modified: 2026-07-17 -->
+<!-- Sitemap-Last-Modified: 2026-11-03 -->
 
 # Microsoft Entra built-in roles
 
@@ -3075,6 +3075,10 @@ This is a [privileged role](https://learn.microsoft.com/en-us/entra/identity/rol
 | microsoft.directory/resourceNamespaces/resourceActions/authenticationContext/update | Update Conditional Access authentication context of Microsoft 365 role-based access control \(RBAC\) resource actions  <br><br><br>[![Privileged label icon.](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/media/permissions-reference/privileged-label.png)](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/privileged-roles-permissions) |
 | microsoft.directory/servicePrincipals/policies/update | Update policies of service principals |
 | microsoft.directory/signInReports/allProperties/read | Read all properties on sign-in reports, including privileged properties |
+| microsoft.directory/users/disable | Disable users  <br><br><br>[![Privileged label icon.](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/media/permissions-reference/privileged-label.png)](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/privileged-roles-permissions) |
+| microsoft.directory/users/enable | Enable users  <br><br><br>[![Privileged label icon.](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/media/permissions-reference/privileged-label.png)](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/privileged-roles-permissions) |
+| microsoft.directory/users/invalidateAllRefreshTokens | Force sign-out by invalidating user refresh tokens  <br><br><br>[![Privileged label icon.](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/media/permissions-reference/privileged-label.png)](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/privileged-roles-permissions) |
+| microsoft.directory/users/password/update | Reset passwords for all users  <br><br><br>[![Privileged label icon.](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/media/permissions-reference/privileged-label.png)](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/privileged-roles-permissions) |
 | microsoft.networkAccess/allEntities/allProperties/allTasks | Manage all aspects of Microsoft Entra Network Access |
 | microsoft.office365.protectionCenter/allEntities/basic/update | Update basic properties of all resources in the Security and Compliance centers |
 | microsoft.office365.protectionCenter/allEntities/standard/read | Read standard properties of all resources in the Security and Compliance centers |
