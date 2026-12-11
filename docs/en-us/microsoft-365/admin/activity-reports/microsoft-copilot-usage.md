@@ -68,7 +68,16 @@ You can view a table that shows each active user who accessed Microsoft Copilot 
 
 [![Screenshot showing the table list of data for active users for Microsoft Copilot Chat.](https://learn.microsoft.com/en-us/microsoft-365/media/microsoft-copilot-export.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/microsoft-copilot-export.png?view=o365-worldwide#lightbox)
 
-To export the report data into an Excel .csv file, select **Export**. This action exports the usage data of all users and enables you to do simple sorting, filtering, and searching for further analysis.
+### Export user-level data
+
+To export report data to a .csv file that you can open in Excel, select **Export**. In the **Export** pane, choose one of the following options:
+
+- **All data** \(default\): Exports usage data for all users.
+- **By day**: Opens a calendar where you can select one date in the seven-day window that ends on the report refresh date, including the refresh date itself. Dates outside this window can't be selected. **Export** is unavailable until you select a date.
+
+Select **Export** to download the data as a CSV file.
+
+[![Screenshot of Copilot usage details export options with By day selected and a calendar for choosing a date.](https://learn.microsoft.com/en-us/microsoft-365/media/copilot-chat-export-by-day.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/copilot-chat-export-by-day.png?view=o365-worldwide#lightbox)
 
 ### User last activity table
 

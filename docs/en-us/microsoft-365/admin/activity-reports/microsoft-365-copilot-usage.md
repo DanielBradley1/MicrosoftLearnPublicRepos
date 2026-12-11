@@ -103,8 +103,6 @@ In the **Adoption** section, you might see a recommendation card:
 
 To learn more about using organizational messages for Microsoft Copilot, see [Drive adoption with Microsoft Copilot Usage report's Organizational Messages feature](https://learn.microsoft.com/en-us/microsoft-365/copilot/track-copilot-adoption).
 
-You can export the report data into an Excel .csv file by selecting the ellipses and then **Export** in the top corner of the chart.
-
 You can view a table list to show each Microsoft Copilot enabled user's last activity date among Microsoft Copilot apps.
 
 [![Screenshot showing the activity for the Microsoft Copilot usage report.](https://learn.microsoft.com/en-us/microsoft-365/media/copilot-usage-last-activity.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/copilot-usage-last-activity.png?view=o365-worldwide#lightbox)
@@ -113,7 +111,24 @@ To add or remove columns from the report, select **Choose columns**.
 
 [![Screenshot showing the columns you can select for the Microsoft Copilot usage report.](https://learn.microsoft.com/en-us/microsoft-365/media/copilot-usage-chat-columns.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/copilot-usage-chat-columns.png?view=o365-worldwide#lightbox)
 
-To export the report data into an Excel .csv file, select **Export**. This action exports the usage data of all users and enables you to do simple sorting, filtering, and searching for further analysis.
+## Export report data
+
+You can export chart data and user-level data to .csv files that you can open in Excel.
+
+### Export chart data
+
+You can export the report data into an Excel .csv file by selecting the ellipses and then **Export** in the top corner of the chart.
+
+### Export user-level data
+
+To export report data to a .csv file that you can open in Excel, select **Export**. In the **Export** pane, choose one of the following options:
+
+- **All data** \(default\): Exports usage data for all users.
+- **By day**: Opens a calendar where you can select one date in the seven-day window that ends on the report refresh date, including the refresh date itself. Dates outside this window can't be selected. **Export** is unavailable until you select a date.
+
+Select **Export** to download the data as a CSV file.
+
+[![Screenshot of Copilot usage details export options with By day selected and a calendar for choosing a date.](https://learn.microsoft.com/en-us/microsoft-365/media/copilot-chat-export-by-day.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/copilot-chat-export-by-day.png?view=o365-worldwide#lightbox)
 
 To ensure data quality, the system performs daily data validation checks for the past three days and fills any gaps it detects. You might notice differences in historical data during the process.
 

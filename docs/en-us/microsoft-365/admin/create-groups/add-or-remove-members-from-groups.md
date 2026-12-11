@@ -66,7 +66,7 @@ By default, the person who created the group is the group owner. Often a group w
 
 - [Manage groups dynamically in Microsoft Entra ID](https://learn.microsoft.com/en-us/azure/active-directory/fundamentals/active-directory-groups-create-azure-portal): see the section "How can I manage the membership of a group dynamically?"
 - To add hundreds or thousands of users to groups, use the [Add-UnifiedGroupLinks](https://learn.microsoft.com/en-us/powershell/module/exchangepowershell/add-unifiedgrouplinks).
-- [Assign a new owner to an orphaned group](https://support.microsoft.com/office/86bb3db6-8857-45d1-95c8-f6d540e45732)
+- [Assign a new owner to an orphaned group](https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/ownerless-groups-teams)
 
 ## Related content
 

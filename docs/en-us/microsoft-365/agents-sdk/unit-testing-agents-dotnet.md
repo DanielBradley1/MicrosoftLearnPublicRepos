@@ -3,11 +3,11 @@
 
 # Unit test your agents in .NET
 
-Unit tests let you verify your agent's behavior turn by turn without deploying to a channel, connecting to Azure AI Bot Service, or sending real HTTP traffic. This guide builds from simple echo tests up through multurn flows, dependency mocking, and AI-backed semantic validation.
+Unit tests let you verify your agent's behavior turn by turn without deploying to a channel or connecting to Azure AI Bot Service. This guide covers conversation assertions, dependency mocking, simulated downstream HTTP services, and optional AI-backed semantic validation.
 
 ## Prerequisites
 
-Add the `Microsoft.Agents.Builder.Testing` NuGet package to your test project. It includes `AgentTestHost`, `TestAdapter`, and `TestFlow` - the three components you use in every test.
+Add the `Microsoft.Agents.Builder.Testing` NuGet package to your test project. It includes `AgentTestHost`, `TestAdapter`, and `TestFlow` for conversation tests, plus `HttpSimulation` for downstream HTTP services.
 
 ```xml
 <PackageReference Include="Microsoft.Agents.Builder.Testing" Version="*" />
@@ -23,7 +23,7 @@ Tests in this guide use [xUnit](https://xunit.net/) and [Moq](https://github.com
 
 ### TestFlow
 
-`TestFlow` is a fluent API for modeling a conversation as a sequence of send/assert operations. The chain is evaluated lazily. Nothing executes until you call `StartTestAsync()`.
+`TestFlow` is a fluent API for modeling a conversation as a sequence of send/assert operations. Processing can begin while you construct the chain. Call and await `StartTestAsync()` to observe completion and failures.
 
 ```csharp
 await new TestFlow(adapter, myBotCallback)
@@ -98,7 +98,7 @@ public async Task Echo_ReturnsUserText()
 | `CreateTestFlow()` | Resolves `IAgent` from DI and wraps it in a `TestFlow` |
 | `.Send("hello")` | Creates a `Message` activity and routes it through the agent |
 | `.AssertReply("You said: hello")` | Dequeues the next reply and asserts its text \(trimmed, exact match\) |
-| `.StartTestAsync()` | Executes the entire chain |
+| `.StartTestAsync()` | Returns the task to await the configured flow's completion |
 
 ## Assertion variants
 
@@ -406,6 +406,209 @@ mockWeather.Verify(
     s => s.GetForecastAsync("Seattle", It.IsAny<CancellationToken>()),
     Times.Once);
 ```
+
+## Simulate HTTP services
+
+Use `Microsoft.Agents.Builder.Testing.Http` when you want to test your real service client's request serialization, response parsing, or error handling without contacting a downstream service. Keep service-interface mocks when you only need to isolate the agent's conversation logic.
+
+`HttpSimulation` works alongside `AgentTestHost` and `TestFlow`, or independently with clients that accept an `HttpClient` or `HttpMessageHandler`. It supplies responses and checks outbound requests. Your real client and agent still perform parsing, retries, and reply generation.
+
+### Test a successful response
+
+The following agent receives an `HttpClient`, requests a profile, and replies with the service's display name:
+
+```csharp
+using Microsoft.Agents.Builder;
+using Microsoft.Agents.Builder.App;
+using Microsoft.Agents.Builder.State;
+using System.Net.Http;
+using System.Text.Json;
+using System.Threading;
+using System.Threading.Tasks;
+
+public class ProfileAgent : AgentApplication
+{
+    private readonly HttpClient _profiles;
+
+    public ProfileAgent(AgentApplicationOptions options, HttpClient profiles)
+        : base(options)
+    {
+        _profiles = profiles;
+        OnMessage("profile", ReadProfileAsync);
+    }
+
+    private async Task ReadProfileAsync(
+        ITurnContext context, ITurnState state, CancellationToken cancellationToken)
+    {
+        using var response = await _profiles.GetAsync("me", cancellationToken);
+        response.EnsureSuccessStatusCode();
+        using var profile = JsonDocument.Parse(
+            await response.Content.ReadAsStringAsync(cancellationToken));
+
+        await context.SendActivityAsync(
+            profile.RootElement.GetProperty("displayName").GetString()!,
+            cancellationToken: cancellationToken);
+    }
+}
+```
+
+Arrange the expected request before creating the host:
+
+```csharp
+using Microsoft.Agents.Builder;
+using Microsoft.Agents.Builder.App;
+using Microsoft.Agents.Builder.Testing;
+using Microsoft.Agents.Builder.Testing.Http;
+using Microsoft.Agents.Storage;
+using Microsoft.Extensions.DependencyInjection;
+using System;
+using System.Net.Http;
+using System.Threading;
+using System.Threading.Tasks;
+using Xunit;
+
+[Fact]
+public async Task Profile_UsesServiceResponse()
+{
+    using var http = new HttpSimulation();
+    http.Expect(HttpMethod.Get, "https://profiles.example.test/me")
+        .RespondJson(new { displayName = "Synthetic User" });
+
+    await using (var host = AgentTestHost.Create(builder =>
+    {
+        builder.Services.AddHttpSimulation(http);
+        builder.Services.AddSingleton<IStorage, MemoryStorage>();
+        builder.Services.AddHttpClient("profiles", client =>
+            client.BaseAddress = new Uri("https://profiles.example.test/"));
+        builder.Services.AddTransient<IAgent>(services =>
+            new ProfileAgent(
+                new AgentApplicationOptions(services.GetRequiredService<IStorage>())
+                {
+                    HttpClientFactory = services.GetRequiredService<IHttpClientFactory>()
+                },
+                services.GetRequiredService<IHttpClientFactory>().CreateClient("profiles")));
+    }))
+    {
+        await host.CreateTestFlow()
+            .Send("profile")
+            .AssertReply("Synthetic User")
+            .StartTestAsync();
+    }
+
+    http.Verify();
+}
+```
+
+`AddHttpSimulation` intercepts standard factory-created default, named, and typed clients. It preserves client settings and delegating handlers, including authentication and retry handlers. It replaces only the supported terminal HTTP transport. Intercepted requests never fall back to the network.
+
+Arrange all expectations before host creation or flow construction, because either can begin application work. Await that work and stop the host before calling `Verify()`. Disposal cancels built-in pending responses but doesn't assert, so teardown doesn't mask the original test exception.
+
+Each expectation is required once. Missing requests, unexpected requests, ambiguous matches, and exhausted sequences fail verification. Unexpected requests remain verification failures even if your agent catches the immediate exception.
+
+If you construct `AgentApplicationOptions` manually, assign the test service provider's `IHttpClientFactory` to its `HttpClientFactory` property, as shown in the following example. Service registration doesn't change a different factory already held by application options.
+
+### Match the request
+
+Expectations match the method and resolved absolute URI, including the origin. The simulator ignores query-pair order but preserves duplicate values and rejects extra query pairs. Use `WithQuery` to add expected pairs.
+
+Add constraints for the meaningful request fields:
+
+```csharp
+http.Expect(HttpMethod.Post, "https://service.example.test/messages")
+    .WithHeader("Authorization", "Bearer synthetic-token")
+    .WithJsonBody(body =>
+        body.GetProperty("channel").GetString() == "test-channel" &&
+        body.GetProperty("text").GetString() == "Hello")
+    .RespondJson(new { id = "message-id" });
+```
+
+Use `ForClient` to match a client name. Independent expectations can arrive in any order. If requests share a match and need successive outcomes, use one sequence rather than competing expectations. JSON predicates must not retain their document-backed argument; clone an element if you need it after the predicate returns.
+
+### Simulate failures and retries
+
+An HTTP failure is a response with a non-success status. A network failure has no HTTP response. Use a separate test for each arrangement:
+
+```csharp
+http.Expect(HttpMethod.Get, "https://profiles.example.test/me")
+    .RespondJson(
+        new { error = new { code = "Forbidden" } },
+        status: HttpStatusCode.Forbidden);
+```
+
+```csharp
+http.Expect(HttpMethod.Get, "https://profiles.example.test/me")
+    .Throw(() => new HttpRequestException("Synthetic connection failure"));
+```
+
+Assert the fallback reply that your agent implements, or the exception from the awaited flow if it propagates the failure. The simulator doesn't call `EnsureSuccessStatusCode`, map service errors, or generate fallback replies.
+
+Some APIs report failure inside a successful HTTP response. For example, test Slack's HTTP `200` with `{"ok":false}` separately from an HTTP error.
+
+To test a real retry policy, declare a finite sequence:
+
+```csharp
+http.ExpectSequence(HttpMethod.Get, "https://profiles.example.test/me")
+    .Respond(HttpStatusCode.ServiceUnavailable)
+    .RespondJson(new { displayName = "Recovered User" });
+```
+
+The simulator doesn't install a retry policy. Keep your actual client or delegating retry handler, and configure its supported delay or time-provider hook for fast tests. Every step must be consumed; extra attempts fail instead of repeating the last response.
+
+Use `RespondText` to test malformed JSON or an unexpected content type. Use `Respond` with a configuration callback for headers or binary content. `RespondAsync` receives a live request and cancellation token and must return a fresh response and content. Don't retain that request. Use `Throw` for deliberate failures rather than throwing from a response callback.
+
+### Test cancellation without sleeps
+
+`WaitForCancellation` keeps a request pending until its cancellation token is canceled or the simulation is disposed. `Received` signals when the expectation's first attempt is reserved:
+
+```csharp
+[Fact]
+public async Task HttpRequest_PropagatesCallerCancellation()
+{
+    using var http = new HttpSimulation();
+    var expected = http.Expect(HttpMethod.Get, "https://profiles.example.test/me")
+        .WaitForCancellation();
+    using var client = http.CreateClient();
+    using var cancellation = new CancellationTokenSource();
+
+    var pending = client.GetAsync("https://profiles.example.test/me", cancellation.Token);
+    await expected.Received;
+    cancellation.Cancel();
+
+    await Assert.ThrowsAnyAsync<OperationCanceledException>(() => pending);
+    http.Verify();
+}
+```
+
+Use your test runner's bounded timeout as a deadlock guard, not a sleep to coordinate the test. `TestFlow.Send` doesn't expose a turn cancellation token; use `TestAdapter.ProcessActivityAsync` with an explicit token for turn-level cancellation tests.
+
+A synthetic timeout exception tests recovery logic, not the elapsed `HttpClient.Timeout` timer. Fake time only affects components explicitly using that time provider.
+
+### Inspect requests and manage client lifetimes
+
+`CreateClient()` and `CreateHandler()` each return a fresh wrapper over the same simulation state. Disposing one doesn't reset a sequence or destroy the other clients. Return a fresh client from factory or transport callbacks, because service clients can dispose the client they receive.
+
+`Exchanges` exposes immutable snapshots instead of the original request objects. Authorization, cookie, API-key headers, and common credential query values are redacted. Request bodies aren't captured by default.
+
+Use `HttpSimulationOptions` to set `CaptureRequestBody`, `MaxRequestBodyBytes` \(default 64 KiB\), and `MaxRequests` \(default 1,000\). Body matching, capture, and journal growth are bounded. Exceeding a limit fails instead of accepting a truncated match.
+
+Use only synthetic credentials and fixtures. Captured bodies can still contain application-sensitive data.
+
+### Test channel and service clients
+
+Some clients need explicit injection in addition to `AddHttpSimulation`:
+
+| Client or scenario | Test setup |
+| --- | --- |
+| Teams APIs | Supply the connector and user-token REST clients in turn services. The Teams extension can then construct its real API client over simulated transports while `TestAdapter` captures replies. |
+| Graph through MSTeams | Set `agent.TeamsExtension.GraphHttpMessageHandlerFactory = () => http.CreateHandler()` before processing turns. This opt-in override preserves Graph middleware and token acquisition. Dispose returned Graph clients when finished. |
+| Teams message extensions and task modules | Assert invoke or card payloads. An empty strict simulation can detect unexpected downstream calls; returning a URL doesn't mean the agent fetched or rendered it. |
+| Slack Web API | Routes can send through the API client instead of the adapter reply queue. Assert the HTTP request and payload rather than requiring an adapter reply. |
+| AI clients | Inject the SDK's supported client or handler transport and supply protocol-valid completion or streaming fixtures. Use direct assertions instead of a live AI judge in offline tests. |
+| Attachments | Preserve downloader URL, host, and credential validation. Separately validated transports need their own supported injection; factory interception isn't process-wide. |
+
+For examples, see the [agent sample HTTP tests](https://github.com/microsoft/Agents-for-net/tree/main/src/tests/Microsoft.Agents.SampleTest).
+
+HTTP simulation doesn't test the agent's inbound ASP.NET endpoint, a channel's UI, or an elapsed service timeout. It can't intercept arbitrary `new HttpClient()` calls, native gRPC, or WebSockets. Use asynchronous HTTP operations; synchronous `HttpClient.Send` isn't implemented. Terminal substitution also doesn't reproduce automatic redirect, cookie, compression, proxy, DNS, or TLS behavior. Use a dedicated HTTP-stack integration test for those contracts.
 
 ## Semantic validation using AI
 
@@ -732,7 +935,22 @@ For long-running agent operations, such as calls to a language model, pass an ex
 | `.AssertTypingIndicator()` | Expects a Typing activity. |
 | `.AssertNoMoreReplies()` | Fails if any activity arrives within 1 second. |
 | `.Delay(ms)` | Inserts a pause in the flow. |
-| `.StartTestAsync()` | Executes the chain. |
+| `.StartTestAsync()` | Returns the task to await the configured flow's completion. |
+
+### HttpSimulation
+
+| Member | Description |
+| --- | --- |
+| `new HttpSimulation(options)` | Creates an isolated HTTP simulation with optional limits and capture settings. |
+| `http.Expect(method, absoluteUri)` | Declares one required outbound request. |
+| `http.ExpectSequence(method, absoluteUri)` | Declares successive required outcomes for one match. |
+| `expectation.RespondJson(body, status)` | Supplies fresh JSON content and an optional status. |
+| `expectation.Throw(exceptionFactory)` | Supplies a deliberate transport failure. |
+| `expectation.WaitForCancellation()` | Keeps the request pending until cancellation or simulation disposal. |
+| `expectation.Received` | Signals the expectation's first reserved attempt, not its completion. |
+| `http.CreateClient(name)` / `http.CreateHandler(name)` | Creates a fresh explicit-injection wrapper over the shared simulation state. |
+| `http.Exchanges` | Returns immutable, sanitized request and outcome snapshots. |
+| `http.Verify()` | Checks required outcomes, recorded violations, and pending operations. |
 
 ### SemanticValidator
 

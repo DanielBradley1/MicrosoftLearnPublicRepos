@@ -3,7 +3,7 @@
 
 # Step 3. Use Power Automate to create the flow to process your contracts
 
-You've created your Contract Management channel and have attached your SharePoint document library. The next step is to create a Power Automate flow to process your contracts that your document processing model identifies and classifies. You can do this step by [creating a Power Automate flow in your SharePoint document library](https://support.microsoft.com/office/create-a-flow-for-a-list-or-library-in-sharepoint-or-onedrive-a9c3e03b-0654-46af-a254-20252e580d01).
+You've created your Contract Management channel and have attached your SharePoint document library. The next step is to create a Power Automate flow to process your contracts that your document processing model identifies and classifies. You can do this step by [creating a Power Automate flow in your SharePoint document library](https://support.microsoft.com/en-us/sharepoint/lists/documents-and-library/create-a-flow-for-a-list-or-library).
 
 For your contracts management solution, you want to create a Power Automate flow to do the following actions:
 

@@ -145,30 +145,41 @@ For trusted-application scenarios, select the appropriate cloud and tenant metad
 
 ## 3. Restrict outbound destinations
 
-An activity's service URL can become the destination of a token-bearing reply. Enable the SDK outbound-host validator explicitly and allow only destinations required by the deployment. Compare the activity URL with the verified token's `serviceurl` claim when present, and define whether the selected token profile requires that claim.
+An activity's service URL can become the destination of a token-bearing reply. Turn on the SDK outbound-host validator explicitly and allow only destinations required by the deployment. Compare the activity URL with the verified token's `serviceurl` claim when present, and define whether the selected token profile requires that claim.
 
 Configured host entries also match subdomains. Add exact-host checks when the deployment permits only one host. Test HTTPS enforcement, URL credentials, ports, redirects, private addresses, and destination rejection according to the call path's actual coverage.
 
+The built-in Microsoft host suffixes include `botframework.com`, `smba.trafficmanager.net`, `teams.microsoft.com`, `teams.microsoft.us`, `graph.microsoft.com`, `sharepoint.com`, `svc.ms`, and `blob.core.windows.net`. Verify the installed SDK's list and sovereign-cloud or custom-channel hosts explicitly.
+
+When validation is on, turning off the Microsoft defaults with no custom hosts blocks every destination. Private-network and loopback exceptions don't add allowed hosts. Setting validation to `false` bypasses the validator's checks instead of creating a restrictive empty policy.
+
 A connection-map service URL of `*` selects a connection. It doesn't authorize a destination or replace exact-audience validation.
 
-Pass an explicit policy to the adapter. With `connections` set to the application's connection manager, the reference uses:
+For the Python production reference, set these deployment environment variables:
 
-```python
-from microsoft_agents.hosting.aiohttp import CloudAdapter
-from microsoft_agents.hosting.core import OutboundHostValidator
-
-validator = OutboundHostValidator(
-    enabled=True,
-    hosts=["webchat.botframework.com"],
-    include_default_microsoft_hosts=False,
-)
-adapter = CloudAdapter(
-    connection_manager=connections,
-    host_validator=validator,
-)
+```ini
+APP_ENV=production
+OutboundHostValidator__Enabled=true
+OutboundHostValidator__IncludeDefaultMicrosoftHosts=false
+OutboundHostValidator__Hosts=webchat.botframework.com
 ```
 
-The reference's HTTP boundary additionally rejects subdomains, non-HTTPS URLs, URL credentials, query strings, fragments, and non-default production ports. Don't treat the Python host validator as a DNS-rebinding defense.
+The [reference's startup configuration](https://github.com/microsoft/Agents/blob/main/samples/python/production-reference/src/config.py) checks these values against its fixed Web Chat policy and rejects conflicting values. The reference constructs that fixed policy for `CloudAdapter` when `APP_ENV=production`; these variables don't provide a way to widen its allowed destinations.
+
+The Python SDK doesn't automatically bind `OutboundHostValidator__*` environment variables. Other Python agents must map application configuration to the validator's Python options and supply the policy through the adapter's `host_validator` option:
+
+| Python option | SDK default | Effect |
+| --- | --- | --- |
+| `enabled` | `False` in 1.8.0; `None` in 1.9.0 | Set to `True` explicitly for production. In 1.9.0, `None` turns validation on only when a nonempty `hosts` list is supplied; the Microsoft defaults alone don't turn it on. `False` bypasses validation. |
+| `include_default_microsoft_hosts` | `True` | Adds the built-in Microsoft suffixes to the allowed hosts. Set to `False` for the reference's Web Chat-only policy. |
+| `hosts` | `None` | Adds custom host suffixes. An empty list adds no hosts; it doesn't turn off the Microsoft defaults. |
+| `allow_private_network_addresses` | `False`; available in 1.9.0, not 1.8.0 | Permits allowed hosts to use private addresses. Loopback, link-local, unspecified, multicast, and reserved addresses remain blocked even when this option is `True`. |
+
+These defaults and differences are defined by the [1.8.0 validator](https://github.com/microsoft/Agents-for-python/blob/v1.8.0/libraries/microsoft-agents-hosting-core/microsoft_agents/hosting/core/outbound_host_validator.py) and [1.9.0 validator](https://github.com/microsoft/Agents-for-python/blob/v1.9.0/libraries/microsoft-agents-hosting-core/microsoft_agents/hosting/core/security/outbound_host_validator.py). Don't pass `allow_private_network_addresses` to the reference's 1.8.0 constructor or assume that adding an environment variable configures it.
+
+The 1.8.0 validator checks host membership, not HTTPS or resolved DNS addresses. The reference's HTTP boundary additionally rejects subdomains, non-HTTPS URLs, URL credentials, query strings, fragments, and non-default production ports. Don't treat that host-only validator as a DNS-rebinding defense.
+
+In 1.9.0, validation also requires HTTPS without URL credentials. The validator's `client()` session checks resolved addresses; calling `is_allowed()` alone doesn't resolve hostnames. There's no `allow_http_for_loopback` option, and `allow_private_network_addresses=True` doesn't permit loopback. Keep any local development exception separate from the production policy.
 
 The bounded Web Chat reference requires these environment settings:
 
@@ -178,73 +189,72 @@ The bounded Web Chat reference requires these environment settings:
 | `OutboundHostValidator__IncludeDefaultMicrosoftHosts` | `false` |
 | `OutboundHostValidator__Hosts` | `webchat.botframework.com` |
 
-The reference relies on the enabled outbound validator for SDK service-URL-claim mismatch enforcement. Without that validator or another explicitly enabled SDK enforcement option, a mismatch can be logged as a warning and processing can continue. Keep the exact-host middleware as well. That middleware checks the hostname; don't assume it independently validates every URL component. Verify the combined middleware and SDK behavior, including whether claim comparison checks the hostname or the complete URL, for the installed version.
+The reference relies on outbound validation for SDK service-URL-claim mismatch enforcement. Without that validator or another SDK enforcement option explicitly turned on, a mismatch can be logged as a warning and processing can continue. Keep the exact-host middleware as well. That middleware checks the hostname; don't assume it independently validates every URL component. Verify the combined middleware and SDK behavior, including whether claim comparison checks the hostname or the complete URL, for the installed version.
 
 The SDK can require `connectionsMap.serviceUrl=*` to select its default named connection. Keep the exact audience and outbound-host policy alongside that selection rule.
 
-For a general deployment that uses Microsoft channels and services, enable the validator and the Microsoft defaults:
+For a general deployment using SDK 1.10 and Microsoft channels and services, set these environment variables, or add them to a `.env` file that your application loads. This policy is separate from the bounded reference's 1.8.1 configuration:
 
-| Setting | Value |
-| --- | --- |
-| `OutboundHostValidator__Enabled` | `true` |
-| `OutboundHostValidator__IncludeDefaultMicrosoftHosts` | `true` |
-
-The built-in Microsoft host suffixes include `botframework.com`, `smba.trafficmanager.net`, `teams.microsoft.com`, `teams.microsoft.us`, `graph.microsoft.com`, `sharepoint.com`, `svc.ms`, and `blob.core.windows.net`. Verify the installed SDK's list and sovereign-cloud or custom-channel hosts explicitly. The bounded Web Chat reference intentionally uses `OutboundHostValidator__IncludeDefaultMicrosoftHosts=false` and permits only its tested host.
-
-Local tools such as Agents Playground can use an unauthenticated loopback service URL. For local development, explicitly allow the required local host or disable the validator only in that development environment. Never carry either exception into production.
-
-When adding attachments, pass the same enabled `OutboundHostValidator` instance to the adapter and supported `AttachmentDownloader` or `TeamsAttachmentDownloader` instances.
-
-This JavaScript example shares a policy between the adapter and a supported downloader for a general Microsoft-channel deployment. Replace `<custom-host>` with an approved additional host, or remove the `hosts` entry if none is needed. It extends beyond the reference's Web Chat-only boundary:
-
-```javascript
-import {
-  AgentApplication,
-  AttachmentDownloader,
-  CloudAdapter,
-  loadAuthConfigFromEnv,
-  OutboundHostValidator
-} from '@microsoft/agents-hosting'
-
-const authConfig = loadAuthConfigFromEnv()
-const outboundHostValidator = new OutboundHostValidator({
-  enabled: true,
-  includeDefaultMicrosoftHosts: true,
-  hosts: ['<custom-host>']
-})
-
-const adapter = new CloudAdapter(
-  authConfig,
-  undefined,
-  undefined,
-  undefined,
-  outboundHostValidator
-)
-
-const agent = new AgentApplication({
-  adapter,
-  fileDownloaders: [
-    new AttachmentDownloader('inputFiles', outboundHostValidator)
-  ]
-})
+```ini
+OutboundHostValidator__Enabled=true
+OutboundHostValidator__IncludeDefaultMicrosoftHosts=true
+OutboundHostValidator__AllowPrivateNetworkAddresses=false
+OutboundHostValidator__Hosts=
 ```
 
-The production reference excludes attachments. Apply the attachment controls in section 8 before enabling this capability.
+The SDK loads environment settings for its default validator. The [1.10 validator](https://github.com/microsoft/Agents-for-js/blob/v1.10/packages/agents-hosting/src/outboundHostValidator.ts) supports these settings:
 
-Register `IOutboundHostValidator` explicitly. The reference creates its validator with these options:
+| Environment setting | Validator option | SDK default | Effect |
+| --- | --- | --- | --- |
+| `OutboundHostValidator__Enabled` | `enabled` | `false` | Turns validation on. When `false`, the validator bypasses its checks. |
+| `OutboundHostValidator__IncludeDefaultMicrosoftHosts` | `includeDefaultMicrosoftHosts` | `true` | Adds the built-in Microsoft suffixes to the allowed hosts. |
+| `OutboundHostValidator__Hosts` | `hosts` | Empty | Adds custom host suffixes as a comma-separated list. Indexed variables such as `OutboundHostValidator__Hosts__0` and `OutboundHostValidator__Hosts__1` also work. |
+| `OutboundHostValidator__AllowPrivateNetworkAddresses` | `allowPrivateNetworkAddresses` | `false` | In 1.10, permits allowed HTTPS hosts to use private, shared, loopback, link-local, or unspecified addresses. This option isn't available in the reference's 1.8.1 baseline. |
 
-```csharp
-new OutboundHostValidator(new OutboundHostValidatorOptions
+An empty `OutboundHostValidator__Hosts` adds no custom hosts; remove unused indexed host variables too. In SDK versions with external configuration support, `configurationContext` selects optional host-scoped configuration, not an environment variable. The policy's configuration precedence, from lowest to highest, is `fallback`, environment variables, `overrideEnvironment`, explicit validator options, and `enforce`. Check the effective policy if your application supplies a validator or configuration context instead of using the defaults.
+
+The 1.10 validator requires HTTPS without URL credentials, even when private addresses are permitted. It has no `AllowHttpForLoopback` equivalent: adding `localhost` to `Hosts` doesn't permit HTTP. Its asynchronous attachment validation also checks DNS answers and redirects; DNS prevalidation doesn't pin the connection to those addresses. The reference's 1.8.1 baseline predates these transport and address checks, so retain explicit URL checks appropriate to that version.
+
+Local tools such as Agents Playground can use an unauthenticated HTTP loopback service URL. For a 1.10 development profile, either use an allowed HTTPS loopback destination with `AllowPrivateNetworkAddresses=true`, or turn off validation only in that development environment. Never carry either exception into production.
+
+When adding attachments, use the same effective outbound-host policy for the adapter and supported `AttachmentDownloader` or `TeamsAttachmentDownloader` instances. The default implementations load environment settings; a custom policy must honor the intended configuration.
+
+The production reference excludes attachments. Apply the attachment controls in section 8 before adding this capability.
+
+For a general deployment using standard SDK service registration, add the `OutboundHostValidator` section at the top level of `appsettings.json`. This example uses options available in the released 1.9.205 baseline:
+
+```json
 {
-    Enabled = true,
-    IncludeDefaultMicrosoftHosts = false,
-    Hosts = ["webchat.botframework.com"],
-});
+  "OutboundHostValidator": {
+    "Enabled": true,
+    "IncludeDefaultMicrosoftHosts": true,
+    "AllowPrivateNetworkAddresses": false,
+    "Hosts": []
+  }
+}
 ```
 
-The HTTP boundary additionally requires the exact Web Chat host over HTTPS on port 443 and rejects credentials, query strings, and fragments. Inspect the validator's synchronous and asynchronous call paths before relying on DNS address checks.
+Standard agent service registration reads this section and registers `IOutboundHostValidator` only if one isn't already registered. You don't need a separate validator registration for this configuration-based path. ASP.NET Core deployment settings can override these values with environment variables such as `OutboundHostValidator__Enabled` and `OutboundHostValidator__Hosts__0`.
 
-Disable the default Microsoft host list only for a narrow deployment that lists and tests every required host. Reassess the policy for other channels or clouds. Keep development loopback exceptions out of production.
+| Setting | SDK default | Effect |
+| --- | --- | --- |
+| `Enabled` | `false` | Turns validation on. When `false`, the validator bypasses its checks. |
+| `IncludeDefaultMicrosoftHosts` | `true` | Adds the built-in Microsoft suffixes to the allowed hosts. Set to `false` only when `Hosts` lists every required destination. |
+| `Hosts` | Empty | Adds custom host suffixes. With `Enabled=true` and `IncludeDefaultMicrosoftHosts=false`, an empty list blocks every destination. |
+| `AllowPrivateNetworkAddresses` | `false` | Permits allowed hosts to use private, loopback, link-local, unspecified, or unique-local addresses. It doesn't add allowed hosts or permit a transport that the validator otherwise rejects. |
+| `AllowHttpForLoopback` | `false`, when available | In SDK builds that expose this option, permits HTTP only for loopback destinations. The host must also appear in `Hosts`, and `AllowPrivateNetworkAddresses` must be `true`. This option isn't available in 1.9.205. |
+
+The [1.9.205 validator](https://github.com/microsoft/Agents-for-net/blob/v1.9.205/src/libraries/Builder/Microsoft.Agents.Builder/OutboundHostValidator.cs) permits both HTTP and HTTPS for allowed hosts. Adding an unrecognized `AllowHttpForLoopback=false` setting doesn't make that release HTTPS-only. Keep explicit HTTPS checks for that baseline. The [newer SDK source](https://github.com/microsoft/Agents-for-net/blob/fffea82b72b0adf1686d8712892b5ebf51134d92/src/libraries/Builder/Microsoft.Agents.Builder/OutboundHostValidator.cs) requires HTTPS except when the loopback option is explicitly turned on.
+
+For an SDK build that supports the loopback option, an HTTP development policy needs all three permissions: an entry such as `localhost` or `127.0.0.1` in `Hosts`, `AllowPrivateNetworkAddresses=true`, and `AllowHttpForLoopback=true`, with validation on. Setting both exception flags without allowing a host still blocks the request. HTTP to a non-loopback private address remains blocked. Keep these exceptions out of production.
+
+The synchronous `IsAllowed` path rejects blocked IP literals and loopback destinations when private addresses aren't permitted, but it doesn't resolve DNS. The built-in asynchronous path also checks resolved addresses unless `AllowPrivateNetworkAddresses=true`. Verify which path the adapter or downloader uses.
+
+The Web Chat-only production reference is different from the general configuration-based example. Its [startup configuration](https://github.com/microsoft/Agents/blob/main/samples/dotnet/production-reference/AppConfig.cs) requires `IncludeDefaultMicrosoftHosts=false` and `Hosts=["webchat.botframework.com"]`; copying the general example unchanged causes startup to fail. Its [host registration](https://github.com/microsoft/Agents/blob/main/samples/dotnet/production-reference/AppHost.cs) also pre-registers a fixed `IOutboundHostValidator` instead of using the SDK's configuration-bound registration. Changing JSON doesn't widen that policy or turn on development exceptions. Reassess both startup checks and registration before adapting the reference to another deployment.
+
+The reference's HTTP boundary additionally requires the exact Web Chat host over HTTPS on port 443 and rejects credentials, query strings, and fragments.
+
+Turn off the default Microsoft host list only for a narrow deployment that lists and tests every required host. Reassess the policy for other channels or clouds. Keep development loopback exceptions out of production.
 
 The SDK validator isn't a process-wide firewall. Arbitrary HTTP calls, such as JavaScript `fetch` or .NET `HttpClient`, and model, retrieval, and tool clients need their own typed destination allow lists and network egress controls. Inspect downloader support before assuming it shares the adapter's policy.
 
