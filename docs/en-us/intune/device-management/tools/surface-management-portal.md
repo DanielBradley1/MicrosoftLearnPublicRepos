@@ -51,4 +51,4 @@ If a Surface device isn't working properly, the Microsoft Surface Diagnostic Too
 ## Next steps
 
 - Harness the power of Surface, Windows, and Office connected together through the cloud. To learn how to plan, deploy, and manage Microsoft Surface and Surface Hub devices, see [Microsoft Surface for IT professionals](https://learn.microsoft.com/en-us/surface/).
-- To get set up in Microsoft Intune quickly, step through the Intune guided scenarios. If you're new to Intune, set up your Intune tenant by following the [free trial quickstart](https://learn.microsoft.com/en-us/intune/fundamentals/free-trial-sign-up).
+- To get set up in Microsoft Intune quickly, step through the Intune guided scenarios. If you're new to Intune, see the [free trial quickstart](https://learn.microsoft.com/en-us/intune/fundamentals/free-trial-sign-up).

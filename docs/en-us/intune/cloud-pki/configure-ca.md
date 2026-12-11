@@ -15,11 +15,11 @@ For more information about how to prepare your tenant for Microsoft Cloud PKI, i
 
 ## Role based access control
 
-The account you use to sign in to the Microsoft Intune admin center must have permission to create a certification authority \(CA\). The Microsoft Entra Intune Administrator \(also known as Intune service administrator\) role has the built-in permissions to create CAs. Alternatively, you can assign Cloud PKI CA permissions to an admin user. For more information, see [Role-based access control \(RBAC\) with Microsoft Intune](https://learn.microsoft.com/en-us/intune/fundamentals/role-based-access-control/overview).
+The account you use to sign in to the Microsoft Intune admin center must have permission to create a certification authority \(CA\). The Microsoft Entra Intune Administrator role has the built-in permissions to create CAs. This role is also known as *Intune service administrator*. Alternatively, you can assign Cloud PKI CA permissions to an admin user. For more information, see [Role-based access control \(RBAC\) with Microsoft Intune](https://learn.microsoft.com/en-us/intune/fundamentals/role-based-access-control/overview).
 
 ## Step 1: Create root CA in admin center
 
-Before you can start to issue certificates to managed devices, you need to create a root CA in your tenant to act as the trust anchor. This section describes how to create the root CA. At least one root CA must be created before an issuing CA can be created.
+Before you start to issue certificates to managed devices, create a root CA in your tenant to act as the trust anchor. This section describes how to create the root CA. At least one root CA must be created before an issuing CA can be created.
 
 1. Sign in to the Microsoft Intune admin center.
 2. Go to **Tenant administration** > **Cloud PKI**, and then select **Create**.
@@ -29,7 +29,7 @@ Before you can start to issue certificates to managed devices, you need to creat
 3. For **Basics**, enter the following properties:
 
    - **Name**: Enter a descriptive name for the CA object. Name it so you can easily identify it later. Example: *Contoso C-PKI Root CA*
-   - **Description**: Enter a description for the CA object. This setting is optional, but recommended. Example: *Microsoft Cloud PKI root CA for Contoso corporation*
+   - **Description**: Enter a description for the CA object. Example: *Microsoft Cloud PKI root CA for Contoso corporation*
 
 4. Select **Next** to continue to **Configuration settings**.
 5. Configure the following settings for the root CA:
@@ -72,13 +72,13 @@ Before you can start to issue certificates to managed devices, you need to creat
    ![Key size and algorithm setting in Cloud PKI configuration settings.](https://learn.microsoft.com/en-us/intune/cloud-pki/media/configure-ca/key-size-algorithm.png)
 
 
-   This setting enforces the upper bound key size and hash algorithm that can be used when configuring a device configuration SCEP certificate profile in Intune. It enables you to select any key size and hash up to what is set on the Cloud PKI issuing CA. Keep in mind a 1024 key size and SHA-1 hash isn't supported with Cloud PKI.
+   This setting enforces the upper bound key size and hash algorithm that can be used when configuring a device configuration SCEP certificate profile in Intune. It enables you to select any key size and hash up to what is set on the Cloud PKI issuing CA. A 1024 key size and SHA-1 hash isn't supported with Cloud PKI.
 
 9. Select **Next** to continue to **Scope tags**.
 10. Optionally, you can add scope tags to control visibility and access to this CA.
 11. Select **Next** to continue to **Review + create**.
-12. Review the summary provided. You won't be able to edit these properties after you create the CA. If needed, select **Back** to edit the settings and ensure they're correct and satisfy your PKI requirements. If later you need to add another EKU, you must create a new CA.
-13. When you're ready to finalize everything, select **Create**.
+12. Review the summary provided. You can't edit these properties after you create the CA. If needed, select **Back** to edit the settings and ensure they're correct and satisfy your PKI requirements. If later you need to add another EKU, you must create a new CA.
+13. When you're ready, select **Create**.
 14. Return to the Cloud PKI CA list in the admin center. Select **Refresh** to see your new CA.
 
     ![Microsoft Cloud PKI list with new root CA displayed.](https://learn.microsoft.com/en-us/intune/cloud-pki/media/configure-ca/cloud-pki-refresh.png)
@@ -96,7 +96,7 @@ With Microsoft Cloud PKI, you don't need to:
 - Configure a proxy service to enable access to the NDES server URL.
 
 1. Return to **Tenant administration** > **Cloud PKI**.
-2. Enter a **Name** and optional **Description** for so you can distinguish this CA from others in your tenant.
+2. Enter a **Name** and **Description** for so you can distinguish this CA from others in your tenant.
 3. Select **Next** to continue to **Configuration settings**.
 4. Select the CA type and root CA source.
 
@@ -114,12 +114,12 @@ With Microsoft Cloud PKI, you don't need to:
 5. For **Validity period**, select 2, 4, 6, 8, or 10 years. The validity period of the issuing CA can't be longer than the root CA. To create an issuing CA with a custom validity period, use the Microsoft Graph API. For more information, see [Intune Graph API overview](https://learn.microsoft.com/en-us/graph/use-the-api).
 6. For **Extended Key Usages**, select how you intend to use the CA. To prevent potential security risks, CAs are limited to specific types of use. Your options:
 
-   - **Type**: select the purpose of the CA. The **Any Purpose \(2.5.29.37.0\)** EKU isn't for use, because it's overly permissive and a potential security risk.
+   - **Type**: Select the purpose of the CA. The **Any Purpose \(2.5.29.37.0\)** EKU isn't for use, because it's overly permissive and a potential security risk.
    - Alternatively, to create a custom EKU, enter the **Name** and **Object Identifier**.
 
      Note
 
-     You can only select from EKUs defined in the root CA. If you didn't define an EKU in the root CA, it won't show up as an EKU option here.
+     You can only select from EKUs defined in the root CA. If you didn't define an EKU in the root CA, it doesn't show up as an EKU option here.
 
 7. Under **Subject attributes** enter a **Common name \(CN\)** for the issuing CA.
 
@@ -145,7 +145,7 @@ With Microsoft Cloud PKI, you don't need to:
 
     Tip
 
-    You won't be able to edit these properties after you create the CA. If needed, select **Back** to edit the settings and ensure they are correct and satisfy your PKI requirements. If later you require additional EKUs, you must create a new CA.
+    You Can't edit these properties after you create the CA. Select **Back** to edit the settings and ensure they are correct and satisfy your PKI requirements. If later you require additional EKUs, you must create a new CA.
 12. Return to the Microsoft Cloud PKI CA list in the admin center. Select **Refresh** to see your new issuing CA.
 
     ![Microsoft Cloud PKI list with new issuing CA displayed.](https://learn.microsoft.com/en-us/intune/cloud-pki/media/configure-ca/cloud-pki-refresh-issuing.png)
@@ -162,7 +162,9 @@ Note
 
 The CRL is valid for 7 days, and is refreshed and republished in the admin center every 3.5 days. A refresh also happens every time an end-entity certificate is revoked.
 
-When you create the trusted certificate profile required for Cloud PKI, you must have the public keys for the root CA certificates and issuing CA certificates. The public keys establish a chain of trust between Intune managed devices and Cloud PKI when requesting a certificate using SCEP certificate profiles. Select **Download** to download the public keys for these certificates. Repeat this step for every CA you have. The root and issuing CA certificates are also required to be installed on any relying parties, or authentication endpoints, supporting certificate-based authentication.
+When you create the trusted certificate profile required for Cloud PKI, you must have the public keys for the root CA certificates and issuing CA certificates.
+
+The public keys establish a chain of trust between Intune managed devices and Cloud PKI when requesting a certificate using SCEP certificate profiles. Select **Download** to download the public keys for these certificates. Repeat this step for every CA you have. The root and issuing CA certificates are also required to be installed on any relying parties, or authentication endpoints, supporting certificate-based authentication.
 
 ## Step 3: Create certificate profiles
 
@@ -176,9 +178,9 @@ This step requires you to:
 
 ### Create trusted certificate profile
 
-In the admin center, create a trusted certificate profile for each OS platform you're targeting. Create one trusted certificate profile for the root CA certificate and one for the issuing CA. For instructions, see [Create a trusted certificate profile](https://learn.microsoft.com/en-us/intune/device-configuration/certificates/trusted-root-profiles#to-create-a-trusted-certificate-profile).
+In the admin center, create a trusted certificate profile for each operating system platform you're targeting. Create one trusted certificate profile for the root CA certificate and one for the issuing CA. For instructions, see [Create a trusted certificate profile](https://learn.microsoft.com/en-us/intune/device-configuration/certificates/trusted-root-profiles#to-create-a-trusted-certificate-profile).
 
-When prompted to, enter the public keys for the root CA and issuing CA. Complete the following steps to download the public keys for your CAs.
+When prompted, enter the public keys for the root CA and issuing CA. Complete the following steps to download the public keys for your CAs.
 
 For the root CA:
 
@@ -205,7 +207,7 @@ The file name given to the downloaded public keys is based on the Common Names s
 
 Note
 
-Only Cloud PKI issuing CAs \(including BYOCA issuing CA\) can be used to issue SCEP certificates to Intune managed devices.
+Only Cloud PKI issuing CAs, including BYOCA issuing CA, can be used to issue SCEP certificates to Intune managed devices.
 
 Just like you did for the trusted certificate profiles, create an SCEP certificate profile for each OS platform you're targeting. The SCEP certificate profile is used to request a leaf *client authentication* certificate from the issuing CA. This type of certificate is used in certificate based authentication scenarios, for things like Wi-Fi and VPN access.
 
@@ -218,7 +220,7 @@ Just like you did for the trusted certificate profiles, create an SCEP certifica
 
    ![Root certificate setting with root CA certificate selected.](https://learn.microsoft.com/en-us/intune/cloud-pki/media/shared/scep-root-certificate.png)
 
-7. For **SCEP Server URLS**, paste the SCEP URI. It's important to leave the string `{{CloudPKIFQDN}}` as-is. Intune replaces this placeholder string with the appropriate FQDN when the profile is delivered to the device. The FQDN will appear within the \*.manage.microsoft.com namespace, a core Intune endpoint. For a complete list of Intune endpoints, see [Network Endpoints for Microsoft Intune](https://learn.microsoft.com/en-us/intune/fundamentals/endpoints).
+7. For **SCEP Server URLS**, paste the SCEP URI. It's important to leave the string `{{CloudPKIFQDN}}` as-is. Intune replaces this placeholder string with the appropriate FQDN when the profile is delivered to the device. The FQDN appears in the \*.manage.microsoft.com namespace, a core Intune endpoint. For a complete list of Intune endpoints, see [Network Endpoints for Microsoft Intune](https://learn.microsoft.com/en-us/intune/fundamentals/endpoints).
 8. Configure the remaining settings, following these best practices:
 
    - **Subject name format**: Ensure the variables specified are available on the user or device object in Microsoft Entra ID. For example, if the target user of this profile doesn't have an email address attribute but the email address in this profile is filled in, the certificate won't be issued. An error also appears in the SCEP certificate profile report.
@@ -226,7 +228,7 @@ Just like you did for the trusted certificate profiles, create an SCEP certifica
 
      Note
 
-     Make sure the EKU\(s\) you select is configured on the Cloud PKI issuing certificate authority \(CA\). If you select an EKU that isn't present on the Cloud PKI issuing CA, then an error occurs with the SCEP profile. And, a certificate isn't issued to the device.
+     Make sure the EKU you select is configured on the Cloud PKI issuing certificate authority \(CA\). If you select an EKU that isn't present on the Cloud PKI issuing CA, an error occurs with the SCEP profile. A certificate isn't issued to the device.
    - **SCEP Server URLs**: Don't combine NDES and SCEP URLs with Microsoft Cloud PKI issuing CA SCEP URLs.
 
 9. Assign and review the profile. When you're ready to finalize everything, select **Create**.
