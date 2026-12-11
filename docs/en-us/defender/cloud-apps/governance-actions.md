@@ -5,7 +5,12 @@
 
 Important
 
-File policies retire on January 6, 2027. To maintain file-based data protection, [migrate to Microsoft Purview DLP or auto-labeling policies](https://learn.microsoft.com/en-us/defender-cloud-apps/migrate-file-policies-to-purview).
+Data Loss Prevention \(DLP\) file policies in Microsoft Defender for Cloud Apps are being retired:
+
+- SharePoint and OneDrive workloads: January 6, 2027.
+- Non-Microsoft workloads: April 30, 2027.
+
+To maintain file-based data protection, [Migrate file policies to Microsoft Purview](https://learn.microsoft.com/en-us/defender-cloud-apps/migrate-file-policies-to-purview).
 
 Governance enables you to control what your users do across apps. For connected apps, you can apply governance actions to files or activities. Governance actions are integrated actions you can run on files or activities directly from Microsoft Defender for Cloud Apps. Governance actions control what your users do across connected apps.
 

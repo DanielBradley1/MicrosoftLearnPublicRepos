@@ -86,7 +86,7 @@ Returns all of the installed software and their details on each device.
 | --- | --- | --- |
 | DeviceId | String | Unique identifier for the device in the service. |
 | DeviceName | String | Fully qualified domain name \(FQDN\) of the device. |
-| DiskPaths | Array\[string\] | Disk evidence that the product is installed on the device. |
+| DiskPaths | Array\[string\] | Disk paths or package evidence associated with the detected software. For Linux devices, the returned evidence can be package-based and might differ from a traditional executable or installation path. |
 | EndOfSupportDate | String | The date in which support for this software has or will end. |
 | EndOfSupportStatus | String | End of support status. Can contain these possible values: None, EOS Version, Upcoming EOS Version, EOS Software, Upcoming EOS Software. |
 | NumberOfWeaknesses | Int | Number of weaknesses on this software on this device. |
@@ -128,7 +128,7 @@ Returns all the known vulnerabilities on a device and their details, for all dev
 | CvssScore | String | The CVSS score of the CVE. |
 | DeviceId | String | Unique identifier for the device in the service. |
 | DeviceName | String | Fully qualified domain name \(FQDN\) of the device. |
-| DiskPaths | Array\[string\] | Disk evidence that the product is installed on the device. |
+| DiskPaths | Array\[string\] | Disk paths or package evidence associated with the detected software. For Linux devices, the returned evidence can be package-based and might differ from a traditional executable or installation path. |
 | ExploitabilityLevel | String | The exploitability level of this vulnerability \(NoExploit, ExploitIsPublic, ExploitIsVerified, ExploitIsInKit\) |
 | FirstSeenTimestamp | String | First time the CVE of this product was seen on the device. |
 | Id | String | Unique identifier for the record. |
@@ -163,7 +163,7 @@ For the download workflow, including asynchronous copy-status checks and retries
 | CvssScore | String | The CVSS score of the CVE. |
 | DeviceId | String | Unique identifier for the device in the service. |
 | DeviceName | String | Fully qualified domain name \(FQDN\) of the device. |
-| DiskPaths | Array\[string\] | Disk evidence that the product is installed on the device. |
+| DiskPaths | Array\[string\] | Disk paths or package evidence associated with the detected software. For Linux devices, the returned evidence can be package-based and might differ from a traditional executable or installation path. |
 | EventTimestamp | String | The time the delta event was found. |
 | ExploitabilityLevel | String | The exploitability level of the vulnerability \(NoExploit, ExploitIsPublic, ExploitIsVerified, ExploitIsInKit\) |
 | FirstSeenTimestamp | String | First time the CVE of the product was seen on the device. |

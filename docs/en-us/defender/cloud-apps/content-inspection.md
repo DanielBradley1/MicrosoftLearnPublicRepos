@@ -5,7 +5,12 @@
 
 Important
 
-File policies retire on January 6, 2027. To maintain file-based data protection, [migrate to Microsoft Purview DLP or auto-labeling policies](https://learn.microsoft.com/en-us/defender-cloud-apps/migrate-file-policies-to-purview).
+Data Loss Prevention \(DLP\) file policies in Microsoft Defender for Cloud Apps are being retired:
+
+- SharePoint and OneDrive workloads: January 6, 2027.
+- Non-Microsoft workloads: April 30, 2027.
+
+To maintain file-based data protection, [Migrate file policies to Microsoft Purview](https://learn.microsoft.com/en-us/defender-cloud-apps/migrate-file-policies-to-purview).
 
 Data loss prevention \(DLP\) in Microsoft Defender for Cloud Apps uses content inspection to detect sensitive information in files. When content inspection is enabled, Defender for Cloud Apps analyzes files for text patterns defined by expressions. Text that meets these expressions is treated as a match and can be used to determine a policy violation.
 

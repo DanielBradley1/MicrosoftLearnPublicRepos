@@ -5,7 +5,12 @@
 
 Important
 
-File policies in Defender for Cloud Apps are retiring on **January 6, 2027**. Recreate your file policies as Microsoft Purview data loss prevention \(DLP\) or auto-labeling policies before this date.
+Data Loss Prevention \(DLP\) file policies in Microsoft Defender for Cloud Apps are being retired:
+
+- SharePoint and OneDrive workloads: January 6, 2027.
+- Non-Microsoft workloads: April 30, 2027.
+
+To maintain file-based data protection, [Migrate file policies to Microsoft Purview](#migrate-policies-with-the-dlp-to-purview-migration-tool).
 
 Defender for Cloud Apps continues to provide SaaS app discovery, posture management, and threat detection. File-based data protection is moving to Microsoft Purview.
 
@@ -42,7 +47,6 @@ The migration tool supports:
 
 1. DLP file policy migration for Microsoft workloads: SharePoint and OneDrive.
 2. Auto-labeling policy migration for Microsoft workloads: SharePoint and OneDrive.
-3. DLP file policy migration for non-Microsoft workloads, including Google Workspace, Box, Dropbox, and Salesforce.
 
 Tip
 
@@ -217,35 +221,6 @@ The following table maps specific Defender for Cloud Apps file policy conditions
 | --- | --- | --- | --- |
 | SharePoint Online | SharePoint sites | Equivalent |  |
 | OneDrive for Business | OneDrive accounts | Equivalent |  |
-
-### Non-Microsoft app support
-
-Microsoft Purview DLP extends to non-Microsoft connected apps, so you can detect, monitor, and protect sensitive data at rest in non-Microsoft SaaS applications. These policies use the same classification engine and policy framework as Microsoft 365 locations.
-
-| Defender for Cloud Apps app | Purview location | Equivalent support | Notes |
-| --- | --- | --- | --- |
-| Box | Box | Equivalent \(preview\) | Requires a Defender for Cloud Apps app connector. |
-| Dropbox | Dropbox | Equivalent \(preview\) | Requires a Defender for Cloud Apps app connector. |
-| Google Workspace | Google Workspace | Equivalent \(preview\) | Requires a Defender for Cloud Apps app connector. |
-| Salesforce | Salesforce | Equivalent \(preview\) | Requires a Defender for Cloud Apps app connector. |
-
-Note
-
-Support for non-Microsoft connected apps is in preview, and the apps roll out in phases. Not all apps are available in every tenant at the same time.
-
-Keep the following requirements in mind when you plan this part of your migration:
-
-- **App connector required**: Connect each app to Defender for Cloud Apps with an app connector before you apply a Purview DLP policy to it. Purview uses the existing Defender for Cloud Apps connectors to reach the app. For more information, see [Connect apps](https://learn.microsoft.com/en-us/defender-cloud-apps/enable-instant-visibility-protection-and-governance-actions-for-your-apps).
-- **Custom policy template only**: Create these policies with the **Custom** policy template. The predefined Financial, Medical and health, and Privacy templates don't support non-Microsoft app locations.
-- **Separate policies per location type**: You can select several non-Microsoft apps in one policy, but you can't combine them with SharePoint, OneDrive, Exchange, Fabric, or Devices locations in the same policy.
-- **Advanced DLP rules only**: Configure these policies with advanced DLP rules. Available conditions and actions vary by app.
-- **Notification limits**: Policy tips and user overrides aren't supported for non-Microsoft apps.
-
-The DLP to Purview migration tool doesn't migrate non-Microsoft app policies yet, so recreate these policies manually in Purview for now.
-
-Tip
-
-**Learn more:** For the supported app list, prerequisites, and step-by-step instructions to create a DLP policy for these apps, see [Use Microsoft Purview data loss prevention policies for non-Microsoft connected apps](https://learn.microsoft.com/en-us/purview/dlp-non-microsoft-connected-applications) in the Microsoft Purview documentation.
 
 Important
 

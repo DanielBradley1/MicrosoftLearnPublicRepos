@@ -52,6 +52,10 @@ To avoid using the relay pool, a forwarded or relayed message must meet at least
 - The outbound sender is in an [accepted domain](https://learn.microsoft.com/en-us/exchange/mail-flow-best-practices/manage-accepted-domains/manage-accepted-domains) of the organization.
 - SPF passes for the sending domain when the message arrives at Microsoft 365.
 
+Note
+
+For suspicious relayed messages, Microsoft 365 may require an additional DKIM check even when one of the criteria above is met. When this check applies, a DKIM signature must pass and its signing domain must align with the domain in the visible From address. Otherwise, Microsoft 365 routes the message through the relay pool.
+
 In cases where we can authenticate the sender, we use Sender Rewriting Scheme \(SRS\) to help the recipient email system know that the forwarded message is from a trusted source. You can read more about how that works and what you can do to help make sure the sending domain passes authentication in [Sender Rewriting Scheme \(SRS\) in Office 365](https://learn.microsoft.com/en-us/office365/troubleshoot/antispam/sender-rewriting-scheme).
 
 To improve authentication of forwarded mail, make sure DKIM is enabled for the sending domain. For example, if fabrikam.com is part of contoso.com and is defined in the accepted domains of the organization, and the sender is `sender@fabrikam.com`, enable DKIM for fabrikam.com. This improvement helps authentication, but by itself it doesn't prevent routing through the relay pool, as described in the criteria above. To enable DKIM, see [Set up DKIM to sign mail from your cloud domain](https://learn.microsoft.com/en-us/defender-office-365/email-authentication-dkim-configure).

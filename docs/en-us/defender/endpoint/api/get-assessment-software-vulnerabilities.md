@@ -64,7 +64,7 @@ GET /api/machines/SoftwareVulnerabilitiesByMachine
 | CvssScore | Double | The CVSS score of the CVE. | 6.2 |
 | DeviceId | String | Unique identifier for the device in the service. | 9eaf3a8b5962e0e6b1af9ec756664a9b823df2d1 |
 | DeviceName | String | Fully qualified domain name \(FQDN\) of the device. | johnlaptop.europe.contoso.com |
-| DiskPaths | Array\[string\] | Disk evidence that the product is installed on the device. | \["C:\\Program Files \(x86\)\\Microsoft\\Silverlight\\Application\\silverlight.exe"\] |
+| DiskPaths | Array\[string\] | Disk paths or package evidence associated with the detected software. For Linux devices, the returned evidence can be package-based and might differ from a traditional executable or installation path. | `["C:\\Program Files (x86)\\Microsoft\\Silverlight\\Application\\silverlight.exe"]`  <br>or  <br>`["rpm -qa --qf '%{NAME}:%{Sourcerpm}:\\n' \| grep -e .*:libexpat-devel-[0-9]*.* -e ^libexpat-devel: \| cut -f 1 -d ':' \| xargs rpm -qid"]` |
 | ExploitabilityLevel | String | The exploitability level of this vulnerability \(NoExploit, ExploitIsPublic, ExploitIsVerified, ExploitIsInKit\) | ExploitIsInKit |
 | FirstSeenTimestamp | String | First time this product CVE was seen on the device. | 2020-11-03 10:13:34.8476880 |
 | ID | String | Unique identifier for the record. | 123ABG55\_573AG&mnp! |
@@ -298,7 +298,7 @@ GET https://api.security.microsoft.com/api/machines/SoftwareVulnerabilitiesExpor
 
 Returns a table with an entry for every unique combination of DeviceId, SoftwareVendor, SoftwareName, SoftwareVersion, CveId. The API pulls data in your organization as Json responses. The response is paginated, so you can use the @odata.nextLink field from the response to fetch the next results. Unlike the full software vulnerabilities assessment \(JSON response\), which is used to obtain an entire snapshot of the software vulnerabilities assessment of your organization by device, the delta export JSON response API call is used to fetch only the changes that happened between a selected date and the current date \(the "delta" API call\). Instead of getting a full export with a large amount of data every time, you only get specific information on new, fixed, and updated vulnerabilities. Delta export JSON response API call can also be used to calculate different KPIs such as "how many vulnerabilities were fixed?" or "how many new vulnerabilities were added to my organization?"
 
-We refresh the **Full** *Software Vulnerabilities Assessment\(Flat/Full VA\) by Device* export every **six hours** and store each snapshot in blob storage. The API always serves the latest snapshot, to emphasize calling the Get Endpoint won't to trigger a generation, call get endpoint will just read latest Flat OR Delta After sinceTime.
+We refresh the **Full** *Software Vulnerabilities Assessment\(Flat/Full VA\) by Device* export every **6-24 hours** and store each snapshot in blob storage. The API always serves the latest snapshot, to emphasize calling the Get Endpoint won't to trigger a generation, call get endpoint will just read latest Flat OR Delta After sinceTime.
 
 A successful completion of Full VA export will trigger **delta export** that captures the changes from latest Flat VA processed by Delta to new Flat VA.
 
@@ -353,7 +353,7 @@ Each returned record contains all the data from the full export software vulnera
 | CvssScore | Double | The CVSS score of the CVE. | 6.2 |
 | DeviceId | String | Unique identifier for the device in the service. | 9eaf3a8b5962e0e6b1af9ec756664a9b823df2d1 |
 | DeviceName | String | Fully qualified domain name \(FQDN\) of the device. | johnlaptop.europe.contoso.com |
-| DiskPaths | Array\[string\] | Disk evidence that the product is installed on the device. | \["C:\\Program Files \(x86\)\\Microsoft\\Silverlight\\Application\\silverlight.exe"\] |
+| DiskPaths | Array\[string\] | Disk paths or package evidence associated with the detected software. For Linux devices, the returned evidence can be package-based and might differ from a traditional executable or installation path. | `["C:\\Program Files (x86)\\Microsoft\\Silverlight\\Application\\silverlight.exe"]`  <br>or  <br>`["rpm -qa --qf '%{NAME}:%{Sourcerpm}:\\n' \| grep -e .*:libexpat-devel-[0-9]*.* -e ^libexpat-devel: \| cut -f 1 -d ':' \| xargs rpm -qid"]` |
 | EventTimestamp | String | The time this delta event was found. | 2020-11-03 10:13:34.8476880 |
 | ExploitabilityLevel | String | The exploitability level of this vulnerability \(NoExploit, ExploitIsPublic, ExploitIsVerified, ExploitIsInKit\) | ExploitIsInKit |
 | IsOnboarded | Boolean | Indicates whether a device is onboarded or not. | Possible values are true or false. |

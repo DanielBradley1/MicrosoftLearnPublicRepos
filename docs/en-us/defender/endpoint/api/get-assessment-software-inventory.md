@@ -63,7 +63,7 @@ GET /api/machines/SoftwareInventoryByMachine
 | --- | --- | --- | --- |
 | DeviceId | string | Unique identifier for the device in the service. | 9eaf3a8b5962e0e6b1af9ec756664a9b823df2d1 |
 | DeviceName | string | Fully qualified domain name \(FQDN\) of the device. | johnlaptop.europe.contoso.com |
-| DiskPaths | Array\[string\] | Disk evidence that the product is installed on the device. | \["C:\\Program Files \(x86\)\\Microsoft\\Silverlight\\Application\\silverlight.exe"\] |
+| DiskPaths | Array\[string\] | Disk paths or package evidence associated with the detected software. For Linux devices, the returned evidence can be package-based and might differ from a traditional executable or installation path. | `["C:\\Program Files (x86)\\Microsoft\\Silverlight\\Application\\silverlight.exe"]`  <br>or  <br>`["rpm -qa --qf '%{NAME}:%{Sourcerpm}:\\n' \| grep -e .*:libexpat-devel-[0-9]*.* -e ^libexpat-devel: \| cut -f 1 -d ':' \| xargs rpm -qid"]` |
 | EndOfSupportDate | string | The date in which support for this software has or when support ends. | 2020-12-30 |
 | EndOfSupportStatus | string | End of support status. Can contain these possible values: None, EOS Version, Upcoming EOS Version, EOS Software, Upcoming EOS Software. | Upcoming EOS |
 | NumberOfWeaknesses | int | Number of weaknesses on this software on this device | 3 |

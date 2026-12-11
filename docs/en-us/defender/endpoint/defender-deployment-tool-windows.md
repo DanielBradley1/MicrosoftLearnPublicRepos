@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-endpoint/defender-deployment-tool-windows -->
-<!-- Sitemap-Last-Modified: 2026-11-13 -->
+<!-- Sitemap-Last-Modified: 2026-11-17 -->
 
 # Deploy Windows devices by using the Microsoft Defender deployment tool
 
@@ -16,8 +16,8 @@ The deployment tool provides these features:
 - **Staging**: Downloads installation files for target devices that can't download the files directly.
 - **Server passive mode**: Configures Microsoft Defender Antivirus to run in passive mode on Windows Server.
 - **Nonpersistent virtual desktop infrastructure \(VDI\)**: Helps devices recreated with the same hostname appear as one device in the Defender portal.
-- **Package guardrails**: Requires a portal-generated access key for onboarding and supports package expiration dates from one day to one year. Use the shortest practical validity period.
-- **Embedded offboarding \(preview\)**: Builds the offboarding package into the tool, protected by a portal-generated offboarding key and a custom expiration date, so you don't need a separate offboarding file.
+- **Package guardrails**: Requires a portal-generated access key for onboarding and supports package expiration dates from one day to one year. Use the shortest practical validity period. In US Government environments, onboarding uses an onboarding file instead of an access key. For more information, see Use the deployment tool in US Government environments.
+- **Embedded offboarding \(preview\)**: Builds the offboarding package into the tool, protected by a portal-generated offboarding key and a custom expiration date, so you don't need a separate offboarding file. Not available in US Government environments.
 - **Package management**: Lists deployment packages in the [Microsoft Defender portal](https://security.microsoft.com) and lets you filter them by properties such as status and expiration date.
 - **Built-in help**: Displays the available command-line options when you run `DefenderDT.exe -?`.
 
@@ -342,6 +342,56 @@ After a successful offboarding, the tool displays the following message:
 Microsoft Defender deployment tool completed, exit code: 0 [Success]
 ```
 
+## Use the deployment tool in US Government environments
+
+In US Government environments, the Defender deployment tool doesn't use an access key or embedded offboarding. Instead, you download the tool with a separate onboarding or offboarding file and run the tool from an elevated PowerShell window.
+
+The following table summarizes the differences from commercial environments.
+
+| Task | Commercial environments | US Government environments |
+| --- | --- | --- |
+| Onboarding access key | Generate an access key in the Defender portal and enter it when you run the tool. | Not used. Onboarding uses the `.onboarding` file. |
+| Download | The deployment tool executable. | The deployment tool executable and a `.onboarding` or `.offboarding` file. |
+| Start onboarding | Double-click the executable, or run it from the command line. | Run the tool from PowerShell with the `-File` parameter. Double-clicking the executable isn't supported. |
+| Embedded offboarding \(preview\) | Available. | Not available. Use an offboarding file. |
+| Start offboarding | Run the tool with an offboarding key or an offboarding file. | Run the tool from PowerShell with the `-File` and `-Offboard` parameters. |
+
+### Onboard a device in a US Government environment
+
+1. In the Microsoft Defender portal for your environment, go to **System** > **Settings** > **Endpoints** > **Onboarding**, select **Windows**, and then select **Defender deployment tool**.
+2. Download the package. The download includes two files: the deployment tool executable \(`DefenderDT.exe`\) and an `.onboarding` file.
+3. Copy both files to the same folder on the device that you want to onboard.
+4. Open PowerShell as an administrator, and go to the folder that contains the files.
+5. Run the following command. Replace `<file-name>` with the name of your onboarding file.
+
+   ```powershell
+   .\DefenderDT.exe -File:.\<file-name>.onboarding
+   ```
+
+6. The deployment tool window opens after you run the command. Follow the prompts, and wait for onboarding to finish.
+
+To confirm that onboarding succeeded, see [Troubleshooting](#troubleshooting).
+
+### Offboard a device in a US Government environment
+
+1. In the Microsoft Defender portal for your environment, go to **System** > **Settings** > **Endpoints** > **Offboarding**, select **Windows**, and then select **Defender deployment tool**.
+2. Download the package. The download includes the deployment tool executable \(`DefenderDT.exe`\) and an `.offboarding` file.
+3. Copy both files to the same folder on the device that you want to offboard.
+4. Open PowerShell as an administrator, and go to the folder that contains the files.
+5. Run the following command. Replace `<file-name>` with the name of your offboarding file.
+
+   ```powershell
+   .\DefenderDT.exe -File:.\<file-name>.offboarding -Offboard
+   ```
+
+6. Confirm when prompted, and wait for the process to finish.
+
+After a successful offboarding, the tool displays the following message:
+
+```console
+Microsoft Defender deployment tool completed, exit code: 0 [Success]
+```
+
 ## Considerations and limitations
 
 Review the general limitations and the limitations for Windows 7 SP1 and Windows Server 2008 R2 SP1.
@@ -350,6 +400,7 @@ Review the general limitations and the limitations for Windows 7 SP1 and Windows
 
 - If the interactive sequence requires a restart, sign in again after the restart so the tool can resume. Otherwise, the device isn't fully onboarded.
 - On Windows Server 2016 and later, the **Enabling Feature 'Windows-Defender'** step might fail if the Microsoft Defender Antivirus feature was uninstalled or removed. The user interface and local log show exit code `710` and `EnableFeatureFailed`. The log might also contain error `14081` and `0x3701 The referenced assembly could not be found`. Open a support case for Windows Server if you encounter this issue.
+- In US Government environments, the deployment tool doesn't support access keys, embedded offboarding, or starting the tool by double-clicking the executable. Run the tool from PowerShell with an onboarding or offboarding file.
 
 ### Known issues and limitations for Windows 7 SP1 and Windows Server 2008 R2 SP1
 

@@ -40,6 +40,8 @@ For monthly platform and engine updates, use the following channels:
 
 For security intelligence updates, select Staged, Broad, or Not configured. The Defender CSP currently documents Staged as equivalent to Broad. Don't rely on a timing difference between Staged and Broad without validating the behavior in your environment. For more rollout guidance, see [Manage the gradual rollout process for Microsoft Defender updates](https://learn.microsoft.com/en-us/defender-endpoint/manage-gradual-rollout).
 
+### Assign devices to sdp deployment channels \(preview\)
+
 ## Configure a gradual rollout by using Group Policy
 
 Note

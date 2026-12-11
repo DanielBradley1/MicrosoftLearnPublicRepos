@@ -201,6 +201,10 @@ Use the following table to learn how your existing permissions for Microsoft Sen
 | N/A | Defender Unified RBAC Scoped Reader | Security operations \\ Security data \\ Security data basics \(read\)  <br>Applies only to role assignments with Sentinel Scope applied |
 | N/A | Defender Unified RBAC Data Manager | Data operations \\ Data management \\ Data \(manage\) |
 
+Note
+
+The Authorization \(read\) and Authorization \(manage\) permissions apply only within Defender Unified RBAC. When either permission is assigned, the user also receives Security operations \\ Security data \\ Security data basics \(read\) on the Microsoft Sentinel workspace due to the dependency between these permissions. This provides the user with basic read access to the workspace which mapped to Defender Unified RBAC Reader.
+
 The following roles aren't available in unified RBAC and must be managed in the Azure portal: Microsoft Sentinel Playbook Operator, Automation Contributor, and Workbook Contributor.
 
 ### Sample permission mappings of Microsoft Sentinel built-in roles to Microsoft Defender unified RBAC roles

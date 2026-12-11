@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-endpoint/manage-gradual-rollout -->
-<!-- Sitemap-Last-Modified: 2026-07-02 -->
+<!-- Sitemap-Last-Modified: 2026-10-23 -->
 
 # Manage the gradual rollout process for Microsoft Defender updates
 
@@ -18,6 +18,10 @@ If an update causes issues, you can use `MpCmdRun.exe` to roll back Microsoft De
 Note
 
 For more information on how to control daily security intelligence updates, see [Schedule Microsoft Defender Antivirus protection updates](https://learn.microsoft.com/en-us/defender-endpoint/manage-protection-update-schedule-microsoft-defender-antivirus). Updates ensure that next-generation protection can defend against new threats, even if cloud-delivered protection is not available to the endpoint.
+
+Important
+
+Safe deployment process \(SDP\) channels are in preview. SDP channels will replace the update channels for monthly platform and engine updates described in this article for Windows, and for Linux platform updates, which include EDR updates. For more information, see [SDP deployment channels \(preview\)](#sdp-deployment-channels-preview).
 
 ## Prerequisites
 
@@ -57,7 +61,50 @@ You can assign a machine to an update channel to define the cadence in which a m
 
 For more information on how to configure Defender update channels and the gradual rollout process, see [Create a custom gradual rollout process for Microsoft Defender updates](https://learn.microsoft.com/en-us/defender-endpoint/configure-updates).
 
-The following update channels are available:
+## SDP deployment channels \(preview\)
+
+Some information relates to a prerelease product that might be substantially modified before it's released. Microsoft makes no warranties, expressed or implied, with respect to the information provided here.
+
+Safe deployment process \(SDP\) deployment channels are a simpler way to control when devices receive monthly Defender updates. Use SDP channels to validate updates on a small group of devices before the updates reach the rest of your environment, including devices that run mission-critical workloads.
+
+SDP channels apply to:
+
+- **Windows**: Monthly platform and engine updates.
+- **Linux**: Platform updates.
+
+SDP channels replace the [update channels for monthly updates](#update-channels-for-monthly-updates). Because of this change, you might see some existing update channel settings in Group Policy, Microsoft Intune, and Security settings management in the Microsoft Defender portal marked as *to be deprecated*.
+
+To assign devices to SDP channels, see [Assign devices to SDP deployment channels \(preview\)](https://learn.microsoft.com/en-us/defender-endpoint/configure-updates#assign-devices-to-sdp-deployment-channels-preview).
+
+### SDP channels
+
+| Channel | Description | Application |
+| --- | --- | --- |
+| Validation Channel | Test updates before others | Devices in this channel are the first to receive new monthly updates. The likelihood of new issues is higher, so add only devices with the highest risk tolerance. Recommended for 1% or less of devices in your environment. |
+| Release Channel - Early | Get Release Channel updates earlier during the gradual release process | Devices in this channel are offered updates earliest in the Release Channel. Use earlier channels to surface unexpected behavior sooner and gain confidence before broader deployment. |
+| Release Channel - Fast | Get Release Channel updates later during the gradual release process | Devices in this channel are offered updates later during the gradual release cycle. |
+| Release Channel - Broad | Get updates at the end of the gradual release process | Devices in this channel are offered updates at the end of the gradual release cycle. |
+| Delayed Channel | Delay Defender updates | On Windows, devices in this channel are offered updates about 48 hours after devices in Release Channel - Broad. Use this channel for critical infrastructure and high-value assets, about 1% or less of devices. |
+| Not configured \(default\) | Default behavior | If you don't configure this setting, devices are added to the Release Channel, and Microsoft determines whether they receive updates earlier or later within it. |
+
+The Release Channel is appropriate for most of your production environment. Distribute devices across Release Channel - Early, Release Channel - Fast, and Release Channel - Broad based on their risk tolerance.
+
+### How existing update channels map to SDP channels
+
+Select SDP channels for your devices before May 2027. Starting on that date, Microsoft uses only SDP channels to roll out monthly platform and engine updates, and new policies that use the existing update channels aren't honored.
+
+If you don't create SDP channel policies, existing policies created before May 2027 continue to work, using the following mapping:
+
+| Existing update channel | SDP channel |
+| --- | --- |
+| Beta Channel - Prerelease | Validation Channel |
+| Current Channel \(Preview\) | Release Channel - Early |
+| Current Channel \(Staged\) | Release Channel - Fast |
+| Current Channel \(Broad\) | Release Channel - Broad |
+| Critical: Time Delay | Delayed Channel |
+| Not configured \(default\) | Release Channel \(Microsoft assigns Early, Fast, or Broad\) |
+
+The following update channels will be replaced once SDP channels become generally available:
 
 | Channel name | Description | Application |
 | --- | --- | --- |
@@ -88,9 +135,9 @@ In most cases, the recommended configuration when using Windows Update is to all
 
 For environments where there's a need for a more controlled gradual rollout of automatic Defender updates, consider an approach with deployment groups:
 
-1. Participate in the Windows Insider program or assign a group of devices to the Beta Channel.
-2. Designate a pilot group that opts in to Preview Channel, typically validation environments, to receive new updates early.
-3. Designate a group of machines that receive updates later during the gradual rollout from Staged channel. Typically, this group would be a representative ~10% of the population.
+1. Participate in the Windows Insider program or assign a group of devices to the Beta Channel \(to be replaced by the Validation Channel currently in public preview\).
+2. Designate a pilot group that opts in to Preview Channel \(to be replaced by the Release Channel - Early currently in public preview\), typically validation environments, to receive new updates early.
+3. Designate a group of machines that receive updates later during the gradual rollout from Staged Channel \(to be replaced by the Release Channel - Fast currently in public preview\). Typically, this group would be a representative ~10% of the population.
 4. Designate a group of machines that receive updates after the gradual release cycle completes. These are typically important production systems. For the remainder of devices, the default setting is to receive new updates as they arrive during the Microsoft gradual rollout process and no further configuration is required.
 
 Adopting this deployment-group rollout model:
@@ -105,6 +152,7 @@ To create your own custom gradual rollout process for monthly updates, you can u
 - Group policy
 - Microsoft Intune
 - PowerShell
+- Security settings management in the Defender for Endpoint portal
 
 For details on how to use Group Policy, Microsoft Intune, and PowerShell, see [Create a custom gradual rollout process for Microsoft Defender updates](https://learn.microsoft.com/en-us/defender-endpoint/configure-updates).
 

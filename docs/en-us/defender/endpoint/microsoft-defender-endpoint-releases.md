@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-endpoint-releases -->
-<!-- Sitemap-Last-Modified: 2026-10-23 -->
+<!-- Sitemap-Last-Modified: 2026-12-04 -->
 
 # Microsoft Defender for Endpoint release notes
 
@@ -673,7 +673,6 @@ To check your client expiration date, run the following command:
 | Network Visibility | Outbound connection events now include the destination domain name in the `RemoteUrl` column of the `DeviceNetworkEvents` table in advanced hunting. |
 | Vulnerability management | Defender for Endpoint now detects Magento Open Source installations on Linux devices. |
 | Security | Tamper protection in audit mode is now generally available \(GA\). Starting with this release, audit mode will be enabled by default, with a gradual rollout beginning in early December 2026. |
-| Platform support | Added support for Fedora 45 \(x64 and ARM64\). |
 | Bug fix | Fixed an issue where an interrupted package upgrade on Debian could uninstall Defender for Endpoint. |
 | General | Reliability and quality improvements. |
 

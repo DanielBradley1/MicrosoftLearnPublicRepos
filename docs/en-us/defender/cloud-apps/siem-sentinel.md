@@ -125,44 +125,4 @@ The following table describes each field in the **McasShadowItReporting** schema
 | **AppScore** | Integer | The risk score of the app in a scale 0-10, 10 being a score for a non-risky app | 10 |
 | **Type** | String | Type of logs – static value | McasShadowItReporting |
 
-## Use Power BI with Defender for Cloud Apps data in Microsoft Sentinel
-
-Once the integration is completed, you can also use the Defender for Cloud Apps data stored in Microsoft Sentinel in other tools.
-
-You can use Microsoft Power BI with Defender for Cloud Apps data in Microsoft Sentinel to shape and combine data and build reports and dashboards that meet the needs of your organization.
-
-To get started:
-
-1. In Power BI, import queries from Microsoft Sentinel for Defender for Cloud Apps data. For more information, see [Import Azure Monitor log data into Power BI](https://learn.microsoft.com/en-us/azure/azure-monitor/logs/log-powerbi).
-2. [Install the Defender for Cloud Apps Shadow IT Discovery app](https://aka.ms/MCASShadowITReporting) and connect it to your discovery log data to view the built-in Shadow IT Discovery dashboard. To connect the app, open it in Power BI, select **Connect**, enter your Microsoft Sentinel workspace ID, and then sign in. For detailed steps, see [Connect the Defender for Cloud Apps Shadow IT Discovery app](#connect-the-defender-for-cloud-apps-app).
-
-   Note
-
-   Currently, the app is not published on Microsoft AppSource. Therefore, you may need to contact your Power BI admin for permissions to install the app.
-
-   For example:
-
-   ![Screenshot of the Shadow IT Discovery dashboard in Power BI showing discovered cloud app usage and activity metrics from Defender for Cloud Apps.](https://learn.microsoft.com/en-us/defender-cloud-apps/media/siem-sentinel-configuration-powerbi-dashboard.png)
-
-3. Optionally, build custom dashboards in Power BI Desktop and tweak it to fit the visual analytics and reporting requirements of your organization.
-
-### Connect the Defender for Cloud Apps app
-
-Use the following steps to connect the Defender for Cloud Apps Shadow IT Discovery app in Power BI.
-
-1. In Power BI, select **Apps > Shadow IT Discovery** app.
-2. On the **Get started with your new app** page, select **Connect**. For example:
-
-   ![Screenshot of the Power BI Get started with your new app page where you select Connect to link the Shadow IT Discovery app to Microsoft Sentinel data.](https://learn.microsoft.com/en-us/defender-cloud-apps/media/siem-sentinel-powerbi-connect.png)
-
-3. On the workspace ID page, enter your Microsoft Sentinel workspace ID as displayed in your log analytics overview page, and then select **Next**. For example:
-
-   ![Screenshot of the Power BI prompt to enter the Microsoft Sentinel workspace ID for connecting the Shadow IT Discovery app.](https://learn.microsoft.com/en-us/defender-cloud-apps/media/siem-sentinel-powerbi-workspace-id.png)
-
-4. On the authentication page, specify the authentication method and privacy level, and then select **Sign in**. For example:
-
-   ![Screenshot of the authentication page for signing in to connect the Power BI Shadow IT Discovery app to Microsoft Sentinel data.](https://learn.microsoft.com/en-us/defender-cloud-apps/media/siem-sentinel-powerbi-authentication.png)
-
-5. After connecting your data, go to the workspace **Datasets** tab and select **Refresh**. This will update the report with your own data.
-
 If you run into any problems, we're here to help. To get assistance or support for your product issue, please [open a support ticket](https://learn.microsoft.com/en-us/defender-xdr/contact-defender-support).

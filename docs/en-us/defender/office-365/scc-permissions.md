@@ -61,6 +61,7 @@ To view the **Permissions** tab as described in this article, you need to be an 
 | **Content Explorer Content Viewer** | View the contents of files in content explorer, and the prompts and response in Data Security Posture Management for AI \(classic\) and the preview version of Data Security Posture Management. | Data Classification Content Viewer |
 | **Content Explorer List Viewer** | View all items in content explorer in list format only. | Data Classification List Viewer |
 | **Data Catalog Curators** | Perform create, read, modify, and delete actions on catalog data objects and establish relationships between objects. | Data Map Reader  <br>  <br>Data Map Writer |
+| **Data Classification Contributors** | Role assigned by Purview to a Purview managed agent to carry out long-running Purview operations, such as to scan and classify content. | Data Classification Contributor |
 | **Data Estate Insights Admins** | Provides admin access to all insights reports across platforms and providers. | Data Map Reader  <br>  <br>Insights Reader  <br>  <br>Insights Writer |
 | **Data Estate Insights Readers** | Provides read-only access to all insights reports across platforms and providers. | Data Map Reader  <br>  <br>Insights Reader |
 | **Data Governance** | Grants access to data governance roles within Microsoft Purview. | Data Governance Administrator |

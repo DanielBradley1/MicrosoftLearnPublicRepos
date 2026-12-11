@@ -27,7 +27,7 @@ You have the following options to assign the required permissions:
 - [Microsoft Defender Unified role-based access control \(RBAC\)](https://learn.microsoft.com/en-us/defender-xdr/manage-rbac):
 
   - *Create and manage policies*: **Authorization and settings/Security settings/Core Security settings \(manage\)**
-  - *Read-only access to policies*: **Authorization and settings/Security settings/Core Security settings \(read\)**
+  - Unified RBAC read permissions are not supported for policy inventory. Users assigned **Core Security settings \(read\)** cannot access the policy inventory based on that permission alone.
 
 - [Microsoft Intune role-based access control \(RBAC\)](https://learn.microsoft.com/en-us/intune/intune-service/fundamentals/role-based-access-control): Microsoft recommends the Intune built-in [Endpoint Security Manager](https://learn.microsoft.com/en-us/intune/intune-service/fundamentals/role-based-access-control#built-in-roles) role to align the level of permissions between Intune and the Microsoft Defender portal.
 - [Microsoft Entra permissions](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/manage-roles-portal): Membership in the **Global Administrator**<sup>\*</sup>, **Security Administrator**, or **Intune Administrator** roles gives users the required permissions *and* permissions for other features in Microsoft 365.

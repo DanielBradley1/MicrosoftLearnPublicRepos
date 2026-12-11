@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-cloud-apps/best-practices -->
-<!-- Sitemap-Last-Modified: 2024-10-23 -->
+<!-- Sitemap-Last-Modified: 2026-11-16 -->
 
 # Best practices for protecting your organization with Defender for Cloud Apps
 
@@ -112,7 +112,12 @@ Microsoft Defender provides you with the ability to investigate and monitor the 
 
 Important
 
-File policies retire on January 6, 2027. To maintain file-based data protection, [migrate to Microsoft Purview DLP or auto-labeling policies](https://learn.microsoft.com/en-us/defender-cloud-apps/migrate-file-policies-to-purview).
+Data Loss Prevention \(DLP\) file policies in Microsoft Defender for Cloud Apps are being retired:
+
+- SharePoint and OneDrive workloads: January 6, 2027.
+- Non-Microsoft workloads: April 30, 2027.
+
+To maintain file-based data protection, [Migrate file policies to Microsoft Purview](https://learn.microsoft.com/en-us/defender-cloud-apps/migrate-file-policies-to-purview).
 
 - Files shared externally containing sensitive data
 - Files shared externally and labeled as **Confidential**
