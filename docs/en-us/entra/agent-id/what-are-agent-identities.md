@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/entra/agent-id/what-are-agent-identities -->
-<!-- Sitemap-Last-Modified: 2026-06-15 -->
+<!-- Sitemap-Last-Modified: 2026-11-05 -->
 
 # What are agent identities
 
@@ -63,7 +63,7 @@ Microsoft Entra Agent ID is a product within Microsoft Entra that provides the p
 
 [Microsoft Agent 365](https://learn.microsoft.com/en-us/microsoft-agent-365/overview) enables agents to operate across Microsoft 365 services and enterprise workflows, which requires a **Microsoft Agent 365** license for each user. For pricing details, see [Microsoft Agent 365 plans and pricing](https://www.microsoft.com/microsoft-agent-365#plans-and-pricing).
 
-Extending Microsoft Entra security features to agents requires Microsoft Agent 365. Agent 365 is included with Microsoft 365 E7 and is available as an add-on to Microsoft E5/A5/Business Premium \(or Microsoft Defender Suite + Microsoft Purview Suite\). See our latest [Agent 365 product terms for more details](https://www.microsoft.com/licensing/terms/productoffering/Agent365/EAEAS#clause-2755-h3-1).
+Extending Microsoft security features to agents requires Microsoft 365 E7. Agent 365 is included with Microsoft 365 E7 and is available as an add-on to Microsoft E5/A5/Business Premium \(or Microsoft Defender Suite + Microsoft Purview Suite\). See our latest [Agent 365 product terms for more details](https://www.microsoft.com/licensing/terms/productoffering/Agent365/EAEAS#clause-2755-h3-1).
 
 To add authentication to an agent, [choose an integration path](https://learn.microsoft.com/en-us/entra/agent-id/choose-agent-integration-path) for your platform and hosting environment. To manage identities that already exist in your tenant, see [Manage agent identities](https://learn.microsoft.com/en-us/entra/agent-id/manage-agent-identities-admin).
 

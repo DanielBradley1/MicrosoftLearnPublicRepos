@@ -68,7 +68,16 @@ With a catalog created, you can add custom data provided resources to it by doin
 3. On the Access reviews template screen, select **Review users access across multiple resource types within a catalog**, and select **catalog review template**.  ![Screenshot of the access review templates page.](https://learn.microsoft.com/en-us/entra/id-governance/media/catalog-access-reviews/access-review-templates.png)
 4. Enter [basic information](https://learn.microsoft.com/en-us/entra/id-governance/create-access-review) about the workflow and select **Next**.
 5. On the **resources** tab, select the catalog where you added the resources and select **Next**.
-6. On the **Reviewers and schedule** tab, select reviewers you want to conduct access reviews. Currently only single stage reviews where the managers of the users who the access reviews are for can be set as reviewers.
+6. On the **Reviewers and schedule** tab, select reviewers. You can configure two-stage reviews. For each stage, select **Managers of users**, **Resource owner\(s\)**, or **Users review their own access**. Resource owners depend on the resource type:
+
+   - For applications, the application owners review access.
+   - For groups, the group owners review access.
+   - For access packages, the access package assignment managers review access.
+   - For custom disconnected resources, the resource owners specified in the CSV template's `EntitlementOwners_Users` and `EntitlementOwners_Groups` columns review access.
+
+
+   If the primary reviewer can't be resolved, you can select any user or group as a fallback reviewer.
+
 7. Select **Create**.
 
 You can also create an access review programmatically using Microsoft Graph. For more information, see [Create a single stage access review on a catalog](https://learn.microsoft.com/en-us/graph/api/accessreviewset-post-definitions?view=graph-rest-beta&tabs=http&preserve-view=true#example-6-create-a-single-stage-access-review-on-a-catalog).

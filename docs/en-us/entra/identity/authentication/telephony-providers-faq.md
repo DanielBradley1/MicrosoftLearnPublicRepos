@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/entra/identity/authentication/telephony-providers-faq -->
-<!-- Sitemap-Last-Modified: 2026-11-23 -->
+<!-- Sitemap-Last-Modified: 2026-12-05 -->
 
 # Frequently asked questions
 
@@ -54,6 +54,10 @@ Important
 
 Microsoft recommends phishing-resistant methods such as [passkeys](https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-passkeys-fido2). Use SMS or voice only for users with a business, regulatory, or technical need for it.
 
+### How does voice verification work with CYOT?
+
+CYOT supports one-way voice verification only. When your CYOT provider delivers the call, listen to the one-time code and enter it in the Microsoft Entra sign-in prompt. During migration, calls still delivered by Microsoft may prompt the two-way flow where you to press # on your phone keypad instead.
+
 ## Costs and billing
 
 ### How much do CYOT and BYOT cost?
@@ -68,6 +72,22 @@ For estimates, see [Estimate telephony provider and Azure hosting costs](https:/
 ### Does Microsoft charge me for SMS and voice sent through my provider?
 
 For CYOT, your provider sets SMS and voice charges under the offer you purchase in [Microsoft Security Store](https://securitystore.microsoft.com/). For BYOT, charges follow the terms you agree directly with your provider. For both options, Azure hosting costs are billed to your Azure subscription.
+
+### How can I contain SMS and voice costs?
+
+Move users to phishing-resistant authentication methods, such as [passkeys](https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-passkeys-fido2), wherever possible. Keep SMS or voice only for user populations that have a business, regulatory, or technical requirement for telephony-based authentication.
+
+- **Channel-based cost planning:**
+
+  1. **WhatsApp and RCS:** Consider these channels first where they are available and appropriate for your users and regions. Contact your CYOT provider to configure WhatsApp or RCS and confirm availability, coverage, commercial terms, and supported authentication scenarios.
+  2. **SMS:** Use SMS for remaining populations that need telephony-based authentication and don't use WhatsApp or RCS.
+  3. **Voice:** Use voice only where it is required and other channels aren't suitable.
+
+- Work with your telecom provider to enable appropriate fraud controls, destination, country, channel, usage and spending controls.
+- Configure provider alerts for unusual usage or spending.
+- Enable only the channels, scenarios, and destinations your organization requires.
+- Continuously monitor authentication results and provider usage. If usage, costs, or delivery behavior is unexpected, investigate promptly and apply the appropriate provider controls or restrictions.
+- **Costs:** CYOT costs include telecom-provider charges for SMS, voice, WhatsApp, RCS, or other delivery supported by your provider, plus Azure charges for the resources used to run the integration. Provider pricing and controls vary, so review the commercial terms and support information in the provider's [Microsoft Security Store](https://securitystore.microsoft.com/) listing.
 
 ## Evaluation and migration
 

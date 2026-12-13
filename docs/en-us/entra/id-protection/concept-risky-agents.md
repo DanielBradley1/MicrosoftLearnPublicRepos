@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/entra/id-protection/concept-risky-agents -->
-<!-- Sitemap-Last-Modified: 2026-06-17 -->
+<!-- Sitemap-Last-Modified: 2026-12-09 -->
 
 # Risky agents \(preview\)
 
@@ -17,6 +17,10 @@ Microsoft Security provides a comprehensive agent risk assessment with Dynamic a
 - [Related content](#related-content).
 
 ## Prerequisites
+
+### Local agents
+
+For supported agents that run locally on Windows devices, enable [AI agent runtime protection with Microsoft Defender for Endpoint \(preview\)](https://learn.microsoft.com/en-us/defender-endpoint/ai-agent-runtime-protection-overview). It detects malicious prompts and risky actions and raises alerts for investigation.
 
 ### Licensing
 

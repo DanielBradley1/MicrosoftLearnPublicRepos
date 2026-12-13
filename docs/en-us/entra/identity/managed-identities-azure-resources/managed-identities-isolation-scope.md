@@ -6,7 +6,7 @@
 You can set your managed identity's isolation scope value to either `None` or `Regional`:
 
 - *None* \(default\): The identity can be used across all regions
-- *Regional*: The identity can only be used by source resources in the same region as the managed identity
+- *Regional*: The identity can be used by source resources in the same region as the managed identity and by global source resources.
 
 Setting the isolation scope to `Regional` ensures that the managed identity usage is tightly scoped and aligned with your security and operational boundaries. Regional isolation for user-assigned managed identities helps improve security and resilience by restricting where managed identities can be used.
 
@@ -21,8 +21,12 @@ For example, if an App Service needs to access a Storage Account using a managed
 
 Regional isolation applies to the relationship between the managed identity and the source resource. When you enable regional isolation scope:
 
-- The managed identity can only be assigned to source resources in the same region.
+- The managed identity can be assigned to source resources in the same region and to global source resources.
 - Source resources can still access target resources in other regions \(with proper role permissions\). For example, a managed identity assigned to a source resource in West US can be used to access target resources in Spain Central or UAE North.
+
+Note
+
+Global source resources can be assigned a user-assigned managed identity even when its isolation scope is set to `Regional`. This behavior is by design.
 
 ## Benefits of regional isolation
 
