@@ -7,7 +7,7 @@ Previously, you set up your Intune subscription and created app protection polic
 
 ![Diagram that shows getting started with Microsoft Intune with step 3, which is creating compliance and Conditional Access policies.](https://learn.microsoft.com/en-us/intune/fundamentals/media/deploy-compliance-step-3/deployment-plan-compliance-conditional-access.png)
 
-If you're not yet familiar with compliance policies, see [Compliance overview](https://learn.microsoft.com/en-us/intune/device-security/compliance/overview).
+If you're unfamiliar with compliance policies, see [Compliance overview](https://learn.microsoft.com/en-us/intune/device-security/compliance/overview).
 
 This article applies to:
 
@@ -28,15 +28,17 @@ When devices fail to meet the requirements of a compliance policy, that policy c
 
 - Remotely locking the noncompliant device.
 - Send email or notifications to the device or user about the compliance issue, so a device user can bring it back into compliance.
-- Identify a device that might be ready for retirement should it remain out of compliance for an extended time. When you're planning for and deploying your compliance policies, it can help to approach compliance policies through our recommendations through different levels. We recommend starting with the minimal compliance settings, which are common to most or all platforms, and then expanding by adding more advanced configurations and integrations that provide more capabilities.
+- Identify a device that might be ready for retirement should it remain out of compliance for an extended time.
+
+When you're planning for and deploying your compliance policies, it can help to approach compliance policies through our recommendations through different levels. We recommend starting with the minimal compliance settings, which are common to most or all platforms, and then expanding by adding more advanced configurations and integrations that provide more capabilities.
 
 Because different device platforms support different compliance capabilities or use different names for similar settings, listing each option is beyond this deployment plan. Instead, we provide categories and examples of settings in those categories for each of the following levels:
 
-- **Level 1** – [**Minimal device compliance**](#level-1---minimal-device-compliance). This category includes configurations that we recommend all tenants have in place.
-- **Level 2** – [**Enhanced device compliance settings**](#level-2---enhanced-device-compliance-settings). These include common device configurations such as encryption, or system level file protections.
-- **Level 3** – [**Advanced device compliance configurations**](#level-3---advanced-device-compliance-configurations). High level recommendations include configurations that require deeper integration with other products, such as Microsoft Entra Conditional Access.
+- **Level 1** – [Minimal device compliance](#level-1---minimal-device-compliance). This category includes configurations that we recommend all tenants have in place.
+- **Level 2** – [Enhanced device compliance settings](#level-2---enhanced-device-compliance-settings). These include common device configurations such as encryption, or system level file protections.
+- **Level 3** – [Advanced device compliance configurations](#level-3---advanced-device-compliance-configurations). High level recommendations include configurations that require deeper integration with other products, such as Microsoft Entra Conditional Access.
 
-Generally, our recommendations place settings that are considered key configurations that are common across platforms at the minimal compliance level, providing a strong return for your investment. Settings listed for at higher levels can involve more complexity, such as settings that require integration of third-party products. Be sure to review all the range recommendations and be ready to adjust your own deployment plan to fit your organization's needs and expectations.
+Generally, our recommendations place settings that are considered key configurations that are common across platforms at the minimal compliance level. This approach provides a strong return for your investment. Settings listed for at higher levels can involve more complexity, such as settings that require integration of third-party products. Be sure to review all the range recommendations and be ready to adjust your own deployment plan to fit your organization's needs and expectations.
 
 The following articles can help you understand the settings that Intune policies natively support:
 
@@ -56,9 +58,9 @@ The following articles can help you understand the settings that Intune policies
 
 The minimal device compliance settings include the following subjects that all tenants who plan to use compliance policies should understand and be prepared to use:
 
-- *Compliance policy settings* – Tenant-wide settings that affect how the Intune compliance service works with your devices.
-- *Actions for noncompliance* – These configurations are common to all device compliance policies.
-- *Minimal device compliance policy recommendations* – This category includes the platform specific device compliance settings we believe every tenant should implement to help keep their organizations resources safe.
+- *Compliance policy settings*. Tenant-wide settings that affect how the Intune compliance service works with your devices.
+- *Actions for noncompliance*. These configurations are common to all device compliance policies.
+- *Minimal device compliance policy recommendations*. This category includes the platform specific device compliance settings we believe every tenant should implement to help keep their organizations resources safe.
 
 In addition, we recommend you be familiar with how device compliance policies and device configuration policies are related and interact.
 
@@ -85,7 +87,7 @@ Available actions you can configure include the following, but not all are avail
 - **Remotely lock the noncompliant device**
 - **Retire the noncompliant device**
 
-Policy administrators should understand the available options for each action and complete supporting configurations before deploying a policy that requires them. For example, before you can add the *send email* action, you must first create one or more email templates with the messages you might want to send. Such an email might include resources to help the user bring their device into compliance. Later, when defining an email action for a policy you can select one of your templates to use with a specific action.
+Policy administrators should understand the available options for each action and complete supporting configurations before deploying a policy that requires them. For example, before you can add the *send email* action, you must first create one or more email templates with the messages you want to send. Such an email might include resources to help the user bring their device into compliance. Later, when defining an email action for a policy you can select one of your templates to use with a specific action.
 
 Because each non-default action can be added to a policy multiple times, each with a separate configuration, you can customize how the actions apply.
 
@@ -97,14 +99,14 @@ To learn more, see [Actions for noncompliance](https://learn.microsoft.com/en-us
 
 ### Understand how device compliance and device configuration policies interact
 
-Before diving into compliance policy recommendations by levels, it's important to understand the sometimes-close relationship between compliance policies and device configuration policies. With awareness of these interactions, you can better plan for and deploy successful policies for both feature areas.
+Before you dive into compliance policy recommendations by levels, it's important to understand the sometimes-close relationship between compliance policies and device configuration policies. With awareness of these interactions, you can better plan for and deploy successful policies for both feature areas.
 
 - Device configuration policies configure devices to use specific configurations. These settings can range across all aspects of the device.
 - Device compliance policies focus on a subset of device configurations that are related to security.
 
-Devices that receive compliance policies are evaluated against the compliance policy configurations with results returned to Intune for possible actions. Some compliance configurations like password requirements result in enforcement on the device, even when device configurations are more lenient.
+Devices that receive compliance policies are evaluated against the compliance policy configurations with results returned to Intune for possible actions. Some compliance configurations, like password requirements, result in enforcement on the device, even when device configurations are more lenient.
 
-When a device receives conflicting configurations for a setting either different or similar policy types, conflicts can occur. To help prepare for this scenario, see [Compliance and device configuration policies that conflict](https://learn.microsoft.com/en-us/intune/device-configuration/troubleshoot-device-profiles#compliance-and-device-configuration-policies-that-conflict)
+When a device receives conflicting configurations for a setting either different or similar policy types, conflicts can occur. See [Compliance and device configuration policies that conflict](https://learn.microsoft.com/en-us/intune/device-configuration/troubleshoot-device-profiles#compliance-and-device-configuration-policies-that-conflict)
 
 Consider synchronizing any planned configurations between device configuration and device compliance teams to help identify configuration overlaps. Ensure the two policy types agree on the same configuration for targeted devices as this can help avoid policy conflicts or leaving a device without the configuration or resource access you expect.
 
@@ -118,7 +120,7 @@ We recommend using the following settings in your minimal device compliance poli
 
 | Minimal device compliance categories and examples | Information |
 | --- | --- |
-| **Antivirus**, **Antispyware**, and **Antimalware**  <br>  <br>**Windows**:  <br>Evaluate devices for solutions that register with Windows Security Center to be on and monitoring for:  <br>- Antivirus  <br>- Antispyware  <br>- Microsoft Defender Antimalware  <br>  <br>**Other platforms**:  <br>Compliance policies for platforms other than Windows don't include evaluation for these solutions. | Active solutions for Antivirus, Antispyware, and Antimalware solutions are important.  <br>  <br>Windows compliance policy can assess the state of these solutions when they're active and registered register with Windows Security Center on a device.  <br>  <br>Non-Windows platforms should still run solutions for antivirus, antispyware, and antimalware, even though Intune compliance policies lack options to evaluate their active presence. |
+| **Antivirus**, **Antispyware**, and **Antimalware**  <br>  <br>**Windows**:  <br>Evaluate devices for solutions that register with Windows Security Center to be on and monitoring for:  <br>- Antivirus  <br>- Antispyware  <br>- Microsoft Defender Antimalware  <br>  <br>**Other platforms**:  <br>Compliance policies for platforms other than Windows don't include evaluation for these solutions. | Active solutions for Antivirus, Antispyware, and Antimalware solutions are important.  <br>  <br>Windows compliance policy can assess the state of these solutions when they're active and registered with Windows Security Center on a device.  <br>  <br>Non-Windows platforms should still run solutions for antivirus, antispyware, and antimalware, even though Intune compliance policies lack options to evaluate their active presence. |
 | **Operating System versions**  <br>  <br>**All devices**:  <br>Evaluate settings and values for operating system versions, including:  <br>- Maximum OS  <br>- Minimum OS  <br>- Minor and Major build versions  <br>- OS patch levels | Use available settings that define a minimum allowed OS version or build and important patch levels to ensure device operating systems are current and secure.  <br>  <br>Maximum OS settings can help identify new but untested results, and beta or developer OS builds that could introduce unknown risks.  <br>  <br>Linux supports an option to define the Linux distribution type, like Ubuntu.  <br>  <br>Windows supports another setting to set supported build ranges. |
 | **Password configurations**  <br>  <br>**All devices**:  <br>- Enforce settings that lock the screen after a period of inactivity, requiring a password or PIN to unlock.  <br>- Require complex passwords that use combinations of letters, numbers, and symbols.  <br>- Require a password or Pin to unlock devices.  <br>- Set requirements for a minimum password length. | Use compliance to evaluate devices for password structure and length, and to identify devices that lack passwords or use simple passwords. These settings can help protect access to the device.  <br>  <br>Other options like password reuse or length of time before a password must be changed are explicitly included at the enhanced compliance level. |
 
@@ -164,9 +166,9 @@ When integrated, Intune supports use of MTD solutions with enrolled devices, and
 
 Be sure to use an MTD partner that is [supported by Intune](https://learn.microsoft.com/en-us/intune/device-security/mobile-threat-defense/overview#mobile-threat-defense-partners) and that supports the capabilities your organization needs on the full range of platforms you use.
 
-For example, [Microsoft Defender for Endpoint](https://learn.microsoft.com/en-us/intune/device-security/microsoft-defender/overview) is a Mobile Threat Defense solution you might already use that can be used with the Android, iOS/iPadOS, and Windows platforms. Other solutions, typically support Android and iOS/iPadOS. See [Mobile Threat Defense partners](https://learn.microsoft.com/en-us/intune/device-security/mobile-threat-defense/overview) to view the list of supported MTD partners.
+For example, [Microsoft Defender for Endpoint](https://learn.microsoft.com/en-us/intune/device-security/microsoft-defender/overview) is a Mobile Threat Defense solution you might already use that can be used with the Android, iOS/iPadOS, and Windows platforms. Other solutions typically support Android and iOS/iPadOS. For a list of supported MTD partners, see [Mobile Threat Defense partners](https://learn.microsoft.com/en-us/intune/device-security/mobile-threat-defense/overview).
 
-To learn more about using Mobile Threat Defense software with Intune, start with [Mobile Threat Defense integration with Intune](https://learn.microsoft.com/en-us/intune/device-security/mobile-threat-defense/overview).
+To learn more about using Mobile Threat Defense software with Intune, see [Mobile Threat Defense integration with Intune](https://learn.microsoft.com/en-us/intune/device-security/mobile-threat-defense/overview).
 
 ### Use data from third-party compliance partners
 
@@ -174,9 +176,9 @@ Intune supports the use of third-party compliance partners where the partner ser
 
 In some environments, Intune might serve as the only MDM authority you need to use, as by default, Intune is a registered compliance partner for the Android, iOS/iPadOS, and Windows platforms. Other platforms require other compliance partners to serve as a devices MDM authority, like use of Jamf Pro for macOS devices.
 
-If you use a third-party device compliance partner in your environment, ensure they're [supported with Intune](https://learn.microsoft.com/en-us/intune/device-security/compliance/third-party-partners#supported-device-compliance-partners). To add support, you configure a [connection for the partner](https://learn.microsoft.com/en-us/intune/device-security/compliance/third-party-partners#configure-intune-to-work-with-a-device-compliance-partner) from within the Microsoft Intune admin center, and follow that partners documentation to complete the integration.
+If you use a third-party device compliance partner in your environment, ensure they're [supported with Intune](https://learn.microsoft.com/en-us/intune/device-security/compliance/third-party-partners#supported-device-compliance-partners). To add support, you configure a [connection for the partner](https://learn.microsoft.com/en-us/intune/device-security/compliance/third-party-partners#configure-intune-to-work-with-a-device-compliance-partner) from the Microsoft Intune admin center, and follow that partners documentation to complete the integration.
 
-For more information on this subject, see [Support third-party device compliance partners in Intune](https://learn.microsoft.com/en-us/intune/device-security/compliance/third-party-partners).
+For more information, see [Support third-party device compliance partners in Intune](https://learn.microsoft.com/en-us/intune/device-security/compliance/third-party-partners).
 
 ### Use custom compliance settings
 
@@ -184,9 +186,9 @@ You can expand on Intune's built-in device compliance options by configuring cus
 
 Custom settings give you the flexibility to base compliance on the settings that are available on a device without having to wait for Intune to add these settings.
 
-To use custom compliance, you must configure a .JSON file that defines values on the device to use for compliance, and a discovery script that runs on the device to evaluate the settings from the JSON.
+To use custom compliance, you must configure a .json file that defines values on the device to use for compliance, and a discovery script that runs on the device to evaluate the settings from the JSON.
 
-To learn more about perquisites, supported platforms, and the JSON and script configurations required for custom compliance, see \[Use custom compliance policies and settings for Linux and Windows devices with Microsoft Intune\]\(../ protect/compliance-use-custom-settings.md\).
+To learn more about prerequisites, supported platforms, and the JSON and script configurations required for custom compliance, see [Use custom compliance policies and settings for Linux and Windows devices with Microsoft Intune](https://learn.microsoft.com/en-us/intune/device-security/compliance/custom-settings).
 
 ### Integrate compliance with Conditional Access
 

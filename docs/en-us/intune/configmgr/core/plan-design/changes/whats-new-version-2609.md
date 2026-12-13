@@ -1,13 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/intune/configmgr/core/plan-design/changes/whats-new-version-2609 -->
-<!-- Sitemap-Last-Modified: 2026-10-14 -->
+<!-- Sitemap-Last-Modified: 2026-11-06 -->
 
 # What's new in version 2609 of Configuration Manager current branch
 
 *Applies to: Configuration Manager \(current branch\)*
 
-Update 2609 for Configuration Manager current branch is available as an in-console update. Apply this update on sites that run version 2503 or later.
+Update 2609 for Configuration Manager current branch is delivered as an in-console update. Apply this update on sites that run version 2503 or later.
 
-As of October 26, 2026, version 2609 is globally available for all customers to install.
+The original generally available version 2609 update was released on October 26, 2026, and unpublished on November 11, 2026. The replacement update was released on December 11, 2026.
 
 Always review the latest checklist for installing this update. For more information, see [Checklist for installing update 2609](https://learn.microsoft.com/en-us/intune/configmgr/core/servers/manage/checklist-for-installing-update-2609). After you update a site, also review the [Post-update checklist](https://learn.microsoft.com/en-us/intune/configmgr/core/servers/manage/checklist-for-installing-update-2609#post-update-checklist).
 
@@ -73,6 +73,14 @@ All Configuration Manager C# applications that previously targeted .NET Framewor
 Configuration Manager updates Microsoft Visual C++ Redistributable to version 14.51.36247.
 
 ## Cloud management gateway
+
+### Blocking prerequisite check for CMG enhanced security
+
+A new upgrade prerequisite check requires **CMG enhanced security** to be enabled for existing cloud management gateways \(CMGs\). If enhanced security isn't enabled, the check blocks the upgrade.
+
+Before upgrading, in the Configuration Manager console, go to **Administration** > **Cloud Services** > **Cloud Management Gateway**, select the CMG, and select **CMG enhanced security**. Complete the workflow before retrying the prerequisite check.
+
+The workflow uses managed identities and the server app to access the CMG's Azure Storage account instead of storage account keys. For background, see [CMG enhanced security option](https://learn.microsoft.com/en-us/intune/configmgr/core/plan-design/changes/whats-new-in-version-2409#cmg-enhanced-security-option). For the workflow and required Azure permissions, see [CMG shared key access changes](https://learn.microsoft.com/en-us/intune/configmgr/core/servers/deploy/install/release-notes#cmg-shared-key-access-changes).
 
 ### Shared key access automatically disabled for CMG storage
 

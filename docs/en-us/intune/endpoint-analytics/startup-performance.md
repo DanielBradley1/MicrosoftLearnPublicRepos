@@ -87,15 +87,19 @@ The **OS restart history** table contains the following information:
   - The [stop code](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/bug-check-code-reference2) also called the bug check code
   - A **Failure bucket ID** that can be used for diagnostics when working with Microsoft support
 
+Note
+
+The **Failure bucket ID** is collected from either the first or second instance of the Windows Error Reporting event for a given crash report ID. If neither instance provides a **Failure bucket ID**, it will not be present in the report.
+
 [![OS restart history under the Device page](https://learn.microsoft.com/en-us/intune/endpoint-analytics/media/startup-performance/os-restart-history.png)](https://learn.microsoft.com/en-us/intune/endpoint-analytics/media/startup-performance/os-restart-history.png#lightbox)
 
-The **OS restart history** table shows the 10 most recent restarts that occurred within the last 30 days. Because this table updates with low latency, new restarts typically appear here before they show up in the daily aggregates on the **Device performance** tab.
+The **OS restart history** table shows the last 10 restart events by saving the latest event per UTC day within the last 30 days. Because this table updates with low latency, new restarts typically appear here before they show up in the daily aggregates on the **Device performance** tab.
 
 Note
 
 The restart count in the **OS restart history** table may differ from the count shown under the **Device performance** tab. This difference is expected:
 
-- The **OS restart history** table is limited to the 10 most recent restarts.
+- The **OS restart history** table is limited to the last 10 restart events by saving only the latest event for each UTC day within the last 30 days. Localized dates may report more than one event for the same date depending on how they overlap multiple UTC days.
 - The **Device performance** tab aggregates daily data for the last 30 days.
 
 ### Startup processes

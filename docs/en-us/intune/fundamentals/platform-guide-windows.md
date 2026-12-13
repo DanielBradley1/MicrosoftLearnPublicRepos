@@ -1,11 +1,11 @@
 <!-- Source: https://learn.microsoft.com/en-us/intune/fundamentals/platform-guide-windows -->
-<!-- Sitemap-Last-Modified: 2026-04-16 -->
+<!-- Sitemap-Last-Modified: 2026-11-11 -->
 
 # Deployment guide: Manage devices running Windows
 
-This guide describes how to protect and manage Windows apps and endpoints using Microsoft Intune, and includes our setup recommendations and resources from prerequisites to enrollment.
+This guide describes how to protect and manage Windows apps and endpoints by using Microsoft Intune. It includes setup recommendations and resources from prerequisites to enrollment.
 
-For each section in this guide, review the associated tasks. Some tasks are required and some, like setting up Microsoft Entra Conditional Access, are optional. Select the provided links in each section to go to our recommended help docs on Microsoft Learn, where you can find more detailed information and how-to instructions.
+For each section in this guide, review the associated tasks. Some tasks are required and some, like setting up Microsoft Entra Conditional Access, are optional. Follow the links in each section to see recommended help articles on Microsoft Learn, where you can find more detailed information and how-to instructions.
 
 For nonproduction evaluation on eligible Windows Server Insider Preview devices, use [Get started with Windows Server management \(Insider preview\)](https://learn.microsoft.com/en-us/intune/solutions/end-to-end-guides/windows-server-endpoints-get-started). Windows client workflows aren't automatically applicable to Windows Server.
 
@@ -17,9 +17,9 @@ Complete the following prerequisites to enable your tenant's endpoint management
 - [Assign licenses to users](https://learn.microsoft.com/en-us/intune/fundamentals/assign-licenses)
 - [Set mobile device management authority](https://learn.microsoft.com/en-us/intune/fundamentals/setup-mdm-authority)
 
-We recommend you use the least privileged role that's needed to complete tasks. For example, the least privileged role that can complete device enrollment tasks is the built-in **Policy and Profile Manager** Intune role.
+Use the least privileged role that's needed to complete tasks. For example, the least privileged role that can complete device enrollment tasks is the built-in **Policy and Profile Manager** Intune role.
 
-For more information on the built-in roles and what they can do, see [Role-based access control \(RBAC\) with Intune](https://learn.microsoft.com/en-us/intune/fundamentals/role-based-access-control/overview) and [Built-in role permissions for Intune](https://learn.microsoft.com/en-us/intune/fundamentals/role-based-access-control/ref-built-in-roles).
+For more information about the built-in roles and what they can do, see [Role-based access control \(RBAC\) with Intune](https://learn.microsoft.com/en-us/intune/fundamentals/role-based-access-control/overview) and [Built-in role permissions for Intune](https://learn.microsoft.com/en-us/intune/fundamentals/role-based-access-control/ref-built-in-roles).
 
 For more details and recommendations about how to prepare your organization, onboard, or adopt Intune for mobile device management, see [Migration guide: Set up or move to Microsoft Intune](https://learn.microsoft.com/en-us/intune/fundamentals/setup-migration).
 
@@ -31,11 +31,11 @@ For more information, see [Microsoft Intune planning guide](https://learn.micros
 
 ## Step 3: Create compliance policies
 
-Use compliance policies to ensure that devices accessing your data are secure and meet your organization's standards. The final stage of the enrollment process is the compliance evaluation, which verifies that the settings on the device meet your policies. Device users must resolve all compliance issues to get access to protected resources. Intune marks devices that fall short of compliance requirements as *noncompliant* and takes additional action \(such as sending the user a notification, restricting access, or wiping the device\) according to your *action for noncompliance* configurations.
+Use compliance policies to ensure that devices accessing your data are secure and meet your organization's standards. The final stage of the enrollment process is the compliance evaluation, which verifies that the settings on the device meet your policies. Device users must resolve all compliance issues to get access to protected resources.
+
+Intune marks devices that fall short of compliance requirements as *noncompliant* and takes additional action, such as sending the user a notification, restricting access, or wiping the device, according to your *action for noncompliance* configurations.
 
 You can use Microsoft Entra Conditional Access policies in conjunction with device compliance policies to control access to Windows PCs, corporate email, and Microsoft 365 services. For example, you can create a policy that blocks employees from accessing Microsoft Teams in Edge without first enrolling or securing their device.
-
-Tip
 
 For an overview of device compliance policies, see [Compliance overview](https://learn.microsoft.com/en-us/intune/device-security/compliance/overview#device-compliance-policies).
 
@@ -44,7 +44,7 @@ For an overview of device compliance policies, see [Compliance overview](https:/
 | [Create a compliance policy](https://learn.microsoft.com/en-us/intune/device-security/compliance/create-policy) | Get step-by-step guidance on how to create and assign a compliance policy to user and device groups. |
 | [Add actions for noncompliance](https://learn.microsoft.com/en-us/intune/device-security/compliance/configure-noncompliance-actions) | Choose what happens when devices no longer meet the conditions of your compliance policy. Examples of actions include sending alerts, remotely locking devices, or retiring devices. You can add actions for noncompliance when you configure a device compliance policy, or later by editing the policy. |
 | Create [a device-based](https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-all-users-device-compliance) or [app-based](https://learn.microsoft.com/en-us/intune/device-security/conditional-access-integration/create-app-based-policy) Conditional Access policy | Select the apps or services you want to protect and define the conditions for access. |
-| [Block access to apps that don't use modern authentication](https://learn.microsoft.com/en-us/intune/device-security/conditional-access-integration/block-no-modern-auth) | Create an app-based Conditional Access policy to block apps that use authentication methods other than OAuth2; for example, those apps that use basic and form-based authentication. Before you block access, however, sign in to Microsoft Entra ID and review the [authentication methods activity report](https://learn.microsoft.com/en-us/azure/active-directory/authentication/howto-authentication-methods-activity) to see if users are using basic authentication to access essential things you forgot about or are unaware of. For example, things like meeting room calendar kiosks use basic authentication. |
+| [Block access to apps that don't use modern authentication](https://learn.microsoft.com/en-us/intune/device-security/conditional-access-integration/block-no-modern-auth) | Create an app-based Conditional Access policy to block apps that use authentication methods other than OAuth2, for example, those apps that use basic and form-based authentication. Before you block access, sign in to Microsoft Entra ID and review the [authentication methods activity report](https://learn.microsoft.com/en-us/azure/active-directory/authentication/howto-authentication-methods-activity) to see if users are using basic authentication to access essential things you forgot about or are unaware of. For example, things like meeting room calendar kiosks use basic authentication. |
 | [Add custom compliance settings](https://learn.microsoft.com/en-us/intune/device-security/compliance/custom-settings) | With custom compliance settings, you can write your own Bash scripts to address compliance scenarios not yet included in the device compliance options built into Microsoft Intune. This article describes how to create, monitor, and troubleshoot custom compliance policies for Windows devices. Custom compliance settings require you to [create a custom script](https://learn.microsoft.com/en-us/intune/device-security/compliance/create-custom-json) that identifies the settings and value pairs. |
 
 ## Step 4: Configure endpoint security
@@ -53,28 +53,28 @@ Use Intune endpoint security features to configure device security and to manage
 
 | Task | Detail |
 | --- | --- |
-| [Manage devices with endpoint security features](https://learn.microsoft.com/en-us/intune/device-security/endpoint-security-devices) | Use the endpoint security settings in Intune to effectively manage device security and remediate issues for devices. |
-| [Add endpoint protection settings](https://learn.microsoft.com/en-us/intune/device-configuration/endpoint-security/configure-endpoint-protection) | Configure common endpoint protection security features, such as firewall, BitLocker, and Microsoft Defender. For a description of the settings in this area, see the [endpoint protection settings reference](https://learn.microsoft.com/en-us/intune/device-configuration/endpoint-security/ref-endpoint-protection-settings-windows). |
-| [Configure Microsoft Defender for Endpoint in Intune](https://learn.microsoft.com/en-us/intune/device-security/microsoft-defender/configure-integration) | When you integrate Intune with Microsoft Defender for Endpoint, you not only help prevent security breaches, but you can take advantage of Microsoft Defender for Endpoints Threat & Vulnerability Management \(TVM\) and use Intune to remediate endpoint weakness identified by TVM. |
-| [Manage BitLocker policy](https://learn.microsoft.com/en-us/intune/device-configuration/endpoint-security/encrypt-bitlocker-windows) | Ensure that devices are encrypted upon enrollment by creating a policy that configures BitLocker on managed devices. |
+| [Manage devices with endpoint security features](https://learn.microsoft.com/en-us/intune/device-security/endpoint-security-devices) | Use the endpoint security settings in Intune to effectively manage device security and fix issues for devices. |
+| [Add endpoint protection settings](https://learn.microsoft.com/en-us/intune/device-configuration/endpoint-security/configure-endpoint-protection) | Configure common endpoint protection security features, such as firewall, BitLocker, and Microsoft Defender. For more information, see the [endpoint protection settings reference](https://learn.microsoft.com/en-us/intune/device-configuration/endpoint-security/ref-endpoint-protection-settings-windows). |
+| [Configure Microsoft Defender for Endpoint in Intune](https://learn.microsoft.com/en-us/intune/device-security/microsoft-defender/configure-integration) | When you integrate Intune with Microsoft Defender for Endpoint, you not only help prevent security breaches, but you can take advantage of Microsoft Defender for Endpoints *Threat & Vulnerability Management* \(TVM\) and use Intune to fix endpoint weakness identified by TVM. |
+| [Manage BitLocker policy](https://learn.microsoft.com/en-us/intune/device-configuration/endpoint-security/encrypt-bitlocker-windows) | Ensure that devices are encrypted when you enroll them by creating a policy that configures BitLocker on managed devices. |
 | [Manage security baseline profiles](https://learn.microsoft.com/en-us/intune/device-security/security-baselines/configure-baselines) | Use the security baselines in Intune to help you secure and protect your users and devices. A security baseline includes the best practices and recommendations for settings that impact security. |
 | [Use Windows Update client policies for software updates](https://learn.microsoft.com/en-us/windows/deployment/update/waas-configure-wufb) | Configure a Windows Update rollout strategy with Windows Update client policies. This article introduces you to the policy types you can use to manage Windows software updates, and how to transition from update ring deferrals to a feature updates policy. |
 
 ## Step 5: Configure device settings
 
-Use Microsoft Intune to enable or disable Windows settings and features on devices. To configure and enforce these settings, create a device configuration profile and then assign the profile to groups in your organization. Devices receive the profile once they enroll.
+Use Microsoft Intune to enable or disable Windows settings and features on devices. To configure and enforce these settings, create a device configuration profile and then assign the profile to groups in your organization. Devices receive the profile when they enroll.
 
 | Task | Detail |
 | --- | --- |
 | [Create a device profile](https://learn.microsoft.com/en-us/intune/device-configuration/create-device-profile) | Create a device profile in Microsoft Intune and find resources about all device profile types. |
 | [Configure device settings](https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/) | Use the settings catalog to configure settings in Microsoft Intune. The settings catalog includes hundreds of settings that you can configure for Microsoft Edge, OneDrive, remote desktop, Office apps, and more. These settings have a similar feel to Group Policy Objects \(GPO\), and they're 100% cloud-based. |
-| [Configure Wi-Fi profile](https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-wifi) | This profile enables people to find and connect to your organization's Wi-Fi network. For a description of the settings in this area, see the [Wi-Fi settings reference for Windows](https://learn.microsoft.com/en-us/intune/device-configuration/templates/ref-wifi-settings-windows). |
-| [Configure VPN profile](https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-vpn) | Set up a secure VPN option, such as Microsoft Tunnel, for people connecting to your organization's network. For a description of the settings in this area, see the [VPN settings reference](https://learn.microsoft.com/en-us/intune/device-configuration/templates/ref-vpn-settings-windows). |
-| [Configure email profile](https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-email) | Configure email settings so that people can connect to a mail server and access their work or school email. For a description of the settings in this area, see the [email settings reference](https://learn.microsoft.com/en-us/intune/device-configuration/templates/ref-email-settings-windows). |
+| [Configure Wi-Fi profile](https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-wifi) | This profile enables people to find and connect to your organization's Wi-Fi network. See the [Wi-Fi settings reference for Windows](https://learn.microsoft.com/en-us/intune/device-configuration/templates/ref-wifi-settings-windows). |
+| [Configure VPN profile](https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-vpn) | Set up a secure VPN option, such as Microsoft Tunnel, for people connecting to your organization's network. See the [VPN settings reference](https://learn.microsoft.com/en-us/intune/device-configuration/templates/ref-vpn-settings-windows). |
+| [Configure email profile](https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-email) | Configure email settings so that people can connect to a mail server and access their work or school email. See the [email settings reference](https://learn.microsoft.com/en-us/intune/device-configuration/templates/ref-email-settings-windows). |
 | [Restrict device features](https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-device-restrictions) | Protect users from unauthorized access and distractions by limiting the device features they can use at work or school. For a description of the settings in this area, see the [device restrictions reference for Windows](https://learn.microsoft.com/en-us/intune/device-configuration/templates/ref-device-restrictions-windows). |
-| [Configure custom profile](https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-custom-settings) | Add and assign device settings and features that aren't built into Intune. For a description of the settings in this area, see the [custom settings reference](https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-custom-settings-windows). |
-| [Configure BIOS settings](https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-dfci-windows) | Set up Intune so that you can control UEFI \(BIOS\) settings on enrolled devices, using the Device Firmware Configuration Interface \(DFCI\) |
-| [Configure Domain Join](https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-domain-join-windows) | If you're planning to enroll Microsoft Entra joined devices, be sure to create a domain join profile so that Intune knows which on-premises domain to join. |
+| [Configure custom profile](https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-custom-settings) | Add and assign device settings and features that aren't built into Intune. See the [custom settings reference](https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-custom-settings-windows). |
+| [Configure BIOS settings](https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-dfci-windows) | Set up Intune so that you can control UEFI \(BIOS\) settings on enrolled devices, using the Device Firmware Configuration Interface \(DFCI\). |
+| [Configure Domain Join](https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-domain-join-windows) | If you plan to enroll Microsoft Entra joined devices, be sure to create a domain join profile so that Intune knows which on-premises domain to join. |
 | [Configure delivery optimization settings](https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-delivery-optimization-windows) | Use these settings to reduce bandwidth consumption on devices downloading apps and updates. |
 | [Customize branding and enrollment experience](https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-company-portal) | Customize the Intune Company Portal and Microsoft Intune app experience with your organization's own words, branding, screen preferences, and contact information. |
 | [Configure kiosks and dedicated devices](https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-kiosk) | Create a kiosk profile to manage devices running in kiosk mode. |
@@ -86,21 +86,21 @@ Use Microsoft Intune to enable or disable Windows settings and features on devic
 
 ## Step 6: Set up secure authentication methods
 
-Set up authentication methods in Intune to ensure that only authorized people access your internal resources. Intune supports multi-factor authentication, certificates, and derived credentials. Certificates can also be used for signing and encryption of email using S/MIME.
+Set up authentication methods in Intune to ensure that only authorized people access your internal resources. Intune supports multifactor authentication, certificates, and derived credentials. Use certificates for signing and encryption of email by using S/MIME.
 
 | Task | Detail |
 | --- | --- |
-| [Require multi-factor authentication \(MFA\)](https://learn.microsoft.com/en-us/intune/device-enrollment/configure-multifactor-authentication) | Require people to supply two forms of credentials at time of device enrollment. This policy works in conjunction with Microsoft Entra Conditional Access policies. |
+| [Require multifactor authentication \(MFA\)](https://learn.microsoft.com/en-us/intune/device-enrollment/configure-multifactor-authentication) | Require people to supply two forms of credentials at time of device enrollment. This policy works in conjunction with Microsoft Entra Conditional Access policies. |
 | [Create a trusted certificate profile](https://learn.microsoft.com/en-us/intune/device-configuration/certificates/trusted-root-profiles) | Create and deploy a trusted certificate profile before you create a SCEP, PKCS, or PKCS imported certificate profile. The trusted certificate profile deploys the trusted root certificate to devices and users using SCEP, PKCS, and PKCS imported certificates. |
 | [Use SCEP certificates with Intune](https://learn.microsoft.com/en-us/intune/fundamentals/certificates/scep-infrastructure) | Learn what's needed to use SCEP certificates with Intune, and configure the required infrastructure. Then you can [create a SCEP certificate profile](https://learn.microsoft.com/en-us/intune/device-configuration/certificates/scep-profiles) or [set up a third-party certification authority with SCEP](https://learn.microsoft.com/en-us/intune/fundamentals/certificates/third-party-ca-scep). |
-| [Use PKCS certificates with Intune](https://learn.microsoft.com/en-us/intune/device-configuration/certificates/pkcs-profiles) | Configure required infrastructure \(such as on-premises certificate connectors\), export a PKCS certificate, and add the certificate to an Intune device configuration profile. |
+| [Use PKCS certificates with Intune](https://learn.microsoft.com/en-us/intune/device-configuration/certificates/pkcs-profiles) | Configure required infrastructure, such as on-premises certificate connectors, export a PKCS certificate, and add the certificate to an Intune device configuration profile. |
 | [Use imported PKCS certificates with Intune](https://learn.microsoft.com/en-us/intune/device-configuration/certificates/imported-pfx-profiles) | Set up imported PKCS certificates, which enable you to [set up and use S/MIME to encrypt email](https://learn.microsoft.com/en-us/intune/device-security/certificates/s-mime). |
 | [Set up a derived credentials issuer](https://learn.microsoft.com/en-us/intune/device-security/certificates/derived-credentials) | Provision Windows devices with certificates that are derived from user smart cards. |
 | [Integrate Windows Hello for Business with Microsoft Intune](https://learn.microsoft.com/en-us/intune/device-security/identity-protection/configure-tenant-wide-policy) | Create a Windows Hello for Business policy to enable or disable Windows Hello for Business during device enrollment. Hello for Business is an alternative sign-in method that uses Active Directory or a Microsoft Entra account to replace a password, smart card, or a virtual smart card. |
 
 ## Step 7: Deploy apps
 
-As you set up apps and app policies, think about your organization's requirements, such as the platforms you'll support, the tasks people do, the type of apps they need to complete those tasks, and who needs them. You can use Intune to manage the whole device \(including apps\) or use Intune to manage apps only.
+As you set up apps and app policies, think about your organization's requirements, such as the platforms you support, the tasks people do, the type of apps they need to complete those tasks, and who needs them. You can use Intune to manage the whole device, including apps, or use Intune to manage apps only.
 
 | Task | Detail |
 | --- | --- |
@@ -115,11 +115,11 @@ As you set up apps and app policies, think about your organization's requirement
 
 ## Step 8: Enroll devices
 
-During enrollment, the device is registered with Microsoft Entra ID and evaluated for compliance. For information about each enrollment method and how to choose one that's right for your organization, see [Windows device enrollment guide for Microsoft Intune](https://learn.microsoft.com/en-us/intune/device-enrollment/windows/guide).
+During enrollment, the device registers with Entra ID and evaluates for compliance. For information about each enrollment method and how to choose one that's right for your organization, see [Windows device enrollment guide for Microsoft Intune](https://learn.microsoft.com/en-us/intune/device-enrollment/windows/guide).
 
 | Task | Detail |
 | --- | --- |
-| [Enable MDM automatic enrollment](https://learn.microsoft.com/en-us/intune/device-enrollment/windows/enable-automatic-mdm) | Simplify enrollment by enabling automatic enrollment, which automatically enrolls devices in Intune that join or register with your Microsoft Entra ID. Automatic enrollment simplifies Windows Autopilot deployment, BYOD enrollment, enrollment using Group Policy, and bulk enrollment via a provisioning package. |
+| [Enable MDM automatic enrollment](https://learn.microsoft.com/en-us/intune/device-enrollment/windows/enable-automatic-mdm) | Simplify enrollment by enabling automatic enrollment, which automatically enrolls devices in Intune that join or register with your Microsoft Entra ID. Automatic enrollment simplifies Windows Autopilot deployment, BYOD enrollment, enrollment using Group Policy, and bulk enrollment by using a provisioning package. |
 | [Enable automatic discovery of MDM server](https://learn.microsoft.com/en-us/intune/device-enrollment/windows/create-cname-autodiscovery) | If you don't have Microsoft Entra ID P1 or P2, we recommend creating a CNAME record type for Intune enrollment servers. The CNAME record redirects enrollment requests to the right server so that enrolling users don't have to type the server name in manually. |
 | [Windows Autopilot scenarios](https://learn.microsoft.com/en-us/autopilot/tutorial/autopilot-scenarios) | Simplify the user-driven or self-deploying OOBE for you and your users by setting up Microsoft Intune device enrollment to occur automatically during Windows Autopilot. |
 | [Enroll Microsoft Entra hybrid joined devices with Windows Autopilot](https://learn.microsoft.com/en-us/autopilot/tutorial/autopilot-scenarios) | The Intune Connector for Active Directory enables devices in Active Directory Domain Services to join to Microsoft Entra ID, and then automatically enroll in Intune. We recommend this enrollment option for on-premises environments that use Active Directory Domain Services and can't currently move their identities to Microsoft Entra ID. |
@@ -131,17 +131,17 @@ During enrollment, the device is registered with Microsoft Entra ID and evaluate
 
 ## Step 9: Run remote actions
 
-After devices are set up, you can use supported remote actions to manage and troubleshoot devices from a distance. The following articles introduce you to the remote actions for Windows. If an action is absent or disabled in the portal, then it isn't supported for Windows.
+After you set up devices, use supported remote actions to manage and troubleshoot devices from a distance. The following articles introduce you to the remote actions for Windows. If an action is absent or disabled in the portal, it isn't supported for Windows.
 
 | Task | Detail |
 | --- | --- |
-| [Take remote action on devices](https://learn.microsoft.com/en-us/intune/device-management/actions/) | Learn how to drill down and remotely manage and troubleshoot individual devices in Intune. This article lists all remote actions available in Intune and links to those procedures. |
-| [Use TeamViewer to remotely administer Intune devices](https://learn.microsoft.com/en-us/intune/device-management/tools/teamviewer-legacy) | Configure TeamViewer within Intune, and learn how to remotely administer a device. |
+| [Take remote action on devices](https://learn.microsoft.com/en-us/intune/device-management/actions/) | Learn how to drill down and remotely manage and troubleshoot individual devices in Intune. This article lists remote actions available in Intune and links to those procedures. |
+| [Use TeamViewer to remotely administer Intune devices](https://learn.microsoft.com/en-us/intune/device-management/tools/teamviewer-legacy) | Configure TeamViewer in Intune, and learn how to remotely administer a device. |
 | [Use security tasks to view threats and vulnerabilities](https://learn.microsoft.com/en-us/intune/device-security/microsoft-defender/remediate-vulnerabilities) | Use Intune to remediate endpoint weakness identified by Microsoft Defender for Endpoint. Before you can work with security tasks, you must integrate Microsoft Defender for Endpoint with Intune. |
 
 ## Step 10: Help employees and students
 
-The resources in this section are in the Microsoft Intune User Help documentation. This documentation is meant for employees, students, and other Intune-licensed device users who are enrolling a personal or company-provided device. Documentation links are available throughout the Intune Company Portal app and point to information about:
+The resources in this section are in the Microsoft Intune User Help documentation. This documentation is meant for employees, students, and other Intune-licensed device users who are enrolling a personal or company-provided device. You can find documentation links throughout the Intune Company Portal app that point to information about:
 
 - Enrollment methods, with walkthroughs of how to enroll
 - Company Portal settings and features
@@ -156,9 +156,9 @@ Make your organization's operating system requirements and device password requi
 | Task | Detail |
 | --- | --- |
 | [Install Intune Company Portal app for Windows](https://learn.microsoft.com/en-us/intune/user-help/company-portal/) | Learn where to get the Company Portal app and how to sign in. |
-| [Update Company Portal app](https://learn.microsoft.com/en-us/intune/user-help/company-portal/update-app) | This article describes how to install the latest version of Company Portal and how to turn on automatic app updates. |
-| [Enroll a device](https://learn.microsoft.com/en-us/intune/user-help/enrollment/enroll-windows) | This article describes how to enroll personal devices running Windows. |
-| [Unenroll a device](https://learn.microsoft.com/en-us/intune/user-help/unenrollment/unenroll-windows) | This article describes how to unenroll a device from Intune and delete the stored cache and logs for Company Portal. |
+| [Update Company Portal app](https://learn.microsoft.com/en-us/intune/user-help/company-portal/update-app) | Learn how to install the latest version of Company Portal and how to turn on automatic app updates. |
+| [Enroll a device](https://learn.microsoft.com/en-us/intune/user-help/enrollment/enroll-windows) | Learn how to enroll personal devices running Windows. |
+| [Unenroll a device](https://learn.microsoft.com/en-us/intune/user-help/unenrollment/unenroll-windows) | Learn how to unenroll a device from Intune and delete the stored cache and logs for Company Portal. |
 
 ## Next steps
 
