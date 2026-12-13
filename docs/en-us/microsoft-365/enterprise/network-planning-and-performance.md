@@ -22,7 +22,7 @@ For Microsoft 365 network planning guidance, see the [Networking roadmap for Mic
 
 **[Prepare your organization's network for Microsoft Teams](https://learn.microsoft.com/en-us/microsoftteams/prepare-network)**: Use these articles to optimize your network for Teams.
 
-**[Tune Skype for Business Online performance](https://learn.microsoft.com/en-us/microsoft-365/enterprise/tune-skype-for-business-online-performance?view=o365-worldwide)**: Use these articles to fine tune Skype for Business Online performance.
+**[Tune Skype for Business Online performance](https://learn.microsoft.com/en-us/microsoft-365/enterprise/index)**: Use these articles to fine tune Skype for Business Online performance.
 
 **[Tune SharePoint performance](https://learn.microsoft.com/en-us/microsoft-365/enterprise/tune-sharepoint-online-performance?view=o365-worldwide)**: Use these articles to fine tune SharePoint performance.
 

@@ -189,7 +189,7 @@ If you have a new account and are setting up your first subscription, use the gu
 
 - [Set up Microsoft 365 Business Basic](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/setup-business-basic?view=o365-worldwide)
 - [Set up Microsoft 365 Business Standard](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/setup-business-standard?view=o365-worldwide)
-- [Set up Microsoft Defender for Business](https://learn.microsoft.com/en-us/microsoft-365/security/defender-business/mdb-setup-configuration?view=o365-worldwide)
+- [Set up Microsoft Defender for Business](https://learn.microsoft.com/en-us/defender-business/mdb-setup-configuration)
 - [Set up Microsoft 365 Apps for business](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/setup-apps-for-business?view=o365-worldwide)
 
 If you already have a subscription and are adding a new subscription, you can move users to it. To learn how, see [Move users to a different subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/move-users-different-subscription?view=o365-worldwide).

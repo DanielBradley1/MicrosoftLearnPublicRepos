@@ -188,7 +188,7 @@ A holistic approach to enhanced security should include consideration of the fol
 
 - Improvements can be addressed incrementally as described in the [Incremental optimization](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-network-connectivity-principles?view=o365-worldwide#BKMK_IncOpt) section. Some optimization techniques might offer better cost/benefit ratios depending on your network architecture, and you should choose optimizations that make the most sense for your organization.
 
-For more information on Microsoft 365 security and compliance, see the articles [Microsoft 365 security](https://learn.microsoft.com/en-us/microsoft-365/security/?view=o365-worldwide) and [Microsoft Purview](https://learn.microsoft.com/en-us/microsoft-365/compliance/?view=o365-worldwide).
+For more information on Microsoft 365 security and compliance, see [Microsoft 365 security](https://learn.microsoft.com/en-us/security/index) and [Microsoft Purview](https://learn.microsoft.com/en-us/purview/index).
 
 ## Incremental optimization
 

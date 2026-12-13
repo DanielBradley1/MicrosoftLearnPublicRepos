@@ -21,9 +21,9 @@ This article provides an overview of advanced security and compliance solutions 
 - Security Admin
 - Compliance Admin
 
-## Microsoft Defender for Microsoft 365 Plan 2
+## Microsoft Defender for Office 365 Plan 2
 
-Microsoft Defender for Microsoft 365 Plan 2 is a comprehensive security solution included in the Microsoft 365 A5 license for education. It builds on the foundational protections of Plan 1 by adding advanced investigation, response, automation, and simulation capabilities, making it ideal for educational institutions that need to defend against sophisticated threats across email and collaboration platforms.
+Microsoft Defender for Office 365 Plan 2 is a comprehensive security solution included in the Microsoft 365 A5 license for education. It builds on the foundational protections of Plan 1 by adding advanced investigation, response, automation, and simulation capabilities, making it ideal for educational institutions that need to defend against sophisticated threats across email and collaboration platforms.
 
 **What does Plan 2 include?**
 
@@ -67,7 +67,7 @@ Defender for Endpoint Plan 2 provides enterprise-grade endpoint detection and re
 | Threat and vulnerability management | Identifies and prioritizes vulnerabilities across devices |
 | Attack surface reduction | Controls device behavior to reduce exposure \(for example, blocking macros, USB restrictions\) |
 | Automated investigation and remediation | Uses AI to investigate alerts and take remediation actions automatically |
-| Integration with Microsoft 365 Defender | Correlates endpoint data with email, identity, and cloud app signals for unified protection |
+| Integration with Microsoft Defender XDR | Correlates endpoint data with email, identity, and cloud app signals for unified protection |
 | Device inventory and exposure scoring | Provides visibility into all devices and their risk posture |
 
 **Benefits in education:**

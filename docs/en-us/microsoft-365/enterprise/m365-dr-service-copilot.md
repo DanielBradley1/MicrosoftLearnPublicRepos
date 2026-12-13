@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/microsoft-365/enterprise/m365-dr-service-copilot?view=o365-worldwide -->
-<!-- Sitemap-Last-Modified: 2026-10-08 -->
+<!-- Sitemap-Last-Modified: 2026-12-11 -->
 
 # Data Residency for Microsoft 365 Copilot \(including Cowork\)
 
@@ -15,9 +15,11 @@ This page is related to the [Location of Customer Data at Rest for Core Online S
 
 ## Microsoft 365 Copilot Cowork
 
-Microsoft 365 Copilot Cowork provides a commitment to store content of interactions \(prompts and responses\) at rest when a [*Tenant*](https://learn.microsoft.com/en-us/microsoft-365/enterprise/m365-dr-key-terms-definitions?view=o365-worldwide#table-12-key-terms-and-definitions) has a [*Default Geography*](https://learn.microsoft.com/en-us/microsoft-365/enterprise/m365-dr-key-terms-definitions?view=o365-worldwide#table-12-key-terms-and-definitions) in the following countries/regions:
+Microsoft 365 Copilot Cowork stores content of interactions \(prompts and responses\) at rest within the *Tenant's* *Default Geography* when that *Default Geography* is one of the following countries/regions:
 
-> Australia, Brazil, Canada, France, Germany, India, Japan, Norway, South Africa, South Korea, Sweden, Switzerland, United Arab Emirates, United Kingdom, and United States
+> Australia, Brazil, Canada, France, Germany, India, Japan, Norway, South Africa, South Korea, Sweden, Switzerland, United Arab Emirates, United Kingdom, and United States.
+
+For *Tenants* with any other *Default Geography* in the *European Union \(EU\)* or *European Free Trade Association \(EFTA\)*, content of interactions is stored at rest within the *EU Data Boundary*. For all other *Tenants*, content of interactions is stored at rest in locations determined by Microsoft's business needs.
 
 Note
 

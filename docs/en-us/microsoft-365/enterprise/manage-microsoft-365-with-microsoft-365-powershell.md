@@ -30,6 +30,6 @@ Select from the following topics to learn how to use PowerShell to manage Micros
 - [**Delegated Access Permissions \(DAP\) partners**](https://learn.microsoft.com/en-us/microsoft-365/enterprise/manage-microsoft-365-with-windows-powershell-for-delegated-access-permissions-dap-p?view=o365-worldwide)
 
   Start here if you want to use Syndication and Cloud Solution Provider \(CSP\) partners to manage your Microsoft 365 customer tenants.
-- [**Skype for Business Online**](https://learn.microsoft.com/en-us/microsoft-365/enterprise/manage-skype-for-business-online-with-microsoft-365-powershell?view=o365-worldwide)
+- [**Skype for Business Online**](https://learn.microsoft.com/en-us/microsoftteams/teams-powershell-managing-teams)
 
   Start here to manage Skype for Business Online.

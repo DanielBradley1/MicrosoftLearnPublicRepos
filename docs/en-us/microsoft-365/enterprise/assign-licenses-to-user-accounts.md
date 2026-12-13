@@ -35,7 +35,7 @@ For more information, see [group-based licensing in Microsoft Entra ID](https://
 
 With the appropriate set of user accounts that have been assigned licenses, you're now ready to:
 
-- [Implement security](https://learn.microsoft.com/en-us/microsoft-365/security/office-365-security/defender-for-office-365)
+- [Implement security](https://learn.microsoft.com/en-us/defender-office-365/mdo-about)
 - [Deploy client software, such as Microsoft 365 Apps](https://learn.microsoft.com/en-us/DeployOffice/deployment-guide-microsoft-365-apps)
 - [Set up device management](https://learn.microsoft.com/en-us/microsoft-365/enterprise/device-management-roadmap-microsoft-365?view=o365-worldwide)
 - [Configure services and applications](https://learn.microsoft.com/en-us/microsoft-365/enterprise/configure-services-and-applications?view=o365-worldwide)

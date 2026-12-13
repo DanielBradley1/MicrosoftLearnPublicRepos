@@ -19,7 +19,7 @@ This solution is the first step to build out the Microsoft 365 Zero Trust deploy
 
 ![The Microsoft 365 Zero Trust deployment stack.](https://learn.microsoft.com/en-us/microsoft-365/media/deploy-identity-solution-overview/zero-trust-deployment-stack.png?view=o365-worldwide)
 
-For more information, see the [Microsoft 365 Zero Trust deployment plan](https://learn.microsoft.com/en-us/microsoft-365/security/microsoft-365-zero-trust).
+For more information, see the [Microsoft 365 Zero Trust deployment plan](https://learn.microsoft.com/en-us/security/zero-trust/microsoft-365-zero-trust).
 
 ## What's in this solution
 

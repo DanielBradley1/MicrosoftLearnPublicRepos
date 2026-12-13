@@ -31,4 +31,4 @@ Note
 
 There are some additional steps for password writeback beyond the check box in Microsoft Entra Connect. For more information, see [How-to: configure password writeback](https://learn.microsoft.com/en-us/azure/active-directory/authentication/howto-sspr-writeback).
 
-If you also want to manage domain-joined Windows 10 devices, see [Enable domain-joined Windows 10 devices to be managed by Microsoft 365 Business Premium](https://learn.microsoft.com/en-us/microsoft-365/business-premium/m365bp-manage-windows-devices?view=o365-worldwide) to set up a Microsoft Entra hybrid join.
+If you also want to manage domain-joined Windows 10 devices, see [Enable domain-joined Windows 10 devices to be managed by Microsoft 365 Business Premium](https://learn.microsoft.com/en-us/microsoft-365/admin/security-and-compliance/m365bp-devices-enrollment?view=o365-worldwide) to set up a Microsoft Entra hybrid join.

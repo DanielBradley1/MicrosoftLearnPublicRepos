@@ -44,7 +44,7 @@ Here's the server running Microsoft Entra Connect polling the Contoso AD DS fore
 
 ## Conditional Access policies for Zero Trust identity and device access
 
-Contoso created a set of Microsoft Entra ID and Intune [Conditional Access policies](https://learn.microsoft.com/en-us/microsoft-365/security/office-365-security/zero-trust-identity-device-access-policies-common?view=o365-worldwide) for three protection levels:
+Contoso created a set of Microsoft Entra ID and Intune [Conditional Access policies](https://learn.microsoft.com/en-us/security/zero-trust/zero-trust-identity-device-access-policies-common) for three protection levels:
 
 - *Starting point* protections apply to all user accounts.
 - *Enterprise* protections apply to senior leadership and executive staff.

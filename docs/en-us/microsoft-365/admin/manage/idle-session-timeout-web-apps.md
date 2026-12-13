@@ -26,7 +26,7 @@ Note
 
 If you set up idle session timeout policies for [Outlook web app](https://support.microsoft.com/topic/description-of-the-activity-based-authentication-timeout-for-owa-in-office-365-0c101e1b-020e-69c1-a0b0-26532d60c0a4) and [SharePoint](https://learn.microsoft.com/en-us/sharepoint/sign-out-inactive-users), turning on idle session timeout in the Microsoft 365 admin center overrides the Outlook web app and SharePoint settings.
 
-Idle session timeout is one of the many security measures in Microsoft 365. To learn about other security tasks in Microsoft 365, see [Top security tasks in Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/security/top-security-tasks-for-remote-work?view=o365-worldwide).
+Idle session timeout is one of the many security measures in Microsoft 365. To learn about other security tasks in Microsoft 365, see [Top security tasks in Microsoft 365](https://learn.microsoft.com/en-us/security/zero-trust/microsoft-365-zero-trust).
 
 ## What users see
 

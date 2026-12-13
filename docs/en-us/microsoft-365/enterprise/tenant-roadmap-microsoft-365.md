@@ -22,9 +22,9 @@ To plan for your tenant implementation:
 - [Understand subscriptions, licenses, and Microsoft Entra tenants](https://learn.microsoft.com/en-us/microsoft-365/enterprise/subscriptions-licenses-accounts-and-tenants-for-microsoft-cloud-offerings?view=o365-worldwide)
 - [Understand how to use third-party SSL certificates](https://learn.microsoft.com/en-us/microsoft-365/enterprise/plan-for-third-party-ssl-certificates?view=o365-worldwide)
 - [Understand the ways a Microsoft 365 tenant is integrated with Microsoft Entra services](https://learn.microsoft.com/en-us/microsoft-365/enterprise/integrated-apps-and-azure-ads?view=o365-worldwide)
-- [Plan for client app support](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-client-support-certificate-based-authentication?view=o365-worldwide)
+- [Plan for client app support](https://learn.microsoft.com/en-us/microsoft-365/enterprise/deploy-identity-solution-overview?view=o365-worldwide)
 - [Determine how to use hybrid modern authentication](https://learn.microsoft.com/en-us/microsoft-365/enterprise/hybrid-modern-auth-overview?view=o365-worldwide)
-- [Plan for Office 2007 and Office 2010 upgrades](https://learn.microsoft.com/en-us/microsoft-365/enterprise/plan-upgrade-previous-versions-office?view=o365-worldwide)
+- [Plan for Office 2007 and Office 2010 upgrades](https://learn.microsoft.com/en-us/microsoft-365/enterprise/index)
 - [Understand tenant isolation](https://learn.microsoft.com/en-us/compliance/assurance/assurance-microsoft-365-isolation-controls#tenant-isolation)
 
 ### Deploy

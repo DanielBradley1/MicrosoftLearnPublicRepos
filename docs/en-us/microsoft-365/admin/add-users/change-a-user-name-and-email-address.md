@@ -17,7 +17,7 @@ You must have an appropriate role, such as [user administrator](https://learn.mi
 
 ## Watch: Change a user's email address, display name, or email alias
 
-Check out this video and others on our [YouTube channel](https://go.microsoft.com/fwlink/?linkid=2198016). If you found this video helpful, check out the [complete training series for small businesses and people who are new to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/business-video/?view=o365-worldwide).
+Check out this video and others on our [YouTube channel](https://go.microsoft.com/fwlink/?linkid=2198016). If you found this video helpful, check out the [complete training series for small businesses and people who are new to Microsoft 365](https://go.microsoft.com/fwlink/?linkid=2197659).
 
 <iframe src="https://learn-video.azurefd.net/vod/player?id=7b58656a-67db-457a-aa90-5c93334d4d28" allowfullscreen="true" data-linktype="external" frameborder="0"></iframe>
 
@@ -65,7 +65,7 @@ For more information on adding an email alias, see [Add another email alias for 
 
 ### "A parameter cannot be found that matches parameter name 'EmailAddresses"
 
-If you get the error message "A parameter cannot be found that matches parameter name 'EmailAddresses'", it means that it's taking a bit longer to finish setting up your tenant, or your custom domain if you recently added one. The setup process can take up to four hours. Wait a while so the setup process has time to finish, and then try again. If the problem persists, contact [support](https://learn.microsoft.com/en-us/microsoft-365/business-video/get-help-support?view=o365-worldwide) and ask them to do a full sync for you.
+If you get the error message "A parameter cannot be found that matches parameter name 'EmailAddresses'", it means that it's taking a bit longer to finish setting up your tenant, or your custom domain if you recently added one. The setup process can take up to four hours. Wait a while so the setup process has time to finish, and then try again. If the problem persists, contact [support](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support?view=o365-worldwide) and ask them to do a full sync for you.
 
 ### "We're sorry, the user couldn't be edited. Review the user information and try again"
 

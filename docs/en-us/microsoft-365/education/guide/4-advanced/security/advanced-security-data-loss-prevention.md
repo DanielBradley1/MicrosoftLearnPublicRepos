@@ -23,7 +23,7 @@ Data loss prevention \(DLP\) is a critical component of a comprehensive security
 
 ## Purview EndPoint Data Loss Prevention \(DLP\)
 
-Microsoft Endpoint Data Loss Prevention \(Endpoint DLP\) is a feature included in the Microsoft 365 A5 for education license. It extends traditional DLP capabilities to Windows 10 and 11 endpoints, allowing educational institutions to monitor and protect sensitive data directly on devices used by students, faculty, and staff.
+Microsoft Endpoint Data Loss Prevention \(Endpoint DLP\) is a feature included in the Microsoft 365 A5 for education license. Endpoint DLP extends data protection to supported Windows 10, Windows 11, macOS, and Windows Server devices, allowing educational institutions to monitor and protect sensitive data directly on devices used by students, faculty, and staff.
 
 **What is Endpoint DLP?**
 

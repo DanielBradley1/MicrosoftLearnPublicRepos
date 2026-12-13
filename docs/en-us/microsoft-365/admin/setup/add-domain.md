@@ -229,7 +229,7 @@ To learn about your options for contacting support, see [Get support for Microso
 - [Domain Connect](https://www.domainconnect.org/).
 - [Connect your domain by adding DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/create-dns-records-at-any-dns-hosting-provider?view=o365-worldwide).
 - [Buy a domain name in Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/buy-a-domain-name?view=o365-worldwide).
-- [Change nameservers to set up Microsoft 365 with any registrar](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/change-nameservers-at-any-domain-registrar?view=o365-worldwide).
+- [Change nameservers to set up Microsoft 365 with any registrar](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/create-dns-records-at-any-dns-hosting-provider?view=o365-worldwide).
 - [Add or replace your onmicrosoft.com fallback domain in Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/add-or-replace-your-onmicrosoftcom-domain?view=o365-worldwide).
 - [Small business help & learning](https://go.microsoft.com/fwlink/?linkid=2224585).
 - [Microsoft 365 small business help](https://go.microsoft.com/fwlink/?linkid=2197659).

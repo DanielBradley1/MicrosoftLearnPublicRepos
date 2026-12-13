@@ -33,10 +33,10 @@ Based on your assessment, get started managing your devices with:
 
 ## Identity and device access recommendations
 
-Microsoft provides a set of recommendations for [identity and device access](https://learn.microsoft.com/en-us/microsoft-365/security/office-365-security/zero-trust-identity-device-access-policies-overview?view=o365-worldwide) to ensure a secure and productive workforce. For device access, use the recommendations and settings in these articles:
+Microsoft provides a set of recommendations for [identity and device access](https://learn.microsoft.com/en-us/security/zero-trust/zero-trust-identity-device-access-policies-overview) to ensure a secure and productive workforce. For device access, use the recommendations and settings in these articles:
 
-- [Prerequisites](https://learn.microsoft.com/en-us/microsoft-365/security/office-365-security/zero-trust-identity-device-access-policies-prereq?view=o365-worldwide)
-- [Common identity and device access policies](https://learn.microsoft.com/en-us/microsoft-365/security/office-365-security/zero-trust-identity-device-access-policies-common?view=o365-worldwide)
+- [Prerequisites](https://learn.microsoft.com/en-us/security/zero-trust/zero-trust-identity-device-access-policies-prerequisite)
+- [Common identity and device access policies](https://learn.microsoft.com/en-us/security/zero-trust/zero-trust-identity-device-access-policies-common)
 
 ## How Contoso did device management for Microsoft 365
 

@@ -17,7 +17,7 @@ If a former employee is blocked from signing into your organization's Microsoft 
 
   Inactive mailboxes can't receive email and aren't displayed in your organization's shared address book or other lists.
 
-  To learn how to place a hold on a mailbox, see [Manage inactive mailboxes in Exchange Online](https://learn.microsoft.com/en-us/microsoft-365/compliance/create-and-manage-inactive-mailboxes?view=o365-worldwide).
+  To learn how to place a hold on a mailbox, see [Manage inactive mailboxes in Exchange Online](https://learn.microsoft.com/en-us/purview/create-and-manage-inactive-mailboxes).
 
 **OR**
 

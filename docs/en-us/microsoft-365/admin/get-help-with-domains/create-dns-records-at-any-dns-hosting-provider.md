@@ -56,7 +56,7 @@ Important
 
 Before you begin, add users and set up mailboxes in Microsoft 365 for all email users on your domain. Add users before updating an MX record for Microsoft 365 to ensure that email continues to work without interruption as the email moves from the previous email provider to Microsoft 365.
 
-When you update your domain's MX record, all new email for anyone who uses your domain is sent to Microsoft 365. Any existing email stays at your previous email host, unless you decide to [migrate email and contacts to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/migrate-email-and-contacts-admin?view=o365-worldwide).
+When you update your domain's MX record, all new email for anyone who uses your domain is sent to Microsoft 365. Any existing email stays at your previous email host, unless you decide to [migrate email and contacts to Microsoft 365](https://support.microsoft.com/office/365-2c37f0b7-2915-423c-b35e-9e03267f23dc).
 
 To add the DNS records needed for Microsoft 365 email services, select the tab based on your registrar's support for **Domain Connect**:
 
@@ -306,8 +306,8 @@ Sender Policy Framework, better known as SPF, helps prevent email spam. SPF is d
 
 Although SPF is designed to help prevent spoofing, some spoofing techniques bypass SPF. To protect against these threats, after setting up the SPF record, also set up DomainKeys Identified Mail \(DKIM\) and Domain-based Message Authentication, Reporting, and Conformance \(DMARC\) for Microsoft 365. For more information on DKIM and DMARC, see the following two articles:
 
-- [Use DKIM to validate outbound email sent from your domain in Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/security/office-365-security/email-authentication-dkim-configure?view=o365-worldwide).
-- [Use DMARC to validate email in Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/security/office-365-security/email-authentication-dmarc-configure?view=o365-worldwide).
+- [Use DKIM to validate outbound email sent from your domain in Microsoft 365](https://learn.microsoft.com/en-us/defender-office-365/email-authentication-dkim-configure).
+- [Use DMARC to validate email in Microsoft 365](https://learn.microsoft.com/en-us/defender-office-365/email-authentication-dmarc-configure).
 
 To set up DKIM for use with Microsoft 365 email services, see [Add an MX record and DNS records for email \(Outlook, Exchange Online\)](#add-an-mx-record-and-dns-records-for-email-outlook-exchange-online) in this article.
 
@@ -421,6 +421,6 @@ To learn about your options for contacting support, see [Get support for Microso
 - [Help and learning for small business](https://go.microsoft.com/fwlink/?linkid=2224585).
 - [Domains FAQ](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/domains-faq).
 - [Add a domain to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/add-domain?view=o365-worldwide).
-- [Change nameservers to set up Microsoft 365 with any domain registrar](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/change-nameservers-at-any-domain-registrar?view=o365-worldwide).
+- [Change nameservers to set up Microsoft 365 with any domain registrar](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/create-dns-records-at-any-dns-hosting-provider?view=o365-worldwide).
 - [Find and fix issues after adding your domain or DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/find-and-fix-issues?view=o365-worldwide) \(article\).
 - [Manage domains](https://learn.microsoft.com/en-us/admin) \(link page\).

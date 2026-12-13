@@ -9,7 +9,7 @@ Before you remove a license, you *must* remove all holds for the user. For more 
 
 If the mailbox needs to be accessed by authorized people who have been granted eDiscovery permissions for compliance or legal reasons, it must be assigned an Exchange Online Plan 2 license \(or an Exchange Online Plan 1 license with an Exchange Online Archiving add-on license\) so that a hold can be applied to the mailbox before it's deleted. After the user account is deleted, any Exchange Online license associated with the user account will be available to assign to a new user.
 
-When you remove a license, that user's data is held for 30 days. You can [access](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/get-access-to-and-back-up-a-former-user-s-data?view=o365-worldwide) the data, or [restore](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/restore-user?view=o365-worldwide) the account if need be.
+When you remove a license, that user's data is held for 30 days. You can [access](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/remove-former-employee-step-4?view=o365-worldwide) the data, or [restore](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/restore-user?view=o365-worldwide) the account if need be.
 
 After 30 days, the user's content \(except for documents stored in SharePoint\) is permanently deleted from Microsoft 365 and can't be recovered.
 

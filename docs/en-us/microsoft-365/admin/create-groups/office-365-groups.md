@@ -92,7 +92,7 @@ The following limits apply to Microsoft 365 Groups:
 | **File storage** | 1 TB + 10 GB per subscribed user, plus any additional storage purchased. You can purchase an unlimited amount of extra storage. |
 | **Group Mailbox size** | 50 GB |
 
-Managing your Microsoft 365 groups is more effective when you have actionable information about group usage. The Microsoft 365 admin center has a reporting tool that lets you see storage use, how many active groups you have, and how users are using the groups. For more information, see [Microsoft 365 Reports in the admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/office-365-groups?view=o365-worldwide).
+Managing your Microsoft 365 groups is more effective when you have actionable information about group usage. The Microsoft 365 admin center has a reporting tool that lets you see storage use, how many active groups you have, and how users are using the groups. For more information, see [Microsoft 365 Reports in the admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/office-365-groups-ww?view=o365-worldwide).
 
 ## Sensitivity labels for Microsoft 365 Groups
 
@@ -104,7 +104,7 @@ You can create sensitivity labels that the users in your organization can set wh
 
 For example, you can create a label called *Highly Confidential* and specify that any group created with this label is private and doesn't allow guests. When users in your organization select this label during group creation, the group is set to private and group members aren't allowed to add guests to the group.
 
-For information about creating, managing, and using sensitivity labels, see [Use sensitivity labels to protect content in Microsoft Teams, Microsoft 365 groups, and SharePoint sites](https://learn.microsoft.com/en-us/microsoft-365/compliance/sensitivity-labels-teams-groups-sites?view=o365-worldwide).
+For information about creating, managing, and using sensitivity labels, see [Use sensitivity labels to protect content in Microsoft Teams, Microsoft 365 groups, and SharePoint sites](https://learn.microsoft.com/en-us/purview/sensitivity-labels-teams-groups-sites).
 
 ## Microsoft 365 plans that include Microsoft 365 Groups
 

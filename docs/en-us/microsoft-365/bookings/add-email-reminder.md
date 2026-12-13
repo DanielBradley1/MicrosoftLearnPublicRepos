@@ -9,8 +9,8 @@ Follow-up emails and reminders are essential for maintaining effective communica
 
 In your meeting type form, follow these steps to set up email reminders:
 
-1. Navigate to **Advanced Settings**.
-2. Select **Advanced Settings** and scroll down to locate **Email Reminders**.
+1. Navigate to **Advanced options**.
+2. Select **Advanced options** and scroll down to locate **Email Reminders**.
 3. Select **Add an email reminder** to open the email reminder configuration form.
 4. Set the time frame for sending the reminder email, ranging from a 15-minute interval to two weeks before the meeting.
 5. Add a customized message in the email body, insert a link, and format the email body to your preference.

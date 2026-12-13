@@ -128,7 +128,7 @@ If you canceled your subscription and didn't [move users to a different subscrip
 
 ### Offboard devices from Microsoft Defender for Business \(optional\)
 
-If you canceled your subscription, you can offboard devices, such as computers, phones, and tablets, that were onboarded to Microsoft Defender for Business or Microsoft 365 Business Premium. For more information, see [Offboard a device from Microsoft Defender for Business](https://learn.microsoft.com/en-us/microsoft-365/security/defender-business/mdb-offboard-devices?view=o365-worldwide).
+If you canceled your subscription, you can offboard devices, such as computers, phones, and tablets, that were onboarded to Microsoft Defender for Business or Microsoft 365 Business Premium. For more information, see [Offboard a device from Microsoft Defender for Business](https://learn.microsoft.com/en-us/defender-business/mdb-offboard-devices).
 
 ### Close your account \(optional\)
 

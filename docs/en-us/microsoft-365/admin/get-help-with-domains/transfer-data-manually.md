@@ -13,7 +13,7 @@ Use this guide in the following scenarios:
 
 The instructions in this article are only applicable in these scenarios. Don't use the instructions for other scenarios, for example, when the Switch plans wizard is available. When the Switch plans wizard is available, use it to transfer data between two Microsoft 365 accounts instead of the manual method. For example:
 
-- [Changing your subscription plan](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/switch-to-a-different-plan?view=o365-worldwide) and can use the Switch plans wizard.
+- [Changing your subscription plan](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/upgrade-to-different-plan?view=o365-worldwide) and can use the Switch plans wizard.
 - Transferring to a new subscription plan in the same subscription family even when the Switch plans wizard doesn't work.
 
 Caution

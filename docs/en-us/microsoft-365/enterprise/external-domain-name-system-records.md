@@ -21,7 +21,7 @@ The following sections are organized by service in Microsoft 365.
 
 The TXT record is needed to prove that you own the domain and is required for all customers.
 
-The CNAME record is only required for customers using [Microsoft 365 operated by 21Vianet](https://learn.microsoft.com/en-us/microsoft-365/admin/services-in-china/services-in-china). It ensures that Microsoft 365 can direct workstations to authenticate with the appropriate identity platform.
+The CNAME record is only required for customers using [Microsoft 365 operated by 21Vianet](https://learn.microsoft.com/en-us/office365/servicedescriptions/office-365-platform-service-description/microsoft-365-operated-by-21vianet). It ensures that Microsoft 365 can direct workstations to authenticate with the appropriate identity platform.
 
 | DNS record | Purpose | Value to use | Applies to |
 | --- | --- | --- | --- |
@@ -66,7 +66,7 @@ These DNS records apply only to tenants in Teams-only mode, for hybrid tenants, 
 
 Important
 
-SPF is designed to help prevent spoofing, but there are spoofing techniques that SPF cannot protect against. In order to protect against these, once you have set up SPF, you should also configure DKIM and DMARC for Microsoft 365. To get started, see [Use DKIM to validate outbound email sent from your domain in Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/security/office-365-security/email-authentication-dkim-configure?view=o365-worldwide). Next, see [Use DMARC to validate email in Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/security/office-365-security/email-authentication-dmarc-configure?view=o365-worldwide).
+SPF is designed to help prevent spoofing, but there are spoofing techniques that SPF cannot protect against. In order to protect against these, once you have set up SPF, you should also configure DKIM and DMARC for Microsoft 365. To get started, see [Use DKIM to validate outbound email sent from your domain in Microsoft 365](https://learn.microsoft.com/en-us/defender-office-365/email-authentication-dkim-configure). Next, see [Use DMARC to validate email in Microsoft 365](https://learn.microsoft.com/en-us/defender-office-365/email-authentication-dmarc-configure).
 
 SPF records are TXT records that help to prevent other people from using your domain to send spam or other malicious email. Sender policy framework \(SPF\) records work by identifying the servers that are authorized to send email from your domain.
 
@@ -89,7 +89,7 @@ For scenarios where you're not just using Exchange Online email for Microsoft 36
 
 Note
 
-If you have a complicated scenario that includes, for example, edge email servers for managing email traffic across your firewall, you'll have a more detailed SPF record to set up. For more information, see [Set up SPF records in Microsoft 365 to help prevent spoofing](https://learn.microsoft.com/en-us/microsoft-365/security/office-365-security/email-authentication-spf-configure?view=o365-worldwide).
+If you have a complicated scenario that includes, for example, edge email servers for managing email traffic across your firewall, you'll have a more detailed SPF record to set up. For more information, see [Set up SPF records in Microsoft 365 to help prevent spoofing](https://learn.microsoft.com/en-us/defender-office-365/email-authentication-spf-configure).
 
 | Number | If you're using... | Purpose | Add these includes |
 | --- | --- | --- | --- |
@@ -143,4 +143,4 @@ TXT Name @
 Values: v=spf1 include:spf.protection.outlook.com include:mail.contoso.com -all
 ```
 
-These are some common examples that can help you adapt your existing SPF record when you add your domain to Microsoft 365 for email. If you have a complicated scenario that includes, for example, edge email servers for managing email traffic across your firewall, you have a more detailed SPF record to set up. Learn how: [Set up SPF records in Microsoft 365 to help prevent spoofing](https://learn.microsoft.com/en-us/microsoft-365/security/office-365-security/email-authentication-spf-configure?view=o365-worldwide).
+These are some common examples that can help you adapt your existing SPF record when you add your domain to Microsoft 365 for email. If you have a complicated scenario that includes, for example, edge email servers for managing email traffic across your firewall, you have a more detailed SPF record to set up. Learn how: [Set up SPF records in Microsoft 365 to help prevent spoofing](https://learn.microsoft.com/en-us/defender-office-365/email-authentication-spf-configure).

@@ -142,6 +142,6 @@ For more information, see [Manage volume licensing user roles](https://learn.mic
 - [Assign administrator roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/assign-admin-roles?view=o365-worldwide)
 - [Check administrator roles in your organization](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/assign-admin-roles#check-admin-roles-in-your-organization)
 - [Manage user authentication methods for Microsoft Entra multifactor authentication](https://learn.microsoft.com/en-us/entra/identity/authentication/howto-mfa-userdevicesettings)
-- [Microsoft Entra roles in the Microsoft 365 administrator center](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/azure-ad-roles-in-the-mac?view=o365-worldwide)
+- [Microsoft Entra roles in the Microsoft 365 administrator center](https://learn.microsoft.com/en-us/azure/active-directory/roles/permissions-reference#available-roles)
 - [Activity reports in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/activity-reports?view=o365-worldwide)
 - [Exchange Online administrator role](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-exchange-online-admin-role?view=o365-worldwide)

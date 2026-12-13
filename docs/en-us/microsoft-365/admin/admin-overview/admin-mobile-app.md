@@ -112,4 +112,4 @@ Once you've downloaded the admin mobile app, you can add users to get you starte
 
 ## Related content
 
-[Microsoft 365 for business training videos](https://learn.microsoft.com/en-us/microsoft-365/business-video/?view=o365-worldwide)
+[Microsoft 365 for business training videos](https://go.microsoft.com/fwlink/?linkid=2197659)

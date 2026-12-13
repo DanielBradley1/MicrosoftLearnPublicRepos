@@ -7,8 +7,8 @@ As your organization's administrator, you need a free Figma account before enabl
 
 To create your free Figma account:
 
-1. Visit [figma.com](https://www.figma.com/).
-2. Select **Get started for free**.
+1. Go to [figma.com](https://www.figma.com/).
+2. Select **Log in**.
 3. Select **No account? Create one** and set up an account with your district email address.
 4. Complete the personal information form with the responses that best fit your use case.
 5. Choose a starter team by selecting **Start for free**.

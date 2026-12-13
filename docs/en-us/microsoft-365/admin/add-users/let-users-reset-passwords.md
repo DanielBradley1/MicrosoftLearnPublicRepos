@@ -42,5 +42,5 @@ Check out this video and others on our [YouTube channel](https://go.microsoft.co
 ## Related content
 
 - [Set the password expiration policy for your organization](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/set-password-expiration-policy?view=o365-worldwide)
-- [Microsoft 365 Business training videos](https://learn.microsoft.com/en-us/microsoft-365/business-video/?view=o365-worldwide) \(link page\)
+- [Microsoft 365 Business training videos](https://go.microsoft.com/fwlink/?linkid=2197659) \(link page\)
 - [Microsoft Entra authentication documentation](https://learn.microsoft.com/en-us/entra/identity/authentication/)

@@ -38,7 +38,7 @@ Safe Documents helps prevent users from accidentally opening malicious files by:
 
 | Benefit | Impact |
 | --- | --- |
-| Student safety | Prevents students from opening malware-laden attachments or downloads |
+| Student safety | Helps protect students by scanning supported Office documents opened in Protected View or Application Guard and identifying potentially malicious files |
 | Faculty protection | Shields educators from phishing attempts embedded in Office files |
 | Simplified IT management | Reduces the need for endpoint installations while maintaining strong protection |
 | Compliance support | Helps meet FERPA, GDPR, and other data protection standards by reducing exposure to document-based threats |

@@ -49,7 +49,7 @@ When a user creates a new team, that user's PDL determines what PDL is assigned 
 
 For existing teams, if an administrator adds or modifies the PDL for the Microsoft 365 group that backs a team, that team's channel messaging data is added to a migration queue to be moved to the specified geo location.
 
-Changing the PDL of the Microsoft 365 group queues the Teams data to migrate to the chosen location. However, this doesn't migrate the SharePoint site or files associated with the Group automatically. You must move the site separately by following the procedures in [Move a SharePoint site to a different geo location](https://learn.microsoft.com/en-us/microsoft-365/enterprise/move-sharepoint-between-geo-locations). Be sure to do both steps to avoid Teams data and SharePoint data for one group in different locations.
+Changing the PDL of the Microsoft 365 group queues the Teams data to migrate to the chosen location. However, this doesn't migrate the SharePoint site or files associated with the Group automatically. You must move the site separately by following the procedures in [Move a SharePoint site to a different geo location](https://learn.microsoft.com/en-us/microsoft-365/enterprise/m365-dr-service-spo?view=o365-worldwide#move-a-sharepoint-site-or-sharepoint-embedded-container-site). Be sure to do both steps to avoid Teams data and SharePoint data for one group in different locations.
 
 To find the current location of a team's data, PDL, and the last movement timestamp for the group [connect to Teams PowerShell](https://learn.microsoft.com/en-us/powershell/module/teams/connect-microsoftteams) and run the following command:
 

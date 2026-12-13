@@ -15,7 +15,7 @@ No, but Message center is the primary way we communicate the timing of individua
 
 ## How can I see Message center posts in my language?
 
-Message center posts are written in English. You can control whether, by default, posts are shown in English or are automatically machine-translated to your preferred language. You can also select to machine-translate posts to any language we support. For more information, see [Language translation for Message center posts](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/language-translation-for-message-center-posts?view=o365-worldwide).
+Message center posts are written in English. You can control whether, by default, posts are shown in English or are automatically machine-translated to your preferred language. You can also select to machine-translate posts to any language we support. For more information, see [Language translation for Message center posts](https://learn.microsoft.com/en-us/microsoft-365/enterprise/view-service-health?view=o365-worldwide).
 
 ## Can I preview changes or features before they're rolled-out to my organization?
 

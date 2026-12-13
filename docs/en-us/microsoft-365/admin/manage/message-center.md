@@ -90,7 +90,7 @@ For more information about roles and permissions for Message center, see [Admin 
 
 ### Display messages in your preferred language
 
-We use machine translation to automatically display messages in your preferred language. Read [Language translation for Message center posts](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/language-translation-for-message-center-posts?view=o365-worldwide) for more information on how to set your language.
+We use machine translation to automatically display messages in your preferred language. Read [Language translation for Message center posts](https://learn.microsoft.com/en-us/microsoft-365/enterprise/view-service-health?view=o365-worldwide) for more information on how to set your language.
 
 Note
 
@@ -214,7 +214,7 @@ A lot of actionable information about changes to Microsoft 365 services arrives 
 
 ## Set language translation for Message center posts
 
-To learn how to set your language preferences to enable machine translation for Message center posts, see [Language translation for Message center posts](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/language-translation-for-message-center-posts?view=o365-worldwide).
+To learn how to set your language preferences to enable machine translation for Message center posts, see [Language translation for Message center posts](https://learn.microsoft.com/en-us/microsoft-365/enterprise/view-service-health?view=o365-worldwide).
 
 ## Work with service communications API in Microsoft Graph
 

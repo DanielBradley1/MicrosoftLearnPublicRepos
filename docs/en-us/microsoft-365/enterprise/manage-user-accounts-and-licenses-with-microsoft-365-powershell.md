@@ -28,7 +28,7 @@ For more information, see the following articles.
 - [Disable access to services](https://learn.microsoft.com/en-us/microsoft-365/enterprise/disable-access-to-services-with-microsoft-365-powershell?view=o365-worldwide)
 
   - [Disable access to Sway](https://learn.microsoft.com/en-us/microsoft-365/enterprise/disable-access-to-sway-with-microsoft-365-powershell?view=o365-worldwide)
-  - [Disable access to services while assigning user licenses](https://learn.microsoft.com/en-us/microsoft-365/enterprise/disable-access-to-services-while-assigning-user-licenses?view=o365-worldwide)
+  - [Disable access to services while assigning user licenses](https://learn.microsoft.com/en-us/microsoft-365/enterprise/assign-licenses-to-user-accounts-with-microsoft-365-powershell?view=o365-worldwide)
 
 - [Remove licenses from user accounts](https://learn.microsoft.com/en-us/microsoft-365/enterprise/remove-licenses-from-user-accounts-with-microsoft-365-powershell?view=o365-worldwide)
 

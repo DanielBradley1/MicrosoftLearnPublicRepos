@@ -239,7 +239,7 @@ Note
 
 You can't move inactive mailboxes that are preserved for compliance purposes \(for example, mailboxes on Litigation Hold\) by changing their **PreferredDataLocation** value. To move an inactive mailbox to a different *Geography*, do the following steps:
 
-1. Recover the inactive mailbox. For instructions, see [Recover an inactive mailbox](https://learn.microsoft.com/en-us/microsoft-365/compliance/recover-an-inactive-mailbox).
+1. Recover the inactive mailbox. For instructions, see [Recover an inactive mailbox](https://learn.microsoft.com/en-us/purview/recover-an-inactive-mailbox).
 2. Prevent the Managed Folder Assistant from processing the recovered mailbox by replacing <MailboxIdentity> with the name, alias, account, or email address of the mailbox and running the following command in [Exchange Online PowerShell](https://learn.microsoft.com/en-us/powershell/exchange/connect-to-exchange-online-powershell):
 
    ```powershell
@@ -248,7 +248,7 @@ You can't move inactive mailboxes that are preserved for compliance purposes \(f
 
 3. Assign an **Exchange Online Plan 2** license to the recovered mailbox. This step is required to place the mailbox back on Litigation Hold. For instructions, see [Assign licenses to users](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users).
 4. Configure the **PreferredDataLocation** value on the mailbox as described in the previous section.
-5. After you confirm the mailbox moves to the new geo location, place the recovered mailbox back on Litigation Hold. For instructions, see [Place a mailbox on Litigation Hold](https://learn.microsoft.com/en-us/microsoft-365/compliance/create-a-litigation-hold#place-a-mailbox-on-litigation-hold).
+5. After you confirm the mailbox moves to the new geo location, place the recovered mailbox back on Litigation Hold. For instructions, see [Place a mailbox on Litigation Hold](https://learn.microsoft.com/en-us/purview/ediscovery-create-a-litigation-hold#place-a-mailbox-on-litigation-hold).
 6. After verifying that the Litigation Hold is in place, allow the Managed Folder Assistant to process the mailbox again by replacing <MailboxIdentity> with the name, alias, account, or email address of the mailbox and running the following command in [Exchange Online PowerShell](https://learn.microsoft.com/en-us/powershell/exchange/connect-to-exchange-online-powershell):
 
    ```powershell
@@ -257,7 +257,7 @@ You can't move inactive mailboxes that are preserved for compliance purposes \(f
 
 7. Make the mailbox inactive again by removing the user account associated with the mailbox. For instructions, see [Delete a user from your organization](https://learn.microsoft.com/en-us/admin/add-users/delete-a-user). This step also releases the Exchange Online Plan 2 license for other uses.
 
-**Note**: When you move an inactive mailbox to a different geo location, you might affect content search results or the ability to search the mailbox from the former geo location. For more information, see [Searching and exporting content in Multi-Geo environments](https://learn.microsoft.com/en-us/microsoft-365/compliance/set-up-compliance-boundaries#searching-and-exporting-content-in-multi-geo-environments).
+**Note**: When you move an inactive mailbox to a different geo location, you might affect content search results or the ability to search the mailbox from the former geo location. For more information, see [Searching and exporting content in Multi-Geo environments](https://learn.microsoft.com/en-us/purview/ediscovery-set-up-compliance-boundaries#searching-and-exporting-content-in-multi-geo-environments).
 
 #### Create new cloud mailboxes in a specific *Geography* location
 

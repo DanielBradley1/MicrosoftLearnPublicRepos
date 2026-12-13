@@ -29,7 +29,7 @@ To deploy Microsoft 365 Enterprise on your own after completing your planning, t
 2. [Set up your identities](https://learn.microsoft.com/en-us/microsoft-365/enterprise/protect-your-global-administrator-accounts?view=o365-worldwide)
 
    Includes determining an identity model \(cloud-only or hybrid\), and for hybrid identity, setting up directory synchronization between your on-premises Active Directory Domain Services \(AD DS\) and your Microsoft 365 subscription.
-3. [Implement security](https://learn.microsoft.com/en-us/microsoft-365/security/office-365-security/defender-for-office-365-whats-new)
+3. [Implement security](https://learn.microsoft.com/en-us/defender-office-365/defender-for-office-365-whats-new)
 
    Includes configuring and rolling out basic and enhanced security, threat, and information protections for your tenant and identities in the first 30 days, 90 days, and beyond.
 4. [Deploy client software](https://learn.microsoft.com/en-us/DeployOffice/deployment-guide-microsoft-365-apps)

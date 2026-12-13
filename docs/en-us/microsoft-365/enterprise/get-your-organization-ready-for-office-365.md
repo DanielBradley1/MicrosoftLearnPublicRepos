@@ -22,12 +22,12 @@ To plan for Microsoft 365 on your own, step through the planning and design deci
   Includes planning for your network connections to the Internet, your Microsoft 365 identities, and integration with apps, on-premises, Azure, and other elements. Go to [Subscriptions, licenses, accounts, and tenants for Microsoft's cloud offerings](https://learn.microsoft.com/en-us/microsoft-365/enterprise/subscriptions-licenses-accounts-and-tenants-for-microsoft-cloud-offerings?view=o365-worldwide) for more information.
 - Support for your clients
 
-  Includes certificate-based authentication, mobile device management, authentication options, and inter-tenant collaboration. Go to [Certificate-based Authentication](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-client-support-certificate-based-authentication?view=o365-worldwide) for more information.
+  Includes certificate-based authentication, mobile device management, authentication options, and inter-tenant collaboration. Go to [Certificate-based Authentication](https://learn.microsoft.com/en-us/microsoft-365/enterprise/deploy-identity-solution-overview?view=o365-worldwide) for more information.
 - Support for hybrid modern authentication
 
   Includes planning for modern authentication when using hybrid configurations of key Microsoft 365 productivity apps. Go to [Hybrid modern authentication overview and prerequisites](https://learn.microsoft.com/en-us/microsoft-365/enterprise/hybrid-modern-auth-overview?view=o365-worldwide) for more information.
 - Older Office clients and servers
 
-  Includes migration information for Office 2007 and Office 2010 client and server products. Go to [Plan your upgrade](https://learn.microsoft.com/en-us/microsoft-365/enterprise/plan-upgrade-previous-versions-office?view=o365-worldwide) for more information.
+  Includes migration information for Office 2007 and Office 2010 client and server products. Go to [Plan your upgrade](https://learn.microsoft.com/en-us/microsoft-365/enterprise/index) for more information.
 
 You can also sign in to your Microsoft 365 subscription and use the [Setup guides for Microsoft 365 and Office 365 services](https://learn.microsoft.com/en-us/microsoft-365/enterprise/setup-guides-for-microsoft-365?view=o365-worldwide).

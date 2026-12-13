@@ -225,7 +225,7 @@ Submit a case in the admin center > [Help & Support](https://go.microsoft.com/fw
 ## Related content
 
 [Download volume licensing products](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/download-vl-products?view=o365-worldwide) \(article\)  
-[Online service activation for Open programs FAQ](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/online-service-activation-faq?view=o365-worldwide) \(article\)  
+[Online service activation for Open programs FAQ](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/online-service-activation-open-programs?view=o365-worldwide) \(article\)  
 [Volume Activation Management Tool \(VAMT\) Technical Reference](https://learn.microsoft.com/en-us/windows/deployment/volume-activation/volume-activation-management-tool) \(article\)  
 [Tools to manage volume activation of Office](https://learn.microsoft.com/en-us/deployoffice/vlactivation/tools-to-manage-volume-activation-of-office) \(article\)  
 [Volume Activation for Windows](https://learn.microsoft.com/en-us/windows/deployment/volume-activation/volume-activation-windows-10) \(article\)

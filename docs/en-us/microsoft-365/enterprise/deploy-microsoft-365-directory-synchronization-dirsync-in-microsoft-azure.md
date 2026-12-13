@@ -43,7 +43,7 @@ There are two major steps when you deploy this solution:
 
    Configuring Microsoft Entra Connect requires the credentials \(user name and password\) of a Microsoft Entra administrator account and an AD DS enterprise administrator account. Microsoft Entra Connect runs immediately and on an ongoing basis to synchronize the on-premises AD DS forest to Microsoft 365.
 
-Before you deploy this solution in production, you can use the instructions in [The simulated enterprise base configuration](https://learn.microsoft.com/en-us/microsoft-365/enterprise/simulated-ent-base-configuration-microsoft-365-enterprise?view=o365-worldwide) to set up this configuration as a proof of concept, for demonstrations, or for experimentation.
+Before you deploy this solution in production, you can use the instructions in [The simulated enterprise base configuration](https://learn.microsoft.com/en-us/microsoft-365/enterprise/index) to set up this configuration as a proof of concept, for demonstrations, or for experimentation.
 
 Important
 

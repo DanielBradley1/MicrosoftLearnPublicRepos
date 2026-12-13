@@ -24,11 +24,11 @@ This article outlines the key components of the advanced security capabilities f
 
 ## Microsoft Defender for Cloud Apps
 
-**What is Microsoft Defender for Cloud Apps?**
+#### What is Microsoft Defender for Cloud Apps
 
 Microsoft Defender for Cloud Apps \(formerly Microsoft Cloud App Security\) is a cloud access security broker \(CASB\) that provides deep visibility, strong data controls, and enhanced threat protection for cloud applications. In education, it helps institutions secure cloud usage across students, faculty, and staff whether apps are sanctioned or not.
 
-**Key capabilities for education:**
+#### Key capabilities for education
 
 | Capability | Description |
 | --- | --- |
@@ -40,14 +40,14 @@ Microsoft Defender for Cloud Apps \(formerly Microsoft Cloud App Security\) is a
 | Compliance monitoring | Ensures adherence to FERPA, COPPA, and other education-specific regulations by flagging risky or noncompliant apps |
 | Policy enforcement | Enables real-time session control and conditional access via Microsoft Entra ID \(formerly Azure AD\), Intune, and Microsoft Defender for Endpoint |
 
-**Strategic benefits for education institutions:**
+#### Strategic benefits for education institutions
 
 - Secure shadow IT: Gain visibility into unsanctioned apps used by students and staff, and take action to block or govern them
 - Protect sensitive data: Prevent data leaks of student records, research, and intellectual property
 - Simplify compliance: Automate monitoring and enforcement of FERPA, GDPR, and HIPAA requirements
 - Unify security stack: Integrates natively with Microsoft 365 A5, replacing fragmented third-party tools
 
-**Deployment and integration:**
+#### Deployment and integration
 
 Defender for Cloud Apps integrates with:
 

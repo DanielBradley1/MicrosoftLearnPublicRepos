@@ -10,7 +10,7 @@ Use these resources to deploy modern desktops:
 - [Windows 11 deployment](https://learn.microsoft.com/en-us/windows/deployment/)
 - [Deploy Microsoft 365 Apps](https://learn.microsoft.com/en-us/deployoffice/deployment-guide-microsoft-365-apps)
 - [Microsoft Intune](https://learn.microsoft.com/en-us/intune/fundamentals/planning-guide)
-- [Identity and device access policies](https://learn.microsoft.com/en-us/microsoft-365/security/office-365-security/zero-trust-identity-device-access-policies-overview?view=o365-worldwide)
+- [Identity and device access policies](https://learn.microsoft.com/en-us/security/zero-trust/zero-trust-identity-device-access-policies-overview)
 
 You can also view the [Desktop Deployment series videos from Microsoft Mechanics](https://www.aka.ms/watchhowtoshift).
 

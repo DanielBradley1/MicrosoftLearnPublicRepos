@@ -49,7 +49,7 @@ To remove users in the Microsoft Entra admin center, see [remove a guest and res
 
 ## Related content
 
-- [Block guests from a specific group](https://learn.microsoft.com/en-us/microsoft-365/solutions/per-group-guest-access)
+- [Block guests from a specific group](https://learn.microsoft.com/en-us/previous-versions/microsoft-365/solutions/per-group-guest-access)
 - [Manage group membership in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/add-or-remove-members-from-groups?view=o365-worldwide)
 - [Microsoft Entra access reviews](https://learn.microsoft.com/en-us/azure/active-directory/active-directory-azure-ad-controls-perform-access-review)
 - [Update-MgUser](https://learn.microsoft.com/en-us/powershell/module/microsoft.graph.users/update-mguser)

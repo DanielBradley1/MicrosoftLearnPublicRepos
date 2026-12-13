@@ -163,5 +163,5 @@ Creating your support case online before you phone support is faster, because yo
 
 ## Related content
 
-[Product keys Frequently Asked Questions](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/product-keys-faq?view=o365-worldwide) \(article\)  
+[Product keys Frequently Asked Questions](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/product-keys-for-vl?view=o365-worldwide) \(article\)  
 [Manage volume licensing user roles](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/manage-user-roles-vl?view=o365-worldwide) \(article\)

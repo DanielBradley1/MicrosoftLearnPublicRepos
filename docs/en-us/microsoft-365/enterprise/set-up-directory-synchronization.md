@@ -23,7 +23,7 @@ Microsoft Entra Connect runs on an on-premises server and synchronizes your AD D
 
   Microsoft Entra ID refers the client computer requesting authentication to another identity provider.
 
-See [Hybrid identities](https://learn.microsoft.com/en-us/microsoft-365/enterprise/plan-for-directory-synchronization?view=o365-worldwide) for more information.
+See [Hybrid identities](https://learn.microsoft.com/en-us/microsoft-365/enterprise/prepare-for-directory-synchronization?view=o365-worldwide) for more information.
 
 ## 1. Review prerequisites for Microsoft Entra Connect
 

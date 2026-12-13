@@ -58,7 +58,7 @@ Users can also download SharePoint Online documents from the SharePoint team sit
 
 ## Next steps
 
-If you're not going to [reassign the unused licenses to other users](https://learn.microsoft.com/en-us/microsoft-365/managed-desktop/get-started/assign-licenses?view=o365-worldwide), consider [removing the licenses from your subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/buy-licenses?view=o365-worldwide) so that you're not paying for more licenses than you need.
+If you're not going to [reassign the unused licenses to other users](https://learn.microsoft.com/en-us/managed-desktop/get-started/assign-licenses), consider [removing the licenses from your subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/buy-licenses?view=o365-worldwide) so that you're not paying for more licenses than you need.
 
 ## Related content
 

@@ -25,7 +25,7 @@ Check out this video and others on our [YouTube channel](https://go.microsoft.co
 
 <iframe src="https://learn-video.azurefd.net/vod/player?id=6abab91d-a375-496c-8a7e-f10bded3b389" allowfullscreen="true" data-linktype="external" frameborder="0"></iframe>
 
-If you found this video helpful, check out the [complete training series for small businesses and those new to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/business-video/?view=o365-worldwide).
+If you found this video helpful, check out the [complete training series for small businesses and those new to Microsoft 365](https://go.microsoft.com/fwlink/?linkid=2197659).
 
 ## Steps: Reset a business password for a user
 
@@ -67,7 +67,7 @@ If you forgot your password and can't sign in, take one of the following steps:
 
 - Ask your administrator to reset your password for you.
 - Make sure you've provided alternate contact information, including a mobile phone number.
-- Or [call Microsoft Support](https://learn.microsoft.com/en-us/microsoft-365/business-video/get-help-support?view=o365-worldwide).
+- Or [call Microsoft Support](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support?view=o365-worldwide).
 
 ## Reset passwords for up to 40 users at the same time
 

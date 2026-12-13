@@ -3,7 +3,7 @@
 
 # Remove a domain from Microsoft 365
 
-You can remove a domain from Microsoft 365 when you want to [add it to a different subscription plan](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/switch-to-a-different-plan?view=o365-worldwide), transfer users to another domain, or [cancel your subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/cancel-your-subscription?view=o365-worldwide).
+You can remove a domain from Microsoft 365 when you want to [add it to a different subscription plan](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/upgrade-to-different-plan?view=o365-worldwide), transfer users to another domain, or [cancel your subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/cancel-your-subscription?view=o365-worldwide).
 
 ## Before you begin
 
@@ -105,7 +105,7 @@ To remove a custom domain from Microsoft 365, select the tab based on where your
 If your domain currently points to Microsoft 365 nameservers \(NS\), follow the steps in this section to properly move the domain to new NS and service providers.
 
 1. Update your DNS records at both Microsoft 365 and your new NS provider to point to your new provider's services. For example, point your MX record to your new email provider at both Microsoft 365 and your new NS provider. For more information on changing your DNS records at Microsoft 365, see [Change DNS records to set up Microsoft 365 with any domain registrar](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/add-domain?view=o365-worldwide). For more information on changing your DNS records at your new NS provider, see your new NS provider's documentation.
-2. Once you update the DNS records at both Microsoft 365 and your new NS provider, change your NS records at your registrar to point to your new NS provider instead of Microsoft 365. For more information, see [Add a custom domain to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/change-nameservers-at-any-domain-registrar?view=o365-worldwide).
+2. Once you update the DNS records at both Microsoft 365 and your new NS provider, change your NS records at your registrar to point to your new NS provider instead of Microsoft 365. For more information, see [Add a custom domain to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/create-dns-records-at-any-dns-hosting-provider?view=o365-worldwide).
 
    Tip
 
@@ -154,13 +154,13 @@ If you have hundreds or thousands of users, use PowerShell to query for all user
 
 [**Check the Domains FAQ**](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/domains-faq?view=o365-worldwide) if you don't find what you're looking for.
 
-If the process isn't working, you might need to manually remove your domain. For assistance with manually removing your domain, [contact support](https://learn.microsoft.com/en-us/microsoft-365/business-video/get-help-support?view=o365-worldwide).
+If the process isn't working, you might need to manually remove your domain. For assistance with manually removing your domain, [contact support](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support?view=o365-worldwide).
 
 Note
 
 You can't remove [**.onmicrosoft.com**](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/domains-faq?view=o365-worldwide) domains from your account. When you remove a domain, user accounts revert to the default **.onmicrosoft.com** address as the primary SMTP/UserprincipalName.
 
-If the process isn't working, you might need to manually remove your domain. For assistance with manually removing your domain, [contact support](https://learn.microsoft.com/en-us/microsoft-365/business-video/get-help-support?view=o365-21vianet&preserve-view=true).
+If the process isn't working, you might need to manually remove your domain. For assistance with manually removing your domain, [contact support](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support?view=o365-21vianet&preserve-view=true).
 
 Note
 
@@ -180,5 +180,5 @@ To learn about your options for contacting support, see [Get support for Microso
 ## Related content
 
 - [Domains FAQ](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/domains-faq?view=o365-worldwide).
-- [Switch to a different Microsoft 365 for business plan](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/switch-to-a-different-plan?view=o365-worldwide).
+- [Switch to a different Microsoft 365 for business plan](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/upgrade-to-different-plan?view=o365-worldwide).
 - [Cancel your subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/cancel-your-subscription?view=o365-worldwide).

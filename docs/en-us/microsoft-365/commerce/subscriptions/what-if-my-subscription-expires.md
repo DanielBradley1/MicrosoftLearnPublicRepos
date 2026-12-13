@@ -37,7 +37,7 @@ If a subscription is deleted, adding a new subscription of the same type doesn't
 
 Note
 
-**What is "customer data"?** Customer data, as defined in the [Microsoft Services Agreement](https://www.microsoft.com/servicesagreement), refers to all data, including all text, sound, or image files that are provided to Microsoft by, or on behalf of, the customer through the customer's use of Microsoft 365 services. To learn more about the protection of customer data, see [Get started with the Microsoft Service Trust Portal](https://learn.microsoft.com/en-us/microsoft-365/compliance/get-started-with-service-trust-portal?view=o365-worldwide).
+**What is "customer data"?** Customer data, as defined in the [Microsoft Services Agreement](https://www.microsoft.com/servicesagreement), refers to all data, including all text, sound, or image files that are provided to Microsoft by, or on behalf of, the customer through the customer's use of Microsoft 365 services. To learn more about the protection of customer data, see [Get started with the Microsoft Service Trust Portal](https://learn.microsoft.com/en-us/purview/get-started-with-service-trust-portal).
 
 The number of days a subscription stays in each lifecycle status is different, depending on whether you bought the subscription directly from Microsoft, or through an Enterprise agreement, a Cloud Solution Provider \(CSP\), or Volume Licensing \(VL\). For more information, see [Lengths of time a subscription spends in each lifecycle status](#lengths-of-time-a-subscription-spends-in-each-lifecycle-status), later in this article. The following table explains what you can expect for each lifecycle status when a paid Microsoft 365 for business subscription ends.
 

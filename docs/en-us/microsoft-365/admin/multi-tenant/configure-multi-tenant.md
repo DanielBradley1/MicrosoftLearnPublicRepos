@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/microsoft-365/admin/multi-tenant/configure-multi-tenant?view=o365-worldwide -->
-<!-- Sitemap-Last-Modified: 2026-11-09 -->
+<!-- Sitemap-Last-Modified: 2026-11-10 -->
 
 # Manage configurations across multiple tenants in the Microsoft 365 admin center
 
@@ -232,7 +232,7 @@ Use **Deployment results** from the Configuration management or **Tenants** expe
 
 ## Related content
 
-- [Manage agents across multiple tenants in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/agent-multi-tenant)
+- [Manage agents across multiple tenants in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-multi-tenant)
 - [Manage agents across multiple tenants in Microsoft Agent 365](https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-multi-tenant)
 - [Configuration management in Microsoft Entra Tenant Governance](https://learn.microsoft.com/en-us/entra/id-governance/tenant-governance/configuration-management)
 - [Microsoft Entra built-in roles](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference)

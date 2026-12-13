@@ -9,7 +9,7 @@ The following ways help you understand how the quota calculation works, best pra
 
 ## Proactive approach to keep group mailbox size in check
 
-You can create retention policies to ensure older email from groups are removed automatically upon reaching the specified time limit. For more information, on steps to create retention policy for Microsoft 365 Group, see [Create and configure retention policies](https://learn.microsoft.com/en-us/microsoft-365/compliance/create-retention-policies). The retention policies take longer work cycle to clean up the data, hence must be applied during the creation of a group mailbox. The retention policies can't be used as tool to immediately flush or remove the data from a group mailbox.
+You can create retention policies to ensure older email from groups are removed automatically upon reaching the specified time limit. For more information, on steps to create retention policy for Microsoft 365 Group, see [Create and configure retention policies](https://learn.microsoft.com/en-us/purview/create-retention-policies). The retention policies take longer work cycle to clean up the data, hence must be applied during the creation of a group mailbox. The retention policies can't be used as tool to immediately flush or remove the data from a group mailbox.
 
 ## To monitor the group mailbox size:
 
@@ -56,4 +56,4 @@ Or, you can use PowerShell:
    1. Disable the connector if not used.
    2. Wait for the messages to be cleared by default in 90 days.
 
-5. If there's no special folder occupying the group mailbox size, [apply the group mailbox retention policy,](https://learn.microsoft.com/en-us/microsoft-365/compliance/create-retention-policies) and wait for retention policy to clean up the emails from group mailbox.
+5. If there's no special folder occupying the group mailbox size, [apply the group mailbox retention policy,](https://learn.microsoft.com/en-us/purview/create-retention-policies) and wait for retention policy to clean up the emails from group mailbox.

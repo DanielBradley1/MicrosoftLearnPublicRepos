@@ -66,5 +66,5 @@ Risk-based multifactor authentication ensures that when our system detects suspi
 - [Set password expiration policy for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/set-password-expiration-policy?view=o365-worldwide)
 - [Reset passwords](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/reset-passwords?view=o365-worldwide)
 - [Let users reset their own passwords](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/let-users-reset-passwords?view=o365-worldwide)
-- [Resend a user's password - Admin Help](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/resend-user-password?view=o365-worldwide)
+- [Resend a user's password - Admin Help](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/reset-passwords?view=o365-worldwide)
 - [Small business help & learning](https://go.microsoft.com/fwlink/?linkid=2224585)

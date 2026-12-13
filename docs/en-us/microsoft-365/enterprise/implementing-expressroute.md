@@ -171,7 +171,7 @@ Your implementation plan should encompass both the technical details of configur
 - Plan for bandwidth, security, high availability, and fail over.
 - Design inbound and outbound routing, including proper routing path optimizations for different locations
 - Decide how far ExpressRoute routes will be advertised into your network and what is the mechanism for clients to select Internet or ExpressRoute path; for example, direct routing or application proxy.
-- Plan DNS record changes, including [Sender Policy Framework](https://learn.microsoft.com/en-us/microsoft-365/security/office-365-security/email-authentication-spf-configure?view=o365-worldwide) entries.
+- Plan DNS record changes, including [Sender Policy Framework](https://learn.microsoft.com/en-us/defender-office-365/email-authentication-spf-configure) entries.
 - Plan NAT strategy including outbound and inbound source NAT.
 
 ### Plan your routing with both internet and ExpressRoute network paths

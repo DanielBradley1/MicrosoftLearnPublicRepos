@@ -21,7 +21,7 @@ When you delete a user, the account becomes inactive for approximately 30 days. 
 
 <iframe src="https://learn-video.azurefd.net/vod/player?id=f1196f82-611c-41c8-8cc1-98e70f591d5d" allowfullscreen="true" data-linktype="external" frameborder="0"></iframe>
 
-If you found this video helpful, check out the [complete training series for small businesses and those new to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/business-video/?view=o365-worldwide).
+If you found this video helpful, check out the [complete training series for small businesses and those new to Microsoft 365](https://go.microsoft.com/fwlink/?linkid=2197659).
 
 ## Does your organization use Active Directory?
 

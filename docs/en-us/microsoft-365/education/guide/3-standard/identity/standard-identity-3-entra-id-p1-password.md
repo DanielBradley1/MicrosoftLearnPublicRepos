@@ -43,14 +43,14 @@ This solution leverages **Self-Service Password Reset \(SSPR\)** in Microsoft En
 | --- | --- |
 | Self-Service Password Writeback | Users reset passwords in the cloud; changes sync to on-premises AD DS. |
 | Zero-Delay Feedback | Users are notified instantly if their new password doesn’t meet policy requirements. |
-| Admin-Initiated Resets | Admins can reset passwords in Microsoft Entra ID and have them written back to AD DS. |
+| Admin-Initiated Resets | Administrator-initiated password resets performed through the Microsoft Entra admin center can be written back to on-premises AD DS. |
 | No Inbound Firewall Rules | Uses Azure Service Bus relay over outbound port 443, simplifying deployment. |
 | Multi-Domain Support | Supports side-by-side deployment for different user groups or disconnected domains. |
 
 **Prerequisites:**
 
 - Licensing: Requires Microsoft Entra ID P1, P2, or Microsoft 365 Business Premium. Not supported in Microsoft 365 Basic or Standard.
-- Permissions: Requires Authentication Policy Administrator role to configure.
+- Permissions: Requires Hybrid Identity Administrator role to configure.
 - Tools: Microsoft Entra Connect or Entra Connect Cloud Sync must be configured for password writeback.
 
 **Setup steps:**

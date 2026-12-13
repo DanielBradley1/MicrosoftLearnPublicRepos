@@ -23,7 +23,7 @@ Microsoft 365 Local - run productivity and collaboration solutions on Azure Loca
 
 If you have a paid subscription to Microsoft 365, you also have a free Microsoft Entra subscription. You can use Microsoft Entra ID to create and manage user and group accounts. To activate this subscription, you have to complete a one-time registration. Afterward, you can access Microsoft Entra ID from your Microsoft 365 admin center.
 
-For instructions to register your free Microsoft Entra subscription, see [use your free Microsoft Entra subscription](https://learn.microsoft.com/en-us/microsoft-365/compliance/use-your-free-azure-ad-subscription-in-office-365?view=o365-worldwide). Don't go directly to azure.microsoft.com to sign up because you'll get a trial or paid subscription to Microsoft Azure that is separate from your free Microsoft Entra subscription with Microsoft 365.
+For instructions to register your free Microsoft Entra subscription, see [use your free Microsoft Entra subscription](https://learn.microsoft.com/en-us/purview/use-your-free-azure-ad-subscription-in-office-365). Don't go directly to azure.microsoft.com to sign up because you'll get a trial or paid subscription to Microsoft Azure that is separate from your free Microsoft Entra subscription with Microsoft 365.
 
 With the free subscription you can synchronize with on-premises directories, set up single sign-on, and synchronize with many SaaS applications, such as Salesforce, Dropbox, and many more.
 

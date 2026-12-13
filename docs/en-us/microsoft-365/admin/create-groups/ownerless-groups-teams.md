@@ -171,4 +171,4 @@ To find details about changes to the ownerless group policy, search for the **Up
 
 - [Overview of Microsoft 365 Groups for administrators](https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/office-365-groups?view=o365-worldwide)
 - [Compare types of groups in Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/compare-groups?view=o365-worldwide)
-- [Search the audit log in the Microsoft Purview portal](https://learn.microsoft.com/en-us/microsoft-365/compliance/search-the-audit-log-in-security-and-compliance)
+- [Search the audit log in the Microsoft Purview portal](https://learn.microsoft.com/en-us/purview/audit-log-search)

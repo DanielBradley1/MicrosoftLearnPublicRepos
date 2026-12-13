@@ -129,7 +129,7 @@ If you purchased Azure and Microsoft 365 subscriptions separately and want to ac
 
 [Microsoft cloud for enterprise architects illustrations](https://learn.microsoft.com/en-us/previous-versions/microsoft-365/solutions/cloud-architecture-models)
 
-[Architectural models for SharePoint, Exchange, Skype for Business, and Lync](https://learn.microsoft.com/en-us/microsoft-365/enterprise/architectural-models-for-sharepoint-exchange-skype-for-business-and-lync?view=o365-worldwide)
+[Architectural models for SharePoint, Exchange, Skype for Business, and Lync](https://learn.microsoft.com/en-us/microsoft-365/enterprise/index)
 
 [Hybrid solutions](https://learn.microsoft.com/en-us/microsoft-365/enterprise/hybrid-solutions?view=o365-worldwide)
 

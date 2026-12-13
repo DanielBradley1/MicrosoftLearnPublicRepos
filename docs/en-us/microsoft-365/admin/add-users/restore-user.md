@@ -5,7 +5,7 @@
 
 When you restore a user account within 30 days of deleting it, the account and all associated data are restored. The user can sign in with their same work or school account. Their mailbox is fully restored.
 
-To find out how much time remains to restore a specific user account, [contact support](https://learn.microsoft.com/en-us/microsoft-365/business-video/get-help-support?view=o365-worldwide).
+To find out how much time remains to restore a specific user account, [contact support](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support?view=o365-worldwide).
 
 Tip
 
