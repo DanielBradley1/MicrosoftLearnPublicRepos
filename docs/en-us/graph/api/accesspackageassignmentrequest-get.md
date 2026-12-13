@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/accesspackageassignmentrequest-get?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-07-23 -->
+<!-- Sitemap-Last-Modified: 2026-11-24 -->
 
 # Get accessPackageAssignmentRequest
 
@@ -69,112 +69,21 @@ Don't supply a request body for this method.
 
 If successful, this method returns a `200 OK` response code and the requested [accessPackageAssignmentRequest](https://learn.microsoft.com/en-us/graph/api/resources/accesspackageassignmentrequest?view=graph-rest-1.0) object in the response body.
 
+Detailed **resourceRoleRiskAnalysisResults** are included only when the signed-in user's object ID matches the request's stored requestor, subject to normal authorization, tenant feature availability, licensing, and available analysis data. An administrator who submitted the request can qualify as its stored requestor, but administrator or approver status alone doesn't enable detail inclusion through this method. Application permission to read the request doesn't guarantee access to detailed results.
+
+Approvers should use [filterByCurrentUser](https://learn.microsoft.com/en-us/graph/api/accesspackageassignmentrequest-filterbycurrentuser?view=graph-rest-1.0) with `on='approver'` to retrieve details through the approver view. A filter or expansion doesn't override the caller and read-path checks. Missing, empty, reduced, or withheld results don't establish that access is free of separation-of-duties \(SoD\) conflicts.
+
 ## Examples
 
-### Request
+### Example 1: Get an assignment request
 
-- [HTTP](#tabpanel_1_http)
-- [C#](#tabpanel_1_csharp)
-- [Go](#tabpanel_1_go)
-- [Java](#tabpanel_1_java)
-- [JavaScript](#tabpanel_1_javascript)
-- [PHP](#tabpanel_1_php)
-- [PowerShell](#tabpanel_1_powershell)
-- [Python](#tabpanel_1_python)
+#### Request
 
 ```msgraph
 GET https://graph.microsoft.com/v1.0/identityGovernance/entitlementManagement/assignmentRequests/{accessPackageAssignmentRequestId}
 ```
 
-```csharp
-
-// Code snippets are only available for the latest version. Current version is 5.x
-
-// To initialize your graphClient, see https://learn.microsoft.com/en-us/graph/sdks/create-client?from=snippets&tabs=csharp
-var result = await graphClient.IdentityGovernance.EntitlementManagement.AssignmentRequests["{accessPackageAssignmentRequest-id}"].GetAsync();
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```go
-
-
-// Code snippets are only available for the latest major version. Current major version is $v1.*
-
-// Dependencies
-import (
-	  "context"
-	  msgraphsdk "github.com/microsoftgraph/msgraph-sdk-go"
-	  //other-imports
-)
-
-
-// To initialize your graphClient, see https://learn.microsoft.com/en-us/graph/sdks/create-client?from=snippets&tabs=go
-assignmentRequests, err := graphClient.IdentityGovernance().EntitlementManagement().AssignmentRequests().ByAccessPackageAssignmentRequestId("accessPackageAssignmentRequest-id").Get(context.Background(), nil)
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```java
-
-// Code snippets are only available for the latest version. Current version is 6.x
-
-GraphServiceClient graphClient = new GraphServiceClient(requestAdapter);
-
-AccessPackageAssignmentRequest result = graphClient.identityGovernance().entitlementManagement().assignmentRequests().byAccessPackageAssignmentRequestId("{accessPackageAssignmentRequest-id}").get();
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```javascript
-
-const options = {
-	authProvider,
-};
-
-const client = Client.init(options);
-
-let accessPackageAssignmentRequest = await client.api('/identityGovernance/entitlementManagement/assignmentRequests/{accessPackageAssignmentRequestId}')
-	.get();
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```php
-
-<?php
-use Microsoft\Graph\GraphServiceClient;
-
-
-$graphServiceClient = new GraphServiceClient($tokenRequestContext, $scopes);
-
-
-$result = $graphServiceClient->identityGovernance()->entitlementManagement()->assignmentRequests()->byAccessPackageAssignmentRequestId('accessPackageAssignmentRequest-id')->get()->wait();
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```powershell
-
-Import-Module Microsoft.Graph.Identity.Governance
-
-Get-MgEntitlementManagementAssignmentRequest -AccessPackageAssignmentRequestId $accessPackageAssignmentRequestId
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```python
-
-# Code snippets are only available for the latest version. Current version is 1.x
-from msgraph import GraphServiceClient
-# To initialize your graph_client, see https://learn.microsoft.com/en-us/graph/sdks/create-client?from=snippets&tabs=python
-
-result = await graph_client.identity_governance.entitlement_management.assignment_requests.by_access_package_assignment_request_id('accessPackageAssignmentRequest-id').get()
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-### Response
+#### Response
 
 > **Note:** The response object shown here might be shortened for readability.
 
@@ -192,5 +101,67 @@ Content-Type: application/json
   "schedule": {
     "@odata.type": "microsoft.graph.entitlementManagementSchedule"
   }
+}
+```
+
+### Example 2: Get SoD results as the stored requestor
+
+The signed-in user is the request's stored requestor and satisfies the authorization and tenant requirements for detailed results. The service returns a single request object.
+
+#### Request
+
+```http
+GET https://graph.microsoft.com/v1.0/identityGovernance/entitlementManagement/assignmentRequests/e2332990-c64f-4596-ae27-fd394b2e9296
+```
+
+#### Response
+
+The response is shortened to show the relevant properties.
+
+```http
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+  "id": "e2332990-c64f-4596-ae27-fd394b2e9296",
+  "resourceRoleRiskAnalysisResults": [
+    {
+      "riskAnalysisResults": [
+        {
+          "externalReferenceUrl": null,
+          "violations": [
+            {
+              "description": "Role maintenance and role assignment permissions conflict.",
+              "level": "High"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+```
+
+### Example 3: Get a request with an empty SoD collection
+
+An eligible stored requestor can receive an empty collection when no results are stored. Empty results can also reflect withheld or reduced information and must not be interpreted as confirmation that there are no SoD conflicts.
+
+#### Request
+
+```http
+GET https://graph.microsoft.com/v1.0/identityGovernance/entitlementManagement/assignmentRequests/e2332990-c64f-4596-ae27-fd394b2e9296
+```
+
+#### Response
+
+The response is shortened to show the relevant properties.
+
+```http
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+  "id": "e2332990-c64f-4596-ae27-fd394b2e9296",
+  "resourceRoleRiskAnalysisResults": []
 }
 ```

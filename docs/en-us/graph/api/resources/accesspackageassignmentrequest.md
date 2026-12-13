@@ -26,15 +26,20 @@ In [Microsoft Entra Entitlement Management](https://learn.microsoft.com/en-us/gr
 | :--- | :--- | :--- |
 | answers | [accessPackageAnswer](https://learn.microsoft.com/en-us/graph/api/resources/accesspackageanswer?view=graph-rest-1.0) collection | Answers provided by the requestor to [accessPackageQuestions](https://learn.microsoft.com/en-us/graph/api/resources/accesspackagequestion?view=graph-rest-1.0) asked of them at the time of request. |
 | completedDateTime | DateTimeOffset | The date of the end of processing, either successful or failure, of a request. The Timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is `2014-01-01T00:00:00Z`. Read-only. |
-| customExtensionCalloutInstances | [customExtensionCalloutInstance](https://learn.microsoft.com/en-us/graph/api/resources/customextensioncalloutinstance?view=graph-rest-1.0) collection | Information about all the custom extension calls that were made during the access package assignment workflow. |
 | createdDateTime | DateTimeOffset | The Timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is `2014-01-01T00:00:00Z`. Read-only. Supports `$filter`. |
+| customExtensionCalloutInstances | [customExtensionCalloutInstance](https://learn.microsoft.com/en-us/graph/api/resources/customextensioncalloutinstance?view=graph-rest-1.0) collection | Information about all the custom extension calls that were made during the access package assignment workflow. |
 | id | String | Read-only. |
 | justification | String | The requestor's supplied justification. |
 | parameters | [accessPackageAssignmentRequestParameters](https://learn.microsoft.com/en-us/graph/api/resources/accesspackageassignmentrequestparameters?view=graph-rest-1.0) | Additional parameters that control how the request is processed, such as bypassing the approval requirement configured on the access package policy. |
 | requestType | accessPackageRequestType | The type of the request. The possible values are: `notSpecified`, `userAdd`, `userUpdate`, `userRemove`, `adminAdd`, `adminUpdate`, `adminRemove`, `systemAdd`, `systemUpdate`, `systemRemove`, `onBehalfAdd` \(not supported\), `unknownFutureValue`. Use the `Prefer: include-unknown-enum-members` request header to get the following values in this [evolvable enum](https://learn.microsoft.com/en-us/graph/best-practices-concept#handling-future-members-in-evolvable-enumerations): `approverRemove`. Requests from the user have a **requestType** of `userAdd`, `userUpdate`, or `userRemove`. This property can't be changed once set. |
+| resourceRoleRiskAnalysisResults | [resourceRoleRiskAnalysisResult](https://learn.microsoft.com/en-us/graph/api/resources/resourceroleriskanalysisresult?view=graph-rest-1.0) collection | The separation-of-duties \(SoD\) analysis results for this request, grouped by resource role. Read-only. Non-nullable. Detailed results are available only for eligible callers and read paths, as described below. |
 | schedule | [entitlementManagementSchedule](https://learn.microsoft.com/en-us/graph/api/resources/entitlementmanagementschedule?view=graph-rest-1.0) | The range of dates that access is to be assigned to the requestor. This property can't be changed once set, but a new schedule for an assignment can be included in another `userUpdate` or `adminUpdate` assignment request. |
 | state | accessPackageRequestState | The state of the request. The possible values are: `submitted`, `pendingApproval`, `delivering`, `delivered`, `deliveryFailed`, `denied`, `scheduled`, `canceled`, `partiallyDelivered`, `unknownFutureValue`. Read-only. Supports `$filter` \(`eq`\). |
 | status | String | More information on the request processing status. Read-only. |
+
+Detailed SoD results depend on normal authorization, tenant feature availability, licensing, and available analysis data. SAP Access Control is the current analysis provider. For [item reads](https://learn.microsoft.com/en-us/graph/api/accesspackageassignmentrequest-get?view=graph-rest-1.0), the signed-in user must match the request's stored requestor. The [filterByCurrentUser](https://learn.microsoft.com/en-us/graph/api/accesspackageassignmentrequest-filterbycurrentuser?view=graph-rest-1.0) function includes details only through its `approver`, `createdBy`, and `requestForOthers` views. General lists and other relationship views withhold details. Administrator status alone doesn't grant access to detailed results, and application permission to read the parent request doesn't guarantee access to those results.
+
+The service generates these values; don't supply them when creating or updating a request. Missing, empty, reduced, or withheld results don't establish that access is free of SoD conflicts.
 
 ## Relationships
 
@@ -55,6 +60,11 @@ The following JSON representation shows the resource type.
   "createdDateTime": "String (timestamp)",
   "id": "String (identifier)",
   "requestType": "String",
+  "resourceRoleRiskAnalysisResults": [
+    {
+      "@odata.type": "microsoft.graph.resourceRoleRiskAnalysisResult"
+    }
+  ],
   "justification": "String",
   "parameters": {"@odata.type": "microsoft.graph.accessPackageAssignmentRequestParameters"},
   "schedule": {

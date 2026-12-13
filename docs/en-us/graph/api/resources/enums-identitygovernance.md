@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/resources/enums-identitygovernance?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2026-11-13 -->
+<!-- Sitemap-Last-Modified: 2026-11-17 -->
 
 # Identity governance enum values
 
@@ -150,6 +150,7 @@ The **subjectType** enumeration is an evolvable enumeration marked with the `IsF
 | compliant |
 | nonCompliant |
 | unknownFutureValue |
+| warning |
 
 ### lifecyclePolicyEnforcementStatus values
 
