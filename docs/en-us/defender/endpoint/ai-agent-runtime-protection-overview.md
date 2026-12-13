@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-endpoint/ai-agent-runtime-protection-overview -->
-<!-- Sitemap-Last-Modified: 2026-11-11 -->
+<!-- Sitemap-Last-Modified: 2026-11-20 -->
 
 # AI agent runtime protection with Microsoft Defender for Endpoint \(Preview\)
 
@@ -94,6 +94,26 @@ Important
 During preview, Claude Code might continue processing a tool response even when AI agent runtime protection is configured in **Block** mode and Defender reports a post-tool-response block. This is a blocking limitation, not just an alert-reporting issue. On affected devices, the block alert doesn't mean that runtime protection prevented the agent from processing the detected content.
 
 Don't rely on the alert title alone to determine whether a tool response was blocked. Continue investigating the detection to assess whether the activity is malicious. Post-tool-response inspection occurs after the tool runs and can't undo actions the tool has already completed.
+
+### Claude Enterprise server-managed settings can prevent Defender hooks from loading
+
+If your organization uses Claude Enterprise server-managed settings, Claude Code can ignore the device-installed hooks that Defender uses for agent-native event inspection. By default, Claude Code uses the highest-priority managed settings source instead of merging managed sources. As a result, enabling runtime protection on the device alone doesn't ensure that the Defender hooks load.
+
+To allow the Defender hooks to load, have your Claude Enterprise administrator add `"managedSourcesBehavior": "merge"` to the existing Claude server-managed settings. Preserve your organization's other settings. The following JSON shows the property to add, not a replacement for your existing policy:
+
+```json
+{
+  "managedSourcesBehavior": "merge"
+}
+```
+
+Merging managed sources requires Claude Code version 2.1.242 or later. This configuration applies to Claude Code CLI and the **Code** tab in the Claude desktop app. For configuration and precedence details, see Anthropic's [How Claude Code combines managed sources](https://code.claude.com/docs/en/managed-settings#how-claude-code-combines-managed-sources).
+
+Important
+
+Merging affects other managed settings, not just Defender hooks. Review the lower-priority managed settings that your organization deploys and assess the effect on your security policies before enabling merging.
+
+After the updated settings take effect, run the [AI agent runtime protection demonstration](https://learn.microsoft.com/en-us/defender-endpoint/defender-endpoint-demonstration-ai-agent-runtime-protection) on a test device to verify detection.
 
 ## Investigation
 

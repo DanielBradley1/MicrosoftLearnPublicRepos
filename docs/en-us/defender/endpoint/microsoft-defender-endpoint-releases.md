@@ -17,6 +17,7 @@ This table includes supported releases for all supported platforms in the past s
 
 | OS | Build | Month released | Details | Learn more |
 | --- | --- | --- | --- | --- |
+| Android | 1.0.9603.0104 | Dec 2026 | - Build: 1.0.9603.0104  <br>- Release: Dec 9, 2026 | [Release details and updates](#android--dec-2026--platform-1096030104) |
 | macOS | 101.26102.0009 | December 2026 | - Release version: 20.126102.9.0  <br>- Engine version: 1.1.26100.9000  <br>- Signature version: 1.463.291.0 | [Release details and updates](#macos--december-2026--101261020009) |
 | Linux | 101.26102.0001 | December 2026 | - Release version: 30.126102.0001.0  <br>- Engine version: 1.1.26100.2000  <br>- Signature version: 1.461.37.0 | [Release details and updates](#linux--december-2026--101261020001) |
 | iOS | 1.1.83250101 | Nov 2026 | - Build: 1.1.83250101  <br>- Release: Nov 30, 2026 | [Release details and updates](#ios--nov-2026--platform-version-1183250101) |
@@ -1034,13 +1035,27 @@ Fixed in platform version 101.26052.0011 and later. FIPS-enabled RHEL 8/9 device
 
 See the full list of [Android UX improvements](https://learn.microsoft.com/en-us/defender-endpoint/android-new-ux).
 
+### Android \| Dec 2026 \| Platform: 1.0.9603.0104
+
+#### Release details
+
+| Platform version | Release Date |
+| --- | --- |
+| 1.0.9603.0104 | Dec 9, 2026 |
+
+#### Enhancements and features
+
+| Feature Area | Update Summary |
+| --- | --- |
+| Bug fix | 1. Fixed trusted Wi-Fi/certificate management when location permission is not granted.  <br>2. Fixed incorrect “device at risk” notifications for optional permissions.  <br>3. Fixed Wi-Fi details to show the current network \(SSID/BSSID\) when internet is unavailable.  <br>4. Fixed an issue that caused repeated sign-in prompts in Microsoft Defender on Android.  <br>5. Fixed an issue where malware scanning could remain stuck at 0%, preventing scan progress. |
+
 ### Android \| Nov 2026 \| Platform: 1.0.9511.0102
 
 #### Release details
 
 | Platform version | Release Date |
 | --- | --- |
-| Android | Nov 13, 2026 |
+| 1.0.9511.0102 | Nov 13, 2026 |
 
 #### Enhancements and features
 
@@ -1055,7 +1070,7 @@ See the full list of [Android UX improvements](https://learn.microsoft.com/en-us
 
 | Platform version | Release Date |
 | --- | --- |
-| Android | Oct 30, 2026 |
+| 1.0.9428.0102 | Oct 30, 2026 |
 
 #### Enhancements and features
 

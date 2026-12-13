@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-office-365/attack-simulation-training-faq -->
-<!-- Sitemap-Last-Modified: 2026-07-30 -->
+<!-- Sitemap-Last-Modified: 2026-11-03 -->
 
 # Attack simulation training deployment considerations and FAQ
 
@@ -274,15 +274,11 @@ A: Several options are available to target users:
 
 We find that campaigns assigned to Microsoft Entra groups are easier to manage.
 
-### Q: How many training modules are there?
-
-Currently, there are 94 built-in trainings on the [Training modules](https://learn.microsoft.com/en-us/defender-office-365/attack-simulation-training-training-modules) page.
-
 ### Q: How are languages used for experiences like training modules and notifications?
 
 Language behavior varies by experience:
 
-- **Training modules**: The browser locale settings are used. But once the training is assigned to a user, the language selection persists, and future trainings are assigned in that language.
+- **Training modules**: The Microsoft 365 account language setting in [My Account](https://myaccount.microsoft.com/personal-info), also used by the Microsoft Defender portal, determines the training language.
 - **End user notifications**: The mailbox locale/language settings are used.
 - **Simulation payloads**: The language selected by the admin during creation is used.
 - **Landing pages**: The Microsoft 365 account language settings are used. User can also change languages in the landing page.
@@ -310,10 +306,6 @@ A. No, although you might experience slowness if you launch many parallel simula
 A: Currently, there are 40+ localized payloads available in 29+ languages: English, Spanish, German, Japanese, French, Portuguese, Dutch, Italian, Swedish, Chinese \(Simplified\), Norwegian Bokmål, Polish, Russian, Finnish, Korean, Turkish, Hungarian, Hebrew, Thai, Arabic, Vietnamese, Slovak, Greek, Indonesian, Romanian, Slovenian, Croatian, Catalan, and Other. We determined that direct or machine translation of existing payloads to other languages leads to inaccuracies and decreased relevance.
 
 That being said, you can create your own payload in the language of your choice using the custom payload authoring experience. We also strongly recommend that you harvest existing payloads that were used to target users in a specific geography. In other words, let the attackers localize the content for you.
-
-### Q: How many training videos are available?
-
-A: Currently, there are more than 85 training modules available in the content library.
 
 ### Q: How can I switch to other languages for my admin portal and training experience?
 
