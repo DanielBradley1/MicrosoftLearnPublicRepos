@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/intune/whats-new/ -->
-<!-- Sitemap-Last-Modified: 2026-11-30 -->
+<!-- Sitemap-Last-Modified: 2026-12-08 -->
 
 # What's new in Microsoft Intune
 
@@ -25,6 +25,18 @@ For new information about Windows Autopilot solutions, see:
 - [Windows Autopilot: What's new](https://learn.microsoft.com/en-us/autopilot/whats-new)
 
 You can use RSS to be notified when this page is updated. For more information, see [How to use the docs](https://learn.microsoft.com/en-us/intune/fundamentals/use-docs#notifications).
+
+## Week of December 7, 2026
+
+### Advanced capabilities \(formerly "Microsoft Intune Suite"\)
+
+#### New Remote Help for Windows attended version available
+
+Remote Help for Windows version 5.2.1284.0 for attended support is now available. This release includes stability and user experience improvements.
+
+Applies to:
+
+- Windows
 
 ## Week of November 30, 2026
 

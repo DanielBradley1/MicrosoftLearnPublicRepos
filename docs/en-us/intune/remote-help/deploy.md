@@ -67,7 +67,7 @@ Attended support refers to sessions in which an end user participates and grants
 
 Directly download the latest version of Remote Help from Microsoft at [aka.ms/downloadremotehelp](https://aka.ms/downloadremotehelp).
 
-The most recent version of Remote Help is **5.2.1037.0**.
+The most recent version of Remote Help for Windows attended support is **5.2.1284.0**.
 
 #### Unattended support
 

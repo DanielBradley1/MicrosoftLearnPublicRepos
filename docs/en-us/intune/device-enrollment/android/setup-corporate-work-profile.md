@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/intune/device-enrollment/android/setup-corporate-work-profile -->
-<!-- Sitemap-Last-Modified: 2026-04-09 -->
+<!-- Sitemap-Last-Modified: 2026-11-16 -->
 
 # Set up Intune enrollment of Android Enterprise corporate-owned devices with work profile
 
@@ -32,7 +32,7 @@ Intune helps you deploy apps and settings to Android Enterprise corporate-owned 
 
 ![](https://learn.microsoft.com/en-us/intune/media/icons/16/tenant-administration.svg) **Tenant configuration requirements**
 
-> - [Set the mobile device management \(MDM\) authority to Microsoft Intune](https://learn.microsoft.com/en-us/intune/fundamentals/setup-mdm-authority). You only need to do this once, when you're first setting up Intune for mobile device management.
+> - [Set the mobile device management \(MDM\) authority to Microsoft Intune](https://learn.microsoft.com/en-us/intune/fundamentals/setup-mdm-authority). You only need to do this once, when you first set up Intune for mobile device management.
 > - [Connect your Intune tenant account to your Managed Google Play account](https://learn.microsoft.com/en-us/intune/device-enrollment/android/connect-managed-google-play).
 
 ## Set up Android Enterprise corporate-owned work profile device management
@@ -51,7 +51,7 @@ Optionally, [require Google Workspace authentication](https://learn.microsoft.co
 
 Note
 
-- Tokens for corporate-owned devices with a work profile will not expire automatically. If an admin decides to revoke a token, the profile associated with it will not be displayed in **Devices** > **By platform** > **Android** > **Device onboarding** > **Enrollment** > **Corporate-owned devices with work profile**. To see all profiles associated with both active and inactive tokens, click on **Filter** and check the boxes for both "Active" and "Inactive" policy states.
+- Tokens for corporate-owned devices with a work profile don't expire automatically. If an admin decides to revoke a token, the profile associated with it isn't displayed in **Devices** > **By platform** > **Android** > **Device onboarding** > **Enrollment** > **Corporate-owned devices with work profile**. To see all profiles associated with both active and inactive tokens, select **Filter** and select both **Active** and **Inactive** policy states.
 - For corporate-owned work profile \(COPE\) devices, the `afw#setup` enrollment method and the Near Field Communication \(NFC\) enrollment method are only supported on devices running Android 8-10. They are not available on Android 11. For more information, see the Google developer docs [here](https://developers.google.com/android/management/provision-device#company-owned_devices_for_work_and_personal_use:%7E:text=Note%3A%20DPC%20identifier%20method%20only%20supports%20full%20device%20management%20provisioning%20and%20cannot%20be%20used%20for%20corporate%2Downed%2C%20personally%20enabled,\(COPE\)%20provisioning%20on%20Android%2011%20devices.,-Company%2Downed).
 
 You must create an enrollment profile so that users can enroll corporate-owned work profile devices. When the profile is created, it provides you with an enrollment token \(random string\) and a QR code. Depending on the Android OS and version of the device, you can use either the token or QR code to [enroll the dedicated device](#enroll-the-corporate-owned-work-profile-devices).
@@ -64,8 +64,8 @@ You must create an enrollment profile so that users can enroll corporate-owned w
 6. Enter the basics for your profile:
 
    - **Name**: Give the profile a name. Note the name down for later, because you need it when you set up the dynamic device group.
-   - **Description**: Enter a description for the profile. This setting is optional, but recommended.
-   - **Token type**: Choose the type of token you want to use to enroll devices. For more information, see [Token types](#token-types) in this article. Your options:
+   - **Description**: Enter a description for the profile.
+   - **Token type**: Choose the type of token you want to use to enroll devices. For more information, see [Token types](#token-types). Your options:
 
      - **Corporate-owned with work profile \(default\)**
      - **Corporate-owned with work profile, via staging**
@@ -79,7 +79,7 @@ You must create an enrollment profile so that users can enroll corporate-owned w
    - **Token expiration date**: Only available with the staging token. Enter the date you want the token to expire, up to 65 years in the future. Acceptable date format: `MM/DD/YYYY` or `YYYY-MM-DD` The token expires on the selected date at 12:59:59 PM in the time zone it was created.
 
 7. Select **Next** to continue to **Device group**.
-8. Optionally, select where to group devices at enrollment time. Select **Search by group name**. Then find and select a static Microsoft Entra device group. For information about how to create a device group to use for grouping, see [Set up enrollment time grouping](https://learn.microsoft.com/en-us/intune/device-enrollment/setup-time-grouping).
+8. Optionally, select where to group devices at enrollment time. Select **Search by group name**. Then find and select a static Microsoft Entra device group. For more, see [Set up enrollment time grouping](https://learn.microsoft.com/en-us/intune/device-enrollment/setup-time-grouping).
 
    Tip
 
@@ -94,20 +94,18 @@ You must create an enrollment profile so that users can enroll corporate-owned w
       1. Under **Apply device name template**, choose **Yes**.
       2. Enter the naming template you want to apply to the devices. Names can contain letters, numbers, and hyphens.
 
+         You can use the following strings to create your naming template. Intune replaces the strings with device-specific values.
 
-      You can use the following strings to create your naming template. Intune replaces the strings with device-specific values.
-
-
-      - {{SERIAL}} for the device's serial number.
-      - {{SERIALLAST4DIGITS}} for the last 4 digits of the device’s serial number.
-      - {{DEVICETYPE}} for the device type. Example: *AndroidForWork*
-      - {{ENROLLMENTDATETIME}} for the date and time of enrollment.
-      - {{UPNPREFIX}} for the user's first name. Example: *Eric*, when device is user affiliated.
-      - {{USERNAME}} for the user's username when the device is user affiliated. Example: *EricSolomon*
-      - {{RAND:x}} for a random string of numbers, where *x* is between 1 and 9 and indicates the number of digits to add. Intune adds the random digits to the end of the name.
+         - {{SERIAL}} for the device's serial number.
+         - {{SERIALLAST4DIGITS}} for the last 4 digits of the device’s serial number.
+         - {{DEVICETYPE}} for the device type. Example: *AndroidForWork*
+         - {{ENROLLMENTDATETIME}} for the date and time of enrollment.
+         - {{UPNPREFIX}} for the user's first name. Example: *Eric*, when device is user affiliated.
+         - {{USERNAME}} for the user's username when the device is user affiliated. Example: *EricSolomon*
+         - {{RAND:x}} for a random string of numbers, where *x* is between 1 and 9 and indicates the number of digits to add. Intune adds the random digits to the end of the name.
 
 
-      Edits you make to the naming template only apply to new enrollments.
+         Edits you make to the naming template only apply to new enrollments.
 
 11. Choose **Next** to continue to **Create + review**.
 12. Review your choices, and then select **Create** to finish creating the profile.
@@ -135,7 +133,7 @@ The token appears as an eight-digit string and a QR code. Use this token to enro
   - Accidentally share the token/QR code with an unauthorized party.
   - Complete all enrollments and no longer need the token/QR code.
 
-- **Export token**: You can export the JSON content of the token/QR code. You can use this option to copy/paste JSON content for [Zero Touch Enrollment \(ZTE\)](https://learn.microsoft.com/en-us/intune/device-enrollment/android/ref-corporate-methods#enroll-by-using-google-zero-touch) or [Knox Mobile Enrollment \(KME\)](https://learn.microsoft.com/en-us/intune/device-enrollment/android/ref-corporate-methods#enroll-by-using-knox-mobile-enrollment).
+- **Export token**: You can export the JSON content of the token/QR code. You can use this option to copy JSON content for [Zero Touch Enrollment \(ZTE\)](https://learn.microsoft.com/en-us/intune/device-enrollment/android/ref-corporate-methods#enroll-by-using-google-zero-touch) or [Knox Mobile Enrollment \(KME\)](https://learn.microsoft.com/en-us/intune/device-enrollment/android/ref-corporate-methods#enroll-by-using-knox-mobile-enrollment).
 
 Revoking or exporting a token/QR code doesn't have any effect on devices that are already enrolled.
 
@@ -144,8 +142,8 @@ Revoking or exporting a token/QR code doesn't have any effect on devices that ar
 3. Under **Android Enterprise** > **Enrollment Profiles**, choose **Corporate-owned devices with work profile**.
 4. Choose the profile that you want to work with.
 5. Choose **Token**.
-6. To revoke the token, choose **Revoke token** > **Yes**.
-7. To export the token, choose **Export token**.
+6. To revoke the token, select **Revoke token** > **Yes**.
+7. To export the token, select **Export token**.
 
 ### Create a device group
 
@@ -165,7 +163,10 @@ You can target apps and policies to either assigned or dynamic device groups. Yo
    - **Add dynamic membership rule**: Simple rule
    - **Add devices where**: enrollmentProfileName
    - In the middle box, choose **Equals**.
-   - In the last field, enter the enrollment profile name that you created earlier. For more information about dynamic membership rules, see [Dynamic membership rules for groups in Microsoft Entra ID](https://learn.microsoft.com/en-us/azure/active-directory/users-groups-roles/groups-dynamic-membership).
+   - In the last field, enter the enrollment profile name that you created earlier.
+
+
+   For more information about dynamic membership rules, see [Dynamic membership rules for groups in Microsoft Entra ID](https://learn.microsoft.com/en-us/azure/active-directory/users-groups-roles/groups-dynamic-membership).
 
 6. Choose **Add query** > **Create**.
 
@@ -175,7 +176,9 @@ Users can now [enroll their corporate-owned work profile devices](https://learn.
 
 Note
 
-The Microsoft Intune app automatically installs on corporate-owned work profile devices during enrollment. This app is required for enrollment and can't be uninstalled. If you deploy the Intune Company Portal app to a device and the user attempts to launch the app, they will be redirected to the Microsoft Intune app, and the Company Portal app icon will be hidden. The Microsoft Authenticator app automatically installs on corporate-owned work profile devices during enrollment. This app is required for enrollment and can't be uninstalled.
+The Microsoft Intune app automatically installs on corporate-owned work profile devices during enrollment. This app is required for enrollment and can't be uninstalled. If you deploy the Intune Company Portal app to a device and the user attempts to launch the app, they are redirected to the Microsoft Intune app, and the Company Portal app icon is hidden.
+
+The Microsoft Authenticator app automatically installs on corporate-owned work profile devices during enrollment. This app is required for enrollment and can't be uninstalled.
 
 ## Token types
 
@@ -204,9 +207,9 @@ On corporate-owned work profile devices, the Microsoft Intune app is installed a
 
 The limitations in this section apply to corporate-owned devices with a work profile.
 
-Private space is a feature introduced with Android 15 that lets people create a space on their device for sensitive apps and data they want to keep hidden. The private space is considered a personal profile. Microsoft Intune doesn't support mobile device management within the private space or provide technical support for devices that attempt to enroll the private space.
+Private space is a feature introduced with Android 15 that lets people create a space on their device for sensitive apps and data they want to keep hidden. The private space is considered a personal profile. Microsoft Intune doesn't support mobile device management in the private space or provide technical support for devices that attempt to enroll the private space.
 
-## Next steps
+## Related content
 
 - [Deploy Android apps](https://learn.microsoft.com/en-us/intune/app-management/deployment/assign-groups)
 - [Add Android configuration policies](https://learn.microsoft.com/en-us/intune/device-configuration/overview)

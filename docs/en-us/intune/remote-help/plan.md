@@ -128,6 +128,7 @@ Remote Help has the following limitations:
 
 - You can't establish a Remote Help session from one tenant to a different tenant.
 - Remote Help might not be available in all markets or localizations.
+- Remote Help isn't supported on Windows Server.
 - Windows unattended remote sign-in isn't available for tenants in the Switzerland North datacenter region.
 - Remote Help is supported in Government Community Cloud \(GCC\) and GCC High environments on the following platforms:
 
@@ -166,7 +167,7 @@ For attended control, Remote Help supports:
 - Windows 365
 - Azure Virtual Desktop \(desktop and RemoteApp sessions\)
 
-For unattended control, additional requirements apply. The target device must be a physical, Intune-managed, corporate-owned Windows device running an x64-based operating system and be Microsoft Entra joined or Microsoft Entra hybrid joined. Virtual devices, including Windows 365 and Azure Virtual Desktop, as well as unenrolled and personally owned \(BYOD\) devices, aren't supported for unattended control. Devices that don't meet these requirements can still receive attended support.
+For unattended control, additional requirements apply. The target device must be a physical, Intune-managed, corporate-owned Windows device running an x64-based operating system and be Microsoft Entra joined or Microsoft Entra hybrid joined. Windows Education and Windows Pro Education editions aren't supported for unattended control. Virtual devices, including Windows 365 and Azure Virtual Desktop, as well as unenrolled and personally owned \(BYOD\) devices, aren't supported for unattended control. Devices that don't meet the unattended control requirements can still receive attended support if they meet the requirements for attended control.
 
 To receive Remote Help notifications and unattended support requests, ensure that the target device has the Intune Management Extension \(IME\) installed. We also recommend keeping Windows and the Intune Management Extension up to date to ensure the most reliable experience. For more information, see [Intune management extension](https://learn.microsoft.com/en-us/intune/device-management/tools/management-extension-windows).
 
