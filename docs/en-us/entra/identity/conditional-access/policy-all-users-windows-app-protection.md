@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-all-users-windows-app-protection -->
-<!-- Sitemap-Last-Modified: 2026-03-24 -->
+<!-- Sitemap-Last-Modified: 2026-11-18 -->
 
 # Require an app protection policy on Windows devices
 
@@ -9,7 +9,7 @@ App protection policies apply [mobile application management \(MAM\)](https://le
 
 :: ![Screenshot of a browser requiring the user to sign in to their Microsoft Edge profile to access an application.](https://learn.microsoft.com/en-us/entra/identity/conditional-access/media/policy-all-users-windows-app-protection/browser-sign-in-with-edge-profile.png)
 
-\[!IMPORTANT\] Windows App support for Windows MAM and app protection policies is in preview. Availability and supported environments can differ from generally available scenarios. For more information about the Windows App on Windows public preview, including configuration requirements and supported scenarios, see [Require local client device security compliance](https://learn.microsoft.com/en-us/windows-app/require-device-security-compliance-intune.md).
+\[!IMPORTANT\] Windows App support for Windows MAM and app protection policies is in preview. Availability and supported environments can differ from generally available scenarios. For more information about the Windows App on Windows public preview, including configuration requirements and supported scenarios, see [Require local client device security compliance](https://learn.microsoft.com/en-us/windows-app/require-device-security-compliance-intune).
 
 ## Prerequisites
 
@@ -65,7 +65,7 @@ App protection policies \(MAM\) support unmanaged devices:
    2. **Client apps** set **Configure** to **Yes**.
 
       1. Select **Browser** only.
-      2. For Windows App preview, select **Mobile apps and desktop clients**. For more information about the Windows App and MAM on Windows preview, including configuration requirements and supported scenarios, see [Require local client device security compliance](https://learn.microsoft.com/en-us/windows-app/require-device-security-compliance-intune.md).
+      2. For Windows App preview, select **Mobile apps and desktop clients**. For more information about the Windows App and MAM on Windows preview, including configuration requirements and supported scenarios, see [Require local client device security compliance](https://learn.microsoft.com/en-us/windows-app/require-device-security-compliance-intune).
 
 8. Under **Access controls** > **Grant**, select **Grant access**.
 

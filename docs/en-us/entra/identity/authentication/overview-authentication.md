@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/entra/identity/authentication/overview-authentication -->
-<!-- Sitemap-Last-Modified: 2026-05-07 -->
+<!-- Sitemap-Last-Modified: 2026-11-17 -->
 
 # Microsoft Entra authentication overview
 
@@ -8,6 +8,10 @@ Authentication is a security process that verifies a user's identity before gran
 ## Authentication methods supported by Microsoft Entra ID
 
 The following table outlines when an authentication method can be used for primary authentication \(first factor\), secondary authentication with Microsoft Entra multifactor authentication \(MFA\), self-service password reset \(SSPR\), or account recovery.
+
+Important
+
+Retirement of Microsoft-provided SMS and voice authentication starts rolling out on **February 1, 2027**. Migrate existing users away from Microsoft-provided SMS and voice authentication before the retirement rollout begins, and don't enable these methods for new users. For details about the timeline and the user and administrator experiences, see [What happens when Microsoft-provided SMS and voice retire](https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement-experience).
 
 | Method | Primary authentication | Secondary authentication | SSPR / Account recovery |
 | --- | --- | --- | --- |
