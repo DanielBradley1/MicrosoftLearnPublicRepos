@@ -1,11 +1,15 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/externalconnectors-externalitem-update?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2026-07-14 -->
+<!-- Sitemap-Last-Modified: 2026-12-10 -->
 
 # Update externalItem
 
 Namespace: microsoft.graph.externalConnectors
 
 Update the properties of an [externalItem](https://learn.microsoft.com/en-us/graph/api/resources/externalconnectors-externalitem?view=graph-rest-1.0) object.
+
+Use `PATCH` to partially update an item, or `PUT` to replace the item.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 
@@ -26,6 +30,7 @@ Choose the permission or permissions marked as least privileged for this API. Us
 ## HTTP request
 
 ```http
+PATCH /external/connections/{connection-id}/items/{item-id}
 PUT /external/connections/{connection-id}/items/{item-id}
 ```
 
@@ -45,7 +50,12 @@ PUT /external/connections/{connection-id}/items/{item-id}
 
 ## Request body
 
-In the request body, supply the values for relevant fields that should be updated. Existing properties \(excluding properties inside the `properties` object\) that are not included in the request body will maintain their previous values or be recalculated based on changes to other property values. For best performance, don't include existing values that haven't changed. The following properties can be updated.
+The request body depends on the HTTP method:
+
+- For `PATCH`, supply only the fields to update. Fields omitted from the request body retain their existing values. This behavior doesn't apply to individual entries within a supplied `acl` collection or `properties` object, as described in the following sections.
+- For `PUT`, supply a complete JSON representation of the item, including all fields whose values you want to retain. The request body replaces the item; omitted fields aren't preserved.
+
+The following properties can be updated.
 
 | Property | Type | Description |
 | :--- | :--- | :--- |
@@ -55,11 +65,11 @@ In the request body, supply the values for relevant fields that should be update
 
 ### Updating the acl collection
 
-If the `acl` property is included in an update request, the existing ACL collection is overwritten with the collection included in the request.
+For both `PATCH` and `PUT`, if the `acl` property is included in an update request, the existing ACL collection is overwritten with the collection included in the request.
 
 ### Updating the properties object
 
-If the `properties` property is included in an update request, the existing property bag is overwritten with the value included in the request.
+For both `PATCH` and `PUT`, if the `properties` property is included in an update request, the existing property bag is overwritten with the value included in the request. Include all properties in the bag that you want to retain.
 
 ## Response
 
@@ -67,7 +77,11 @@ If successful, this method returns a `200 OK` response code and an updated [exte
 
 ## Examples
 
-### Request
+### Example 1: Replace an item using PUT
+
+#### Request
+
+The following example replaces the item, supplying its ACL, properties, and content.
 
 - [HTTP](#tabpanel_1_http)
 - [C#](#tabpanel_1_csharp)
@@ -89,7 +103,16 @@ Content-Type: application/json
       "value": "67a141d8-cf4e-4528-ba07-bed21bfacd2d",
       "accessType": "grant"
     }
-  ]
+  ],
+  "properties": {
+    "title": "Error in the payment gateway",
+    "priority": 1,
+    "assignee": "john@contoso.com"
+  },
+  "content": {
+    "value": "<h1>Error in payment gateway</h1><p>Error details...</p>",
+    "type": "html"
+  }
 }
 ```
 
@@ -266,9 +289,60 @@ result = await graph_client.external.connections.by_external_connection_id('exte
 
 > For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
 
-### Response
+#### Response
 
 The following example shows the response.
+
+```http
+HTTP/1.1 200 OK
+Content-type: application/json
+
+{
+  "id": "TSP228082938",
+  "acl": [
+    {
+      "type": "everyone",
+      "value": "67a141d8-cf4e-4528-ba07-bed21bfacd2d",
+      "accessType": "grant"
+    }
+  ],
+  "properties": {
+    "title": "Error in the payment gateway",
+    "priority": 1,
+    "assignee": "john@contoso.com"
+  },
+  "content": {
+    "@odata.type": "microsoft.graph.externalConnectors.externalItemContent",
+    "value": "<h1>Error in payment gateway</h1><p>Error details...</p>",
+    "type": "html"
+  }
+}
+```
+
+### Example 2: Update an item's ACL using PATCH
+
+#### Request
+
+The following example replaces only the item's ACL. The existing properties and content are preserved because they're omitted from the request body.
+
+```http
+PATCH https://graph.microsoft.com/v1.0/external/connections/contosohr/items/TSP228082938
+Content-Type: application/json
+
+{
+  "acl": [
+    {
+      "type": "everyone",
+      "value": "67a141d8-cf4e-4528-ba07-bed21bfacd2d",
+      "accessType": "grant"
+    }
+  ]
+}
+```
+
+#### Response
+
+The following example shows the response, including the unchanged properties and content.
 
 ```http
 HTTP/1.1 200 OK

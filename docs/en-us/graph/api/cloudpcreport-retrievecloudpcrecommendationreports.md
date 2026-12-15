@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/cloudpcreport-retrievecloudpcrecommendationreports?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2026-03-21 -->
+<!-- Sitemap-Last-Modified: 2026-12-10 -->
 
 # cloudPcReport: retrieveCloudPcRecommendationReports
 
 Namespace: microsoft.graph
 
 Retrieve Cloud PC recommendation [reports](https://learn.microsoft.com/en-us/graph/api/resources/cloudpcreport?view=graph-rest-1.0) for usage optimization and cost savings. The usage category report categorizes a Cloud PC as `Undersized`, `Oversized`, `Rightsized`, or `Underutilized`, and also provides the recommended SKU when the Cloud PC isn't `Rightsized`.
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 
@@ -349,15 +351,6 @@ The following example shows how to get detailed usage category reports for indiv
 
 The following example shows a request.
 
-- [HTTP](#tabpanel_2_http)
-- [C#](#tabpanel_2_csharp)
-- [Go](#tabpanel_2_go)
-- [Java](#tabpanel_2_java)
-- [JavaScript](#tabpanel_2_javascript)
-- [PHP](#tabpanel_2_php)
-- [PowerShell](#tabpanel_2_powershell)
-- [Python](#tabpanel_2_python)
-
 ```http
 POST https://graph.microsoft.com/v1.0/deviceManagement/virtualEndpoint/report/retrieveCloudPcRecommendationReports
 Content-Type: application/json
@@ -372,230 +365,14 @@ Content-Type: application/json
     "ServicePlanId",
     "ServicePlanName",
     "UsageInsight",
-    "RecommendedPlanId",
-    "RecommendedPlanName"
+    "RecommendedServicePlanId",
+    "RecommendedServicePlanName"
   ],
   "search": "",
   "skip": 0,
   "top": 15
 }
 ```
-
-```csharp
-
-// Code snippets are only available for the latest version. Current version is 5.x
-
-// Dependencies
-using Microsoft.Graph.DeviceManagement.VirtualEndpoint.Report.RetrieveCloudPcRecommendationReports;
-using Microsoft.Graph.Models;
-
-var requestBody = new RetrieveCloudPcRecommendationReportsPostRequestBody
-{
-	ReportType = CloudPcRecommendationReportType.CloudPcUsageCategoryReport,
-	Filter = "",
-	Select = new List<string>
-	{
-		"CloudPcId",
-		"ManagedDeviceName",
-		"UserPrincipalName",
-		"ServicePlanId",
-		"ServicePlanName",
-		"UsageInsight",
-		"RecommendedPlanId",
-		"RecommendedPlanName",
-	},
-	Search = "",
-	Skip = 0,
-	Top = 15,
-};
-
-// To initialize your graphClient, see https://learn.microsoft.com/en-us/graph/sdks/create-client?from=snippets&tabs=csharp
-await graphClient.DeviceManagement.VirtualEndpoint.Report.RetrieveCloudPcRecommendationReports.PostAsync(requestBody);
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```go
-
-
-// Code snippets are only available for the latest major version. Current major version is $v1.*
-
-// Dependencies
-import (
-	  "context"
-	  msgraphsdk "github.com/microsoftgraph/msgraph-sdk-go"
-	  graphdevicemanagement "github.com/microsoftgraph/msgraph-sdk-go/devicemanagement"
-	  graphmodels "github.com/microsoftgraph/msgraph-sdk-go/models"
-	  //other-imports
-)
-
-requestBody := graphdevicemanagement.NewRetrieveCloudPcRecommendationReportsPostRequestBody()
-reportType := graphmodels.CLOUDPCUSAGECATEGORYREPORT_CLOUDPCRECOMMENDATIONREPORTTYPE 
-requestBody.SetReportType(&reportType) 
-filter := ""
-requestBody.SetFilter(&filter) 
-select := []string {
-	"CloudPcId",
-	"ManagedDeviceName",
-	"UserPrincipalName",
-	"ServicePlanId",
-	"ServicePlanName",
-	"UsageInsight",
-	"RecommendedPlanId",
-	"RecommendedPlanName",
-}
-requestBody.SetSelect(select)
-search := ""
-requestBody.SetSearch(&search) 
-skip := int32(0)
-requestBody.SetSkip(&skip) 
-top := int32(15)
-requestBody.SetTop(&top) 
-
-// To initialize your graphClient, see https://learn.microsoft.com/en-us/graph/sdks/create-client?from=snippets&tabs=go
-graphClient.DeviceManagement().VirtualEndpoint().Report().RetrieveCloudPcRecommendationReports().Post(context.Background(), requestBody, nil)
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```java
-
-// Code snippets are only available for the latest version. Current version is 6.x
-
-GraphServiceClient graphClient = new GraphServiceClient(requestAdapter);
-
-com.microsoft.graph.devicemanagement.virtualendpoint.report.retrievecloudpcrecommendationreports.RetrieveCloudPcRecommendationReportsPostRequestBody retrieveCloudPcRecommendationReportsPostRequestBody = new com.microsoft.graph.devicemanagement.virtualendpoint.report.retrievecloudpcrecommendationreports.RetrieveCloudPcRecommendationReportsPostRequestBody();
-retrieveCloudPcRecommendationReportsPostRequestBody.setReportType(CloudPcRecommendationReportType.CloudPcUsageCategoryReport);
-retrieveCloudPcRecommendationReportsPostRequestBody.setFilter("");
-LinkedList<String> select = new LinkedList<String>();
-select.add("CloudPcId");
-select.add("ManagedDeviceName");
-select.add("UserPrincipalName");
-select.add("ServicePlanId");
-select.add("ServicePlanName");
-select.add("UsageInsight");
-select.add("RecommendedPlanId");
-select.add("RecommendedPlanName");
-retrieveCloudPcRecommendationReportsPostRequestBody.setSelect(select);
-retrieveCloudPcRecommendationReportsPostRequestBody.setSearch("");
-retrieveCloudPcRecommendationReportsPostRequestBody.setSkip(0);
-retrieveCloudPcRecommendationReportsPostRequestBody.setTop(15);
-graphClient.deviceManagement().virtualEndpoint().report().retrieveCloudPcRecommendationReports().post(retrieveCloudPcRecommendationReportsPostRequestBody);
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```javascript
-
-const options = {
-	authProvider,
-};
-
-const client = Client.init(options);
-
-const stream = {
-  reportType: 'cloudPcUsageCategoryReport',
-  filter: '',
-  select: [
-    'CloudPcId',
-    'ManagedDeviceName',
-    'UserPrincipalName',
-    'ServicePlanId',
-    'ServicePlanName',
-    'UsageInsight',
-    'RecommendedPlanId',
-    'RecommendedPlanName'
-  ],
-  search: '',
-  skip: 0,
-  top: 15
-};
-
-await client.api('/deviceManagement/virtualEndpoint/report/retrieveCloudPcRecommendationReports')
-	.post(stream);
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```php
-
-<?php
-use Microsoft\Graph\GraphServiceClient;
-use Microsoft\Graph\Generated\DeviceManagement\VirtualEndpoint\Report\RetrieveCloudPcRecommendationReports\RetrieveCloudPcRecommendationReportsPostRequestBody;
-use Microsoft\Graph\Generated\Models\CloudPcRecommendationReportType;
-
-
-$graphServiceClient = new GraphServiceClient($tokenRequestContext, $scopes);
-
-$requestBody = new RetrieveCloudPcRecommendationReportsPostRequestBody();
-$requestBody->setReportType(new CloudPcRecommendationReportType('cloudPcUsageCategoryReport'));
-$requestBody->setFilter('');
-$requestBody->setSelect(['CloudPcId', 'ManagedDeviceName', 'UserPrincipalName', 'ServicePlanId', 'ServicePlanName', 'UsageInsight', 'RecommendedPlanId', 'RecommendedPlanName', 	]);
-$requestBody->setSearch('');
-$requestBody->setSkip(0);
-$requestBody->setTop(15);
-
-$graphServiceClient->deviceManagement()->virtualEndpoint()->report()->retrieveCloudPcRecommendationReports()->post($requestBody)->wait();
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```powershell
-
-Import-Module Microsoft.Graph.DeviceManagement.Administration
-
-$params = @{
-	reportType = "cloudPcUsageCategoryReport"
-	filter = ""
-	select = @(
-	"CloudPcId"
-"ManagedDeviceName"
-"UserPrincipalName"
-"ServicePlanId"
-"ServicePlanName"
-"UsageInsight"
-"RecommendedPlanId"
-"RecommendedPlanName"
-)
-search = ""
-skip = 0
-top = 15
-}
-
-Get-MgDeviceManagementVirtualEndpointReportCloudPcRecommendationReport -BodyParameter $params
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
-
-```python
-
-# Code snippets are only available for the latest version. Current version is 1.x
-from msgraph import GraphServiceClient
-from msgraph.generated.devicemanagement.virtualendpoint.report.retrieve_cloud_pc_recommendation_reports.retrieve_cloud_pc_recommendation_reports_post_request_body import RetrieveCloudPcRecommendationReportsPostRequestBody
-from msgraph.generated.models.cloud_pc_recommendation_report_type import CloudPcRecommendationReportType
-# To initialize your graph_client, see https://learn.microsoft.com/en-us/graph/sdks/create-client?from=snippets&tabs=python
-request_body = RetrieveCloudPcRecommendationReportsPostRequestBody(
-	report_type = CloudPcRecommendationReportType.CloudPcUsageCategoryReport,
-	filter = "",
-	select = [
-		"CloudPcId",
-		"ManagedDeviceName",
-		"UserPrincipalName",
-		"ServicePlanId",
-		"ServicePlanName",
-		"UsageInsight",
-		"RecommendedPlanId",
-		"RecommendedPlanName",
-	],
-	search = "",
-	skip = 0,
-	top = 15,
-)
-
-await graph_client.device_management.virtual_endpoint.report.retrieve_cloud_pc_recommendation_reports.post(request_body)
-```
-
-> For details about how to [add the SDK](https://learn.microsoft.com/en-us/graph/sdks/sdk-installation) to your project and [create an authProvider](https://learn.microsoft.com/en-us/graph/sdks/choose-authentication-providers) instance, see the [SDK documentation](https://learn.microsoft.com/en-us/graph/sdks/sdks-overview).
 
 #### Response
 
@@ -635,11 +412,11 @@ Content-Type: application/octet-stream
       "PropertyType": "String"
     },
     {
-      "Column": "RecommendedPlanId",
+      "Column": "RecommendedServicePlanId",
       "PropertyType": "String"
     },
     {
-      "Column": "RecommendedPlanName",
+      "Column": "RecommendedServicePlanName",
       "PropertyType": "String"
     }
   ],

@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/change-notifications-overview -->
-<!-- Sitemap-Last-Modified: 2025-03-05 -->
+<!-- Sitemap-Last-Modified: 2026-04-07 -->
 
 # Set up notifications for changes in resource data
 
@@ -59,6 +59,7 @@ For Microsoft Teams resources, the **per-organization limit of 10,000 total subs
 | --- | --- | --- |
 | Cloud printing [printer](https://learn.microsoft.com/en-us/graph/api/resources/printer) | Changes when a print job is ready to be downloaded \(jobFetchable event\): `/print/printers/{id}/jobs` | - |
 | Cloud printing [printTaskDefinition](https://learn.microsoft.com/en-us/graph/api/resources/printtaskdefinition) | Changes when there's a valid job in the queue \(jobStarted event\): `/print/printtaskdefinition/{id}/tasks` | - |
+| Cloud printing [pullPrintPrinter](https://learn.microsoft.com/en-us/graph/api/resources/pullprintprinter) | Changes when a print job is submitted to the pull print printer and is held for release \(releaseWait event\): `/print/pullPrintPrinters/{id}/jobs` | - |
 | Copilot [aiInsights](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/ai-services/meeting-insights/resources/callaiinsight) | Copilot AI insights from meetings that a particular user is part of: `/copilot/users/{userId}/onlineMeetings/getAllAiInsights`  <br>  <br>Copilot AI insights for a particular meeting: `/copilot/users/{userId}/onlineMeetings/{onlineMeetingId}/aiInsights` | Maximum subscription quotas for AI insights across all meetings for a user:<br><br>- Per app and user combination: 1<br>- Per user \(delegated\): 10<br>- Per organization: 10,000 total subscriptions.<br><br>  <br>  <br>Maximum subscription quotas for AI insights of a specific meeting:<br><br>- Per app and user + meeting combination: 1<br>- Per user and meeting combination \(delegated\): 1<br>- Per organization: 10,000 total subscriptions \(shared\) |
 | Copilot [aiInteraction](https://learn.microsoft.com/en-us/graph/api/resources/aiinteraction) | Copilot AI interactions that a particular user is part of: `copilot/users/{userId}/interactionHistory/getAllEnterpriseInteractions`  <br>  <br>Copilot AI interactions in an organization: `copilot/interactionHistory/getAllEnterpriseInteractions` | Maximum subscription quotas:<br><br>- Per app and tenant combination \(for subscriptions tracking AI interactions across a tenant\): 1<br>- Per app and user combination \(for subscriptions tracking AI interactions a particular user is part of\): 1<br>- Per user \(for subscriptions tracking AI interactions a particular user is part of\): 10 subscriptions.<br>- Per organization: 10,000 total subscriptions. |
 | [driveItem](https://learn.microsoft.com/en-us/graph/api/resources/driveitem) on OneDrive \(personal\) | Changes to content within the hierarchy of *any folder*: `/users/{id}/drive/root` | - |
@@ -131,6 +132,7 @@ The following table shows the maximum expiration times for subscriptions per res
 | [presence](https://learn.microsoft.com/en-us/graph/api/resources/presence) | 60 minutes \(1 hour\) |
 | Print [printer](https://learn.microsoft.com/en-us/graph/api/resources/printer) | 4,230 minutes \(under three days\) |
 | Print [printTaskDefinition](https://learn.microsoft.com/en-us/graph/api/resources/printtaskdefinition) | 4,230 minutes \(under three days\) |
+| Print [pullPrintPrinter](https://learn.microsoft.com/en-us/graph/api/resources/pullprintprinter) | 4,230 minutes \(under three days\) |
 | [todoTask](https://learn.microsoft.com/en-us/graph/api/resources/todotask) | 4,230 minutes \(under three days\)  <br>  <br>Webhooks for this resource are only available in the global endpoint and not in the national clouds. |
 | Microsoft Entra Health Monitoring [alert](https://learn.microsoft.com/en-us/graph/api/resources/healthmonitoring-alert) | 42,300 minutes \(under 30 days\) |
 | **baseTask** \(deprecated\) | 4,230 minutes \(under three days\) |
@@ -148,8 +150,8 @@ The following table lists the latency to expect between an event happening in th
 | [approvals](https://learn.microsoft.com/en-us/graph/api/resources/approvalItem) | Less than 10 seconds | 40 seconds |
 | [calendar](https://learn.microsoft.com/en-us/graph/api/resources/calendar) | Less than 1 minute | 3 minutes |
 | [callRecord](https://learn.microsoft.com/en-us/graph/api/resources/callrecords-callrecord) <sup>2</sup> | Less than 30 minutes | 150 minutes |
-| [callRecording](https://learn.microsoft.com/en-us/graph/api/resources/callrecording) | Less than 10 seconds | 60 minutes |
-| [callTranscript](https://learn.microsoft.com/en-us/graph/api/resources/calltranscript) | Less than 10 seconds | 60 minutes |
+| [callRecording](https://learn.microsoft.com/en-us/graph/api/resources/callrecording) | Less than 10 seconds | 240 minutes <sup>3</sup> |
+| [callTranscript](https://learn.microsoft.com/en-us/graph/api/resources/calltranscript) | Less than 10 seconds | 240 minutes <sup>3</sup> |
 | [channel](https://learn.microsoft.com/en-us/graph/api/resources/channel) | Less than 10 seconds | 60 minutes |
 | [chat](https://learn.microsoft.com/en-us/graph/api/resources/chat) | Less than 10 seconds | 60 minutes |
 | [chatMessage](https://learn.microsoft.com/en-us/graph/api/resources/chatmessage) | Less than 10 seconds | 1 minute |
@@ -176,7 +178,9 @@ The following table lists the latency to expect between an event happening in th
 | [todoTask](https://learn.microsoft.com/en-us/graph/api/resources/todotask) | Less than 2 minutes | 15 minutes |
 | [user](https://learn.microsoft.com/en-us/graph/api/resources/user) | Unknown | Unknown |
 
-<sup>1</sup> The latency provided for the **alert** resource is only applicable after the alert is created. It doesn't include the time it takes for a rule to create an alert from the data. <sup>2</sup> The latency provided for the **callRecord** resource is only applicable to the first version of a call record. Subsequent versions of a call record might be updated beyond the stated latencies.
+<sup>1</sup> The latency provided for the **alert** resource is only applicable after the alert is created. It doesn't include the time it takes for a rule to create an alert from the data.  
+<sup>2</sup> The latency provided for the **callRecord** resource is only applicable to the first version of a call record. Subsequent versions of a call record might be updated beyond the stated latencies.  
+<sup>3</sup> Change notifications for **call recordings** and **call transcripts** are typically delivered within 10 seconds of recording and transcript generation, which may occur several minutes after the call ends.
 
 ## Code samples
 

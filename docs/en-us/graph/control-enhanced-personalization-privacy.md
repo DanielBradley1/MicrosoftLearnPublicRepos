@@ -1,21 +1,53 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/control-enhanced-personalization-privacy -->
-<!-- Sitemap-Last-Modified: 2026-09-15 -->
+<!-- Sitemap-Last-Modified: 2026-12-11 -->
 
-# Enhanced personalization control overview
+# Enhanced personalization control
 
-Microsoft Copilot can become personalized to each user, aiding them in their day-to-day tasks by understanding their work knowledge on an individual level, including from their communications, Microsoft 365 work data, usage signals, and profile information. Tenant administrators, such as the Global Administrator role, and users through requests to their tenant administrators, use the enhanced personalization control to manage this personalization.
+Work IQ is the intelligence layer that powers Microsoft 365 Copilot and AI agents. One of its foundational capabilities is **memory**. This memory is built up over time to give Copilot and agents an understanding of individual users, their preferences, and how they work.
 
-Understand how Microsoft Copilot achieves greater personalization through various features when enhanced personalization is enabled. How your privacy is maintained, and how to control the use of enhanced personalization for Microsoft Copilot.
+The enhanced personalization control governs the organization's consent to the data processing required to generate memory. When disabled, memory generation stops and dependent features, including Memory in Work IQ and recommendations in Copilot, are disabled. Access to memory for agents through Work IQ MCP can be governed by additional organizational policies.
 
 ## Data processing scenario
 
-To provide a more personalized experience with Microsoft Copilot. Microsoft, with consent provided from enabling this control, uses a user's private communication data connected to Microsoft 365, such as Microsoft Teams chats, Outlook emails, Microsoft transcripts, Microsoft 365 usage data, user profile information such as role, and data from connectors. This data is used solely to make the individual user's tools more efficient and personalized to them. It's important to note that this information remains confidential and is not shared with other users, ensuring user privacy. The option to disable all linked features for the tenant or a group of users through this scenario control is available anytime, causing Microsoft to cease using a user's data for this purpose. In some cases, this renders a feature disabled for use, such as Copilot memory, which is dependent on this data processing scenario.
+When the enhanced personalization control is enabled, Microsoft processes user data connected to Microsoft 365 to generate memory that helps Copilot and agents understand individual users, their preferences, and how they work. This enables them to deliver more personalized assistance without requiring users to repeatedly provide the same preferences and background information.
 
-## Features controlled by enhanced personalization
+Processed data may include:
 
-**[Copilot memory](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-personalization-memory)** - Memory and personalization make Copilot personalized to you and your work. Copilot learns how you work and understands your needs and preferences through your chats, job profile, custom instructions, and more.
+- Microsoft Teams chats
+- Outlook emails
+- Microsoft meeting transcripts
+- User profile information, such as job title
+- Data from connectors
+- Chats with AI assistants, such as Copilot Chat
 
-**Personalized recommendations** - Microsoft Copilot users who have Copilot memory enabled can discover capabilities through personalized recommendations tailored to their role, experience level, and previous interactions. Examples include recommending relevant Copilot capabilities based on a user’s role, adjusting recommendations to the user’s experience level, and using previous Copilot interactions to reduce generic or repetitive recommendations.
+Only data accessible to the user is processed. Generated memory remains confidential and is not shared with other users, ensuring user privacy. The data is used solely to make the individual user's tools more efficient and personalized to them.
+
+The enhanced personalization control governs consent to this data processing. It does not, by itself, determine which agents can access memory through Work IQ MCP. Such access can be subject to additional organizational policies.
+
+Tenant administrators, such as the Global Administrator role, can disable enhanced personalization for their organization or specific groups of users.
+
+## Dependent features
+
+The following features are dependent on the data processing scenario, and will be disabled for use if the control is disabled:
+
+**[Memory in Work IQ](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-personalization-memory)** makes Copilot and agents personalized to you and your work.
+
+**Personalized recommendations.** Users with Memory in Work IQ enabled can discover capabilities through recommendations tailored to their role, experience level, and previous interactions. Examples:
+
+- Recommending relevant capabilities based on the user's role
+- Adjusting recommendations to the user's experience level
+- Using previous interactions to reduce generic or repetitive recommendations
+
+## Relationship to other controls
+
+Organizations can govern memory through two complementary mechanisms:
+
+|  | Enhanced personalization control | Work IQ MCP policies |
+| --- | --- | --- |
+| **Purpose** | Govern consent to generate memory | Govern agent access to memory and other resources |
+| **Controls** | Data processing required for memory generation | Access through Work IQ MCP |
+| **When disabled or restricted** | Memory is not generated; dependent features are disabled | Agent access is restricted according to policy |
+| **Scope** | Memory in Work IQ and other dependent features | Agents accessing memory through Work IQ MCP |
 
 ## Related content
 

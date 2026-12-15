@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/resources/security-huntingqueryresults?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2026-06-29 -->
+<!-- Sitemap-Last-Modified: 2026-12-10 -->
 
 # huntingQueryResults resource type
 
@@ -16,7 +16,7 @@ The results of running a [query for advanced hunting](https://learn.microsoft.co
 
 ## JSON representation
 
-The following JSON representation shows the resource type.
+The following JSON representation shows the resource type. Use the `schema` collection to interpret the columns in each row of `results`.
 
 ```json
 {
