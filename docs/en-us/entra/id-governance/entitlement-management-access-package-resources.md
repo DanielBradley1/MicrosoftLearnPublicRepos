@@ -80,7 +80,7 @@ You need to be a Global Administrator or a Privileged Role Administrator with Ca
 
    ![Access package - Add resource roles](https://learn.microsoft.com/en-us/entra/id-governance/media/entitlement-management-access-package-resources/resource-roles-add.png)
 
-6. Depending on whether you want to add a [membership of a group or team](#add-a-group-or-team-resource-role), [access to an application](#add-an-application-resource-role), [SharePoint site](#add-a-sharepoint-site-resource-role), [Microsoft Entra role \(Preview\)](#add-a-microsoft-entra-role-assignment), [API permission](#add-an-api-permission), or [SAP IAG access right \(Preview\)](#add-a-sap-iag-access-right-preview), perform the steps in one of the following resource role sections.
+6. Depending on whether you want to add a [membership of a group or team](#add-a-group-or-team-resource-role), [access to an application](#add-an-application-resource-role), [SharePoint site](#add-a-sharepoint-site-resource-role), [Microsoft Entra role \(Preview\)](#add-a-microsoft-entra-role-assignment), [API permission](#add-an-api-permission), or [SAP IAG access right](#add-a-sap-iag-access-right), perform the steps in one of the following resource role sections.
 
 ## Add a group or team resource role
 
@@ -95,6 +95,12 @@ You can select any [Microsoft Entra security group or Microsoft 365 Group](https
 - Microsoft Entra ID can't change the membership of a group that was synchronized from Windows Server Active Directory using Microsoft Entra Connect, or that was created in Exchange Online as a distribution group. If you plan to manage access to applications that use AD security groups, see [how to set up group writeback with entitlement management](https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-group-writeback).
 - Dynamic membership groups can't be updated by adding or removing a member, so they aren't suitable for use with entitlement management.
 - Microsoft 365 groups have additional constraints, described in the [overview of Microsoft 365 Groups for administrators](https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/office-365-groups), including a limit of 100 owners per group, limits on how many members can access Group conversations concurrently, and 7,000 groups per member.
+
+Important
+
+Microsoft 365 group hidden membership settings don't hide related access package records in entitlement management. Applications granted the administrator-consented `EntitlementManagement.Read.All` application permission can read access package resource roles and assignments, including assignee details. Correlating these records might reveal hidden group membership for access delivered through an access package, without permission to read hidden membership directly.
+
+Access package assignments aren't an authoritative or complete group membership list and don't necessarily indicate access to every resource. Grant entitlement management read permissions only to trusted applications authorized to access this potentially sensitive information.
 
 For more information, see [Compare groups](https://learn.microsoft.com/en-us/office365/admin/create-groups/compare-groups) and [Microsoft 365 Groups and Microsoft Teams](https://learn.microsoft.com/en-us/microsoftteams/office-365-groups).
 
@@ -240,7 +246,7 @@ Note
 
 Because of the autonomous nature of agents and the potential risks they pose, certain high-risk Microsoft Graph API permissions are explicitly blocked for agents to prevent misuse or unintended access to sensitive data. The permissions listed in [Microsoft Graph permissions blocked for agents](https://learn.microsoft.com/en-us/graph/api/resources/agentid-platform-overview?view=graph-rest-beta&preserve-view=true#microsoft-graph-permissions-blocked-for-agents) can't be assigned to agent identities.
 
-## Add a SAP IAG access right \(Preview\)
+## Add a SAP IAG access right
 
 Once you have [integrated with SAP IAG](https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-sap-integration) and added SAP IAG as a resource to a catalog, then you can select the SAP IAG access rights to include in an access package.
 

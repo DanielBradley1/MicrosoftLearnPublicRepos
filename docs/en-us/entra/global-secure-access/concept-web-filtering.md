@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/entra/global-secure-access/concept-web-filtering -->
-<!-- Sitemap-Last-Modified: 2026-09-17 -->
+<!-- Sitemap-Last-Modified: 2026-10-29 -->
 
 # Web filtering in Global Secure Access \(V2\)
 
@@ -110,10 +110,18 @@ A web filtering rule includes the following settings:
 
 - **Rule name, description, and priority**: Rules are evaluated in priority order within the policy.
 - **Status**: Enable or disable the rule.
-- **Source** \(optional\): Scope the rule to a session type, such as User or Agent.
+- **Source** \(optional\): Scope the rule to user or agent traffic. For agent traffic, you can narrow the rule to supported local agent types \(preview\).
 - **HTTP method request** \(optional\): Scope the rule to specific HTTP methods.
 - **Destination matching**: Specify the URLs, FQDNs, and web categories the rule applies to.
 - **Rule action**: Set the rule to **Allow** or **Block**.
+
+To target specific local agent types, turn on **Source** and select **Agent** under **Session type**. Next to **Agent type**, select **Add agent types**. In the **Select agent types** pane, choose one or more agent types, then select **Add**.
+
+[![Screenshot of the Select agent types pane showing the search field, agent type checkboxes, selected items pane, and Add button.](https://learn.microsoft.com/en-us/entra/global-secure-access/media/concept-web-filtering/select-agent-types.png)](https://learn.microsoft.com/en-us/entra/global-secure-access/media/concept-web-filtering/select-agent-types.png#lightbox)
+
+For the current list of supported local agent types on Windows, see the [Microsoft Defender for Endpoint AI agent support matrix](https://learn.microsoft.com/en-us/defender-endpoint/ai-agent-support-matrix#windows).
+
+For example, to block a local agent type from accessing a website, select that agent type as the source, enter the website URL as the destination, and set the action to **Block**. Both the agent type and the URL must match. User traffic and traffic from other agent types don't match this rule. Other rules or the policy's default action can still block that traffic.
 
 ## Destination matching behavior
 

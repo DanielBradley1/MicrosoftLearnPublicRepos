@@ -334,6 +334,12 @@ Microsoft Entra Cloud Sync lets you add directory extensions and map them to cus
 
 When your attribute mappings are complete, select **Save schema**. A message tells you what to configure next; select the link to continue.
 
+## Enable password writeback for password-based applications
+
+If your users access applications that authenticate against AD with a password, such as Lightweight Directory Access Protocol \(LDAP\) bind applications, configure password writeback in addition to user provisioning. Review the [password writeback prerequisites](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/how-to-prerequisites-provision-entra-to-active-directory#password-writeback-prerequisites) before you enable writeback.
+
+For UPAD-specific behavior and validation, see [Password writeback for cloud-managed users provisioned to AD](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/how-to-configure-password-writeback). To enable it, follow the [common Cloud Sync password writeback procedure](https://learn.microsoft.com/en-us/entra/identity/authentication/tutorial-enable-cloud-sync-sspr-writeback#enable-password-writeback-in-sspr). Continue to use passwordless authentication for Kerberos applications that support it; password writeback is needed for applications that require an AD password.
+
 ## Verify and manage provisioned objects
 
 The following tasks apply after provisioning runs. Before you work through them, [test and enable your configuration](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/how-to-test-and-enable-provisioning-entra-to-active-directory).
@@ -341,6 +347,8 @@ The following tasks apply after provisioning runs. Before you work through them,
 ### Verify provisioning
 
 After you convert SOA and the object is in scope, run provisioning and confirm the result. These steps apply to all three deployment options: users only, groups only, or users and groups.
+
+Identifiers in the following example screenshots are redacted. Use your own object's identifiers when you inspect provisioning logs and AD attributes.
 
 **Groups:**
 
@@ -369,15 +377,18 @@ Open the group properties and verify that the expected group name, scope, and at
 
 [![Screenshot of the updated SOA-converted group's Attribute Editor showing its distinguished name, cn, and adminDescription values.](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/media/tutorial-group-provision/group-properties.png)](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/media/tutorial-group-provision/group-properties.png#lightbox)
 
-### Cloud skips changes made in AD after SOA conversion
+### Distinguish provisioning directions after SOA conversion
 
-After you convert an object's SOA to the cloud, the cloud is the source of authority. If you edit an attribute of that object directly in AD DS \(for example, rename a group\), Cloud Sync **skips** the object during provisioning. In **Provisioning logs**, the object shows as **Skipped**, and the details explain that the object isn't synced because its SOA is converted to the cloud.
+After you convert an object's SOA to the cloud, manage its attributes in Microsoft Entra ID. The two provisioning directions handle that object differently:
+
+- **AD to Microsoft Entra ID:** The synchronization flow skips changes from AD for the cloud-managed object. The screenshots in this section show this direction for a SOA-converted group.
+- **Microsoft Entra ID to AD:** Cloud Sync provisions cloud-managed updates to the in-scope AD object. Direct AD edits to managed attributes might be overwritten; the skipped export shown here doesn't describe this direction. For details, see [Attribute updates](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/how-provisioning-to-active-directory-works#attribute-updates).
 
 [![Screenshot of an SOA-converted group's name being changed directly in Active Directory.](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/media/tutorial-group-provision/update-group-name.png)](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/media/tutorial-group-provision/update-group-name.png#lightbox)
 
-[![Screenshot of the provisioning logs showing the modified SOA-converted group with a Skipped status.](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/media/tutorial-group-provision/skipped.png)](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/media/tutorial-group-provision/skipped.png#lightbox)
+[![Screenshot of AD-to-Microsoft Entra ID provisioning logs showing a SOA-converted group with a Skipped status.](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/media/tutorial-group-provision/skipped.png)](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/media/tutorial-group-provision/skipped.png#lightbox)
 
-[![Screenshot of provisioning log details explaining that export was skipped because the group's SOA was converted to the cloud.](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/media/tutorial-group-provision/sync-blocked.png)](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/media/tutorial-group-provision/sync-blocked.png#lightbox)
+[![Screenshot of an AD-to-Microsoft Entra ID export skipped because the group's source of authority is the cloud.](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/media/tutorial-group-provision/sync-blocked.png)](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/media/tutorial-group-provision/sync-blocked.png#lightbox)
 
 ### Move a provisioned user to a different organizational unit
 
@@ -424,12 +435,9 @@ If you roll back a SOA-converted user or group so that AD DS owns it again, prov
 
 To confirm a rollback, check the **Audit logs** to verify that sync no longer happens for the object because it's managed on-premises, then confirm in AD DS that the object is still present.
 
-## Next step
-
-[Test and enable provisioning](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/how-to-test-and-enable-provisioning-entra-to-active-directory)
-
 ## Related content
 
+- [Test and enable provisioning](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/how-to-test-and-enable-provisioning-entra-to-active-directory)
 - [Deployment options for provisioning to Active Directory](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/concept-deployment-options-provision-to-active-directory)
 - [How provisioning to Active Directory works](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/how-provisioning-to-active-directory-works)
 - [Transfer user Source of Authority \(SOA\) to the cloud](https://learn.microsoft.com/en-us/entra/identity/hybrid/user-source-of-authority-overview)

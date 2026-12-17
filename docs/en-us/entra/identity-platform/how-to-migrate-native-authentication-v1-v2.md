@@ -44,26 +44,26 @@ If you use a custom domain, apply it consistently to OAuth authorization start, 
    - **iOS and macOS:** Create `MSALCIAMAuthority` with the full URL and pass it to `MSALNativeAuthPublicClientApplicationConfig(clientId:authority:challengeTypes:)`. Don't use the `tenantSubdomain` convenience initializer, which constructs the default login host.
    - **JavaScript:** Set `auth.authority` to the full service authority and `auth.knownAuthorities` to an array containing only the verified hostname.
 
-3. For SDK browser calls, set the required `customAuth.authApiProxyUrl` string to the same full custom-domain authority and configure CORS at that edge. This route doesn't use an application proxy's local transport prefix. Apply the [shared proxy contract](https://learn.microsoft.com/en-us/entra/identity-platform/concept-native-authentication-cors#proxy-contract) for origins, preflight, SDK headers, and success and error responses.
+3. For JavaScript SDK calls from browser applications, configure a CORS proxy to handle cross-origin requests. See [Native authentication CORS concepts](https://learn.microsoft.com/en-us/entra/identity-platform/concept-native-authentication-cors) for requirements and proxy configuration guidance.
 4. For direct HTTP integration, resolve relative returned links against the service authority. Before sending credentials or continuation tokens, reject an unexpected hostname or tenant path. If your browser integration uses proxy transport mapping, apply it only after validating the service destination.
 
 CORS and proxy configuration apply to cross-origin browser calls from SPAs with Embedded native authentication and BYO UX websites. Android and iOS apps using native HTTP transports call their configured service authority directly and don't need a CORS proxy. For these non-browser clients, retain the SDK's documented authority configuration if you don't use a custom domain. Validate returned links against the configured authority in either case.
 
 ## SDK compatibility
 
-Use the following Microsoft Authentication Library \(MSAL\) versions or later for V1-to-V2 migration. See the linked SDK documentation for platform prerequisites and setup instructions.
+Use a Microsoft Authentication Library \(MSAL\) release that supports the V2 interfaces for your platform. See the linked SDK documentation for platform prerequisites and setup instructions.
 
-| Platform | SDK and minimum version | V2 interface |
+| Platform | SDK requirements | V2 interface |
 | --- | --- | --- |
 | **Android** | [MSAL for Android](https://github.com/AzureAD/microsoft-authentication-library-for-android/) \(`com.microsoft.identity.client:msal`\) 8.7.0 or later. | `INativeAuthPublicClientApplication.signInV2`, `signUpV2`, and `resetPasswordV2`; unified `NativeAuthResultV2` results. |
-| **iOS and macOS** | [MSAL for iOS and macOS releases](https://github.com/AzureAD/microsoft-authentication-library-for-objc/releases) 2.18.1 or later. | `MSALNativeAuthPublicClientApplication` V2 entry points; scenario-specific parameter types, shared `MSALNativeAuthFlowDelegate`, and typed per-state delegates. |
-| **JavaScript and TypeScript** | [MSAL for JavaScript releases](https://github.com/AzureAD/microsoft-authentication-library-for-js/releases) \(`@azure/msal-browser`\) 5.29.1 or later. | `ICustomAuthPublicClientApplicationV2` with `signInV2`, `signUpV2`, and `resetPasswordV2`; use the matching V2 input, result, and state types. |
+| **iOS and macOS** | Use the latest stable release of [MSAL for iOS and macOS](https://github.com/AzureAD/microsoft-authentication-library-for-objc/releases). | `MSALNativeAuthPublicClientApplication` V2 entry points; scenario-specific parameter types, shared `MSALNativeAuthFlowDelegate`, and typed per-state delegates. |
+| **JavaScript and TypeScript** | [MSAL for JavaScript releases](https://github.com/AzureAD/microsoft-authentication-library-for-js/releases) \(`@azure/msal-browser`\). | `ICustomAuthPublicClientApplicationV2` with `signInV2`, `signUpV2`, and `resetPasswordV2`; use the matching V2 input, result, and state types. |
 
 Display only methods returned for the transaction. Use the shared [method and journey matrix](https://learn.microsoft.com/en-us/entra/external-id/customers/concept-supported-features-customers#methods-and-journeys-by-approach) for service capabilities, then check the selected SDK implementation:
 
 - **Android:** Email and SMS strong-auth registration, activation-code submission, and resend are implemented. Other enrollment channels aren't implemented.
 - **Apple:** Registration, verification, and MFA resend have implementations. Use the returned states to identify the methods available for the current transaction.
-- **JavaScript:** The V2 interfaces are experimental and aren't intended for production applications. The package implements method selection, MFA, registration, activation, and resend. Use each returned state to determine the next step.
+- **JavaScript:** The V2 SDK APIs are generally available in MSAL Browser. The package implements method selection, MFA, registration, activation, and resend. Use each returned state to determine the next step.
 
 ### Android migration
 
@@ -82,7 +82,7 @@ The [Android sample](https://github.com/Azure-Samples/ms-identity-ciam-native-au
 
 Use `MSALNativeAuthSignInParametersV2`, `MSALNativeAuthSignUpParametersV2`, and `MSALNativeAuthResetPasswordParametersV2` with their respective V2 entry points.
 
-The [iOS sample](https://github.com/Azure-Samples/ms-identity-ciam-native-auth-ios-sample) demonstrates V1 and V2 journeys. Follow the sample's setup instructions for its platform requirements.
+For Swift examples, see [Use embedded native authentication V2 in an iOS app](https://learn.microsoft.com/en-us/entra/identity-platform/how-to-native-authentication-ios). The [iOS sample](https://github.com/Azure-Samples/ms-identity-ciam-native-auth-ios-sample) demonstrates V1 and V2 journeys. Follow the sample's setup instructions for its platform requirements.
 
 - Implement `MSALNativeAuthFlowDelegate` and each required per-state protocol. The callback handler needs to conform to the corresponding state protocol.
 - Handle `onFlowCompleted(result:scenario:)` and `onFlowError(error:scenario:)`. Missing state-protocol implementation produces `isNotImplemented`.
@@ -93,7 +93,7 @@ The [iOS sample](https://github.com/Azure-Samples/ms-identity-ciam-native-auth-i
 
 ### JavaScript migration
 
-The factory remains `CustomAuthPublicClientApplication.create(customAuthConfig)` and returns `ICustomAuthPublicClientApplicationV2`. The [unified JavaScript samples](https://github.com/Azure-Samples/ms-identity-ciam-native-javascript-samples) include a React Next.js sample that demonstrates the matching V2 interfaces.
+The factory remains `CustomAuthPublicClientApplication.create(customAuthConfig)` and returns `ICustomAuthPublicClientApplicationV2`. The [JavaScript SDK overview](https://learn.microsoft.com/en-us/entra/identity-platform/concept-native-authentication-javascript-sdk) describes the shared state and error contract. The [unified JavaScript samples](https://github.com/Azure-Samples/ms-identity-ciam-native-javascript-samples/tree/c599ab8c02caa0e7fa63232b9745a6db598ca781/typescript/native-auth) demonstrate the matching V2 interfaces in React Next.js and Angular.
 
 - Replace V1 entry points with `signInV2`, `signUpV2`, and `resetPasswordV2`, passing the intended scopes and claims.
 - Check `result.isFailed()` before inspecting state. Then use `result.isState("stateName")` and retain `result.state`.
@@ -105,7 +105,7 @@ The factory remains `CustomAuthPublicClientApplication.create(customAuthConfig)`
 
 Follow the [React quickstart](https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-native-authentication#get-the-sample) to set up the sample, configure the custom-domain edge, and select V2. The sample uses the SDK's default scopes without custom claims; supply any required scopes and claims when starting your own journey.
 
-The SDK leaves absolute HAL links unchanged. Links for the configured custom-domain authority reach the same edge without local remapping. Preserve opaque links and follow the [service authority and proxy transport guidance](https://learn.microsoft.com/en-us/entra/identity-platform/concept-native-authentication-cors#service-authority-and-proxy-transport), rather than repairing links to another authority.
+For browser integrations, the CORS proxy must accept tenant-prefixed service paths and preserve query strings. See [service authority and proxy transport](https://learn.microsoft.com/en-us/entra/identity-platform/concept-native-authentication-cors#service-authority-and-proxy-transport).
 
 ### Plan the migration rollout
 

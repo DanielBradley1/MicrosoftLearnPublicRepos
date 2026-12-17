@@ -164,11 +164,15 @@ The provisioned AD DS account exists so that Kerberos works. It isn't a second i
 
 Ada Whitfield signs in to Microsoft Entra ID with a passwordless method such as Windows Hello for Business or a FIDO2 security key. With [Cloud Kerberos Trust](https://learn.microsoft.com/en-us/windows/security/identity-protection/hello-for-business/deploy/hybrid-cloud-kerberos-trust) configured, Microsoft Entra ID issues a Kerberos ticket for the on-premises domain, and the expense application accepts it and authorizes her through her membership in the AD DS group that provisioning maintains.
 
-Because authentication happens in the cloud, on-premises access also picks up multifactor authentication and Conditional Access policies.
+Provisioning and cloud Kerberos trust don't by themselves establish multifactor authentication or Conditional Access enforcement for every on-premises application request. Verify the controls supported by the application's actual access path.
 
-Important
+This passwordless flow is for applications that support Kerberos. If your application instead collects an AD DS password, such as for a Lightweight Directory Access Protocol \(LDAP\) bind, configure [password writeback for cloud-managed users provisioned to AD](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/how-to-configure-password-writeback).
 
-This works for applications that use Kerberos. Applications that require a password directly, such as LDAP bind or Kerberos with a password, aren't supported for cloud-managed users, because there's no AD DS password to present.
+For a password-based application, also validate the password flow after provisioning:
+
+1. Complete the [common password writeback enablement procedure](https://learn.microsoft.com/en-us/entra/identity/authentication/tutorial-enable-cloud-sync-sspr-writeback#enable-password-writeback-in-sspr) for cloud-managed users provisioned to AD.
+2. Complete a supported password reset or change for a test user whose AD account was successfully provisioned, following the UPAD password writeback validation procedure.
+3. Sign in to the application with that user's AD account and new password. Verify authentication as well as group-based authorization.
 
 ## Lock the objects so changes come only from Microsoft Entra ID
 
@@ -216,15 +220,12 @@ To stop provisioning an object without a Source of Authority change, remove it f
 ## What provisioning produces
 
 - Objects are created, or matched and updated, in the target OU based on your scope and attribute mappings.
-- Changes in Microsoft Entra ID flow to AD DS on the recurring schedule. For a Source of Authority converted object, changing a managed attribute directly in AD DS causes Cloud Sync to skip the object. For more information, see [Cloud skips changes made in AD after SOA conversion](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/how-to-configure-entra-to-active-directory#cloud-skips-changes-made-in-ad-after-soa-conversion).
+- Changes in Microsoft Entra ID flow to AD DS on the recurring schedule. Direct AD DS edits to managed attributes might be overwritten. For SOA-converted objects, the reverse AD-to-Microsoft Entra ID flow skips changes from AD; that doesn't mean cloud-to-AD provisioning stops. For more information, see [Provisioning directions after SOA conversion](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/how-to-configure-entra-to-active-directory#cloud-skips-changes-made-in-ad-after-soa-conversion).
 - For the full matching, update, and delete behavior, see [How provisioning to Active Directory works](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/how-provisioning-to-active-directory-works).
-
-## Next step
-
-[Configure AD user and group enforcement](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/how-to-active-directory-object-enforcement)
 
 ## Related content
 
+- [Configure AD user and group enforcement](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/how-to-active-directory-object-enforcement)
 - [Overview of provisioning from Microsoft Entra ID to Active Directory](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/overview-provision-entra-id-to-active-directory)
 - [Deployment options for provisioning to Active Directory](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/concept-deployment-options-provision-to-active-directory)
 - [Configure provisioning to Active Directory](https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/how-to-configure-entra-to-active-directory)

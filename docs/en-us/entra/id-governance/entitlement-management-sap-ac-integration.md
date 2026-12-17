@@ -1,7 +1,7 @@
 <!-- Source: https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-sap-ac-integration -->
 <!-- Sitemap-Last-Modified: 2026-10-14 -->
 
-# Microsoft Entra SAP Access Control integration \(Preview\)
+# Microsoft Entra SAP Access Control integration
 
 Microsoft Entra ID Governance integrates with SAP Access Control \(SAP AC\), part of the SAP Governance, Risk and Compliance solution \(SAP GRC\), so you can govern SAP access from Microsoft Entra. With this integration, you add SAP business roles as resources in entitlement management catalogs and let users request them through Microsoft Entra access packages, while SAP AC continues to run its own approval, risk analysis, and provisioning workflows.
 
@@ -276,4 +276,4 @@ Catalog administrators can now add SAP AC business roles to entitlement manageme
 
 - [Create an access package in entitlement management](https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-access-package-create)
 - [Request access to an access package](https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-request-access)
-- [Microsoft Entra SAP IAG integration \(Preview\)](https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-sap-integration)
+- [Microsoft Entra SAP IAG integration](https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-sap-integration)

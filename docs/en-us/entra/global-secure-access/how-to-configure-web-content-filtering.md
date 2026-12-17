@@ -94,6 +94,8 @@ Note
 
 When a request doesn't originate from an AI agent, traffic is classified as **User**. To match this traffic, explicitly target **User** in a rule.
 
+To target a specific local agent type instead of all agent traffic, [configure the source in a V2 web filtering rule](https://learn.microsoft.com/en-us/entra/global-secure-access/concept-web-filtering#add-rules-to-a-policy).
+
 ### Example: Block AI agents from accessing social networking sites
 
 To prevent AI agents from accessing social networking websites while allowing user traffic:
