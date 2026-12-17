@@ -126,6 +126,6 @@ The following items within the console provide app related functionality:
 
 For more information about apps, see [Add apps to Microsoft Intune](https://learn.microsoft.com/en-us/intune/app-management/deployment/).
 
-## Next steps
+## Next step
 
 - [Add an app to Microsoft Intune](https://learn.microsoft.com/en-us/intune/app-management/deployment/)

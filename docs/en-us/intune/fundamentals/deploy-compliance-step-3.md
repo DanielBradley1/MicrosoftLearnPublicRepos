@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/intune/fundamentals/deploy-compliance-step-3 -->
-<!-- Sitemap-Last-Modified: 2026-04-16 -->
+<!-- Sitemap-Last-Modified: 2026-12-03 -->
 
 # Step 3 – Plan for compliance policies
 
@@ -47,7 +47,8 @@ The following articles can help you understand the settings that Intune policies
 - [Android Open-Source Project \(AOSP\)](https://learn.microsoft.com/en-us/intune/device-security/compliance/ref-android-aosp-settings)
 - [iOS](https://learn.microsoft.com/en-us/intune/device-security/compliance/ref-ios-ipados-settings)
 - [macOS](https://learn.microsoft.com/en-us/intune/device-security/compliance/ref-macos-settings)
-- [Windows](https://learn.microsoft.com/en-us/intune/device-security/compliance/ref-windows-settings)
+- [Windows 10/11 device compliance](https://learn.microsoft.com/en-us/intune/device-security/compliance/ref-windows-settings)
+- [Windows 10/11 software compliance \(public preview\)](https://learn.microsoft.com/en-us/intune/device-security/compliance/software-compliance-policy-windows)
 
 ## Level 1 - Minimal device compliance
 
@@ -138,7 +139,7 @@ We recommend using the following settings in your enhanced device compliance pol
 
 | Enhanced device compliance categories and examples | Information |
 | --- | --- |
-| **Applications**  <br>  <br>**Android Enterprise**:  <br>- Block apps from unknown sources  <br>- Company Portal app runtime integrity  <br>- Manage source locations for apps  <br>- Google Play services  <br>- SafteyNet options for attestation and evaluation  <br>  <br>**iOS/iPadOS**  <br>- Restricted apps  <br>  <br>**macOS**:  <br>- Allow apps from specific locations  <br>- Block apps from unknown sources  <br>- Firewall settings  <br>  <br>**Windows**:  <br>- Block apps from unknown sources  <br>- Firewall settings | Configure requirements for various applications.  <br>  <br>For Android, manage the use and operation of applications like Google Play, SafteyNet, and evaluation of the Company Portal app runtime integrity.  <br>  <br>For all platforms, when supported, manage where apps can be installed from, and which apps shouldn't be allowed on devices that access your organizations resources.  <br>  <br>For macOS and Windows, compliance settings support requiring an active and configured Firewall. |
+| **Applications**  <br>  <br>**Android Enterprise**:  <br>- Block apps from unknown sources  <br>- Company Portal app runtime integrity  <br>- Manage source locations for apps  <br>- Google Play services  <br>- SafteyNet options for attestation and evaluation  <br>  <br>**iOS/iPadOS**  <br>- Restricted apps  <br>  <br>**macOS**:  <br>- Allow apps from specific locations  <br>- Block apps from unknown sources  <br>- Firewall settings  <br>  <br>**Windows**:  <br>- Block apps from unknown sources  <br>- Firewall settings  <br>- Software compliance policies for restricted software detection \(public preview\) | Configure requirements for various applications.  <br>  <br>For Android, manage the use and operation of applications like Google Play, SafteyNet, and evaluation of the Company Portal app runtime integrity.  <br>  <br>For all platforms, when supported, manage where apps can be installed from, and which apps shouldn't be allowed on devices that access your organizations resources.  <br>  <br>For macOS and Windows, compliance settings support requiring an active and configured Firewall. Windows also supports [software compliance policies](https://learn.microsoft.com/en-us/intune/device-security/compliance/software-compliance-policy-windows) that can mark devices noncompliant when Intune detects restricted software in inventory. |
 | **Encryption**  <br>  <br>**Android Enterprise**:  <br>- Require encryption of data storage  <br>  <br>**Android AOSP**:  <br>- Require encryption of data storage  <br>  <br>**macOS**:  <br>- Require encryption of data storage  <br>  <br>**Linux**:  <br>- Require encryption of data storage  <br>  <br>**Windows**:  <br>- Require encryption of data storage  <br>- BitLocker | Add compliance settings that require the encryption of data storage. Windows also supports requiring use of BitLocker. |
 | **Password configurations**  <br>  <br>**Android Enterprise**:  <br>- Password expiration, and reuse  <br>  <br>**iOS/iPadOS**:  <br>- Password expiration, and reuse  <br>  <br>**macOS**:  <br>- Password expiration, and reuse  <br>  <br>**Windows**:  <br>- Password expiration, and reuse | Add password compliance settings to ensure passwords are rotated periodically, and that passwords aren't reused frequently. |
 | **System level file and boot protection**  <br>  <br>**Android AOSP**:  <br>- Rooted devices  <br>  <br>**Android Enterprise**:  <br>- Block USB debugging on device  <br>- Rooted devices  <br>  <br>**iOS/iPadOS**  <br>- Jailbroken devices  <br>  <br>**macOS**:  <br>- Require system integrity protection  <br>  <br>**Windows**:  <br>- Require code integrity  <br>- Require Secure Boot to be enabled on the device  <br>- Trusted Platform Module \(TPM\) | Configure the platform specific options that evaluate devices for system level or kernel level risks. |

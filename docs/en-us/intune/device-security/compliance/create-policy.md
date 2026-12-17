@@ -1,15 +1,19 @@
 <!-- Source: https://learn.microsoft.com/en-us/intune/device-security/compliance/create-policy -->
 <!-- Sitemap-Last-Modified: 2026-07-02 -->
 
-# Create a compliance policy in Microsoft Intune
+# Create a device compliance policy in Microsoft Intune
 
 Device compliance policies are a key feature when using Intune to protect your organization's resources. In Intune, you can create rules and settings that devices must meet to be considered compliant, such as a minimum OS version. If the device isn't compliant, you can block access to data and resources by using [Conditional Access](https://learn.microsoft.com/en-us/intune/device-security/conditional-access-integration/overview).
 
 You can also take actions for noncompliance, such as sending a notification email to the user. For an overview of what compliance policies do, and how they're used, see [get started with device compliance](https://learn.microsoft.com/en-us/intune/device-security/compliance/overview).
 
+Important
+
+This article covers standard device compliance policies. For Windows software compliance policies, see [Software compliance policies for Windows devices](https://learn.microsoft.com/en-us/intune/device-security/compliance/software-compliance-policy-windows).
+
 This article:
 
-- Lists the prerequisites and steps to create a compliance policy.
+- Lists the prerequisites and steps to create a device compliance policy.
 - Shows you how to assign the policy to your user and device groups.
 - Describes other features, including scope tags to "filter" your policies, and steps you can take on devices that aren't compliant.
 - Lists the check-in refresh cycle times when devices receive policy updates.
@@ -92,8 +96,8 @@ For more information about using custom compliance settings, including supported
    - [iOS/iPadOS](https://learn.microsoft.com/en-us/intune/device-security/compliance/ref-ios-ipados-settings)
    - [Linux](https://learn.microsoft.com/en-us/intune/device-security/compliance/ref-linux-settings)
    - [macOS](https://learn.microsoft.com/en-us/intune/device-security/compliance/ref-macos-settings)
-   - [Windows 8.1 and later](https://learn.microsoft.com/en-us/intune/device-security/compliance/ref-windows-8-1-settings)
    - [Windows](https://learn.microsoft.com/en-us/intune/device-security/compliance/ref-windows-settings)
+   - [Windows 8.1 and later](https://learn.microsoft.com/en-us/intune/device-security/compliance/ref-windows-8-1-settings)
 
 7. Optionally, add custom settings for supported platforms.
 

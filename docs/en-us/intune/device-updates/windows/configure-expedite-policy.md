@@ -138,6 +138,10 @@ A more recent update is deployed when the following conditions are met:
 
 While expedite update policies will override an update deferral for the update version that's specified in the policy, they don't override deferrals that are in place for any other update version.
 
+Tip
+
+Before you expedite, check for paused quality updates. Devices with an active pause don't get expedited updates until the pause ends or is removed.
+
 ### Example of installing an expedited update
 
 The following sequence of events provides an example of how two devices, named *Test-1* and *Test-2*, install an update based on a quality update policy that's assigned to the devices.

@@ -26,6 +26,20 @@ For new information about Windows Autopilot solutions, see:
 
 You can use RSS to be notified when this page is updated. For more information, see [How to use the docs](https://learn.microsoft.com/en-us/intune/fundamentals/use-docs#notifications).
 
+## Week of December 14, 2026
+
+### Device management
+
+#### Report tenant-wide eSIM profile status with Microsoft Graph \(beta\)
+
+You can use Microsoft Graph beta to retrieve read-only eSIM profile status across your Microsoft Intune tenant for bulk reporting and export. Profile details include identifiers, installation states, and reported download or installation errors.
+
+Use `GET /deviceManagement/deviceESimStatuses` to list device status objects. Each object contains an `eSimProfiles` collection for that device. The API doesn't create, update, or delete eSIM profiles.
+
+Applies to:
+
+- Windows
+
 ## Week of December 7, 2026
 
 ### Advanced capabilities \(formerly "Microsoft Intune Suite"\)
