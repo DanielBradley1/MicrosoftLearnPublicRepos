@@ -27,7 +27,7 @@ If you found this video helpful, check out the [complete Microsoft 365 training 
 
 When you're ready to sign up, go to the [Plans and pricing](https://www.microsoft.com/microsoft-365/business/compare-all-microsoft-365-business-products?tab=2&rtc=1) page to choose the plan that you want to try. After your one month free trial ends, your paid subscription begins and you're automatically charged the applicable subscription fee.
 
-You can cancel your free trial at any time to stop future charges. To cancel a free trial, [turn off recurring billing](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/renew-your-subscription?view=o365-worldwide). You can continue using Microsoft 365 until the end of the free trial. If you don't turn off recurring billing, your payment method is automatically charged after your free trial ends.
+You can cancel your free trial at any time to stop future charges. To cancel a free trial, [turn off recurring billing](https://learn.microsoft.com/en-us/microsoft-365/commerce/renew-your-subscription). You can continue using Microsoft 365 until the end of the free trial. If you don't turn off recurring billing, your payment method is automatically charged after your free trial ends.
 
 ### Watch: Sign up for Microsoft 365 Business Standard
 

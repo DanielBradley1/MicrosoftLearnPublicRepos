@@ -60,5 +60,5 @@ If you are subject to split payments and the invoice issued by Microsoft Srl Ita
 ## Related content
 
 [View your invoice in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/view-your-bill-or-invoice?view=o365-worldwide) \(article\)  
-[Understand your invoice for your Microsoft MCA billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/understand-your-invoice?view=o365-worldwide) \(article\)  
-[Understand your invoice for your Microsoft MOSA billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/understand-your-invoice2?view=o365-worldwide) \(article\)
+[Understand your invoice for your Microsoft MCA billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/understand-your-mca-invoice?view=o365-worldwide) \(article\)  
+[Understand your invoice for your Microsoft MOSA billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/understand-your-mosa-invoice?view=o365-worldwide) \(article\)

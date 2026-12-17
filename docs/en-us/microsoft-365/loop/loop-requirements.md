@@ -9,7 +9,7 @@
 | --- | --- |
 | **Loop components license** | OneDrive or SharePoint license |
 | **Loop workspaces license** | Loop with workspaces service plan \([see eligible licenses](https://support.microsoft.com/office/loop-access-via-microsoft-365-subscriptions-92915461-4b14-49a4-9cd4-d1c259292afa)\) |
-| **Network** | Allow connections per [Office 365 URLs and IP address ranges](https://learn.microsoft.com/en-us/microsoft-365/enterprise/urls-and-ip-address-ranges) |
+| **Network** | Allow connections per [Office 365 URLs and IP address ranges](https://learn.microsoft.com/en-us/microsoft-365/networking/urls-and-ip-address-ranges) |
 | **Real-time collaboration** | Allow WebSocket traffic to `*.svc.ms` and `*.office.com` |
 | **Full features** | Exchange Online mailbox required for @mentions and workspace sharing |
 | **Cloud environment availability** | Loop availability varies by environment and app integration \([see matrix](#cloud-environment-availability)\) |
@@ -22,7 +22,7 @@ Loop components create `.loop` files \(earlier releases created `.fluid` files\)
 
 ### URLs and IP address ranges
 
-Verify that required network connections are allowed. Loop relies on core Microsoft 365 and SharePoint infrastructure. Configure your firewall or proxy settings according to [Office 365 URLs and IP address ranges](https://learn.microsoft.com/en-us/microsoft-365/enterprise/urls-and-ip-address-ranges).
+Verify that required network connections are allowed. Loop relies on core Microsoft 365 and SharePoint infrastructure. Configure your firewall or proxy settings according to [Office 365 URLs and IP address ranges](https://learn.microsoft.com/en-us/microsoft-365/networking/urls-and-ip-address-ranges).
 
 ### WebSocket connections
 

@@ -23,9 +23,9 @@ You don't need an existing Microsoft account to sign up for a free trial.
 
 For all other procedures in this article, you need the following items:
 
-- You must have a Microsoft account, and you must be at least a Billing Administrator for your organization. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide).
+- You must have a Microsoft account, and you must be at least a Billing Administrator for your organization. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles?view=o365-worldwide).
 - [Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts).
-- If you have a Microsoft Customer Agreement \(MCA\) billing account type, you must also be a Billing account owner or contributor to do the tasks described in this article. For more information, see [Understand billing accounts](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide) and [Manage your Microsoft business billing profiles](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-billing-profiles?view=o365-worldwide).
+- If you have a Microsoft Customer Agreement \(MCA\) billing account type, you must also be a Billing account owner or contributor to do the tasks described in this article. For more information, see [Understand billing accounts](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide) and [Manage your Microsoft business billing profiles](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-profiles?view=o365-worldwide).
 
 Note
 
@@ -93,7 +93,7 @@ If you want to buy your subscription before your trial is over, use the followin
 
 ## Cancel your free trial subscription
 
-If you decide to cancel your trial subscription before the free trial period ends, go to the Microsoft 365 admin center and [turn off recurring billing](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/renew-your-subscription?view=o365-worldwide). The trial automatically expires when your month ends, and your credit card isn't charged.
+If you decide to cancel your trial subscription before the free trial period ends, go to the Microsoft 365 admin center and [turn off recurring billing](https://learn.microsoft.com/en-us/microsoft-365/commerce/renew-your-subscription?view=o365-worldwide). The trial automatically expires when your month ends, and your credit card isn't charged.
 
 ## Try a different subscription
 
@@ -145,9 +145,9 @@ When you add a subscription through the [Microsoft 365 admin center](https://go.
 
 As your users change roles, they might need features that aren't available in their current Microsoft 365 for business subscription. When this situation arises, you can add a new subscription that includes those features and assign licenses to the people who need them.
 
-When you buy another subscription through the Microsoft 365 admin center, the new subscription is associated with the same organization \(domain namespace\) as your existing subscription. This association makes it easier to [move users in your organization between subscriptions](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/move-users-different-subscription?view=o365-worldwide), or to [assign them a license](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users?view=o365-worldwide) for another subscription they need.
+When you buy another subscription through the Microsoft 365 admin center, the new subscription is associated with the same organization \(domain namespace\) as your existing subscription. This association makes it easier to [move users in your organization between subscriptions](https://learn.microsoft.com/en-us/microsoft-365/commerce/move-users-different-subscription?view=o365-worldwide), or to [assign them a license](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users) for another subscription they need.
 
-If you want to move all of your users to a different subscription, see [Upgrade or change to a different Microsoft 365 for business plan](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/upgrade-to-different-plan?view=o365-worldwide).
+If you want to move all of your users to a different subscription, see [Upgrade or change to a different Microsoft 365 for business plan](https://learn.microsoft.com/en-us/microsoft-365/commerce/upgrade-to-different-plan?view=o365-worldwide).
 
 Note
 
@@ -187,12 +187,12 @@ If you found this video helpful, check out the [complete training series for sma
 
 If you have a new account and are setting up your first subscription, use the guided setup articles to help you get started.
 
-- [Set up Microsoft 365 Business Basic](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/setup-business-basic?view=o365-worldwide)
-- [Set up Microsoft 365 Business Standard](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/setup-business-standard?view=o365-worldwide)
+- [Set up Microsoft 365 Business Basic](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/setup-business-basic)
+- [Set up Microsoft 365 Business Standard](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/setup-business-standard)
 - [Set up Microsoft Defender for Business](https://learn.microsoft.com/en-us/defender-business/mdb-setup-configuration)
-- [Set up Microsoft 365 Apps for business](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/setup-apps-for-business?view=o365-worldwide)
+- [Set up Microsoft 365 Apps for business](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/setup-apps-for-business)
 
-If you already have a subscription and are adding a new subscription, you can move users to it. To learn how, see [Move users to a different subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/move-users-different-subscription?view=o365-worldwide).
+If you already have a subscription and are adding a new subscription, you can move users to it. To learn how, see [Move users to a different subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/move-users-different-subscription?view=o365-worldwide).
 
 If you upgraded to Microsoft 365 Business Premium, use the steps in the Business Premium library to set up your new security capabilities.
 
@@ -201,8 +201,8 @@ If you upgraded to Microsoft 365 Business Premium, use the steps in the Business
 ## Related content
 
 [Microsoft 365 for business training videos](https://support.office.com/article/6ab4bbcd-79cf-4000-a0bd-d42ce4d12816) \(video\)  
-[Add users and assign licenses at the same time](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/add-users?view=o365-worldwide) \(article\)  
-[Assign licenses to users](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users?view=o365-worldwide) \(article\)  
-[Upgrade to a different plan](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/upgrade-to-different-plan?view=o365-worldwide) \(article\)  
+[Add users and assign licenses at the same time](https://learn.microsoft.com/en-us/microsoft-365/identity/add-users?view=o365-worldwide) \(article\)  
+[Assign licenses to users](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users) \(article\)  
+[Upgrade to a different plan](https://learn.microsoft.com/en-us/microsoft-365/commerce/upgrade-to-different-plan?view=o365-worldwide) \(article\)  
 [Buy or edit an add-on for Microsoft 365 for business](https://learn.microsoft.com/en-us/microsoft-365/commerce/buy-or-edit-an-add-on?view=o365-worldwide) \(article\)  
 [Add storage space for your subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/add-storage-space?view=o365-worldwide) \(article\)

@@ -36,7 +36,7 @@ Connect-OrganizationAddInService
 
 Note
 
-For more information about using PowerShell, see [Connect to Microsoft 365 with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/connect-to-microsoft-365-powershell?view=o365-worldwide).
+For more information about using PowerShell, see [Connect to Microsoft 365 with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/powershell/connect-to-microsoft-365-powershell).
 
 ## Upload an add-in manifest
 

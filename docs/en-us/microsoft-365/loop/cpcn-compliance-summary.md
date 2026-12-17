@@ -53,7 +53,7 @@ Information Barriers are **not supported** for content stored in SharePoint Embe
   - **Limitation**: There's no admin control to set quota limits on individual containers.
   - **Admin control note**: To prevent the container from being created, disable both the Copilot Pages and Copilot Notebooks policy and the Loop **Create Loop workspaces in Loop** policy for the same user.
 
-- **Multi-Geo**: [Supported](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-multi-geo). The container is created in the geo matching the user's [preferred data location](https://learn.microsoft.com/en-us/microsoft-365/enterprise/plan-for-multi-geo#best-practices).
+- **Multi-Geo**: [Supported](https://learn.microsoft.com/en-us/microsoft-365/data-residency/microsoft-365-multi-geo). The container is created in the geo matching the user's [preferred data location](https://learn.microsoft.com/en-us/microsoft-365/data-residency/plan-for-multi-geo#best-practices).
 
   - **Known issue**: Some operations might not work correctly after moving containers across geos. Microsoft is working on a fix.
 

@@ -38,7 +38,7 @@ The Microsoft VL download catalog lets users see the entire range of Microsoft p
 
 Users with access only to expired agreements only see downloads released by the last active agreement end date. However, users who also have permissions to currently active agreements see the most current VL downloads catalog.
 
-Customers are required to have existing perpetual or subscription licenses, or Software Assurance, ordered under the particular VL ID for any products downloaded from the catalog. To understand what licenses you have, see [View Contract Details](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/view-vl-contracts).
+Customers are required to have existing perpetual or subscription licenses, or Software Assurance, ordered under the particular VL ID for any products downloaded from the catalog. To understand what licenses you have, see [View Contract Details](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/view-vl-contracts?view=o365-worldwide).
 
 ### File types available for downloads
 

@@ -102,10 +102,28 @@ You can reserve a SKU only if it is already included in your Enterprise Agreemen
 
 ### Step 2. Acquire the free single-space licenses
 
-- In the Volume Licensing Center, search for **Microsoft Teams Shared Space** and select the SKU. The single-space option becomes selectable only after a paid license exists on the agreement; if you look before that, the option is absent and there is nothing to request.
-- Select **Add usage** on the single-space SKU and enter the quantity you are entitled to, which is three for every paid license you hold.
-- Confirm the **quantity**, choose **Reserve services**, and accept the terms presented. No price is shown because the SKU carries none.
-- The request enters a pending state and provisions shortly afterwards. Repeat the request as you add paid licenses.
+For every qualifying paid Microsoft Teams Shared Space \(MTSS\) license, you're entitled to three Microsoft Teams Shared Space Single Space \(MTSS-SS\) licenses at no extra cost. Acquire these licenses separately; they aren't provisioned automatically.
+
+Important
+
+Purchasing the paid MTSS license doesn't, by itself, enable online reservation of the free MTSS-SS licenses under an Enterprise Agreement. Reservation of the MTSS-SS SKU requires one of the following conditions:
+
+- A prior purchase of the MTSS-SS SKU
+- Fixed, pre-agreed pricing for the MTSS-SS SKU
+
+Work with your Microsoft representative \(Commercial Executive\) to confirm eligibility and arrange the required order or pricing setup.
+
+The MTSS-SS SKU appears for reservation in the Microsoft 365 admin center only when one of the two conditions above is met. If neither condition is met, the SKU doesn't appear, even if you already own paid MTSS licenses.
+
+If the MTSS-SS SKU is available for reservation on your agreement:
+
+- In the Microsoft 365 admin center, go to **Billing** > **Your products** > **Volume licensing**.
+- Under **Reservations**, select **Make reservations** and choose the applicable active agreement.
+- Select the usage date, then select **View services** > **Add services**.
+- Select **Microsoft Teams Shared Space Single Space**, choose **Add usage**, and enter the eligible quantity, up to three single-space licenses per qualifying paid MTSS license.
+- Review the reservation, select **Reserve services**, accept the terms, and select **Place Reservation**.
+
+If the SKU isn't listed, contact your Microsoft representative for help obtaining the licenses. Don't assume that purchasing the paid license automatically makes the free SKU selectable.
 
 ### Step 3. Assigning licenses to desks
 

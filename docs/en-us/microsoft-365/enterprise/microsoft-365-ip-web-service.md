@@ -597,5 +597,5 @@ You can use a few different methods to get email notifications when changes to t
 - [Assessing Microsoft 365 network connectivity](https://learn.microsoft.com/en-us/microsoft-365/enterprise/assessing-network-connectivity?view=o365-worldwide)
 - [Media Quality and Network Connectivity Performance in Skype for Business Online](https://support.office.com/article/5fe3e01b-34cf-44e0-b897-b0b2a83f0917)
 - [Optimizing your network for Skype for Business Online](https://support.office.com/article/b363bdca-b00d-4150-96c3-ec7eab5a8a43)
-- [Microsoft 365 performance tuning using baselines and performance history](https://learn.microsoft.com/en-us/microsoft-365/enterprise/performance-tuning-using-baselines-and-history?view=o365-worldwide)
-- [Performance troubleshooting plan for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/enterprise/performance-troubleshooting-plan?view=o365-worldwide)
+- [Microsoft 365 performance tuning using baselines and performance history](https://learn.microsoft.com/en-us/microsoft-365/enterprise/performance-tuning-using-baselines-and-history)
+- [Performance troubleshooting plan for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/enterprise/performance-troubleshooting-plan)

@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/microsoft-365/admin/setup/customize-your-organization-theme?view=o365-worldwide -->
-<!-- Sitemap-Last-Modified: 2026-02-02 -->
+<!-- Sitemap-Last-Modified: 2026-10-20 -->
 
 # Customize the Microsoft 365 theme for your organization
 
@@ -120,7 +120,7 @@ Only global admins can customize company themes. Global readers have read-only a
 
 Important
 
-Microsoft recommends that you use roles with the fewest permissions. Using roles with the fewest permissions helps improve security for your organization. Global Administrator is a highly privileged role that should be limited to emergency scenarios when you can't use an existing role. For more information, see [About administrator roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles).
+Microsoft recommends that you use roles with the fewest permissions. Using roles with the fewest permissions helps improve security for your organization. Global Administrator is a highly privileged role that should be limited to emergency scenarios when you can't use an existing role. For more information, see [About administrator roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles).
 
 ### How many different themes can I set up for my organization?
 
@@ -132,7 +132,7 @@ No, new group themes must be mapped to one or more Microsoft 365 groups and not 
 
 ### Can I manually assign a theme independent of Microsoft 365 Groups?
 
-No, new group themes must be mapped to one or more Microsoft 365 groups. Users who are members of the Microsoft 365 group will get the theme applied to their group. You can [create and add new members to a Microsoft 365 Group](https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/create-groups?view=o365-worldwide) by going to the **Settings** > **Groups** in the admin center.
+No, new group themes must be mapped to one or more Microsoft 365 groups. Users who are members of the Microsoft 365 group will get the theme applied to their group. You can [create and add new members to a Microsoft 365 Group](https://learn.microsoft.com/en-us/microsoft-365/identity/create-groups) by going to the **Settings** > **Groups** in the admin center.
 
 ### What happens if a user is assigned to multiple group themes?
 
@@ -144,7 +144,7 @@ The default theme can only be deleted once all group themes are deleted. Make su
 
 ### Why am I receiving an error message every time I upload a logo URL?
 
-Make sure the logo you're using is specified as a publicly addressable URL. Follow these steps for [uploading logos to Azure Blob Storage](https://learn.microsoft.com/en-us/azure/storage/blobs/storage-upload-process-images?tabs=dotnet) or the [Office 365 Content Delivery Network with SharePoint Online](https://learn.microsoft.com/en-us/microsoft-365/enterprise/use-microsoft-365-cdn-with-spo?view=o365-worldwide).
+Make sure the logo you're using is specified as a publicly addressable URL. Follow these steps for [uploading logos to Azure Blob Storage](https://learn.microsoft.com/en-us/azure/storage/blobs/storage-upload-process-images?tabs=dotnet) or the [Office 365 Content Delivery Network with SharePoint Online](https://learn.microsoft.com/en-us/microsoft-365/networking/use-microsoft-365-cdn-with-spo).
 
 ### Why am I receiving the message "Doesn't meet minimum color contrast ratio of 4.5:1"?
 
@@ -156,4 +156,4 @@ Any theme appears in the top navigation bar for everyone in the organization as 
 
 ## Related content
 
-[Add custom tiles to the My apps page and app launcher](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/customize-the-app-launcher?view=o365-worldwide) \(article\) [Overview of Microsoft 365 Groups for administrators](https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/office-365-groups?view=o365-worldwide) \(article\)
+[Add custom tiles to the My apps page and app launcher](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/customize-the-app-launcher?view=o365-worldwide) \(article\) [Overview of Microsoft 365 Groups for administrators](https://learn.microsoft.com/en-us/microsoft-365/identity/office-365-groups) \(article\)

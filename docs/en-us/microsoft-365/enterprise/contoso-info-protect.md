@@ -61,7 +61,7 @@ Here's resulting set of Contoso policies for information protection.
 
 Note
 
-Contoso also configured additional Conditional Access policies for identity and sign-in. See [Identity for the Contoso Corporation](https://learn.microsoft.com/en-us/microsoft-365/enterprise/contoso-identity?view=o365-worldwide#conditional-access-policies-for-zero-trust-identity-and-device-access).
+Contoso also configured additional Conditional Access policies for identity and sign-in. See [Identity for the Contoso Corporation](https://learn.microsoft.com/en-us/microsoft-365/identity/contoso-identity#conditional-access-policies-for-zero-trust-identity-and-device-access).
 
 These policies ensure that:
 
@@ -94,4 +94,4 @@ Learn how Contoso uses the [security features across Microsoft 365 for enterpris
 
 [Microsoft Defender for Office 365](https://learn.microsoft.com/en-us/microsoft-365/security/office-365-security/defender-for-office-365)
 
-[Microsoft 365 for enterprise overview](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-overview?view=o365-worldwide)
+[Microsoft 365 for enterprise overview](https://learn.microsoft.com/en-us/microsoft-365/tenant/microsoft-365-overview)

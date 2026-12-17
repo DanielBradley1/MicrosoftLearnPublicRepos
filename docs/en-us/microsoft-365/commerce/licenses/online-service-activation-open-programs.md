@@ -3,7 +3,7 @@
 
 # Online service activation for Open programs \(volume licensing\)
 
-Microsoft Open Value and Open Value Subscription offer the ability to add online services subscriptions purchased per seat and available as digitally distributed online service activation \(OSA\) keys. An OSA key is a 25-character alphanumeric code that can be used to [extend the expiration date of an existing subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/enter-your-product-key?view=o365-worldwide#extend-the-expiration-date-for-an-existing-subscription), or to [add more licenses to your subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/buy-licenses?view=o365-worldwide#add-licenses-to-a-prepaid-subscription-by-using-a-product-key).
+Microsoft Open Value and Open Value Subscription offer the ability to add online services subscriptions purchased per seat and available as digitally distributed online service activation \(OSA\) keys. An OSA key is a 25-character alphanumeric code that can be used to [extend the expiration date of an existing subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/enter-your-product-key?view=o365-worldwide#extend-the-expiration-date-for-an-existing-subscription), or to [add more licenses to your subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/buy-licenses?view=o365-worldwide#add-licenses-to-a-prepaid-subscription-by-using-a-product-key).
 
 Note
 
@@ -20,7 +20,7 @@ Important
 
 Important
 
-Microsoft recommends that you use roles with the fewest permissions. Using roles with the fewest permissions helps improve security for your organization. Global Administrator is a highly privileged role that should be limited to emergency scenarios when you can't use an existing role. For more information, see [About administrator roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles).
+Microsoft recommends that you use roles with the fewest permissions. Using roles with the fewest permissions helps improve security for your organization. Global Administrator is a highly privileged role that should be limited to emergency scenarios when you can't use an existing role. For more information, see [About administrator roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/admin-center/about-admin-roles?view=o365-worldwide).
 
 ## Online service activation email
 

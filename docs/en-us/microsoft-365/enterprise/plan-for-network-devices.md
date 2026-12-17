@@ -33,9 +33,9 @@ We provide a software-based NLB solution built into Windows Server. Microsoft 36
 
 ## Firewalls and proxies
 
-For more details on configuring firewalls and proxies to connect to Microsoft 365, see [Managing Microsoft 365 endpoints](https://learn.microsoft.com/en-us/microsoft-365/enterprise/managing-office-365-endpoints) and [Assessing Microsoft 365 network connectivity](https://learn.microsoft.com/en-us/microsoft-365/enterprise/assessing-network-connectivity?view=o365-worldwide).
+For more details on configuring firewalls and proxies to connect to Microsoft 365, see [Managing Microsoft 365 endpoints](https://learn.microsoft.com/en-us/microsoft-365/enterprise/managing-office-365-endpoints?view=o365-worldwide) and [Assessing Microsoft 365 network connectivity](https://learn.microsoft.com/en-us/microsoft-365/enterprise/assessing-network-connectivity?view=o365-worldwide).
 
 ## Related content
 
-- [Setup guides for Microsoft 365 services](https://learn.microsoft.com/en-us/microsoft-365/enterprise/setup-guides-for-microsoft-365?view=o365-worldwide)
-- [Microsoft 365 Enterprise overview](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-overview?view=o365-worldwide)
+- [Setup guides for Microsoft 365 services](https://learn.microsoft.com/en-us/microsoft-365/tenant/setup-guides-for-microsoft-365?view=o365-worldwide)
+- [Microsoft 365 Enterprise overview](https://learn.microsoft.com/en-us/microsoft-365/tenant/microsoft-365-overview?view=o365-worldwide)

@@ -17,7 +17,7 @@ As the admin of a Microsoft 365 business subscription, you can invite users to j
 
 Note
 
-The person who signs up for Microsoft 365 for business \(usually the business owner\) automatically becomes the technical administrator of the organization. You can add other people as admins if you want help with managing your Microsoft 365 services. For more information, see [Assign admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/assign-admin-roles?view=o365-worldwide).
+The person who signs up for Microsoft 365 for business \(usually the business owner\) automatically becomes the technical administrator of the organization. You can add other people as admins if you want help with managing your Microsoft 365 services. For more information, see [Assign admin roles](https://learn.microsoft.com/en-us/microsoft-365/identity/assign-admin-roles).
 
 ## Before you begin
 

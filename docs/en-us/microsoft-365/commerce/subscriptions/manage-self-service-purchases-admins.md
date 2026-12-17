@@ -22,9 +22,9 @@ Self-service purchases and trials can't be completely turned off at the tenant l
 
 ## Before you begin
 
-- [Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts).
-- If you have a Microsoft Customer Agreement \(MCA\) billing account type, you must be a Billing account owner or contributor or a Billing profile owner or contributor to do the tasks in this article. For more information about billing account roles, see [Understand your Microsoft business billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide) and [Manage your Microsoft business billing profiles](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-billing-profiles?view=o365-worldwide).
-- If you have a Microsoft Online Services Agreement \(MOSA\) billing account type, you must be at least a Billing Administrator to do the tasks in this article. For more information, see [About admin roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide).
+- [Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts).
+- If you have a Microsoft Customer Agreement \(MCA\) billing account type, you must be a Billing account owner or contributor or a Billing profile owner or contributor to do the tasks in this article. For more information about billing account roles, see [Understand your Microsoft business billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/manage-billing-accounts?view=o365-worldwide) and [Manage your Microsoft business billing profiles](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/manage-billing-profiles?view=o365-worldwide).
+- If you have a Microsoft Online Services Agreement \(MOSA\) billing account type, you must be at least a Billing Administrator to do the tasks in this article. For more information, see [About admin roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/admin-center/about-admin-roles?view=o365-worldwide).
 - If you're a partner who's an Admin On Behalf Of \(AOBO\) a customer, you must have a role that's set to Global Administrator in order to do the tasks in this article.
 
 Caution
@@ -134,7 +134,7 @@ If you're using Microsoft 365 operated by 21Vianet in China, use the following l
 2. Find and select the product that you want to buy, then select **Buy**.
 3. To complete your purchase, complete the remaining steps.
 4. To export a list of users to reference in the next step, follow the steps in [View who has licenses for a self-service purchase or trial subscription](#view-who-has-licenses-for-a-self-service-purchase-or-trial-subscription).
-5. Assign licenses to everyone who has a license in the other subscription. For instructions, see [Assign licenses to users](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users?view=o365-worldwide).
+5. Assign licenses to everyone who has a license in the other subscription. For instructions, see [Assign licenses to users](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users).
 6. Contact the person who bought the original subscription and ask them to [cancel it](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/manage-self-service-purchases-users?view=o365-worldwide#cancel-a-subscription).
 
 ## Take over a self-service purchase or trial subscription
@@ -188,4 +188,4 @@ If you're using Microsoft 365 operated by 21Vianet in China, use the following l
 
 For common questions about self-service purchases and trials, see [Self-service purchases FAQ](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/self-service-purchase-faq?view=o365-worldwide).
 
-If you have questions or need help with self-service purchases and trials, [contact support](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support?view=o365-worldwide).
+If you have questions or need help with self-service purchases and trials, [contact support](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support).

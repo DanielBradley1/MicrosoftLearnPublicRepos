@@ -7,14 +7,14 @@ Microsoft offers four [*Data Residency*](https://learn.microsoft.com/en-us/micro
 
 For definitions of italicized terms, see [Key terms and definitions](https://learn.microsoft.com/en-us/microsoft-365/enterprise/m365-dr-key-terms-definitions?view=o365-worldwide).
 
-### Included commitments for eligible tenants
+## Included commitments for eligible tenants
 
 These commitments are included for *Tenants* that meet specific eligibility criteria. No additional purchase is required. Select commercial *Tenants* can configure whether their in-country *Product Terms* commitment is active.
 
-- **Product Terms**: A [*Durable Commitment on Data Location*](https://learn.microsoft.com/en-us/microsoft-365/enterprise/m365-dr-key-terms-definitions?view=o365-worldwide#table-12-key-terms-and-definitions) specified in the [Product Terms](https://www.microsoft.com/licensing/terms/product/PrivacyandSecurityTerms/all) for eligible *Tenants* with a [*Default Geography*](https://learn.microsoft.com/en-us/microsoft-365/enterprise/m365-dr-key-terms-definitions?view=o365-worldwide#table-12-key-terms-and-definitions) in specific countries or regions. For select commercial *Tenants*, the **Store Microsoft 365 customer data in-country** setting controls whether the in-country commitment is active. For eligibility and configuration details, see [Data residency setting for commercial customers in select geographies](https://learn.microsoft.com/en-us/microsoft-365/enterprise/m365-dr-product-terms?view=o365-worldwide#data-residency-setting-for-commercial-customers-in-select-geographies).
+- **Product Terms**: A [*Durable Commitment on Data Location*](https://learn.microsoft.com/en-us/microsoft-365/enterprise/m365-dr-key-terms-definitions?view=o365-worldwide#table-12-key-terms-and-definitions) specified in the [Product Terms](https://www.microsoft.com/licensing/terms/product/PrivacyandSecurityTerms/all) for eligible *Tenants* with a [*Default Geography*](https://learn.microsoft.com/en-us/microsoft-365/enterprise/m365-dr-key-terms-definitions?view=o365-worldwide#table-12-key-terms-and-definitions) in specific countries or regions. For select commercial *Tenants*, the **Store Microsoft 365 customer data in-country** setting controls whether the in-country commitment is active. For eligibility and configuration details, see [Data Residency Setting for customers in select Geographies](https://learn.microsoft.com/en-us/microsoft-365/enterprise/m365-dr-product-terms-dr-setting?view=o365-worldwide).
 - **European Union Data Boundary \(EUDB\)**: A commitment to store and process [*Customer Data*](https://learn.microsoft.com/en-us/microsoft-365/enterprise/m365-dr-key-terms-definitions?view=o365-worldwide#table-12-key-terms-and-definitions) within the EU/EFTA region for eligible *Tenants* with a sign-up location in a country or region in the EU or EFTA.
 
-### Paid add-on services
+## Paid add-on services
 
 These services require separate licensing and provide additional capabilities beyond the included commitments.
 
@@ -67,8 +67,8 @@ The following table shows which Microsoft 365 services are covered by each *Data
 | SharePoint | ✓ | ✓ | ✓ | ✓ |
 | OneDrive | ✓ | ✓ | ✓ | ✓ |
 | Microsoft Teams | ✓ | ✓ | ✓ | ✓ |
-| Microsoft 365 Copilot | ✓ | ✓ | ✓ | ✓ |
-| Microsoft 365 Copilot Chat | ✓ | ✓ | ✓ | ✓ |
+| Microsoft Copilot | ✓ | ✓ | ✓ | ✓ |
+| Microsoft Copilot Chat | ✓ | ✓ | ✓ | ✓ |
 | Microsoft Defender for Office P1 | — | ✓ | ✓ | — |
 | Exchange Online Protection | — | ✓ | ✓ | — |
 | Office for the web | — | ✓ | ✓ | — |
@@ -89,7 +89,7 @@ The following table shows which *Data Residency* commitment types are available 
 
 ### Table 1.3.3: Microsoft 365 Durable Commitments on Data Location by Geography
 
-| Geography | Exchange Online | SharePoint, OneDrive | Teams | Microsoft 365 Copilot and Copilot Chat | MDO P1 | Office for the web | Viva Connections | Purview |
+| Geography | Exchange Online | SharePoint, OneDrive | Teams | Microsoft Copilot and Copilot Chat | MDO P1 | Office for the web | Viva Connections | Purview |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Australia | P-M-A | P-M-A | P-M-A | P-M-A | A | A | A | A |
 | Austria | M-A | M-A | M-A | M-A | A | A | A | A |
@@ -132,7 +132,7 @@ Once a Microsoft 365 service provisions a *Tenant* into a particular *Geography*
 | Method | Trigger | What happens |
 | --- | --- | --- |
 | ***ADR* migration** | *Tenant* has a *Default Geography* that is also a *Local Region Geography* and subscribes to *Advanced Data Residency* | *Customer Data* for *Microsoft 365 Core Services* and [*Microsoft 365 Expanded Services*](https://learn.microsoft.com/en-us/microsoft-365/enterprise/m365-dr-key-terms-definitions?view=o365-worldwide#table-12-key-terms-and-definitions) migrates from its [*Current Geography*](https://learn.microsoft.com/en-us/microsoft-365/enterprise/m365-dr-key-terms-definitions?view=o365-worldwide#table-12-key-terms-and-definitions) to the *Local Region Geography* corresponding to the *Tenant's* *Default Geography*. |
-| ***Multi-Geo* assignment** | *Tenant* subscribes to *Multi-Geo Capabilities* | The Global Administrator can assign each user's *Customer Data* for Exchange Online, SharePoint, OneDrive, Microsoft Teams, and Microsoft 365 Copilot to *Satellite Geographies*. |
+| ***Multi-Geo* assignment** | *Tenant* subscribes to *Multi-Geo Capabilities* | The Global Administrator can assign each user's *Customer Data* for Exchange Online, SharePoint, OneDrive, Microsoft Teams, and Microsoft Copilot to *Satellite Geographies*. |
 | **Microsoft-managed \(no commitment\)** | *Tenant* doesn't have a *Durable Commitment on Data Location* | *Customer Data* isn't committed to reside in any particular datacenter. Microsoft stores data in a location that enables effective service delivery, and that location is subject to change without notice. |
 
 For implementation details, see [Choose the right Microsoft 365 Data Residency solution](https://learn.microsoft.com/en-us/microsoft-365/enterprise/m365-dr-choose-solution?view=o365-worldwide).

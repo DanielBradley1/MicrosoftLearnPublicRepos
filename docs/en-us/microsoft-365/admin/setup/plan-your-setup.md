@@ -55,7 +55,7 @@ The setup wizard walks you through installing the apps in Microsoft 365 on your 
 
 Note
 
-If you need to [Assign admin roles in Microsoft 365 for business](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/assign-admin-roles?view=o365-worldwide) to the users you add in the wizard, you can do that later on the **Users** page.
+If you need to [Assign admin roles in Microsoft 365 for business](https://learn.microsoft.com/en-us/microsoft-365/identity/assign-admin-roles) to the users you add in the wizard, you can do that later on the **Users** page.
 
 If you don't complete the setup wizard, you can complete setup tasks at any time from [admin center](https://go.microsoft.com/fwlink/p/?linkid=2024339) > **Setup**. From here you can migrate email and contacts from another email service, change the domain of your admin account, manage your billing information, add or remove users, reset passwords, and do other business functions. For more information about the differences between the setup wizard and the **Setup** page, see [Differences between the Microsoft 365 setup wizard and the Setup page](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/o365-setup-wizard-and-setup-page?view=o365-worldwide).
 
@@ -65,7 +65,7 @@ If you get stuck at any point, call us. [We're here to help!](https://learn.micr
 
 There are a couple of scenarios that include either migrating data or users from on-premises environments or setting up a hybrid system that includes directory synchronization. If you're in either category, follow the instructions in these articles:
 
-- To set up directory synchronization with your on-premises Active Directory, see [Set up directory synchronization for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/enterprise/set-up-directory-synchronization?view=o365-worldwide), and to understand the different identity models in Microsoft 365, read [Deploy your identity infrastructure for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/enterprise/deploy-identity-solution-overview?view=o365-worldwide).
+- To set up directory synchronization with your on-premises Active Directory, see [Set up directory synchronization for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/identity/set-up-directory-synchronization), and to understand the different identity models in Microsoft 365, read [Deploy your identity infrastructure for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/identity/deploy-identity-solution-overview).
 - To set up an Exchange hybrid, the full set of instructions that guide you through all the different ways of setting up a hybrid exchange \(including setting up DNS records\) can be found here: [Exchange Server Deployment Assistant](https://learn.microsoft.com/en-us/exchange/exchange-deployment-assistant)
 - To set up a SharePoint hybrid, particularly hybrid search and site features, see [Hybrid Search in SharePoint](https://learn.microsoft.com/en-us/SharePoint/hybrid/hybrid-search-in-sharepoint).
 
@@ -74,11 +74,11 @@ There are a couple of scenarios that include either migrating data or users from
 - **Do you want to move your organization to Microsoft 365 all at once?** If so, then plan to move your domain to Microsoft 365 right away. Start by running the Microsoft 365 setup wizard; it will prompt you to set up your domain.
 - **Do you want to move to Microsoft 365 gradually?** If you want to move to Microsoft 365 in stages, then skip running the Microsoft 365 setup wizard and consider adopting Microsoft 365 features in the following order:
 
-  1. [Add your employees to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/add-users?view=o365-worldwide) so they can download and install the apps.
+  1. [Add your employees to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/identity/add-users) so they can download and install the apps.
   2. [Download and install the Microsoft 365 productivity apps](https://support.microsoft.com/office/4414eaaf-0478-48be-9c42-23adc4716658) to use Word, Excel, and PowerPoint on your computer and devices.
   3. [Set up Microsoft Teams](#plan-for-teams) to use for your meetings.
   4. [Move your content to Microsoft 365 cloud storage](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/set-up-file-storage-and-sharing?view=o365-worldwide) \(OneDrive or SharePoint team sites\).
-  5. When you're ready, in the [admin center](https://go.microsoft.com/fwlink/p/?linkid=2024339), select **Setup** in the left navigation pane, and use the **Setup** page to [move your domain and email](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/add-domain?view=o365-worldwide).
+  5. When you're ready, in the [admin center](https://go.microsoft.com/fwlink/p/?linkid=2024339), select **Setup** in the left navigation pane, and use the **Setup** page to [move your domain and email](https://learn.microsoft.com/en-us/microsoft-365/domains/add-domain).
 
 ## Check that your devices meet system requirements
 
@@ -122,7 +122,7 @@ For larger organizations or if you're starting from Skype for Business, on-premi
 
 ## Plan for integration with Active Directory or other software
 
-- **Do you want to integrate with your on-premises Active Directory?** You can integrate your on-premises Active Directory with Microsoft 365 by using Microsoft Entra Connect. For instructions, see [Set up directory synchronization for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/enterprise/set-up-directory-synchronization?view=o365-worldwide).
+- **Do you want to integrate with your on-premises Active Directory?** You can integrate your on-premises Active Directory with Microsoft 365 by using Microsoft Entra Connect. For instructions, see [Set up directory synchronization for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/identity/set-up-directory-synchronization).
 - **Do you want to integrate Microsoft 365 with software made by other companies?** If you need to integrate Microsoft 365 with other software in your organization, we recommend you consider [hiring a partner](https://go.microsoft.com/fwlink/?linkid=391089) to help you with your deployment.
 
 ## Do you want someone to help you set up Microsoft 365?

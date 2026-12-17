@@ -103,8 +103,8 @@ Ongoing updates process:
 
 Here are the products, their channels, and the deployment groups used by this example organization.
 
-![Deployment groups for broad deployment of the latest releases.](https://learn.microsoft.com/en-us/microsoft-365/media/deploy-update-channels-examples-rapid-deploy/group-summary.png?view=o365-worldwide)
+![Deployment groups for broad deployment of the latest releases.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/deploy-update-channels-examples/group-summary.png?view=o365-worldwide)
 
 ## See also
 
-[Microsoft 365 for enterprise overview](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-overview?view=o365-worldwide)
+[Microsoft 365 for enterprise overview](https://learn.microsoft.com/en-us/microsoft-365/tenant/microsoft-365-overview?view=o365-worldwide)

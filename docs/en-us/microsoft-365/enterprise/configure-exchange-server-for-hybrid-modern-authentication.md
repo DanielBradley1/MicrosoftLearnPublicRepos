@@ -85,7 +85,7 @@ Run the commands that assign your on-premises web service URLs as Microsoft Entr
    Install-Module Microsoft.Graph -Scope AllUsers
    ```
 
-3. Next, connect to Microsoft Entra ID by following [these instructions](https://learn.microsoft.com/en-us/microsoft-365/enterprise/connect-to-microsoft-365-powershell?view=o365-worldwide). To consent to the required permissions, run the following command:
+3. Next, connect to Microsoft Entra ID by following [these instructions](https://learn.microsoft.com/en-us/microsoft-365/powershell/connect-to-microsoft-365-powershell). To consent to the required permissions, run the following command:
 
    ```powershell
    Connect-MgGraph -Scopes Application.Read.All, Application.ReadWrite.All
@@ -216,7 +216,7 @@ Publishing Outlook Web App \(OWA\) and Exchange Control Panel \(ECP\) through Mi
    Install-Module Microsoft.Graph -Scope AllUsers
    ```
 
-3. Connect to Microsoft Entra ID with [these instructions](https://learn.microsoft.com/en-us/microsoft-365/enterprise/connect-to-microsoft-365-powershell?view=o365-worldwide). To consent to the required permissions, run the following command:
+3. Connect to Microsoft Entra ID with [these instructions](https://learn.microsoft.com/en-us/microsoft-365/powershell/connect-to-microsoft-365-powershell). To consent to the required permissions, run the following command:
 
    ```powershell
    Connect-Graph -Scopes User.Read, Application.ReadWrite.All
@@ -300,7 +300,7 @@ If you want to use the Outlook for iOS and Android client together with Hybrid M
 52.127.96.0/23
 ```
 
-The IP address ranges can also be found in the [Additional endpoints not included in the Office 365 IP Address and URL Web service](https://learn.microsoft.com/en-us/microsoft-365/enterprise/additional-office365-ip-addresses-and-urls) documentation.
+The IP address ranges can also be found in the [Additional endpoints not included in the Office 365 IP Address and URL Web service](https://learn.microsoft.com/en-us/microsoft-365/networking/additional-office365-ip-addresses-and-urls) documentation.
 
 ## Related articles
 

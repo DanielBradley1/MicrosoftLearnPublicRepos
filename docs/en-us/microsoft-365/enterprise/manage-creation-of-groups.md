@@ -36,7 +36,7 @@ If you're a member of one of these roles, you can create Microsoft 365 Groups fo
 
 Important
 
-Microsoft recommends that you use roles with the fewest permissions. Using lower permissioned accounts helps improve security for your organization. Global Administrator is a highly privileged role that should be limited to emergency scenarios when you can't use an existing role. To learn more, see [About admin roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles).
+Microsoft recommends that you use roles with the fewest permissions. Using lower permissioned accounts helps improve security for your organization. Global Administrator is a highly privileged role that should be limited to emergency scenarios when you can't use an existing role. To learn more, see [About admin roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles).
 
 ## Licensing requirements
 
@@ -64,7 +64,7 @@ Admins in the roles listed previously don't need to be members of this group; th
 3. Choose the group type you want. Remember the name of the group. You need it later.
 4. Finish setting up the group, adding people or other groups who you want to be able to create groups as members \(not owners\).
 
-For detailed instructions, see [Create, edit, or delete a security group in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/email/create-edit-or-delete-a-security-group).
+For detailed instructions, see [Create, edit, or delete a security group in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/identity/create-edit-or-delete-a-security-group).
 
 ## Step 2: Run PowerShell commands
 
@@ -86,7 +86,7 @@ Run the script by typing:
 
 `.\GroupCreators.ps1`
 
-Then, [sign in with your administrator account](https://learn.microsoft.com/en-us/microsoft-365/enterprise/connect-to-microsoft-365-powershell#step-2-connect-to-azure-ad-for-your-microsoft-365-subscription) when prompted.
+Then, [sign in with your administrator account](https://learn.microsoft.com/en-us/microsoft-365/powershell/connect-to-microsoft-365-powershell#step-2-connect-to-azure-ad-for-your-microsoft-365-subscription) when prompted.
 
 ```PowerShell
 Import-Module Microsoft.Graph.Beta.Identity.DirectoryManagement
@@ -163,7 +163,7 @@ If members of the group aren't able to create groups, check that they aren't bei
 
 ## Related articles
 
-- [Getting started with Office 365 PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/getting-started-with-microsoft-365-powershell)
+- [Getting started with Office 365 PowerShell](https://learn.microsoft.com/en-us/microsoft-365/powershell/getting-started-with-microsoft-365-powershell)
 - [Set up self-service group management in Microsoft Entra ID](https://learn.microsoft.com/en-us/azure/active-directory/users-groups-roles/groups-self-service-management)
 - [Set-ExecutionPolicy](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.security/set-executionpolicy)
 - [Microsoft Entra cmdlets for configuring group settings](https://learn.microsoft.com/en-us/azure/active-directory/users-groups-roles/groups-settings-cmdlets)

@@ -17,7 +17,7 @@ Need to speak to someone right away? Admins have your account details ready when
 
 Important
 
-You must be an admin for a business subscription to use these support methods. [Find out more about admin roles for the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide). If you're not a business admin, use [this support page](https://support.microsoft.com/contactus).
+You must be an admin for a business subscription to use these support methods. [Find out more about admin roles for the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles). If you're not a business admin, use [this support page](https://support.microsoft.com/contactus).
 
 Start by [checking the current health of your services](https://learn.microsoft.com/en-us/microsoft-365/enterprise/view-service-health?view=o365-worldwide). You can view detailed information about current and past issues on the [Service health dashboard](https://go.microsoft.com/fwlink/p/?linkid=842900). If you're experiencing an issue that isn't listed, you can get support in one of the following ways:
 
@@ -29,7 +29,7 @@ Important
 
 You must have at least one subscription bought through Microsoft to access Microsoft support. If you bought all your subscriptions through a partner, contact your partner for support.
 
-1. Go to the admin center at [https://admin.cloud.microsoft](https://go.microsoft.com/fwlink/p/?linkid=2024339). If you get a message that says you don't have permission to access this page or perform this action, you aren't an admin. For more information, see [Who has admin permissions in my business?](https://learn.microsoft.com/en-us/microsoft-365/admin/admin-overview/admin-center-overview?view=o365-worldwide#who-has-admin-permissions-in-my-business).
+1. Go to the admin center at [https://admin.cloud.microsoft](https://go.microsoft.com/fwlink/p/?linkid=2024339). If you get a message that says you don't have permission to access this page or perform this action, you aren't an admin. For more information, see [Who has admin permissions in my business?](https://learn.microsoft.com/en-us/microsoft-365/admin-center/admin-center-overview#who-has-admin-permissions-in-my-business).
 2. On the bottom right side of the page, select **Help & support**.
 3. On the Support Assistant page, type your message or question into the text box. You will get a set of results to your question or message.
 4. If the results don't help, select the **Contact Support \(headset\)** icon at the top of the page or bottom left on the page.
@@ -158,7 +158,7 @@ Call support. If you encounter any problem with online request, phone support is
 
 People with administrator roles are the only ones in the customer's organization authorized to access the Admin section of the Microsoft 365 operated by 21Vianet portal and to communicate directly with 21Vianet about Microsoft 365 service requests.
 
-With Microsoft 365, you can designate several types of administrators who serve different functions. This service description uses the generic title administrator to refer to all categories of administrators. For more information about the types of administrator roles, see [Assign admin roles in Microsoft 365 for business](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/assign-admin-roles?view=o365-worldwide).
+With Microsoft 365, you can designate several types of administrators who serve different functions. This service description uses the generic title administrator to refer to all categories of administrators. For more information about the types of administrator roles, see [Assign admin roles in Microsoft 365 for business](https://learn.microsoft.com/en-us/microsoft-365/identity/assign-admin-roles).
 
 The administrator is:
 

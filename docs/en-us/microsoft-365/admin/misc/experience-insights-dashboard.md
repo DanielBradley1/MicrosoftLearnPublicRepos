@@ -17,7 +17,7 @@ From the Microsoft 365 admin center, you can access it at any time by selecting 
 
 If you're a member of the [Reports Reader](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference#reports-reader) role, once you sign into the admin center, the Experience insights \(preview\) dashboard page is displayed. You can switch back to the admin center Dashboard view by selecting the dropdown option next to **Experience insights \(preview\)**.
 
-For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide) and [Assign admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/assign-admin-roles?view=o365-worldwide).
+For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles) and [Assign admin roles](https://learn.microsoft.com/en-us/microsoft-365/identity/assign-admin-roles).
 
 ## Overview
 

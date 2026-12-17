@@ -147,4 +147,4 @@ Share your thoughts about Adoption Score and your ideas about how to improve it.
 
 [Monitor Microsoft 365 activity by using reports](https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/activity-reports?view=o365-worldwide) \(article\)  
 [Enable Microsoft 365 usage analytics](https://learn.microsoft.com/en-us/microsoft-365/admin/usage-analytics/enable-usage-analytics?view=o365-worldwide) \(article\)  
-[Overview of the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/admin-overview/admin-center-overview?view=o365-worldwide) \(video\)
+[Overview of the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin-center/admin-center-overview) \(video\)

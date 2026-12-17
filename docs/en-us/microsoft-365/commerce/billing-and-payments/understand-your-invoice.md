@@ -5,13 +5,13 @@
 
 Check out all of our small business content on [Small business help & learning](https://go.microsoft.com/fwlink/?linkid=2224585).
 
-This article only applies to customers with a Microsoft Customer Agreement \(MCA\) billing account type. If you have a Microsoft Online Services Agreement \(MOSA\) billing account type, see [Understand your invoice for your Microsoft MOSA billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/understand-your-invoice2?view=o365-worldwide). [Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts).
+This article only applies to customers with a Microsoft Customer Agreement \(MCA\) billing account type. If you have a Microsoft Online Services Agreement \(MOSA\) billing account type, see [Understand your invoice for your Microsoft MOSA billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/understand-your-mosa-invoice?view=o365-worldwide). [Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts).
 
 The invoice for your Microsoft business subscription provides a summary of the charges and instructions for how to pay your bill. You can [view your online invoice](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/view-your-bill-or-invoice?view=o365-worldwide) in the Microsoft 365 admin center. You can also download a copy of your invoice in the Portable Document Format \(.PDF\) to send via email. If you want to receive the invoice .PDF as an attachment in the email notification, see [Receive your organization's invoices as email attachments](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-billing-notifications?view=o365-worldwide#receive-your-organizations-invoices-as-email-attachments).
 
 ## Before you begin
 
-- [Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts).
+- [Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts).
 - You must have an MCA billing account type and have the billing account owner or contributor role, or the billing profile owner or contributor role to do the tasks in this article.
 
 Note
@@ -56,15 +56,15 @@ At the end of each billing period, you receive an email that says your new invoi
 
 Your invoice is a .PDF that contains at least three pages. Page one contains general information about the invoice. An invoice summary section indicates the billing profile that is used to pay for the products and services contained in the invoice, the invoice number, and the invoice date. A billing summary section contains the totals for all charges on the invoice, any credits or sales tax, the invoice total, and payment instructions, if applicable. For details about what this information looks like in your invoice, see [Understand page one of your invoice](#understand-page-one-of-your-invoice).
 
-![Page one of the invoice .PDF that shows the high-level information about your order.](https://learn.microsoft.com/en-us/microsoft-365/media/understand-your-mca-invoice/mca-invoice-p1.png?view=o365-worldwide)
+![Page one of the invoice .PDF that shows the high-level information about your order.](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/media/understand-your-mca-invoice/mca-invoice-p1.png?view=o365-worldwide)
 
 Page two of the invoice contains a section summary, and details by section. If you have multiple products or services that are paid for with the same billing profile, the section details might continue for several pages. For details about what this information looks like in your invoice, see [Understand page two of your invoice](#understand-page-two-of-your-invoice).
 
-![Page two of the invoice .PDF that shows billing activity for each section.](https://learn.microsoft.com/en-us/microsoft-365/media/understand-your-mca-invoice/mca-invoice-p2.png?view=o365-worldwide)
+![Page two of the invoice .PDF that shows billing activity for each section.](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/media/understand-your-mca-invoice/mca-invoice-p2.png?view=o365-worldwide)
 
 The last page of the invoice contains payment instructions. For details about what this information looks like in your invoice, see [Understand the last invoice page](#understand-the-last-invoice-page).
 
-![The last page of the invoice .PDF that shows payment instructions.](https://learn.microsoft.com/en-us/microsoft-365/media/understand-your-mca-invoice/mca-invoice-p3.png?view=o365-worldwide)
+![The last page of the invoice .PDF that shows payment instructions.](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/media/understand-your-mca-invoice/mca-invoice-p3.png?view=o365-worldwide)
 
 ## Understand page one of your invoice
 
@@ -175,14 +175,14 @@ Azure prepayment is available as a payment method only for eligible Azure produc
 
 ## Need help? Contact support
 
-If you have questions or need help with your invoice in Microsoft 365 admin center, [contact support for business products](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support?view=o365-worldwide).
+If you have questions or need help with your invoice in Microsoft 365 admin center, [contact support for business products](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support).
 
 If you have questions or need help with your Azure credits, [create a support request with Azure support](https://portal.azure.com/#blade/Microsoft_Azure_Support/HelpAndSupportBlade/newsupportrequest).
 
 ## Related content
 
 [View your invoice in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/view-your-bill-or-invoice?view=o365-worldwide) \(article\)  
-[Understand your invoice for your Microsoft MOSA billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/understand-your-invoice2?view=o365-worldwide) \(article\)  
+[Understand your invoice for your Microsoft MOSA billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/understand-your-mosa-invoice?view=o365-worldwide) \(article\)  
 [Pay your invoice by using a wire transfer](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/pay-by-wire-transfer?view=o365-worldwide) \(article\)  
 [Pay your Microsoft business invoice by using a credit or debit card](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/pay-for-your-subscription?view=o365-worldwide) \(article\)  
 [Manage payment methods for Microsoft business accounts](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-payment-methods?view=o365-worldwide) \(article\)  

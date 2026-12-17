@@ -21,11 +21,11 @@ Regardless of whether you have an existing MPLS WAN, ExpressRoute can be added t
 
 Consider the following high-level network diagram, which shows a typical Microsoft 365 customer connecting to Microsoft's datacenters over the internet for access to all Microsoft applications such as Microsoft 365, Windows Update, and TechNet. Customers use a similar network path regardless of whether they're connecting from an on-premises network or from an independent internet connection.
 
-![Microsoft 365 network connectivity.](https://learn.microsoft.com/en-us/microsoft-365/media/9d8bc622-4a38-4a3b-a0f3-68657712d460.png?view=o365-worldwide)
+![Microsoft 365 network connectivity.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/azure-expressroute/9d8bc622-4a38-4a3b-a0f3-68657712d460.png?view=o365-worldwide)
 
 Now look at the updated diagram, which depicts a Microsoft 365 customer who uses both the internet and ExpressRoute to connect to Microsoft 365. Notice that some connections such as Public DNS and Content Delivery Network nodes still require the public internet connection. Also notice the customer's users who aren't located in their ExpressRoute connected building are connecting over the Internet.
 
-![Microsoft 365 connectivity with ExpressRoute.](https://learn.microsoft.com/en-us/microsoft-365/media/251788c4-0937-4584-9b2c-df08e11611fc.png?view=o365-worldwide)
+![Microsoft 365 connectivity with ExpressRoute.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/azure-expressroute/251788c4-0937-4584-9b2c-df08e11611fc.png?view=o365-worldwide)
 
 ## What Microsoft 365 services are included?
 
@@ -74,8 +74,8 @@ Ready to sign up for [ExpressRoute for Microsoft 365](https://azure.microsoft.co
 - [Assessing Microsoft 365 network connectivity](https://learn.microsoft.com/en-us/microsoft-365/enterprise/assessing-network-connectivity?view=o365-worldwide)
 - [Implementing ExpressRoute for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/enterprise/implementing-expressroute?view=o365-worldwide)
 - [Media Quality and Network Connectivity Performance in Skype for Business Online](https://support.office.com/article/5fe3e01b-34cf-44e0-b897-b0b2a83f0917)
-- [Microsoft 365 performance tuning using baselines and performance history](https://learn.microsoft.com/en-us/microsoft-365/enterprise/performance-tuning-using-baselines-and-history?view=o365-worldwide)
-- [Performance troubleshooting plan for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/enterprise/performance-troubleshooting-plan?view=o365-worldwide)
+- [Microsoft 365 performance tuning using baselines and performance history](https://learn.microsoft.com/en-us/microsoft-365/enterprise/performance-tuning-using-baselines-and-history)
+- [Performance troubleshooting plan for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/enterprise/performance-troubleshooting-plan)
 - [Microsoft 365 URLs and IP address ranges](https://learn.microsoft.com/en-us/microsoft-365/enterprise/urls-and-ip-address-ranges?view=o365-worldwide)
 - [Microsoft 365 network and performance tuning](https://learn.microsoft.com/en-us/microsoft-365/enterprise/network-planning-and-performance?view=o365-worldwide)
-- [Microsoft 365 Enterprise overview](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-overview?view=o365-worldwide)
+- [Microsoft 365 Enterprise overview](https://learn.microsoft.com/en-us/microsoft-365/tenant/microsoft-365-overview?view=o365-worldwide)

@@ -11,7 +11,7 @@ This article applies only to customers with a Microsoft Customer Agreement \(MCA
 
 ## Before you begin
 
-- [Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts).
+- [Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts).
 - You must have an MCA billing account type and have the billing account owner or contributor role, or the billing profile owner or contributor role to complete the tasks in this article.
 
   Note

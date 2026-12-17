@@ -5,7 +5,7 @@
 
 Note
 
-This article describes how to contact support for volume licensing \(VL\) customers only. If you're not a VL customer, see [Get support - Microsoft 365 admin \| Microsoft Learn](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support?view=o365-worldwide).
+This article describes how to contact support for volume licensing \(VL\) customers only. If you're not a VL customer, see [Get support - Microsoft 365 admin \| Microsoft Learn](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support).
 
 ## Submit a volume licensing support request in the Microsoft 365 admin center
 

@@ -35,4 +35,4 @@ For more information, see the following articles.
 ## Groups
 
 - [Manage security groups](https://learn.microsoft.com/en-us/microsoft-365/enterprise/manage-security-groups-with-microsoft-365-powershell?view=o365-worldwide)
-- [Manage Microsoft 365 groups](https://learn.microsoft.com/en-us/microsoft-365/enterprise/manage-microsoft-365-groups-with-powershell?view=o365-worldwide)
+- [Manage Microsoft 365 groups](https://learn.microsoft.com/en-us/microsoft-365/enterprise/manage-microsoft-365-groups-with-powershell)

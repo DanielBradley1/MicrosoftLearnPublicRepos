@@ -7,7 +7,7 @@ If you have more than one product, have users with a license for one product, bu
 
 ## Before you begin
 
-You must be a Global, License, or User admin to assign licenses. For more information, see [About Microsoft 365 admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide).
+You must be a Global, License, or User admin to assign licenses. For more information, see [About Microsoft 365 admin roles](https://learn.microsoft.com/en-us/microsoft-365/commerce/admin-center/about-admin-roles?view=o365-worldwide).
 
 ## Move users to a different subscription
 
@@ -58,12 +58,12 @@ Users can also download SharePoint Online documents from the SharePoint team sit
 
 ## Next steps
 
-If you're not going to [reassign the unused licenses to other users](https://learn.microsoft.com/en-us/managed-desktop/get-started/assign-licenses), consider [removing the licenses from your subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/buy-licenses?view=o365-worldwide) so that you're not paying for more licenses than you need.
+If you're not going to [reassign the unused licenses to other users](https://learn.microsoft.com/en-us/managed-desktop/get-started/assign-licenses), consider [removing the licenses from your subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/buy-licenses?view=o365-worldwide) so that you're not paying for more licenses than you need.
 
 ## Related content
 
-[Assign licenses to users](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users?view=o365-worldwide) \(article\)  
-[Remove licenses from your subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/buy-licenses?view=o365-worldwide) \(article\)  
+[Assign licenses to users](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users) \(article\)  
+[Remove licenses from your subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/buy-licenses?view=o365-worldwide) \(article\)  
 [Change plans manually](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/upgrade-to-different-plan?view=o365-worldwide#change-plans-manually) \(article\)  
-[Understand subscriptions and licenses in Microsoft 365 for business](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/subscriptions-and-licenses?view=o365-worldwide) \(article\)  
-[Buy another Microsoft 365 for business subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/try-or-buy-microsoft-365?view=o365-worldwide) \(article\)
+[Understand subscriptions and licenses in Microsoft 365 for business](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/subscriptions-and-licenses?view=o365-worldwide) \(article\)  
+[Buy another Microsoft 365 for business subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/try-or-buy-microsoft-365?view=o365-worldwide) \(article\)

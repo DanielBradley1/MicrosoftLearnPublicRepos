@@ -8,7 +8,7 @@ You can pilot Microsoft 365 with these requirements and limitations:
 - Your current email provider must provide email forwarding.
 - You must manage your Microsoft 365 DNS records at your DNS hosting provider, rather than have Microsoft 365 manage these records for you.
 
-  To learn more, see [Add DNS records to connect your domain](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/create-dns-records-at-any-dns-hosting-provider?view=o365-worldwide).
+  To learn more, see [Add DNS records to connect your domain](https://learn.microsoft.com/en-us/microsoft-365/admin/misc/create-dns-records-at-any-dns-hosting-provider?view=o365-worldwide).
 - Free/busy information for users on the other email server is not available.
 - Admins can't administer all user accounts from a single location.
 - Users might not be able to use Microsoft 365 spam filtering.
@@ -108,7 +108,7 @@ Click **Next**, and follow the instructions in the wizard. Click the **Help** or
 
 ### Step 7: Update DNS records at your DNS hosting provider
 
-Sign in to your DNS hosting provider's website, and follow the instructions at [Add DNS records to connect your domain](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/create-dns-records-at-any-dns-hosting-provider?view=o365-worldwide).
+Sign in to your DNS hosting provider's website, and follow the instructions at [Add DNS records to connect your domain](https://learn.microsoft.com/en-us/microsoft-365/admin/misc/create-dns-records-at-any-dns-hosting-provider?view=o365-worldwide).
 
 **Make the following two exceptions:**
 

@@ -42,13 +42,13 @@ The following table lists what automatically happens when you assign a license t
 
 You don't need to assign licenses to resource mailboxes, room mailboxes, and shared mailboxes, except when they are over their storage quota of 50 gigabytes \(GB\). For more about nonuser mailboxes, see the following articles:
 
-- [Create a shared mailbox](https://learn.microsoft.com/en-us/microsoft-365/admin/email/create-a-shared-mailbox?view=o365-worldwide)
-- [Remove a license from a shared mailbox](https://learn.microsoft.com/en-us/microsoft-365/admin/email/create-a-shared-mailbox?view=o365-worldwide)
+- [Create a shared mailbox](https://learn.microsoft.com/en-us/microsoft-365/admin/email/create-a-shared-mailbox)
+- [Remove a license from a shared mailbox](https://learn.microsoft.com/en-us/microsoft-365/admin/email/create-a-shared-mailbox)
 - [Shared Mailboxes in Exchange Online](https://learn.microsoft.com/en-us/exchange/collaboration-exo/shared-mailboxes) for all other Microsoft 365 plans.
 
 ## Who can assign licenses?
 
-Different types of admins can work with licenses in different ways, depending on their roles. The following table lists the most common options. For a complete list of admin roles and privileges, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide).
+Different types of admins can work with licenses in different ways, depending on their roles. The following table lists the most common options. For a complete list of admin roles and privileges, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/commerce/admin-center/about-admin-roles?view=o365-worldwide).
 
 | Admin role | Assign a license | Unassign a license | Buy more licenses | Delete an account |
 | --- | :---: | :---: | :---: | :---: |
@@ -61,4 +61,4 @@ Different types of admins can work with licenses in different ways, depending on
 ## Related content
 
 - [Buy or remove licenses for your business subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/buy-licenses?view=o365-worldwide) \(article\)\\
-- [Assign or unassign licenses for users in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users?view=o365-worldwide) \(article\)
+- [Assign or unassign licenses for users in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users) \(article\)

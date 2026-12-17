@@ -11,8 +11,8 @@ A Microsoft authorized partner can act as your subscription advisor and provide 
 
 ## Before you begin
 
-- [Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts).
-- You must have a Microsoft Online Services Agreement \(MOSA\) billing account type and be at least a Billing Administrator to do the tasks in this article. For more information, see [About admin roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide).
+- [Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts#view-my-billing-accounts).
+- You must have a Microsoft Online Services Agreement \(MOSA\) billing account type and be at least a Billing Administrator to do the tasks in this article. For more information, see [About admin roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles).
 
 The partner that you choose depends on the Microsoft products and services that you use and the country/region where you use them. If you're adding a partner, or changing the partner for your subscription, you must first get the partner's Microsoft Partner ID by asking the partner for it.
 

@@ -5,11 +5,11 @@
 
 The Microsoft 365 Admin Center now includes aggregated network connectivity metrics collected from your Microsoft 365 tenant and available to view only by administrative users in your tenant.
 
-![Screenshot of the Network connectivity test tool.](https://learn.microsoft.com/en-us/microsoft-365/media/m365-mac-perf/m365-mac-perf-admin-center.png?view=o365-worldwide)
+![Screenshot of the Network connectivity test tool.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/office-365-network-mac-perf-overview/m365-mac-perf-admin-center.png?view=o365-worldwide)
 
 **Network assessments** and **network insights** are displayed in the Microsoft 365 Admin Center under **Health \| Network connectivity**.
 
-![Screenshot of the Network performance page.](https://learn.microsoft.com/en-us/microsoft-365/media/m365-mac-perf/m365-mac-perf-page-nav.png?view=o365-worldwide)
+![Screenshot of the Network performance page.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/office-365-network-mac-perf-overview/m365-mac-perf-page-nav.png?view=o365-worldwide)
 
 Note
 
@@ -31,7 +31,7 @@ Windows Location Service must be consented on the machines. You can test this by
 
 You don't need to add locations in the Admin Center with this method as they're automatically identified at the city resolution. Multiple office locations within the same city won't be shown when using Windows Location Services. Location information is rounded to the nearest 300 meters by 300 meters so that more precise location information isn't accessed. Use of Windows Location Services for network measurements is off by default for customers. You must enable it in the Network Connectivity Settings Location flyout.
 
-![Screenshot of the Enable location.](https://learn.microsoft.com/en-us/microsoft-365/media/m365-mac-perf/m365-mac-perf-location-enable.png?view=o365-worldwide)
+![Screenshot of the Enable location.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/office-365-network-mac-perf-overview/m365-mac-perf-location-enable.png?view=o365-worldwide)
 
 The machines should have Wi-Fi networking rather than an ethernet cable. Machines with an ethernet cable don't have accurate location information.
 
@@ -78,7 +78,7 @@ Complex enterprises with multiple office locations and nontrivial network perime
 
 ## Enterprise network connectivity challenges
 
-![Screenshot of the Customer network to cloud.](https://learn.microsoft.com/en-us/microsoft-365/media/m365-mac-perf/m365-mac-perf-first-last-mile.png?view=o365-worldwide)
+![Screenshot of the Customer network to cloud.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/office-365-network-mac-perf-overview/m365-mac-perf-first-last-mile.png?view=o365-worldwide)
 
 Many enterprises have network perimeter configurations, which have grown over time and are primarily designed to accommodate employee Internet web site access where most web sites aren't known in advance and are untrusted. The prevailing and necessary focus is avoiding malware and phishing attacks from these unknown web sites. This network configuration strategy, while helpful for security purposes, can lead to degradation of Microsoft 365 user performance and user experience.
 
@@ -96,15 +96,15 @@ Microsoft has existing network measurements from several Office desktop and web 
 
 By default, approximate location information associated with the network measurements identifies the city where client devices are located. The network assessment at each location is shown with color and the relative number of users at each location is represented by the size of the circle.
 
-![Screenshot of the Network insights overview map.](https://learn.microsoft.com/en-us/microsoft-365/media/m365-mac-perf/m365-mac-perf-overview-map.png?view=o365-worldwide)
+![Screenshot of the Network insights overview map.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/office-365-network-mac-perf-overview/m365-mac-perf-overview-map.png?view=o365-worldwide)
 
 The overview page also shows the network assessment for the customer as a weighted average across all office locations.
 
-![Screenshot of the Network assessment.](https://learn.microsoft.com/en-us/microsoft-365/media/m365-mac-perf/m365-mac-perf-overview-score.png?view=o365-worldwide)
+![Screenshot of the Network assessment.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/office-365-network-mac-perf-overview/m365-mac-perf-overview-score.png?view=o365-worldwide)
 
 You can view a table view of the locations where they can be filtered, sorted, and edited in the **Locations** tab. Locations with specific recommendations might also include an estimated potential latency improvement. This is calculated by taking the median latency of your organization users at the location and subtracting the median latency for all organizations in the same city.
 
-![Screenshot of the Network insights locations.](https://learn.microsoft.com/en-us/microsoft-365/media/m365-mac-perf/m365-mac-perf-locations.png?view=o365-worldwide)
+![Screenshot of the Network insights locations.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/office-365-network-mac-perf-overview/m365-mac-perf-locations.png?view=o365-worldwide)
 
 ## Remote worker assessment and user connection metrics
 
@@ -118,7 +118,7 @@ Locations are auto classified as onsite or remote, however, you have the option 
 
 Selecting an office location opens a location-specific summary page showing details of the network egress that has been identified from measurements for that office location.
 
-![Screenshot of the Network insights details by location.](https://learn.microsoft.com/en-us/microsoft-365/media/m365-mac-perf/m365-mac-perf-locations-plan-overview.png?view=o365-worldwide)
+![Screenshot of the Network insights details by location.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/office-365-network-mac-perf-overview/m365-mac-perf-locations-plan-overview.png?view=o365-worldwide)
 
 A map of the perimeter network for your organization users at the location is shown with some or all of these elements:
 
@@ -139,7 +139,7 @@ Location names can be customized when adding a new location or editing an existi
 
 The details tab on the office location page shows the specific measurement results that were used to come up with any insights, recommendations, and the network assessment. This is provided so that network engineers can validate the recommendations and factor in any constraints or specifics in their environment. You'll also find the estimated number of users for collected samples at that office locations as well as the remote workers in that city.
 
-![Screenshot of the Location-specific details.](https://learn.microsoft.com/en-us/microsoft-365/media/m365-mac-perf/m365-mac-perf-locations-plan-details-all.png?view=o365-worldwide)
+![Screenshot of the Location-specific details.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/office-365-network-mac-perf-overview/m365-mac-perf-locations-plan-details-all.png?view=o365-worldwide)
 
 ## Sharing network assessment data with Microsoft
 
@@ -152,7 +152,7 @@ For LAN subnet office identification, you need to add each location in advance. 
 In the CSV file, a discovered city location shows in the userEntered column as blank, and a manually added office location shows as 1.
 
 1. In the main *Connectivity to Microsoft 365* window, select the **Locations** tab.
-2. Select the **Import** button just above the locations list. The **Import office locations** flyout will appear.  ![Screenshot of the CSV import message.](https://learn.microsoft.com/en-us/microsoft-365/media/m365-mac-perf/m365-mac-perf-import.png?view=o365-worldwide)
+2. Select the **Import** button just above the locations list. The **Import office locations** flyout will appear.  ![Screenshot of the CSV import message.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/office-365-network-mac-perf-overview/m365-mac-perf-import.png?view=o365-worldwide)
 3. Select the **Download current office locations \(.csv\)** link to export the current locations list to a CSV file, and save it to your local hard disk. This will provide you with a correctly formatted CSV with column headings to which you can add locations. You can leave the existing exported locations as they are; they won't be duplicated when you import the updated CSV. If you wish to change the address of an existing location, it's updated when you import the CSV. You can't change the address of a discovered city.
 4. Open the CSV and add your locations by filling out the following fields on a new line for each location you want to add. Leave all other fields blank; values you enter in other fields will be ignored.
 
@@ -165,8 +165,8 @@ In the CSV file, a discovered city location shows in the userEntered column as b
    7. **LanIps** \(required\): List the LAN subnet ranges in use at this office location. LAN subnet IDs need to have a CIDR network size included where the network size can be between /8 and /29. Multiple LAN subnet ranges can be separated by a comma or a semicolon.
 
 5. When you have added your office locations and saved the file, select the **Browse** button next to the **Upload the completed** field and select the saved CSV file.
-6. The file is automatically validated. If there are validation errors, you'll see the error message: *There are some errors in the import file. Review the errors, correct the import file, and then try again.* Select **Open error details** for a list of specific field validation errors.  ![Screenshot of the CSV import error message.](https://learn.microsoft.com/en-us/microsoft-365/media/m365-mac-perf/m365-mac-perf-import-error.png?view=o365-worldwide)
-7. If there are no errors in the file, you'll see the message: *The report is ready. Found x locations to add and x locations to update.* Select the **Import** button to upload the CSV.  ![Screenshot of the CSV import ready message.](https://learn.microsoft.com/en-us/microsoft-365/media/m365-mac-perf/m365-mac-perf-import-ready.png?view=o365-worldwide)
+6. The file is automatically validated. If there are validation errors, you'll see the error message: *There are some errors in the import file. Review the errors, correct the import file, and then try again.* Select **Open error details** for a list of specific field validation errors.  ![Screenshot of the CSV import error message.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/office-365-network-mac-perf-overview/m365-mac-perf-import-error.png?view=o365-worldwide)
+7. If there are no errors in the file, you'll see the message: *The report is ready. Found x locations to add and x locations to update.* Select the **Import** button to upload the CSV.  ![Screenshot of the CSV import ready message.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/office-365-network-mac-perf-overview/m365-mac-perf-import-ready.png?view=o365-worldwide)
 
 ## CQD TSV Import for LAN subnet office locations
 
@@ -175,11 +175,11 @@ If you've uploaded building data to your Call Quality Dashboard, you can add tho
 Go to [Tenant Data Upload](https://cqd.teams.microsoft.com/spd/#/TenantDataUpload) in the **Call Quality Dashboard \(CQD\)**. If you've uploaded your building data, you'll see an option to download it to a .tsv file. Download the .tsv file from Call Quality Dashboard, then upload it in the CQD flyout following the steps below. If you want to create the .tsv file manually, align the schema with that in Upload building data file, or try the CSV Import for LAN subnet office locations instead.
 
 1. In the main Connectivity to Microsoft 365 window, select the **Locations** tab.
-2. Select the **Manage multiple locations** button just above the locations list.  ![Screenshot of the Manage multiple locations menu.](https://learn.microsoft.com/en-us/microsoft-365/media/m365-mac-perf/m365-mac-perf-import-cqd-manage-multiple.png?view=o365-worldwide)
-3. Select the **Add locations from Call Quality Dashboard**, the **Add locations from Call Quality Dashboard** flyout will appear.  ![Screenshot of the Add locations from Call Quality Dashboard flyout.](https://learn.microsoft.com/en-us/microsoft-365/media/m365-mac-perf/m365-mac-perf-import-cqd-add-locations.png?view=o365-worldwide)
+2. Select the **Manage multiple locations** button just above the locations list.  ![Screenshot of the Manage multiple locations menu.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/office-365-network-mac-perf-overview/m365-mac-perf-import-cqd-manage-multiple.png?view=o365-worldwide)
+3. Select the **Add locations from Call Quality Dashboard**, the **Add locations from Call Quality Dashboard** flyout will appear.  ![Screenshot of the Add locations from Call Quality Dashboard flyout.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/office-365-network-mac-perf-overview/m365-mac-perf-import-cqd-add-locations.png?view=o365-worldwide)
 4. Select the **Browse** button next to the **Select a .tsv file to upload** field and select the saved TSV file. Make sure the value in the file is tab separated.
-5. The file is automatically validated to the list of office locations. If there are validation errors, the **We couldn't upload your file** flyout appears to list the errors.  ![Screenshot of the we couldn't upload your file flyout.](https://learn.microsoft.com/en-us/microsoft-365/media/m365-mac-perf/m365-mac-perf-import-cqd-couldnt-upload.png?view=o365-worldwide)
-6. If there are no errors in the file, you'll see the message: *Your file test.tsv is uploaded and ready. Select **Import** to upload your information.*  ![Screenshot shows the selecting of a .tsc file to upload.](https://learn.microsoft.com/en-us/microsoft-365/media/m365-mac-perf/m365-mac-perf-import-cqd-select-tsv.png?view=o365-worldwide)
+5. The file is automatically validated to the list of office locations. If there are validation errors, the **We couldn't upload your file** flyout appears to list the errors.  ![Screenshot of the we couldn't upload your file flyout.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/office-365-network-mac-perf-overview/m365-mac-perf-import-cqd-couldnt-upload.png?view=o365-worldwide)
+6. If there are no errors in the file, you'll see the message: *Your file test.tsv is uploaded and ready. Select **Import** to upload your information.*  ![Screenshot shows the selecting of a .tsc file to upload.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/office-365-network-mac-perf-overview/m365-mac-perf-import-cqd-select-tsv.png?view=o365-worldwide)
 7. Select **Upload** button at the bottom of the panel to upload the office locations.
 
 ## FAQ - Understanding test sampling

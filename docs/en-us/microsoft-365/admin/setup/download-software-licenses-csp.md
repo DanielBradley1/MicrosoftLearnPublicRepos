@@ -7,10 +7,10 @@ This article explains how to download software and product license keys for perp
 
 ## Before you begin
 
-- You must be a Global Administrator to do the steps in this article. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide).
+- You must be a Global Administrator to do the steps in this article. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles).
 - If you're a partner who's an admin on behalf of \(AOBO\) a customer, you must sign in to the customer's organization with an admin account created in the organization.
-- If there are multiple billing accounts, you must select the account that the product was purchased on. For more information, see [Select a default billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide).
-- If you don't have access to the billing account, you must self elevate. For more information, see [No billing account found for buying products](https://learn.microsoft.com/en-us/microsoft-365/commerce/no-billing-account-found?view=o365-worldwide).
+- If there are multiple billing accounts, you must select the account that the product was purchased on. For more information, see [Select a default billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts).
+- If you don't have access to the billing account, you must self elevate. For more information, see [No billing account found for buying products](https://learn.microsoft.com/en-us/microsoft-365/commerce/no-billing-account-found).
 
 Caution
 

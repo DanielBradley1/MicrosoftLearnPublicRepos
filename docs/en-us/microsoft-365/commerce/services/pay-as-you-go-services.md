@@ -32,7 +32,7 @@ To learn more about HVE, see: [Manage High Volume Email for Microsoft 365](https
 - **Unstructured document processing.** Build AI models to extract data from unstructured documents like contracts and reports. Pay only for the documents processed.
 - **Video translation.** Translate video transcripts to make content accessible in multiple languages. Charges apply per transcript translated.
 
-To learn more about Document processing features and pricing, see [Pay-as-you-go pricing for document processing for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/documentprocessing/syntex-pay-as-you-go-services?view=o365-worldwide).
+To learn more about Document processing features and pricing, see [Pay-as-you-go pricing for document processing for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/documentprocessing/syntex-pay-as-you-go-services).
 
 ## Microsoft 365 Archive
 
@@ -52,10 +52,10 @@ Microsoft 365 SharePoint Storage is a pay-as-you-go service that enables organiz
 
 - Enable SharePoint Storage to grow as needed. Pay for additional storage usage above the tenant quota.
 
-To learn about Microsoft 365 SharePoint Storage, see [Microsoft 365 SharePoint Storage](https://learn.microsoft.com/en-us/microsoft-365/commerce/add-storage-space?view=o365-worldwide).
+To learn about Microsoft 365 SharePoint Storage, see [Microsoft 365 SharePoint Storage](https://learn.microsoft.com/en-us/microsoft-365/commerce/services/add-storage-space?view=o365-worldwide).
 
 ## Microsoft 365 OneDrive Storage
 
 Microsoft 365 OneDrive Storage is a pay-as-you-go service that allows organizations to extend OneDrive storage beyond licensed limits and pay only for storage consumed above their included quota.
 
-To learn about Microsoft 365 OneDrive Storage, see [Microsoft 365 OneDrive Storage](https://learn.microsoft.com/en-us/microsoft-365/commerce/add-storage-space?view=o365-worldwide).
+To learn about Microsoft 365 OneDrive Storage, see [Microsoft 365 OneDrive Storage](https://learn.microsoft.com/en-us/microsoft-365/commerce/services/add-storage-space?view=o365-worldwide).

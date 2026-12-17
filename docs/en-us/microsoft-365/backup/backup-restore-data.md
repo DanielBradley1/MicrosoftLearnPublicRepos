@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/microsoft-365/backup/backup-restore-data?view=o365-worldwide -->
-<!-- Sitemap-Last-Modified: 2026-11-04 -->
+<!-- Sitemap-Last-Modified: 2026-11-20 -->
 
 # Restore data in Microsoft 365 Backup
 
@@ -31,6 +31,8 @@ The restore point frequency, also known as the [recovery point objective](https:
 | Exchange Online | 10 minutes | 10 minutes |
 | File and folder restore in SharePoint and OneDrive | \(Roughly\) Daily | One week |
 | Entra Premium \(preview\) | One day | One day \(up to 30 days\) |
+
+For Exchange Online, the 10-minute RPO doesn't extend the configured recovery window. Recovery points older than the rolling retention cutoff are unavailable. For a 365-day example showing which 10-minute point you can select at the boundary, see [When do Exchange Online recovery points expire?](https://learn.microsoft.com/en-us/microsoft-365/backup/backup-faq?view=o365-worldwide#when-do-exchange-online-recovery-points-expire).
 
 For full OneDrive account and SharePoint site restores, available recovery points depend on the configured recovery window and the backup history accumulated since protection began. Increasing the recovery window doesn't create older recovery points or recover points that have already expired. For configuration options, see [Configure the backup recovery window](https://learn.microsoft.com/en-us/microsoft-365/backup/backup-view-edit-policies?view=o365-worldwide#configure-the-backup-recovery-window).
 
@@ -344,7 +346,7 @@ After a multi-geo move, a OneDrive account and SharePoint site will only be able
 
       Important
 
-      Microsoft recommends that you use roles with the fewest permissions. Using roles with the fewest permissions helps improve security for your organization. Global Administrator is a highly privileged role that should be limited to emergency scenarios when you can't use an existing role. For more information, see [About administrator roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles).
+      Microsoft recommends that you use roles with the fewest permissions. Using roles with the fewest permissions helps improve security for your organization. Global Administrator is a highly privileged role that should be limited to emergency scenarios when you can't use an existing role. For more information, see [About administrator roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles).
 
 - Exchange
 
@@ -374,12 +376,12 @@ After a multi-geo move, a OneDrive account and SharePoint site will only be able
 
       Deleted users appear as "–" in the user interface because the user doesn't exist in the tenancy. However, the backups and associated restore points are retained for the full recovery window from when a given restore point was originally created.
 
-      If the user has been deleted within the past 30 days, the best option is to restore the user based on instructions found at [Restore a user in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/restore-user). Once the user is reconstituted, the name reappears in the Backup tool restore experience, and the rest of the experience will work as normal.
+      If the user has been deleted within the past 30 days, the best option is to restore the user based on instructions found at [Restore a user in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/identity/restore-user). Once the user is reconstituted, the name reappears in the Backup tool restore experience, and the rest of the experience will work as normal.
 
-      If the user was deleted within the past 30 days, the user is in a soft-deleted state. The best option is to recover the user based on instructions found at [Restore a user in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/restore-user). Once the user is recovered, the rest of the restore experience will work as normal.
+      If the user was deleted within the past 30 days, the user is in a soft-deleted state. The best option is to recover the user based on instructions found at [Restore a user in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/identity/restore-user). Once the user is recovered, the rest of the restore experience will work as normal.
 
       For OneDrive, you can restore the OneDrive to the original URL or a new URL. At that time, the OneDrive is in an "orphaned" state. To connect the OneDrive to a user, see [Fix site user ID mismatch in SharePoint or OneDrive](https://learn.microsoft.com/en-us/sharepoint/troubleshoot/sharing-and-permissions/fix-site-user-id-mismatch).
 
       For Exchange, if the user account is permanently/hard deleted, Microsoft 365 Backup retains the inactive mailbox while the backup policy remains in effect. To recover the inactive mailbox, follow the guidance at [Recover an inactive mailbox](https://learn.microsoft.com/en-us/purview/recover-an-inactive-mailbox) to convert the inactive mailbox to a new, active mailbox. Once the inactive mailbox is recovered, add the new user to the backup policy to access backups from the recovered mailbox. The original, now deleted user can then be removed from the backup policy. Only the [Recover an inactive mailbox](https://learn.microsoft.com/en-us/purview/recover-an-inactive-mailbox) process is supported. The [Restore an inactive mailbox](https://learn.microsoft.com/en-us/purview/restore-an-inactive-mailbox) process does not preserve the backup data from the old mailbox.
 
-      If you receive an error stating "The ExternalDirectoryObjectID of this inactive mailbox still exists," the user was deleted less than 30 days ago. In this case, restore the user based on instructions found at [Restore a user in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/restore-user).
+      If you receive an error stating "The ExternalDirectoryObjectID of this inactive mailbox still exists," the user was deleted less than 30 days ago. In this case, restore the user based on instructions found at [Restore a user in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/identity/restore-user).

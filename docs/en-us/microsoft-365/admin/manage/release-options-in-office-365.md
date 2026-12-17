@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/microsoft-365/admin/manage/release-options-in-office-365?view=o365-worldwide -->
-<!-- Sitemap-Last-Modified: 2026-11-03 -->
+<!-- Sitemap-Last-Modified: 2026-11-17 -->
 
 # Set up the Standard or Targeted release options for Microsoft 365
 
@@ -79,11 +79,11 @@ To configure Targeted release options, you need one of the following roles in th
 - Security Admin
 - AI Admin
 
-For more information, see [About administrator roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide).
+For more information, see [About administrator roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/admin-center/about-admin-roles?view=o365-worldwide).
 
 Important
 
-Microsoft recommends that you use roles with the fewest permissions. Using roles with the fewest permissions helps improve security for your organization. Global Administrator is a highly privileged role that should be limited to emergency scenarios when you can't use an existing role. For more information, see [About administrator roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles).
+Microsoft recommends that you use roles with the fewest permissions. Using roles with the fewest permissions helps improve security for your organization. Global Administrator is a highly privileged role that should be limited to emergency scenarios when you can't use an existing role. For more information, see [About administrator roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/admin-center/about-admin-roles?view=o365-worldwide).
 
 ## Configure Targeted release release in the Microsoft 365 admin center
 
@@ -97,7 +97,7 @@ Government cloud customers can manage Targeted release preferences for Microsoft
 6. Choose **Select users** to add users one at a time, or **Upload users** to add them in bulk.
 7. When you're done adding users, select **Save**.
 
-[![Screenshot: Showing the set up release option in the Microsoft 365 admin.](https://learn.microsoft.com/en-us/microsoft-365/media/release_option_admincenter.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/release_option_admincenter.png?view=o365-worldwide#lightbox)
+[![Screenshot: Showing the set up release option in the Microsoft 365 admin.](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/media/release-options-in-office-365/release-option-admincenter.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/media/release-options-in-office-365/release-option-admincenter.png?view=o365-worldwide#lightbox)
 
 It can take up to 24 hours for the following changes to take effect in Microsoft 365. If you opt out of Targeted release after enabling it, your users might lose access to features that haven't reached the scheduled release yet.
 

@@ -18,4 +18,4 @@ Not a business? See [Microsoft 365 Personal, Family, and Premium subscription be
 
 [Get started](https://learn.microsoft.com/en-us/admin) \(link page\)  
 [How to sign up - Admin Help](https://learn.microsoft.com/en-us/microsoft-365/admin/admin-overview/sign-up-for-office-365?view=o365-worldwide) \(video\)  
-[Try or buy a Microsoft 365 for business subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/try-or-buy-microsoft-365?view=o365-worldwide) \(article\)
+[Try or buy a Microsoft 365 for business subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/try-or-buy-microsoft-365) \(article\)

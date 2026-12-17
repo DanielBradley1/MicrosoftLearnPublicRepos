@@ -62,11 +62,26 @@ The recovery point objective \(RPO\) is the maximum amount of time between the m
 
 - For full OneDrive account and SharePoint site restores, the RPO for the trailing two weeks is 10 minutes. This means if it's Monday at 8:00 AM, you can go back in time to any 10-minute period up to two weeks in the past. Beyond two weeks, weekly recovery points are available through the configured recovery window, up to 10 years, subject to the backup history accumulated since protection began. Increasing the recovery window doesn't create older recovery points or recover points that have already expired.
 - For granular file and folder restores in OneDrive and SharePoint, recovery points are available only within the most recent 14 days, with a roughly daily frequency. Recovery points older than 14 days support full account or site restore only, even when a longer recovery window is configured. For more information, see [Restore point frequency](https://learn.microsoft.com/en-us/microsoft-365/backup/backup-restore-data?view=o365-worldwide#restore-point-frequency).
-- For Exchange Online, the RPO is 10 minutes, meaning the most amount of data that can be lost due to a data destruction event is roughly 10 minutes' worth of data.
+- For Exchange Online, the RPO is 10 minutes, meaning the most amount of data that can be lost due to a data destruction event is roughly 10 minutes' worth of data. This granularity doesn't extend the configured recovery window. For an example at the retention boundary, see [When do Exchange Online recovery points expire?](#when-do-exchange-online-recovery-points-expire).
 
 Let's start with what it doesn't mean: We're *not* taking snapshots every 10 minutes.
 
 A backup frequency of 10 minutes means that all changes made to the item are saved as a new version every 10 minutes, regardless of how many changes occur within that 10-minute period. For example, if a ransomware attack encrypts the email item every minute, there are six copies made in an hour. The backup frequency does not apply to deletions. All deletions are backed up.
+
+#### When do Exchange Online recovery points expire?
+
+Exchange Online recovery points are available at 10-minute granularity within the configured recovery window. The window rolls forward with the current time, not at midnight. For a 365-day recovery window, subtract 365 days from the current date and time to find the retention cutoff. Recovery points with timestamps older than that cutoff are unavailable.
+
+The 10-minute granularity doesn't add a grace period beyond the recovery window. Instead, the earliest available recovery point is the first 10-minute point at or after the cutoff, provided that backup history exists.
+
+For example, at **December 15, 2026, 9:51 AM Pacific Standard Time \(PST, UTC-8\)**, the 365-day cutoff is **December 15, 2025, 9:51 AM PST**:
+
+| Recovery point timestamp \(PST\) | Age at the time of the restore attempt | Availability |
+| --- | --- | --- |
+| December 15, 2025, 9:50 AM | 365 days and 1 minute | Unavailable. The recovery point is older than the cutoff. |
+| December 15, 2025, 10:00 AM | 364 days, 23 hours, and 51 minutes | Available. The recovery point is within the window. |
+
+In this example, the earliest available recovery point is nine minutes later than the cutoff, not nine minutes older than the 365-day window. If your requested time is too old, use **Find different backups** to select an available recovery point within the window.
 
 #### What happens when user content is backed up but then is removed or deleted from Microsoft Entra ID \(formerly Azure Active Directory\)?
 
@@ -78,13 +93,13 @@ When a SharePoint site is removed from the backup policy, it keeps the last reco
 
 #### How can I restore the OneDrive account or Exchange mailbox for a user who is deleted from Microsoft Entra ID \(formerly Azure Active Directory\)?
 
-If the user was deleted within the past 30 days, the user is in a soft-deleted state. The best option is to recover the user based on instructions found at [Restore a user in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/restore-user). Once the user is recovered, the rest of the restore experience will work as normal.
+If the user was deleted within the past 30 days, the user is in a soft-deleted state. The best option is to recover the user based on instructions found at [Restore a user in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/identity/restore-user). Once the user is recovered, the rest of the restore experience will work as normal.
 
 For OneDrive, you can restore the OneDrive to the original URL or a new URL. At that time, the OneDrive is in an "orphaned" state. To connect the OneDrive to a user, see [Fix site user ID mismatch in SharePoint or OneDrive](https://learn.microsoft.com/en-us/sharepoint/troubleshoot/sharing-and-permissions/fix-site-user-id-mismatch).
 
 For Exchange, if the user account is permanently/hard deleted, Microsoft 365 Backup retains the inactive mailbox while the backup policy remains in effect. To recover the inactive mailbox, follow the guidance at [Recover an inactive mailbox](https://learn.microsoft.com/en-us/purview/recover-an-inactive-mailbox) to convert the inactive mailbox to a new, active mailbox. Once the inactive mailbox is recovered, add the new user to the backup policy to access backups from the recovered mailbox. The original, now deleted user can then be removed from the backup policy. Only the [Recover an inactive mailbox](https://learn.microsoft.com/en-us/purview/recover-an-inactive-mailbox) process is supported. The [Restore an inactive mailbox](https://learn.microsoft.com/en-us/purview/restore-an-inactive-mailbox) process does not preserve the backup data from the old mailbox.
 
-If you receive an error stating "The ExternalDirectoryObjectID of this inactive mailbox still exists," the user was deleted less than 30 days ago. In this case, restore the user based on instructions found at [Restore a user in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/restore-user).
+If you receive an error stating "The ExternalDirectoryObjectID of this inactive mailbox still exists," the user was deleted less than 30 days ago. In this case, restore the user based on instructions found at [Restore a user in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/identity/restore-user).
 
 #### If I transfer control of the Backup tool from the native first-party Microsoft 365 application to a third-party application built on the Microsoft 365 Backup Storage platform, can I revert control back to the first-party application at a later date?
 

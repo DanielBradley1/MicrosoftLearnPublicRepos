@@ -59,7 +59,7 @@ Setting up file storage and document management is a good start, but sharing inf
 As you manage your team site, you might need to add or remove users.
 
 - To learn about groups and managing permissions, see [Understand groups and permissions on a SharePoint site](https://support.microsoft.com/office/258e5f33-1b5a-4766-a503-d86655cf950d).
-- To learn how to add or remove users from a Microsoft 365 Group, see [Add or remove members from Microsoft 365 Groups](https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/add-or-remove-members-from-groups?view=o365-worldwide).
+- To learn how to add or remove users from a Microsoft 365 Group, see [Add or remove members from Microsoft 365 Groups](https://learn.microsoft.com/en-us/microsoft-365/identity/add-or-remove-members-from-groups).
 - To learn how to manage access requests, see [Set up and manage access requests](https://support.microsoft.com/office/94B26E0B-2822-49D4-929A-8455698654B3).
 
 ## Next steps

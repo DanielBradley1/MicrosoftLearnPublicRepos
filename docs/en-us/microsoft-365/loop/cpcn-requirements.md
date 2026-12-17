@@ -11,7 +11,7 @@ Copilot Pages and Copilot Notebooks are stored in a user-owned SharePoint Embedd
 | --- | --- |
 | **Copilot Pages license** | OneDrive license \(requires OneDrive site\) |
 | **Copilot Notebooks license** | Microsoft Copilot license |
-| **Network** | Allow connections per [Office 365 URLs and IP address ranges](https://learn.microsoft.com/en-us/microsoft-365/enterprise/urls-and-ip-address-ranges) |
+| **Network** | Allow connections per [Office 365 URLs and IP address ranges](https://learn.microsoft.com/en-us/microsoft-365/networking/urls-and-ip-address-ranges) |
 | **Real-time collaboration** | Allow WebSocket traffic to `*.svc.ms` and `*.office.com` |
 | **Full features** | Exchange Online mailbox required for @mentions |
 
@@ -23,7 +23,7 @@ Copilot Pages create `.page` files and Copilot Notebooks create `.pod` files, bo
 
 ### URLs and IP address ranges
 
-Verify that required network connections are allowed. Copilot Pages and Copilot Notebooks rely on core Microsoft 365 and SharePoint infrastructure. Configure your firewall or proxy settings according to [Office 365 URLs and IP address ranges](https://learn.microsoft.com/en-us/microsoft-365/enterprise/urls-and-ip-address-ranges).
+Verify that required network connections are allowed. Copilot Pages and Copilot Notebooks rely on core Microsoft 365 and SharePoint infrastructure. Configure your firewall or proxy settings according to [Office 365 URLs and IP address ranges](https://learn.microsoft.com/en-us/microsoft-365/networking/urls-and-ip-address-ranges).
 
 ### WebSocket connections
 

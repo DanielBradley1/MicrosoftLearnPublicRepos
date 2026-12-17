@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/microsoft-365/enterprise/contoso-case-study?view=o365-worldwide -->
-<!-- Sitemap-Last-Modified: 2024-09-06 -->
+<!-- Sitemap-Last-Modified: 2026-11-26 -->
 
 # Microsoft 365 for enterprise for the Contoso Corporation
 
@@ -11,25 +11,25 @@ The company's overall goal for Microsoft 365 for enterprise is to accelerate its
 
 See these articles for the details:
 
-- [Overview](https://learn.microsoft.com/en-us/microsoft-365/enterprise/contoso-overview?view=o365-worldwide)
+- [Overview](https://learn.microsoft.com/en-us/microsoft-365/tenant/contoso-overview)
 
   Contoso is a global manufacturing, sales, and support organization with more than 100,000 products.
-- [Contoso IT infrastructure and needs](https://learn.microsoft.com/en-us/microsoft-365/enterprise/contoso-infra-needs?view=o365-worldwide)
+- [Contoso IT infrastructure and needs](https://learn.microsoft.com/en-us/microsoft-365/tenant/contoso-infra-needs)
 
   Contoso is transitioning from an on-premises, centralized IT infrastructure to a cloud-inclusive setup that incorporates cloud-based personal productivity workloads, applications, and hybrid scenarios.
-- [Networking](https://learn.microsoft.com/en-us/microsoft-365/enterprise/contoso-networking?view=o365-worldwide)
+- [Networking](https://learn.microsoft.com/en-us/microsoft-365/networking/contoso-networking)
 
   Contoso network engineers optimized traffic for their on-premises users to their intranet edge and to the closest Microsoft network location on the internet.
-- [Identity](https://learn.microsoft.com/en-us/microsoft-365/enterprise/contoso-identity?view=o365-worldwide)
+- [Identity](https://learn.microsoft.com/en-us/microsoft-365/identity/contoso-identity)
 
   The Contoso identity-in-the-cloud solution leverages the company's on-premises Active Directory Domain Services \(AD DS\) forest. It includes federated authentication with their existing trusted, third-party identity providers.
-- [Windows 11 Enterprise](https://learn.microsoft.com/en-us/microsoft-365/enterprise/contoso-win11?view=o365-worldwide)
+- [Windows 11 Enterprise](https://learn.microsoft.com/en-us/microsoft-365/devices/contoso-win11)
 
   The Contoso infrastructure for Windows 11 Enterprise deploys and automatically installs updates for devices that are running the company's primary PC and device operating system.
 - [Microsoft 365 Apps for enterprise](https://learn.microsoft.com/en-us/microsoft-365/enterprise/contoso-o365pp?view=o365-worldwide)
 
   The Contoso infrastructure for Microsoft 365 Apps for enterprise deploys and automatically installs updates for the Microsoft Office suite of productivity software.
-- [Mobile device management](https://learn.microsoft.com/en-us/microsoft-365/enterprise/contoso-mdm?view=o365-worldwide)
+- [Mobile device management](https://learn.microsoft.com/en-us/microsoft-365/devices/contoso-mdm)
 
   With many roaming employees who have both company and personal smart phones and tablets, Contoso uses mobile device management to enroll and secure devices and their data and to manage apps.
 - [Information protection](https://learn.microsoft.com/en-us/microsoft-365/enterprise/contoso-info-protect?view=o365-worldwide)
@@ -56,8 +56,8 @@ See these additional IT scenarios and configurations:
 
 ## Next step
 
-Learn [about the Contoso Corporation](https://learn.microsoft.com/en-us/microsoft-365/enterprise/contoso-overview?view=o365-worldwide) and the design considerations that were addressed when they deployed Microsoft 365 for enterprise.
+Learn [about the Contoso Corporation](https://learn.microsoft.com/en-us/microsoft-365/tenant/contoso-overview) and the design considerations that were addressed when they deployed Microsoft 365 for enterprise.
 
 ## See also
 
-[Microsoft 365 for enterprise overview](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-overview?view=o365-worldwide)
+[Microsoft 365 for enterprise overview](https://learn.microsoft.com/en-us/microsoft-365/tenant/microsoft-365-overview)

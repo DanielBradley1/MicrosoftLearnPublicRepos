@@ -35,7 +35,7 @@ The Microsoft 365 CDN is only available to tenants in the **Production** \(world
 
 The Microsoft 365 CDN is composed of multiple CDNs that allow you to host static assets in multiple locations, or *origins*, and serve them from global high-speed networks.
 
-![Microsoft 365 CDN conceptual diagram.](https://learn.microsoft.com/en-us/microsoft-365/media/o365-cdn/o365-cdn-flow-transparent.png?view=o365-worldwide)
+![Microsoft 365 CDN conceptual diagram.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/content-delivery-networks/o365-cdn-flow-transparent.png?view=o365-worldwide)
 
 Content in **public** origins within the Microsoft 365 CDN is accessible anonymously, and can be accessed by anyone who has URLs to hosted assets. Because access to content in public origins is anonymous, you should only use them to cache nonsensitive generic content such as JavaScript files, scripts, icons, and images. The Microsoft 365 CDN is used by default for downloading generic resource assets like the Microsoft 365 client applications from a public origin.
 
@@ -107,15 +107,15 @@ There are many factors involved in measuring specific differences in performance
 
 The following screenshots illustrate the difference in download speed between the native file location in Microsoft 365 and the same file hosted on the [Microsoft Ajax Content Delivery Network](https://learn.microsoft.com/en-us/aspnet/ajax/cdn/overview). These screenshots are from the **Network** tab in the Internet Explorer 11 developer tools. These screenshots show the latency on the popular library jQuery. To bring up this screen, in Internet Explorer, press **F12** and select the **Network** tab, which is symbolized with a Wi-Fi icon.
 
-![Screenshot of F12 Network.](https://learn.microsoft.com/en-us/microsoft-365/media/930541fd-af9b-434a-ae18-7bda867be128.png?view=o365-worldwide)
+![Screenshot of F12 Network.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/content-delivery-networks/930541fd-af9b-434a-ae18-7bda867be128.png?view=o365-worldwide)
 
 This screenshot shows the library uploaded to the main page gallery on the SharePoint site itself. The time it took to upload the library is 1.51 seconds.
 
-![Screenshot of load time 1.51s.](https://learn.microsoft.com/en-us/microsoft-365/media/64225c79-fa53-480f-81cd-0d351674320e.png?view=o365-worldwide)
+![Screenshot of load time 1.51s.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/content-delivery-networks/64225c79-fa53-480f-81cd-0d351674320e.png?view=o365-worldwide)
 
 The second screenshot shows the same file delivered by Microsoft's CDN. This time the latency is around 496 milliseconds. This is a large improvement and shows that a whole second is shaved off the total time to download the object.
 
-![Screenshot of load times in 469 ms.](https://learn.microsoft.com/en-us/microsoft-365/media/6a553cc3-25a0-42c1-aae7-4aebbc2eb4c3.png?view=o365-worldwide)
+![Screenshot of load times in 469 ms.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/content-delivery-networks/6a553cc3-25a0-42c1-aae7-4aebbc2eb4c3.png?view=o365-worldwide)
 
 ## Is my data safe?
 

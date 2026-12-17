@@ -13,7 +13,7 @@ To begin, you create a group in the Microsoft Entra admin center, and then add d
 
 ## Before you begin
 
-You must be a Global Administrator to perform the tasks in this article. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide).
+You must be a Global Administrator to perform the tasks in this article. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/commerce/admin-center/about-admin-roles?view=o365-worldwide).
 
 Caution
 

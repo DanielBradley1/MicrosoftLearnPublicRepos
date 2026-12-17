@@ -9,7 +9,7 @@ In Microsoft 365 for enterprise, a well-planned and executed identity infrastruc
 
 For information about the identity features of each Microsoft 365 for enterprise, the role of Microsoft Entra ID, on-premises and cloud-based components, and the most common authentication configurations, see the [Identity Infrastructure poster](https://download.microsoft.com/download/a/e/1/ae1a5a93-e0ec-43e5-bfe6-0e8acaaee1af/m365e-identity-infra.pdf).
 
-[![The Identity Infrastructure poster.](https://learn.microsoft.com/en-us/microsoft-365/downloads/m365e-identity-infra.png?view=o365-worldwide)](https://download.microsoft.com/download/a/e/1/ae1a5a93-e0ec-43e5-bfe6-0e8acaaee1af/m365e-identity-infra.pdf)
+[![The Identity Infrastructure poster.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/deploy-identity-solution-overview/m365e-identity-infra.png?view=o365-worldwide)](https://download.microsoft.com/download/a/e/1/ae1a5a93-e0ec-43e5-bfe6-0e8acaaee1af/m365e-identity-infra.pdf)
 
 Review this two-page poster to quickly ramp up on identity concepts and configurations for Microsoft 365 for enterprise.
 
@@ -17,7 +17,7 @@ You can [download this poster](https://download.microsoft.com/download/a/e/1/ae1
 
 This solution is the first step to build out the Microsoft 365 Zero Trust deployment stack.
 
-![The Microsoft 365 Zero Trust deployment stack.](https://learn.microsoft.com/en-us/microsoft-365/media/deploy-identity-solution-overview/zero-trust-deployment-stack.png?view=o365-worldwide)
+![The Microsoft 365 Zero Trust deployment stack.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/deploy-identity-solution-overview/zero-trust-deployment-stack.png?view=o365-worldwide)
 
 For more information, see the [Microsoft 365 Zero Trust deployment plan](https://learn.microsoft.com/en-us/security/zero-trust/microsoft-365-zero-trust).
 
@@ -25,13 +25,13 @@ For more information, see the [Microsoft 365 Zero Trust deployment plan](https:/
 
 This solution steps you through the deployment of an identity infrastructure for your Microsoft 365 tenant to provide access for your employees and protection against identity-based attacks.
 
-![Deploy your identity infrastructure for Microsoft 365.](https://learn.microsoft.com/en-us/microsoft-365/media/deploy-identity-solution-overview/deploy-identity-solution-overview.png?view=o365-worldwide)
+![Deploy your identity infrastructure for Microsoft 365.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/deploy-identity-solution-overview/deploy-identity-solution-overview.png?view=o365-worldwide)
 
 The steps in this solution are:
 
 1. [Determine your identity model.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/deploy-identity-solution-identity-model?view=o365-worldwide)
-2. [Protect your Microsoft 365 privileged accounts.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/protect-your-global-administrator-accounts?view=o365-worldwide)
-3. [Protect your Microsoft 365 user accounts.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-secure-sign-in?view=o365-worldwide)
+2. [Protect your Microsoft 365 privileged accounts.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/protect-your-global-administrator-accounts)
+3. [Protect your Microsoft 365 user accounts.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-secure-sign-in)
 4. [Deploy your identity model.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/cloud-only-identities?view=o365-worldwide)
 
 This solution supports the key principles of [Zero Trust](https://www.microsoft.com/security/business/zero-trust/):
@@ -60,11 +60,11 @@ Microsoft Entra ID provides a full suite of identity management and security cap
 Use these steps to deploy an identity model and authentication infrastructure for your Microsoft 365 tenant:
 
 1. [Determine your cloud identity model.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/deploy-identity-solution-identity-model?view=o365-worldwide)
-2. [Protect your Microsoft 365 privileged accounts.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/protect-your-global-administrator-accounts?view=o365-worldwide)
-3. [Protect your Microsoft 365 user accounts.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-secure-sign-in?view=o365-worldwide)
+2. [Protect your Microsoft 365 privileged accounts.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/protect-your-global-administrator-accounts)
+3. [Protect your Microsoft 365 user accounts.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-secure-sign-in)
 4. Deploy your cloud identity model: [cloud-only](https://learn.microsoft.com/en-us/microsoft-365/enterprise/cloud-only-identities?view=o365-worldwide) or [hybrid](https://learn.microsoft.com/en-us/microsoft-365/enterprise/prepare-for-directory-synchronization?view=o365-worldwide).
 
-[![Determine the identity model to use for your Microsoft 365 tenant.](https://learn.microsoft.com/en-us/microsoft-365/media/deploy-identity-solution-overview/identity-solution-identity-model.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/enterprise/deploy-identity-solution-identity-model?view=o365-worldwide)
+[![Determine the identity model to use for your Microsoft 365 tenant.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/deploy-identity-solution-overview/identity-solution-identity-model.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/enterprise/deploy-identity-solution-identity-model?view=o365-worldwide)
 
 ## Additional Microsoft cloud identity resources
 

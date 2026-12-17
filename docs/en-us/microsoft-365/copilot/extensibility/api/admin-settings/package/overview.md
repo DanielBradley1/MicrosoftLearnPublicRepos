@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/overview -->
-<!-- Sitemap-Last-Modified: 2026-11-11 -->
+<!-- Sitemap-Last-Modified: 2026-11-18 -->
 
 # Agent 365 Package Management API overview
 
@@ -55,6 +55,8 @@ The beta publication operation returns a workflow result rather than an updated 
 | --- | --- | --- |
 | [List packages](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/copilotpackages-list) | GET `/copilot/admin/catalog/packages` | Get the agents in the organization, and optionally tools such as plugins, MCP servers, and skills. |
 | [Get package details](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/copilotpackagedetail-get) | GET `/copilot/admin/catalog/packages/{id}` | Get detailed metadata for a specific agent or tool. |
+| [Get user activity for a package](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/copilotpackagedetail-agentusage) \(preview\) | GET `/copilot/admin/catalog/packages/{id}/agentUsage` | Get a page of user activity for one package. |
+| [Get agents used by a reporting user](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/copilotpackagedetail-agentusage) \(preview\) | GET `/copilot/admin/catalog/packages/agentUsage?userid={reportingUserId}` | Get unpaged agent activity for one reporting user. |
 | [Update package](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/copilotpackagedetail-update) \(preview\) | PATCH `/copilot/admin/catalog/packages/{id}` | Update package metadata. |
 | [Block](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/copilotpackage-block) \(preview\) | POST `/copilot/admin/catalog/packages/{id}/block` | Block a package to prevent its usage. |
 | [Unblock](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/copilotpackage-unblock) \(preview\) | POST `/copilot/admin/catalog/packages/{id}/unblock` | Unblock a package to allow its usage. |
@@ -72,6 +74,12 @@ The beta publication operation returns a workflow result rather than an updated 
 | [Restore](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/copilotpackage-restore) \(reviewed beta contract\) | POST `/copilot/admin/catalog/packages/{id}/restore` | Restore an eligible soft-deleted package; not unblock or deleted-item discovery. |
 | [Reject package title](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/copilotpackage-reject) \(preview\) | POST `/copilot/admin/catalog/packages/{packageId}/reject` | Reject a pending staged package title/version submission. |
 
+## Agent usage reports \(preview\)
+
+The two [agentUsage functions](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/copilotpackagedetail-agentusage) return typed, read-only reporting values: users who used one package, or agents used by one reporting user. They aren't directory relationships, package properties, or replacements for existing aggregate usage metrics.
+
+These functions are available in beta only. For package reports, follow `users@odata.nextLink` to retrieve subsequent pages. Clients can also use `nextPageToken` for compatibility.
+
 ## Resources
 
 - [copilotPackage resource](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/resources/copilotpackage)
@@ -82,6 +90,9 @@ The beta publication operation returns a workflow result rather than an updated 
 - [copilotPackagePublishResult complex type](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/resources/copilotpackagepublishresult) \(beta\)
 - [copilotPackageRequestMetadata complex type](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/resources/copilotpackagerequestmetadata) \(beta\)
 - [copilotPackageActivationResult complex type](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/resources/copilotpackageactivationresult) \(reviewed beta contract\)
+- [copilotUsageReport abstract complex type](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/resources/copilotusagereport) \(preview\)
+- [copilotAgentUserUsageReport complex type](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/resources/copilotagentuserusagereport) \(preview\)
+- [copilotUserAgentUsageReport complex type](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/resources/copilotuseragentusagereport) \(preview\)
 
 ## Related content
 

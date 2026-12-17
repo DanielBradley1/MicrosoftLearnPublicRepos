@@ -13,7 +13,7 @@ Before you decide to turn the feature on or off, see the following resources:
 
 Pronouns are stored together with a user's other profile data in Microsoft 365 and can be temporarily cached in other Exchange mailboxes \(within the same tenant\) for faster access by Copilot experiences. The cached data is updated when profile data is updated, and can't be accessed or edited by the user who owns the mailbox where the data is cached.
 
-Pronouns are stored with other data in the user's Exchange mailbox. For more information, see [Data Residency for Exchange Online](https://learn.microsoft.com/en-us/microsoft-365/enterprise/m365-dr-service-exo?view=o365-worldwide#how-can-i-determine-customer-data-location).
+Pronouns are stored with other data in the user's Exchange mailbox. For more information, see [Data Residency for Exchange Online](https://learn.microsoft.com/en-us/microsoft-365/admin/data-residency/m365-dr-service-exo?view=o365-worldwide#how-can-i-determine-customer-data-location).
 
 For example, if a user changes their pronouns in the profile card, the cached data in another user's mailbox is updated with the new pronouns. Users can't edit someone else's pronouns; they can only see pronouns through experiences that show pronouns. Microsoft Copilot is an example of an experience that has access to pronouns.
 
@@ -24,7 +24,7 @@ Important
 
 ## Before you begin
 
-You must be a Global Administrator to do the task in this article. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide).
+You must be a Global Administrator to do the task in this article. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/admin-center/about-admin-roles?view=o365-worldwide).
 
 Caution
 

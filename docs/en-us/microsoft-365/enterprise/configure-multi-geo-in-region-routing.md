@@ -36,7 +36,7 @@ This article describes the steps to configure accepted domains for IRR.
 To adopt an MX target in mx.microsoft, do the following steps:
 
 1. At the DNS hosting service for your domain, update the time to live \(TTL\) of the existing MX record to a minimum of 30 seconds, and then wait for the previous TTL to expire before you proceed. For example, if the previous TTL was 3,600 seconds, wait one hour before you proceed to the next step.
-2. In [Exchange Online PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/administering-exchange-online-multi-geo?view=o365-worldwide#connect-directly-to-a-geo-location-using-exchange-online-powershell), replace <DomainName> with the name of the domain where you want to enable IRR, and then run the following command:
+2. In [Exchange Online PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/administering-exchange-online-multi-geo#connect-directly-to-a-geo-location-using-exchange-online-powershell), replace <DomainName> with the name of the domain where you want to enable IRR, and then run the following command:
 
    ```powershell
    Enable-DnssecForVerifiedDomain -DomainName <DomainName>
@@ -79,7 +79,7 @@ To adopt an MX target in mx.microsoft, do the following steps:
      - **TTL**: A minimum of 30 seconds.
 
 
-     We provide instructions to create the proof of domain ownership MX record for Microsoft 365 at many domain registrars. You can use these instructions as a starting point to create the MX record value. For more information, see [Add DNS records to connect your domain](https://learn.microsoft.com/en-us/Microsoft-365/admin/get-help-with-domains/create-dns-records-at-any-dns-hosting-provider).
+     We provide instructions to create the proof of domain ownership MX record for Microsoft 365 at many domain registrars. You can use these instructions as a starting point to create the MX record value. For more information, see [Add DNS records to connect your domain](https://learn.microsoft.com/en-us/microsoft-365/domains/create-dns-records-at-any-dns-hosting-provider?view=o365-worldwide).
 
    - **The existing MX record for your domain points to a non-Microsoft service or device**: At the non-Microsoft service, change the smart host value that relays mail from the service to Microsoft 365 to the **DnssecMxValue** value \(for example, `contosotest-com.o-v1.mx.microsoft`\).
 
@@ -109,7 +109,7 @@ To adopt an MX target in mx.microsoft, do the following steps:
 
 After you complete the [Prerequisites](#prerequisites) and the steps in Adopt an MX target, do the following steps to enable IRR for the domain:
 
-1. [Connect to Exchange Online PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/administering-exchange-online-multi-geo?view=o365-worldwide#connect-directly-to-a-geo-location-using-exchange-online-powershell) using an admin account.
+1. [Connect to Exchange Online PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/administering-exchange-online-multi-geo#connect-directly-to-a-geo-location-using-exchange-online-powershell) using an admin account.
 2. Execute the following command:
 
    ```powershell
@@ -145,7 +145,7 @@ This section describes the types of error messages that are displayed if the mai
 
 > 451 4.4.62 Mail sent to the wrong Office 365 region. ATTR35. For more information go to [https://go.microsoft.com/fwlink/p/?linkid=865268](https://go.microsoft.com/fwlink/p/?linkid=865268).
 
-You get this SMTP error when mail is delivered to the wrong Microsoft 365 endpoint. If your organization is enabled for multi-geo and IRR, you shouldn't get this error if mail is delivered to a geo location [configured in your Exchange Online organization](https://learn.microsoft.com/en-us/microsoft-365/enterprise/administering-exchange-online-multi-geo?view=o365-worldwide#view-the-available-geo-locations-that-are-configured-in-your-exchange-online-organization).
+You get this SMTP error when mail is delivered to the wrong Microsoft 365 endpoint. If your organization is enabled for multi-geo and IRR, you shouldn't get this error if mail is delivered to a geo location [configured in your Exchange Online organization](https://learn.microsoft.com/en-us/microsoft-365/enterprise/administering-exchange-online-multi-geo#view-the-available-geo-locations-that-are-configured-in-your-exchange-online-organization).
 
 > 550 5.7.64 TenantAttribution; Relay Access Denied
 

@@ -9,7 +9,7 @@ Microsoft 365 uses a Microsoft Entra tenant to store and manage identities for a
 
 If you have an on-premises Active Directory Domain Services \(AD DS\) domain or forest, you can synchronize your AD DS user accounts, groups, and contacts with the Microsoft Entra tenant of your Microsoft 365 subscription. This is hybrid identity for Microsoft 365. Here are its components.
 
-![Components of directory synchronization for Microsoft 365.](https://learn.microsoft.com/en-us/microsoft-365/media/about-microsoft-365-identity/hybrid-identity.png?view=o365-worldwide)
+![Components of directory synchronization for Microsoft 365.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/set-up-directory-synchronization/hybrid-identity.png?view=o365-worldwide)
 
 Microsoft Entra Connect runs on an on-premises server and synchronizes your AD DS with the Microsoft Entra tenant. Along with directory synchronization, you can also specify these authentication options:
 

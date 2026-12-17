@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/microsoft-365/bookings/bookings-faq?view=o365-worldwide -->
-<!-- Sitemap-Last-Modified: 2026-08-24 -->
+<!-- Sitemap-Last-Modified: 2026-12-11 -->
 
 # Shared Bookings Frequently Asked Questions \(FAQ\)
 
@@ -346,7 +346,7 @@ If the issue continues after applying these steps, reach out to the Microsoft Su
 - [How Microsoft Bookings Works video](https://support.office.com/article/microsoft-bookings-69c45b78-6de4-4f28-9449-cdcc18b7ae45)
 - [Start using Microsoft Bookings](https://learn.microsoft.com/en-us/microsoft-365/bookings/get-access?view=o365-worldwide)
 - [Turn Microsoft Bookings on or off](https://learn.microsoft.com/en-us/microsoft-365/bookings/turn-bookings-on-or-off?view=o365-worldwide)
-- [Add users individually or in bulk](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/add-users?view=o365-worldwide)
+- [Add users individually or in bulk](https://learn.microsoft.com/en-us/microsoft-365/identity/add-users)
 - [Add staff to Bookings](https://learn.microsoft.com/en-us/microsoft-365/bookings/add-staff?view=o365-worldwide)
 - [API components to automate after template has been defined](https://learn.microsoft.com/en-us/graph/api/bookingbusiness-post-bookingbusinesses)
 - [URL to Bookings Calendar for Display](https://outlook.office.com/bookings/calendar)

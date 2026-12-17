@@ -7,11 +7,11 @@ This article is for people who set password expiration policies for organization
 
 As a user administrator, you can make user passwords expire after a certain number of days, or set passwords to never expire. **By default, passwords never expire for your organization**.
 
-To avoid security risks associated with users setting weak passwords or reusing old passwords, enable [multifactor authentication](https://learn.microsoft.com/en-us/microsoft-365/admin/security-and-compliance/set-up-multi-factor-authentication?view=o365-worldwide). See [Password policy recommendations](https://learn.microsoft.com/en-us/microsoft-365/admin/misc/password-policy-recommendations?view=o365-worldwide).
+To avoid security risks associated with users setting weak passwords or reusing old passwords, enable [multifactor authentication](https://learn.microsoft.com/en-us/microsoft-365/security/set-up-multi-factor-authentication). See [Password policy recommendations](https://learn.microsoft.com/en-us/microsoft-365/security/password-policy-recommendations).
 
 ## Before you begin
 
-You must be a [user administrator](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide) to perform these steps.
+You must be a [user administrator](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles) to perform these steps.
 
 ## Set password expiration policy
 
@@ -21,7 +21,7 @@ To set user passwords to expire after a set amount of time, follow these steps:
 2. From the left navigation bar, select **... Show all**, and then select **Settings** to expand it.
 3. Under **Settings**, select [**Org Settings**](https://go.microsoft.com/fwlink/p/?linkid=2053743).
 
-   If you don't have an appropriate role assigned, you won't see the **Org Settings** option. In this case, [Check administrator roles in your organization](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/assign-admin-roles?view=o365-worldwide#check-administrator-roles-in-your-organization).
+   If you don't have an appropriate role assigned, you won't see the **Org Settings** option. In this case, [Check administrator roles in your organization](https://learn.microsoft.com/en-us/microsoft-365/identity/assign-admin-roles#check-administrator-roles-in-your-organization).
 4. In the **Org Settings** page, select the [**Security and Privacy**](https://go.microsoft.com/fwlink/p/?linkid=2072756) tab.
 5. In the **Security and Privacy** tab, select **Password expiration policy**.
 6. In the **Password expiration policy** pane, clear the check box **Set passwords to never expire \(recommended\)**.
@@ -63,6 +63,6 @@ To learn how to update password policy for a specific domain or tenant, see [Upd
 
 ## Related content
 
-- [Let users reset their own passwords](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/let-users-reset-passwords?view=o365-worldwide).
-- [Reset passwords](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/reset-passwords?view=o365-worldwide).
+- [Let users reset their own passwords](https://learn.microsoft.com/en-us/microsoft-365/identity/let-users-reset-passwords).
+- [Reset passwords](https://learn.microsoft.com/en-us/microsoft-365/identity/reset-passwords).
 - [Small business help & learning](https://go.microsoft.com/fwlink/?linkid=2224585).

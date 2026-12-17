@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/e3-extra-features-licenses?view=o365-worldwide -->
-<!-- Sitemap-Last-Modified: 2025-07-12 -->
+<!-- Sitemap-Last-Modified: 2026-11-26 -->
 
 # Understand the Microsoft 365 E3 and E5 Extra Features license
 
@@ -44,6 +44,6 @@ To use any of the features provided by Microsoft 365 E3 or E5 Extra Features, yo
 
 You can use any of the following ways to assign the licenses:
 
-- [Assign licenses to users in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users?view=o365-worldwide)
-- [Assign Microsoft 365 licenses to user accounts with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/assign-licenses-to-user-accounts-with-microsoft-365-powershell?view=o365-worldwide)
+- [Assign licenses to users in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users)
+- [Assign Microsoft 365 licenses to user accounts with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/commerce/identity/assign-licenses-to-user-accounts-with-microsoft-365-powershell?view=o365-worldwide)
 - [Assign licenses to users by group membership in Microsoft Entra ID](https://learn.microsoft.com/en-us/azure/active-directory/enterprise-users/licensing-groups-assign)

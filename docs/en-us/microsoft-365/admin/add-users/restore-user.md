@@ -5,7 +5,7 @@
 
 When you restore a user account within 30 days of deleting it, the account and all associated data are restored. The user can sign in with their same work or school account. Their mailbox is fully restored.
 
-To find out how much time remains to restore a specific user account, [contact support](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support?view=o365-worldwide).
+To find out how much time remains to restore a specific user account, [contact support](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support).
 
 Tip
 
@@ -19,7 +19,7 @@ You must be a [User Administrator](https://learn.microsoft.com/en-us/entra/ident
 1. In the [Microsoft 365 admin center](https://admin.cloud.microsoft/), go to **Users** > **Deleted users**. \(Or, go directly to the [Deleted users page](https://go.microsoft.com/fwlink/p/?linkid=2071581).\)
 2. On the **Deleted users** page, select the name of the user you want to restore, and then select **Restore user**. To restore multiple deleted accounts, select multiple users.
 
-   If you don't see the user account you're looking for on the **Deleted users** page, it might be that too much time has elapsed since the user account was deleted. In this case, [Get support for Microsoft 365 for business](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support?view=o365-worldwide).
+   If you don't see the user account you're looking for on the **Deleted users** page, it might be that too much time has elapsed since the user account was deleted. In this case, [Get support for Microsoft 365 for business](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support).
 3. Follow the prompts to set their password, and then select **Restore**.
 4. If the user is successfully restored, select **Print** to print the user name and password information, and then securely send it to the user.
 
@@ -63,6 +63,6 @@ You must have the [User Administrator](https://learn.microsoft.com/en-us/entra/i
 
 - [Delete a user](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/delete-a-user?view=o365-worldwide)
 - [Assign administrator roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/assign-admin-roles?view=o365-worldwide)
-- [Assign licenses to users](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users?view=o365-worldwide)
+- [Assign licenses to users](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users)
 - [Troubleshooting: How to restore deleted user accounts in Microsoft 365, Azure, and Intune](https://learn.microsoft.com/en-us/previous-versions/troubleshoot/microsoft-365/admin/restore-deleted-user-accounts)
 - [Least privileged roles by task in Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/delegate-by-task)

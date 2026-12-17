@@ -28,8 +28,8 @@ The following table summarizes how to secure your data using Microsoft 365 for b
 | Best practices and capabilities | Business  <br>Basic | Business  <br>Standard | Business  <br>Premium |
 | --- | :---: | :---: | :---: |
 | **1. Use multi-factor authentication** \(MFA\), also known as two-step verification: |  |  |  |
-| [Security defaults](https://learn.microsoft.com/en-us/microsoft-365/admin/security-and-compliance/set-up-multi-factor-authentication?view=o365-worldwide#manage-security-defaults) is on by default and is suitable for most organizations. | ✔ | ✔ | ✔ |
-| Use [Conditional Access](https://learn.microsoft.com/en-us/microsoft-365/admin/security-and-compliance/set-up-multi-factor-authentication?view=o365-worldwide#manage-conditional-access-policies) for more stringent requirements. |  |  | ✔ |
+| [Security defaults](https://learn.microsoft.com/en-us/microsoft-365/security/set-up-multi-factor-authentication#manage-security-defaults) is on by default and is suitable for most organizations. | ✔ | ✔ | ✔ |
+| Use [Conditional Access](https://learn.microsoft.com/en-us/microsoft-365/security/set-up-multi-factor-authentication#manage-conditional-access-policies) for more stringent requirements. |  |  | ✔ |
 | **2. Protect admin accounts**. See [Admin account security in Microsoft 365 for business](https://learn.microsoft.com/en-us/microsoft-365/admin/security-and-compliance/m365b-account-security-admins?view=o365-worldwide). | ✔ | ✔ | ✔ |
 | **3. Use preset security policies**. See [Preset security policies in cloud organizations](https://learn.microsoft.com/en-us/defender-office-365/preset-security-policies) and [Determine your threat policy strategy](https://learn.microsoft.com/en-us/defender-office-365/mdo-deployment-guide#determine-your-threat-policy-strategy). |  |  |  |
 | [Built-in security features for all cloud mailboxes](https://learn.microsoft.com/en-us/defender-office-365/eop-about). Includes: Anti-spam, anti-malware, and anti-phishing \(spoof\) protection. | ✔ | ✔ | ✔ |

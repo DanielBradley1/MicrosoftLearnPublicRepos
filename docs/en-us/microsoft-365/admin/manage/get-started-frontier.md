@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/microsoft-365/admin/manage/get-started-frontier?view=o365-worldwide -->
-<!-- Sitemap-Last-Modified: 2026-11-04 -->
+<!-- Sitemap-Last-Modified: 2026-11-16 -->
 
 # Get started with the Microsoft Frontier Program
 
@@ -13,7 +13,7 @@ Microsoft's audience-based release model helps IT admins control how features ar
 
 You can opt in users to both Frontier preview *and* assign them to Standard release or Deferred release. Users who are opted in to Frontier receive eligible Microsoft 365 features before general availability. For features that aren't part of Frontier, the user's existing Standard release or Deferred release preference determines when they receive features at GA.
 
-To learn more about the audience-based release model, see [Configure modern release options for Microsoft 365 features](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/configure-release-options).
+To learn more about the audience-based release model, see [Configure modern release options for Microsoft 365 features](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/configure-release-options?view=o365-worldwide).
 
 Access to Frontier program experiences vary depending on your organization's subscription and user roles.
 
@@ -29,7 +29,7 @@ Frontier is managed at the tenant level. Production tenants can safely enroll us
 
 Review the following requirements and recommendations:
 
-- Verify your [admin role](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles) in Microsoft 365 admin center. You need an account that includes one of the following roles:
+- Verify your [admin role](https://learn.microsoft.com/en-us/microsoft-365/admin/admin-center/about-admin-roles?view=o365-worldwide) in Microsoft 365 admin center. You need an account that includes one of the following roles:
 
   - AI Administrator
   - Security Administrator
@@ -65,7 +65,7 @@ Release preferences for Frontier, Standard release, and Deferred release can now
    - **Specific users and groups** - Only specified users and groups automatically receive Frontier features and agents.
 
 
-   ![Screenshot of the Release preferences panel showing the Frontier release preference toggle and user selections in Microsoft 365 admin center.](https://learn.microsoft.com/en-us/microsoft-365/media/frontier-release-preference.png?view=o365-worldwide)
+   ![Screenshot of the Release preferences panel showing the Frontier release preference toggle and user selections in Microsoft 365 admin center.](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/media/get-started-frontier/frontier-release-preference.png?view=o365-worldwide)
 
 5. Select **Save**.
 

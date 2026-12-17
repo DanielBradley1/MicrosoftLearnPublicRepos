@@ -37,7 +37,7 @@ To determine if your *Tenant* requires data migration after purchasing *ADR* lic
 
 If any services show data stored outside your *Local Region Geography*, migration is needed after purchasing *ADR* licenses.
 
-[![Screenshot of Microsoft 365 Admin Center Data Location view.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/data-residency/m365-dlc-mac-view-1125.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/data-residency/m365-dlc-mac-view-1125.png?view=o365-worldwide#lightbox)
+[![Screenshot of Microsoft 365 Admin Center Data Location view.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/m365-dr-adr-prerequisites/m365-dlc-mac-view-1125.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/m365-dr-adr-prerequisites/m365-dlc-mac-view-1125.png?view=o365-worldwide#lightbox)
 
 ## Next steps
 

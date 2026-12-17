@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/microsoft-365/admin/manage/centralized-deployment-faq?view=o365-worldwide -->
-<!-- Sitemap-Last-Modified: 2026-08-24 -->
+<!-- Sitemap-Last-Modified: 2026-12-10 -->
 
 # Centralized deployment FAQ
 
@@ -80,7 +80,7 @@ Global Admin is the recommended role with complete access to the add-in manageme
 
 Your subscription comes with a set of admin roles that you can assign to other users in your organization. Each admin role maps to common business functions and gives people in your organization permissions to perform specific tasks in the Microsoft 365 admin center.
 
-For more information, see [Assign admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/assign-admin-roles?view=o365-worldwide).
+For more information, see [Assign admin roles](https://learn.microsoft.com/en-us/microsoft-365/identity/assign-admin-roles?view=o365-worldwide).
 
 ## How many add-ins can I deploy?
 

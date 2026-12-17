@@ -9,7 +9,7 @@ As an admin, you can work with a partner to buy, activate, and renew Microsoft 3
 
 ## Before you begin
 
-You must be a Global Administrator to do the tasks described in this article. For more information, see [About admin roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide).
+You must be a Global Administrator to do the tasks described in this article. For more information, see [About admin roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles).
 
 Caution
 

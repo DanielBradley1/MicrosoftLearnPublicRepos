@@ -95,6 +95,6 @@ The **-PreferredDataLocation** used **only** in multi-geo scenarios to set the P
 
 Note
 
-If the group site is outside the default instance, the MailboxRegion \(PDL\) must be set. For more information, see [Create a Microsoft 365 Group with a specific preferred data location](https://learn.microsoft.com/en-us/microsoft-365/enterprise/multi-geo-add-group-with-pdl?view=o365-worldwide).
+If the group site is outside the default instance, the MailboxRegion \(PDL\) must be set. For more information, see [Create a Microsoft 365 Group with a specific preferred data location](https://learn.microsoft.com/en-us/microsoft-365/data-residency/multi-geo-add-group-with-pdl).
 
 ## Step 5: [Prepare the identity mapping file](https://learn.microsoft.com/en-us/microsoft-365/migration/cross-tenant-sharepoint-migration-step5?view=o365-worldwide)

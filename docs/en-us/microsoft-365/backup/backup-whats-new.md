@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/microsoft-365/backup/backup-whats-new?view=o365-worldwide -->
-<!-- Sitemap-Last-Modified: 2026-11-06 -->
+<!-- Sitemap-Last-Modified: 2026-11-23 -->
 
 # What's new in Microsoft 365 Backup
 
@@ -143,7 +143,7 @@ For more information, see [Billing attribution by tenants, service type, and app
 
 Billing Administrator and AI Administrator are included among the documented roles for pay-as-you-go setup when the required Azure subscription permissions are also present.
 
-For more information, see [Set up pay-as-you-go billing for Microsoft 365 Backup](https://learn.microsoft.com/en-us/microsoft-365/commerce/services/pay-as-you-go-setup-billing-node).
+For more information, see [Set up pay-as-you-go billing for Microsoft 365 Backup](https://learn.microsoft.com/en-us/microsoft-365/commerce/pay-as-you-go-setup-billing-node).
 
 ### Connect multiple billing policies
 

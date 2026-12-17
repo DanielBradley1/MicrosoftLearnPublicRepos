@@ -15,7 +15,7 @@ This article currently only contains the commands to connect to the Worldwide \(
 
 Before you can manage all of Microsoft 365 from a single instance of PowerShell, consider the following prerequisites:
 
-- The Microsoft 365 work or school account that you use must be a member of a Microsoft 365 admin role. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide). This is a requirement for PowerShell for Microsoft 365, but not necessarily for all other Microsoft 365 services.
+- The Microsoft 365 work or school account that you use must be a member of a Microsoft 365 admin role. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles?view=o365-worldwide). This is a requirement for PowerShell for Microsoft 365, but not necessarily for all other Microsoft 365 services.
 - You can use the following 64-bit versions of Windows:
 
   - Windows 11
@@ -163,5 +163,5 @@ Disconnect-SPOService; Disconnect-MicrosoftTeams; Disconnect-ExchangeOnline
 ## See also
 
 - [Connect to Microsoft 365 with Microsoft Graph PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/connect-to-microsoft-365-powershell?view=o365-worldwide)
-- [Manage SharePoint Online with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/manage-sharepoint-online-with-microsoft-365-powershell?view=o365-worldwide)
-- [Manage Microsoft 365 user accounts, licenses, and groups with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/manage-user-accounts-and-licenses-with-microsoft-365-powershell?view=o365-worldwide)
+- [Manage SharePoint Online with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/manage-sharepoint-online-with-microsoft-365-powershell)
+- [Manage Microsoft 365 user accounts, licenses, and groups with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/identity/manage-user-accounts-and-licenses-with-microsoft-365-powershell?view=o365-worldwide)

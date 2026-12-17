@@ -11,7 +11,7 @@ This article contains instructions to set up MFA using the available options:
 - [Conditional Access policies](#manage-conditional-access-policies): Available in Microsoft 365 organizations with Microsoft Entra ID P1 or P2.
 - [Legacy per-user MFA \(not recommended\)](#manage-legacy-per-user-mfa): Available in all Microsoft 365 organizations via Microsoft Entra ID Free.
 
-For information about the different options for MFA in Microsoft 365, see [Multifactor authentication in Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/security-and-compliance/multi-factor-authentication-microsoft-365?view=o365-worldwide)
+For information about the different options for MFA in Microsoft 365, see [Multifactor authentication in Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/security-and-compliance/multi-factor-authentication-microsoft-365)
 
 ## What do you need to know before you begin?
 
@@ -112,13 +112,13 @@ The following templates in Conditional Access recreate the policies in security 
 To create Conditional Access policies using these templates, follow these steps:
 
 1. In the Microsoft Entra admin center, go to the [Conditional Access \| Policies page](https://entra.microsoft.com/#view/Microsoft_AAD_ConditionalAccess/ConditionalAccessBlade/%7E/Policies).
-2. On the **Conditional Access \| Policies** page, select ![](https://learn.microsoft.com/en-us/microsoft-365/media/m365-cc-sc-create-icon.png?view=o365-worldwide) **New policy from template**.
+2. On the **Conditional Access \| Policies** page, select ![](https://learn.microsoft.com/en-us/microsoft-365/admin/security-and-compliance/media/set-up-multi-factor-authentication/m365-cc-sc-create-icon.png?view=o365-worldwide) **New policy from template**.
 3. On the **New policy from template** page, verify the **Select a template** tab is selected. On the **Select a template** tab, verify the **Secure foundation** tab is selected.
 4. On the **Secure foundation** tab, select one of the required templates \(for example, **Require multifactor authentication for all users**\), and then select **Review + Create**.
 
    Tip
 
-   To find and select the **Require phishing-resistant multifactor authentication for admins** template, use the ![](https://learn.microsoft.com/en-us/microsoft-365/media/m365-cc-sc-search-icon.png?view=o365-worldwide) **Search** box.
+   To find and select the **Require phishing-resistant multifactor authentication for admins** template, use the ![](https://learn.microsoft.com/en-us/microsoft-365/admin/security-and-compliance/media/set-up-multi-factor-authentication/m365-cc-sc-search-icon.png?view=o365-worldwide) **Search** box.
 5. On the **Review + Create** tab, view or configure the following settings:
 
    - **Basics** section:
@@ -158,7 +158,7 @@ Before you create custom Conditional Access policies, create your emergency acce
    - **Select the users and groups to exempt from the policy**: The value **Users and groups** is selected.
    - **Select excluded users and groups**: The value **1 user** is shown, and the user account that was used to create the policy is shown.
 
-     - To remove the current account from the excluded users list, select ![](https://learn.microsoft.com/en-us/microsoft-365/media/m365-cc-sc-more-actions-icon.png?view=o365-worldwide) > ![](https://learn.microsoft.com/en-us/microsoft-365/media/m365-cc-sc-delete-icon.png?view=o365-worldwide) **Remove**.
+     - To remove the current account from the excluded users list, select ![](https://learn.microsoft.com/en-us/microsoft-365/admin/security-and-compliance/media/set-up-multi-factor-authentication/m365-cc-sc-more-actions-icon.png?view=o365-worldwide) > ![](https://learn.microsoft.com/en-us/microsoft-365/admin/security-and-compliance/media/set-up-multi-factor-authentication/m365-cc-sc-delete-icon.png?view=o365-worldwide) **Remove**.
 
 
      The value changes to **0 users and groups selected** and the warning text **Select at least one user or group** appears.
@@ -192,7 +192,7 @@ Before you delete any Conditional Access policies, be sure to record their setti
 To delete Conditional Access policies, use the following steps:
 
 1. On the [Conditional Access \| Policies page](https://entra.microsoft.com/#view/Microsoft_AAD_ConditionalAccess/ConditionalAccessBlade/%7E/Policies), select the policy that you want to delete.
-2. In the details page that opens, select ![](https://learn.microsoft.com/en-us/microsoft-365/media/m365-cc-sc-delete-icon.png?view=o365-worldwide) **Delete** at the top of the page.
+2. In the details page that opens, select ![](https://learn.microsoft.com/en-us/microsoft-365/admin/security-and-compliance/media/set-up-multi-factor-authentication/m365-cc-sc-delete-icon.png?view=o365-worldwide) **Delete** at the top of the page.
 3. In the **Are you sure?** dialog that opens, select **Yes**.
 
 After you delete all Conditional Access policies, you can turn on security defaults as described in [Manage security defaults](#manage-security-defaults).
@@ -205,7 +205,7 @@ For instructions, see [Enable per-user Microsoft Entra multifactor authenticatio
 
 ## Next steps
 
-- **Admins**: [Admin account security in Microsoft 365 for business](https://learn.microsoft.com/en-us/microsoft-365/admin/security-and-compliance/m365b-account-security-admins?view=o365-worldwide)
+- **Admins**: [Admin account security in Microsoft 365 for business](https://learn.microsoft.com/en-us/microsoft-365/admin/security-and-compliance/m365b-account-security-admins)
 - **Users**:
 
   - [What is multifactor authentication](https://support.microsoft.com/topic/what-is-multifactor-authentication-e5e39437-121c-be60-d123-eda06bddf661)
@@ -222,4 +222,4 @@ For instructions, see [Enable per-user Microsoft Entra multifactor authenticatio
 - [YouTube: Microsoft 365 small business help](https://go.microsoft.com/fwlink/p/?linkid=2197659)
 - [Set up multifactor authentication](https://learn.microsoft.com/en-us/microsoft-365/admin/security-and-compliance/set-up-multi-factor-authentication?view=o365-worldwide)
 - [Turn on multifactor authentication for your phone](https://support.microsoft.com/office/ace1d096-61e5-449b-a875-58eb3d74de14)
-- [Multifactor authentication for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/security-and-compliance/multi-factor-authentication-microsoft-365?view=o365-worldwide)
+- [Multifactor authentication for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/security-and-compliance/multi-factor-authentication-microsoft-365)

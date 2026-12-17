@@ -16,17 +16,17 @@ In today's fast-paced business world, flexibility and cost control are key. Micr
 For information about pricing for pay-as-you-go services, see the following articles:
 
 - [Microsoft Copilot pay-as-you-go pricing](https://learn.microsoft.com/en-us/sharepoint/microsoft-365-pay-as-you-go-pricing)
-- [Document processing pay-as-you-go pricing](https://learn.microsoft.com/en-us/microsoft-365/documentprocessing/syntex-pay-as-you-go-services?view=o365-worldwide)
-- [Microsoft 365 Archive pay-as-you-go pricing](https://learn.microsoft.com/en-us/microsoft-365/documentprocessing/syntex-pay-as-you-go-services?view=o365-worldwide#storage-services)
-- [Microsoft 365 Backup pay-as-you-go pricing](https://learn.microsoft.com/en-us/microsoft-365/documentprocessing/syntex-pay-as-you-go-services?view=o365-worldwide#storage-services)
-- [Microsoft 365 SharePoint Storage pay-as-you-go pricing](https://learn.microsoft.com/en-us/microsoft-365/documentprocessing/syntex-pay-as-you-go-services?view=o365-worldwide#storage-services)
+- [Document processing pay-as-you-go pricing](https://learn.microsoft.com/en-us/microsoft-365/documentprocessing/syntex-pay-as-you-go-services)
+- [Microsoft 365 Archive pay-as-you-go pricing](https://learn.microsoft.com/en-us/microsoft-365/documentprocessing/syntex-pay-as-you-go-services#storage-services)
+- [Microsoft 365 Backup pay-as-you-go pricing](https://learn.microsoft.com/en-us/microsoft-365/documentprocessing/syntex-pay-as-you-go-services#storage-services)
+- [Microsoft 365 SharePoint Storage pay-as-you-go pricing](https://learn.microsoft.com/en-us/microsoft-365/documentprocessing/syntex-pay-as-you-go-services#storage-services)
 
 ## Start using pay-as-you-go services
 
 For information about how to start using pay-as-you-go services, see the following articles:
 
 - [Get started with agents in SharePoint](https://learn.microsoft.com/en-us/sharepoint/get-started-sharepoint-agents)
-- [Try out pay-as-you-go services for document processing](https://learn.microsoft.com/en-us/microsoft-365/documentprocessing/promo-syntex?view=o365-worldwide)
-- [Overview of Microsoft 365 Archive](https://learn.microsoft.com/en-us/microsoft-365/archive/archive-overview?view=o365-worldwide)
-- [Overview of Microsoft 365 Backup](https://learn.microsoft.com/en-us/microsoft-365/backup/backup-overview?view=o365-worldwide)
-- [Add SharePoint Storage](https://learn.microsoft.com/en-us/microsoft-365/commerce/add-storage-space?view=o365-worldwide)
+- [Try out pay-as-you-go services for document processing](https://learn.microsoft.com/en-us/microsoft-365/documentprocessing/promo-syntex)
+- [Overview of Microsoft 365 Archive](https://learn.microsoft.com/en-us/microsoft-365/archive/archive-overview)
+- [Overview of Microsoft 365 Backup](https://learn.microsoft.com/en-us/microsoft-365/backup/backup-overview)
+- [Add SharePoint Storage](https://learn.microsoft.com/en-us/microsoft-365/commerce/services/add-storage-space?view=o365-worldwide)

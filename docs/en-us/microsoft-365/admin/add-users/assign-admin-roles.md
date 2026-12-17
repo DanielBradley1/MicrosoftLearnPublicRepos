@@ -3,13 +3,13 @@
 
 # Assign admin roles in the Microsoft 365 admin center
 
-A Microsoft 365 subscription comes with a set of administrator roles that you can assign to users in your organization by using the [Microsoft 365 admin center](https://admin.microsoft.com). Each administrator role maps to common business functions and gives people in your organization permissions to do specific tasks in the admin centers. For more information, see [About administrator roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide).
+A Microsoft 365 subscription comes with a set of administrator roles that you can assign to users in your organization by using the [Microsoft 365 admin center](https://admin.microsoft.com). Each administrator role maps to common business functions and gives people in your organization permissions to do specific tasks in the admin centers. For more information, see [About administrator roles](https://learn.microsoft.com/en-us/microsoft-365/admin/admin-center/about-admin-roles?view=o365-worldwide).
 
 Important
 
 If you're the one who purchased your organization's Microsoft 365 for business subscription, you're the [Global Administrator](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference#global-administrator) by default. This role gives you unlimited control over the products in your subscriptions and access to most data. The Global Administrator role is a highly privileged role. As a best practice, make sure to limit the number of people in your organization who have the Global Administrator role assigned.
 
-When you add new users, if you don't assign them an administrator role, they're assigned a user role. Users don't have administrator privileges to any of the Microsoft admin centers. Remember also to [assign licenses](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users?view=o365-worldwide) when you add new users.
+When you add new users, if you don't assign them an administrator role, they're assigned a user role. Users don't have administrator privileges to any of the Microsoft admin centers. Remember also to [assign licenses](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users) when you add new users.
 
 If you need help with administrative tasks, you can assign an administrator role to a trusted user. In keeping with [best practices](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/best-practices), assign the role that's needed to complete specific tasks. For example, if you need someone to help reset user passwords, assign them the [Password Administrator role](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference#password-administrator) and not the Global Administrator role.
 
@@ -58,7 +58,7 @@ When you sign up for Microsoft 365 for business for your organization, you're au
 
 ## Assign administrator roles to multiple users
 
-If you know PowerShell, see [Assign roles to user accounts with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/assign-roles-to-user-accounts-with-microsoft-365-powershell?view=o365-worldwide). It's ideal for assigning roles to hundreds of users.
+If you know PowerShell, see [Assign roles to user accounts with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/assign-roles-to-user-accounts-with-microsoft-365-powershell?view=o365-worldwide). It's ideal for assigning roles to hundreds of users.
 
 Use the following instructions to assign roles to tens of users.
 
@@ -66,7 +66,7 @@ Use the following instructions to assign roles to tens of users.
 
 You can export the administrator list and search and filter by role.
 
-![Screenshot: Export your list of administrator roles, search for roles and filter by role.](https://learn.microsoft.com/en-us/microsoft-365/media/export-search-filter-roles.jpg?view=o365-worldwide)
+![Screenshot: Export your list of administrator roles, search for roles and filter by role.](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/media/assign-admin-roles/export-search-filter-roles.jpg?view=o365-worldwide)
 
 - Use **Export admin list** to get a full list of all the administrator users in your organization. The list is stored in an Excel .csv file.
 - Use **Search** to search for an administrator role and see your users who are assigned to that role.
@@ -89,13 +89,13 @@ In the admin center:
 
 - Select up to three roles and choose **Compare roles** to see the permissions each role has.
 
-![A figure that shows a comparison of administrator roles.](https://learn.microsoft.com/en-us/microsoft-365/media/compare-roles-list.png?view=o365-worldwide)
+![A figure that shows a comparison of administrator roles.](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/media/assign-admin-roles/compare-roles-list.png?view=o365-worldwide)
 
 ## Related content
 
-- [About Microsoft 365 administrator roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide)
+- [About Microsoft 365 administrator roles](https://learn.microsoft.com/en-us/microsoft-365/admin/admin-center/about-admin-roles?view=o365-worldwide)
 - [Microsoft Entra built-in roles](https://learn.microsoft.com/en-us/azure/active-directory/roles/permissions-reference)
 - [Least privileged roles by task in Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/delegate-by-task)
-- [Assign roles to user accounts with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/assign-roles-to-user-accounts-with-microsoft-365-powershell?view=o365-worldwide)
-- [Add, change, or remove partner relationships](https://learn.microsoft.com/en-us/microsoft-365/admin/misc/add-partner?view=o365-worldwide)
-- [Assign or unassign licenses for users in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users?view=o365-worldwide)
+- [Assign roles to user accounts with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/assign-roles-to-user-accounts-with-microsoft-365-powershell?view=o365-worldwide)
+- [Add, change, or remove partner relationships](https://learn.microsoft.com/en-us/microsoft-365/admin/misc/add-partner)
+- [Assign or unassign licenses for users in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users)

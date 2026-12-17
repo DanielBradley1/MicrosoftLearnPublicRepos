@@ -66,10 +66,10 @@ By default, the person who created the group is the group owner. Often a group w
 
 - [Manage groups dynamically in Microsoft Entra ID](https://learn.microsoft.com/en-us/azure/active-directory/fundamentals/active-directory-groups-create-azure-portal): see the section "How can I manage the membership of a group dynamically?"
 - To add hundreds or thousands of users to groups, use the [Add-UnifiedGroupLinks](https://learn.microsoft.com/en-us/powershell/module/exchangepowershell/add-unifiedgrouplinks).
-- [Assign a new owner to an orphaned group](https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/ownerless-groups-teams)
+- [Assign a new owner to an orphaned group](https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/ownerless-groups-teams?view=o365-worldwide)
 
 ## Related content
 
 [Manage guest access in Microsoft 365 groups](https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/manage-guest-access-in-groups?view=o365-worldwide) \(article\)  
-[Manage Microsoft 365 groups with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/manage-microsoft-365-groups-with-powershell?view=o365-worldwide): this article introduces you to key cmdlets and provides examples \(article\)  
+[Manage Microsoft 365 groups with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/manage-microsoft-365-groups-with-powershell): this article introduces you to key cmdlets and provides examples \(article\)  
 [Microsoft 365 groups naming policy](https://learn.microsoft.com/en-us/previous-versions/microsoft-365/solutions/groups-naming-policy) \(article\)

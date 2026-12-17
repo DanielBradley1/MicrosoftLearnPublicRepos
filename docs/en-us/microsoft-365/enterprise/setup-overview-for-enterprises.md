@@ -23,10 +23,10 @@ Deploying Microsoft 365 Enterprise on your own requires that you perform detaile
 
 To deploy Microsoft 365 Enterprise on your own after completing your planning, these are the recommended steps.
 
-1. [Set up your network](https://learn.microsoft.com/en-us/microsoft-365/enterprise/set-up-network-for-microsoft-365?view=o365-worldwide)
+1. [Set up your network](https://learn.microsoft.com/en-us/microsoft-365/networking/set-up-network-for-microsoft-365?view=o365-worldwide)
 
    Includes adding your Internet domains and optimizing the network performance for your on-premises users.
-2. [Set up your identities](https://learn.microsoft.com/en-us/microsoft-365/enterprise/protect-your-global-administrator-accounts?view=o365-worldwide)
+2. [Set up your identities](https://learn.microsoft.com/en-us/microsoft-365/enterprise/protect-your-global-administrator-accounts)
 
    Includes determining an identity model \(cloud-only or hybrid\), and for hybrid identity, setting up directory synchronization between your on-premises Active Directory Domain Services \(AD DS\) and your Microsoft 365 subscription.
 3. [Implement security](https://learn.microsoft.com/en-us/defender-office-365/defender-for-office-365-whats-new)

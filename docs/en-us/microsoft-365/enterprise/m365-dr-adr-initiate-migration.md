@@ -34,7 +34,7 @@ To initiate the *ADR* data migration:
 3. Review the [*Data Location Card*](https://learn.microsoft.com/en-us/microsoft-365/enterprise/m365-dr-key-terms-definitions?view=o365-worldwide#table-12-key-terms-and-definitions) to see current data locations.
 4. Select the option to initiate migration for *ADR* services that don't currently reside in your [*Local Region Geography*](https://learn.microsoft.com/en-us/microsoft-365/enterprise/m365-dr-key-terms-definitions?view=o365-worldwide#table-12-key-terms-and-definitions).
 
-![Screenshot of Data Location Card before migration opt-in.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/data-residency/m365-dlc-move-opt-in-0725.png?view=o365-worldwide)
+![Screenshot of Data Location Card before migration opt-in.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/m365-dr-adr-initiate-migration/m365-dlc-move-opt-in-0725.png?view=o365-worldwide)
 
 ## After opt-in
 
@@ -44,7 +44,7 @@ Once you initiate migration:
 - The *Data Location Card* updates to show migration status
 - Microsoft begins the process of moving [*Customer Data*](https://learn.microsoft.com/en-us/microsoft-365/enterprise/m365-dr-key-terms-definitions?view=o365-worldwide#table-12-key-terms-and-definitions) to your *Local Region Geography*
 
-![Screenshot of Data Location Card after migration opt-in.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/data-residency/m365-dlc-move-in-progress-cropped-0725.png?view=o365-worldwide)
+![Screenshot of Data Location Card after migration opt-in.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/m365-dr-adr-initiate-migration/m365-dlc-move-in-progress-cropped-0725.png?view=o365-worldwide)
 
 ## Migration timeline
 

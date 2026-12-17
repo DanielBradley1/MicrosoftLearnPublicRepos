@@ -35,7 +35,7 @@ After you add these records at Cloudflare, your domain will be set up to work wi
 
 Note
 
-When creating or updating DNS records, it typically takes about 15 minutes for DNS changes to take effect. However, it can occasionally take longer for a DNS record change to update across the Internet's DNS system. If you're having trouble with mail flow or other issues after adding DNS records, see [Find and fix issues after adding your domain or DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/find-and-fix-issues?view=o365-worldwide).
+When creating or updating DNS records, it typically takes about 15 minutes for DNS changes to take effect. However, it can occasionally take longer for a DNS record change to update across the Internet's DNS system. If you're having trouble with mail flow or other issues after adding DNS records, see [Find and fix issues after adding your domain or DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/find-and-fix-issues?view=o365-worldwide).
 
 ### Change your domain's nameserver \(NS\) records
 
@@ -76,17 +76,17 @@ This record is used only to verify that you own your domain; it doesn't affect a
 2. To get started, sign in to your domains page at Cloudflare by using [this link](https://www.cloudflare.com/a/login).
 3. On the Account Home page, find the domain that you want to update, select the three dots \(**...**\) at the right and select **Configure DNS** from the drop-down menu.
 
-   [![Screenshot of the domain you want to update.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-cloudflare/cloudflare-domains-1.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-cloudflare/cloudflare-domains-1.png?view=o365-worldwide#lightbox)
+   [![Screenshot of the domain you want to update.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-cloudflare/cloudflare-domains-1.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-cloudflare/cloudflare-domains-1.png?view=o365-worldwide#lightbox)
 4. On the DNS management page, select **+Add record**.
 
-   [![Screenshot of where you select Add record to add a domain verification TXT record.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-cloudflare/cloudflare-domains-add-record.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-cloudflare/cloudflare-domains-add-record.png?view=o365-worldwide#lightbox)
+   [![Screenshot of where you select Add record to add a domain verification TXT record.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-cloudflare/cloudflare-domains-add-record.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-cloudflare/cloudflare-domains-add-record.png?view=o365-worldwide#lightbox)
 5. Select the TXT type from the drop-down list, and type or copy and paste the values from this table. Use the TXT value \(MS=ms*XXXXXXXX*\) that you copied earlier.
    | Type | Name | TTL | Content |
    | --- | --- | --- | :--- |
-   | TXT | @ | 30 minutes | MS=ms*XXXXXXXX*  <br>**Note:** This text is an example. Use your specific **Destination or Points to Address** value here, from the table. For more information, see [Gather the information you need to create DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/information-for-dns-records?view=o365-worldwide). |
+   | TXT | @ | 30 minutes | MS=ms*XXXXXXXX*  <br>**Note:** This text is an example. Use your specific **Destination or Points to Address** value here, from the table. For more information, see [Gather the information you need to create DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/information-for-dns-records?view=o365-worldwide). |
 6. Select **Save**.
 
-   [![Screenshot of where you select Save to add a domain verification TXT record.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-cloudflare/cloudflare-domains-txt-save.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-cloudflare/cloudflare-domains-txt-save.png?view=o365-worldwide#lightbox)
+   [![Screenshot of where you select Save to add a domain verification TXT record.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-cloudflare/cloudflare-domains-txt-save.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-cloudflare/cloudflare-domains-txt-save.png?view=o365-worldwide#lightbox)
 
    Wait a few minutes before you continue so that the record you created can update across the Internet.
 
@@ -101,27 +101,27 @@ To verify the record in Microsoft 365:
 
 Note
 
-When creating or updating DNS records, it typically takes about 15 minutes for DNS changes to take effect. However, it can occasionally take longer for a DNS record change to update across the Internet's DNS system. If you're having trouble with mail flow or other issues after adding DNS records, see [Find and fix issues after adding your domain or DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/find-and-fix-issues?view=o365-worldwide).
+When creating or updating DNS records, it typically takes about 15 minutes for DNS changes to take effect. However, it can occasionally take longer for a DNS record change to update across the Internet's DNS system. If you're having trouble with mail flow or other issues after adding DNS records, see [Find and fix issues after adding your domain or DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/find-and-fix-issues?view=o365-worldwide).
 
 ### Add an MX record so email for your domain comes to Microsoft
 
 1. To get started, sign in to your domains page at Cloudflare by using [this link](https://www.cloudflare.com/a/login).
 2. On the Account Home page, find the domain that you want to update, select the three dots \(**...**\) at the right and select **Configure DNS** from the drop-down menu.
 
-   [![Screenshot of the domain you want to update.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-cloudflare/cloudflare-domains-1.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-cloudflare/cloudflare-domains-1.png?view=o365-worldwide#lightbox)
+   [![Screenshot of the domain you want to update.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-cloudflare/cloudflare-domains-1.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-cloudflare/cloudflare-domains-1.png?view=o365-worldwide#lightbox)
 3. On the DNS management page, select **+Add record**.
 
-   [![Screenshot of where you select Add record to add an MX record.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-cloudflare/cloudflare-domains-add-record.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-cloudflare/cloudflare-domains-add-record.png?view=o365-worldwide#lightbox)
+   [![Screenshot of where you select Add record to add an MX record.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-cloudflare/cloudflare-domains-add-record.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-cloudflare/cloudflare-domains-add-record.png?view=o365-worldwide#lightbox)
 4. Select the MX type from the drop-down list, and type or copy and paste the values from this table.
    | Type | Name | Mail server | TTL | Priority |
    | --- | --- | --- | --- | --- |
-   | MX | @ | *<domain-key>*.mail.protection.outlook.com  <br>**Note:** Get your *<domain-key>* from your Microsoft 365 account. For more information, see [Gather the information you need to create DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/information-for-dns-records?view=o365-worldwide). | 30 minutes | 1  <br>For more information about priority, see [What is MX priority?](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/domains-faq?view=o365-worldwide)  <br> |
+   | MX | @ | *<domain-key>*.mail.protection.outlook.com  <br>**Note:** Get your *<domain-key>* from your Microsoft 365 account. For more information, see [Gather the information you need to create DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/information-for-dns-records?view=o365-worldwide). | 30 minutes | 1  <br>For more information about priority, see [What is MX priority?](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/domains-faq?view=o365-worldwide)  <br> |
 5. Select **Save**.
 
-   [![Screenshot of where you select Save record to add an MX record.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-cloudflare/cloudflare-domains-mx-save.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-cloudflare/cloudflare-domains-mx-save.png?view=o365-worldwide#lightbox)
+   [![Screenshot of where you select Save record to add an MX record.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-cloudflare/cloudflare-domains-mx-save.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-cloudflare/cloudflare-domains-mx-save.png?view=o365-worldwide#lightbox)
 6. If there are any other MX records listed in the **MX Records** section, delete them by selecting **Edit**, and then select **Delete**.
 
-   [![Screenshot of where you select Delete.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-cloudflare/cloudflare-domains-mx-delete.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-cloudflare/cloudflare-domains-mx-delete.png?view=o365-worldwide#lightbox)
+   [![Screenshot of where you select Delete.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-cloudflare/cloudflare-domains-mx-delete.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-cloudflare/cloudflare-domains-mx-delete.png?view=o365-worldwide#lightbox)
 7. In the confirmation dialog box, select **Delete** to confirm your changes.
 
 ### Add the CNAME record required for Microsoft
@@ -129,17 +129,17 @@ When creating or updating DNS records, it typically takes about 15 minutes for D
 1. To get started, sign in to your domains page at Cloudflare by using [this link](https://www.cloudflare.com/a/login).
 2. On the Account Home page, find the domain that you want to update, select the three dots \(**...**\) at the right and select **Configure DNS** from the drop-down menu.
 
-   [![Screenshot of the domain you want to update.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-cloudflare/cloudflare-domains-1.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-cloudflare/cloudflare-domains-1.png?view=o365-worldwide#lightbox)
+   [![Screenshot of the domain you want to update.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-cloudflare/cloudflare-domains-1.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-cloudflare/cloudflare-domains-1.png?view=o365-worldwide#lightbox)
 3. On the **DNS management** page, select **+Add record**
 
-   [![Screenshot of where you select Add record to add a CNAME record.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-cloudflare/cloudflare-domains-add-record.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-cloudflare/cloudflare-domains-add-record.png?view=o365-worldwide#lightbox)
+   [![Screenshot of where you select Add record to add a CNAME record.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-cloudflare/cloudflare-domains-add-record.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-cloudflare/cloudflare-domains-add-record.png?view=o365-worldwide#lightbox)
 4. Select the CNAME type from the drop-down list, and type or copy and paste the values from this table.
    | Type | Name | Target | TTL |
    | --- | --- | --- | --- |
    | CNAME | autodiscover | autodiscover.outlook.com | Auto |
 5. Select **Save**.
 
-   [![Screenshot of where you select Save to add a CNAME record.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-cloudflare/cloudflare-domains-cname-save.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-cloudflare/cloudflare-domains-cname-save.png?view=o365-worldwide#lightbox)
+   [![Screenshot of where you select Save to add a CNAME record.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-cloudflare/cloudflare-domains-cname-save.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-cloudflare/cloudflare-domains-cname-save.png?view=o365-worldwide#lightbox)
 
 ### Add a TXT record for SPF to help prevent email spam
 
@@ -150,17 +150,17 @@ You can't have more than one TXT record for SPF for a domain. If your domain has
 1. To get started, sign in to your domains page at Cloudflare by using [this link](https://www.cloudflare.com/a/login).
 2. On the Account Home page, find the domain that you want to update, select the three dots \(**...**\) at the right and select **Configure DNS** from the drop-down menu.
 
-   [![Screenshot of the domain you want to update.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-cloudflare/cloudflare-domains-1.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-cloudflare/cloudflare-domains-1.png?view=o365-worldwide#lightbox)
+   [![Screenshot of the domain you want to update.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-cloudflare/cloudflare-domains-1.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-cloudflare/cloudflare-domains-1.png?view=o365-worldwide#lightbox)
 3. On the DNS management page, select **+Add record**.
 
-   [![Screenshot of where you select Add record to add an SPF TXT record.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-cloudflare/cloudflare-domains-add-record.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-cloudflare/cloudflare-domains-add-record.png?view=o365-worldwide#lightbox)
+   [![Screenshot of where you select Add record to add an SPF TXT record.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-cloudflare/cloudflare-domains-add-record.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-cloudflare/cloudflare-domains-add-record.png?view=o365-worldwide#lightbox)
 4. Select the TXT type from the drop-down list, and type or copy and paste the values from this table.
    | Type | Name | TTL | Content |
    | --- | --- | --- | --- |
    | TXT | @ | 30 minutes | v=spf1 include:spf.protection.outlook.com -all  <br>**Note:** We recommend copying and pasting this entry, so that all of the spacing stays correct. |
 5. Select **Save**.
 
-   [![Screenshot of where you select Save to add an SPF TXT record.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-cloudflare/cloudflare-domains-txt-spf-protection.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-cloudflare/cloudflare-domains-txt-spf-protection.png?view=o365-worldwide#lightbox)
+   [![Screenshot of where you select Save to add an SPF TXT record.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-cloudflare/cloudflare-domains-txt-spf-protection.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-cloudflare/cloudflare-domains-txt-spf-protection.png?view=o365-worldwide#lightbox)
 
 ## Advanced option: Microsoft Teams
 
@@ -175,10 +175,10 @@ Keep in mind that Cloudflare is responsible for making this functionality availa
 1. To get started, sign in to your domains page at Cloudflare by using [this link](https://www.cloudflare.com/a/login).
 2. On the Account Home page, find the domain that you want to update, select the three dots \(**...**\) at the right and select **Configure DNS** from the drop-down menu.
 
-   [![Screenshot of the domain you want to update.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-cloudflare/cloudflare-domains-1.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-cloudflare/cloudflare-domains-1.png?view=o365-worldwide#lightbox)
+   [![Screenshot of the domain you want to update.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-cloudflare/cloudflare-domains-1.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-cloudflare/cloudflare-domains-1.png?view=o365-worldwide#lightbox)
 3. On the DNS management page, select **+Add record**
 
-   [![Screenshot of where you select Add record to add an SRV record.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-cloudflare/cloudflare-domains-add-record.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-cloudflare/cloudflare-domains-add-record.png?view=o365-worldwide#lightbox)
+   [![Screenshot of where you select Add record to add an SRV record.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-cloudflare/cloudflare-domains-add-record.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-cloudflare/cloudflare-domains-add-record.png?view=o365-worldwide#lightbox)
 4. Select the SRV type from the drop-down list, and type or copy and paste the values from this table.
    | Type | Name | Service | Protocol | TTL | Priority | Weight | Port | Target |
    | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -186,22 +186,22 @@ Keep in mind that Cloudflare is responsible for making this functionality availa
    | SRV | Use your *domain\_name*; for example, contoso.com | \_sipfederationtls | TCP | 30 minutes | 100 | 1 | 5061 | sipfed.online.lync.com |
 5. Select **Save**.
 
-   [![Screenshot of where you select Save to add an SRV record.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-cloudflare/cloudflare-domains-srv-save.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-cloudflare/cloudflare-domains-srv-save.png?view=o365-worldwide#lightbox)
+   [![Screenshot of where you select Save to add an SRV record.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-cloudflare/cloudflare-domains-srv-save.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-cloudflare/cloudflare-domains-srv-save.png?view=o365-worldwide#lightbox)
 6. Add the other SRV record by copying the values from the second row of the table.
 
 Note
 
-When creating or updating DNS records, it typically takes about 15 minutes for DNS changes to take effect. However, it can occasionally take longer for a DNS record change to update across the Internet's DNS system. If you're having trouble with mail flow or other issues after adding DNS records, see [Find and fix issues after adding your domain or DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/find-and-fix-issues?view=o365-worldwide).
+When creating or updating DNS records, it typically takes about 15 minutes for DNS changes to take effect. However, it can occasionally take longer for a DNS record change to update across the Internet's DNS system. If you're having trouble with mail flow or other issues after adding DNS records, see [Find and fix issues after adding your domain or DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/find-and-fix-issues?view=o365-worldwide).
 
 ### Add the two required CNAME records for Microsoft Teams
 
 1. To get started, sign in to your domains page at Cloudflare by using [this link](https://www.cloudflare.com/a/login).
 2. On the Account Home page, find the domain that you want to update, select the three dots \(**...**\) at the right and select **Configure DNS** from the drop-down menu.
 
-   [![Screenshot of the domain you want to update.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-cloudflare/cloudflare-domains-1.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-cloudflare/cloudflare-domains-1.png?view=o365-worldwide#lightbox)
+   [![Screenshot of the domain you want to update.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-cloudflare/cloudflare-domains-1.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-cloudflare/cloudflare-domains-1.png?view=o365-worldwide#lightbox)
 3. On the DNS management page, select **+Add record**
 
-   [![Screenshot of where you select Add record to add CNAME records for Microsoft Teams.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-cloudflare/cloudflare-domains-add-record.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-cloudflare/cloudflare-domains-add-record.png?view=o365-worldwide#lightbox)
+   [![Screenshot of where you select Add record to add CNAME records for Microsoft Teams.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-cloudflare/cloudflare-domains-add-record.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-cloudflare/cloudflare-domains-add-record.png?view=o365-worldwide#lightbox)
 4. Select the CNAME type from the drop-down list, and type or copy and paste the values from this table.
    | Type | Name | Target | TTL |
    | --- | --- | --- | --- |
@@ -212,7 +212,7 @@ When creating or updating DNS records, it typically takes about 15 minutes for D
 
 Note
 
-When creating or updating DNS records, it typically takes about 15 minutes for DNS changes to take effect. However, it can occasionally take longer for a DNS record change to update across the Internet's DNS system. If you're having trouble with mail flow or other issues after adding DNS records, see [Find and fix issues after adding your domain or DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/find-and-fix-issues?view=o365-worldwide).
+When creating or updating DNS records, it typically takes about 15 minutes for DNS changes to take effect. However, it can occasionally take longer for a DNS record change to update across the Internet's DNS system. If you're having trouble with mail flow or other issues after adding DNS records, see [Find and fix issues after adding your domain or DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/find-and-fix-issues?view=o365-worldwide).
 
 ## Advanced option: Intune and Mobile Device Management for Microsoft 365
 
@@ -223,10 +223,10 @@ This service helps you secure and remotely manage mobile devices that connect to
 1. To get started, sign in to your domains page at Cloudflare by using [this link](https://www.cloudflare.com/a/login).
 2. On the Account Home page, find the domain that you want to update, select the three dots \(**...**\) at the right and select **Configure DNS** from the drop-down menu.
 
-   [![Screenshot of the domain you want to update.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-cloudflare/cloudflare-domains-1.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-cloudflare/cloudflare-domains-1.png?view=o365-worldwide#lightbox)
+   [![Screenshot of the domain you want to update.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-cloudflare/cloudflare-domains-1.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-cloudflare/cloudflare-domains-1.png?view=o365-worldwide#lightbox)
 3. On the DNS management page, select **+Add record**.
 
-   [![Screenshot of where you select Add record to add CNAME records for Mobile Device Management.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-cloudflare/cloudflare-domains-add-record.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-cloudflare/cloudflare-domains-add-record.png?view=o365-worldwide#lightbox)
+   [![Screenshot of where you select Add record to add CNAME records for Mobile Device Management.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-cloudflare/cloudflare-domains-add-record.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-cloudflare/cloudflare-domains-add-record.png?view=o365-worldwide#lightbox)
 4. Select the CNAME type from the drop-down list, and type or copy and paste the values from this table.
    | Type | Name | Target | TTL |
    | --- | --- | --- | --- |
@@ -237,11 +237,11 @@ This service helps you secure and remotely manage mobile devices that connect to
 
 Note
 
-When creating or updating DNS records, it typically takes about 15 minutes for DNS changes to take effect. However, it can occasionally take longer for a DNS record change to update across the Internet's DNS system. If you're having trouble with mail flow or other issues after adding DNS records, see [Find and fix issues after adding your domain or DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/find-and-fix-issues?view=o365-worldwide).
+When creating or updating DNS records, it typically takes about 15 minutes for DNS changes to take effect. However, it can occasionally take longer for a DNS record change to update across the Internet's DNS system. If you're having trouble with mail flow or other issues after adding DNS records, see [Find and fix issues after adding your domain or DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/find-and-fix-issues?view=o365-worldwide).
 
 ## Support
 
-**[Check the Domains FAQ](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/domains-faq?view=o365-worldwide)** if you don't find what you're looking for.
+**[Check the Domains FAQ](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/domains-faq?view=o365-worldwide)** if you don't find what you're looking for.
 
 Tip
 

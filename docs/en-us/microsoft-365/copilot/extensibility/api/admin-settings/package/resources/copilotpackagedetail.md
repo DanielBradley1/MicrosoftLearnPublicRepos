@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/resources/copilotpackagedetail -->
-<!-- Sitemap-Last-Modified: 2026-11-13 -->
+<!-- Sitemap-Last-Modified: 2026-11-18 -->
 
 # copilotPackageDetail resource type
 
@@ -33,6 +33,8 @@ Access to the Package Management API requires a [Microsoft Agent 365](https://ww
 | [Approve](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/copilotpackage-approve) | None | Reviewed beta contract for one individual request, using its identifier and stored version. |
 | [Activate](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/copilotpackageactivationresult-activate) | [copilotPackageActivationResult](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/resources/copilotpackageactivationresult) | Reviewed native template activation for a manager audience, not individual approval. |
 | [Restore](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/copilotpackage-restore) | None | Reviewed beta contract to restore an eligible soft-deleted package. |
+| [Get user activity for a package](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/copilotpackagedetail-agentusage#example-1-get-user-activity-for-one-package) | [copilotAgentUserUsageReport](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/resources/copilotagentuserusagereport) | Get a page of user activity for one package. |
+| [Get agents used by a reporting user](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/copilotpackagedetail-agentusage#example-3-get-agents-used-by-a-reporting-user) | [copilotUserAgentUsageReport](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/resources/copilotuseragentusagereport) | Get unpaged agent activity for one reporting user. |
 
 ## Properties
 
@@ -45,6 +47,7 @@ Access to the Package Management API requires a [Microsoft Agent 365](https://ww
 | `appId` | String | Associated Azure AD application registration ID for this package. Inherited from copilotPackage. |
 | `assetId` | String | Identifier used to reference this package in the asset store. Inherited from copilotPackage. |
 | `availableTo` | [packageAllowStatus](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/resources/copilotpackage#packageallowstatus-enumeration) | Enum value specifying which users or groups within the tenant can access this package. Inherited from copilotPackage. |
+| `catalogStatus` | [copilotPackageStatusCategory](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/resources/copilotpackage#copilotpackagestatuscategory-enumeration) | Nullable. Read-only. The Registry status category of a catalog package. Null on requested-package list results or when the category can't be determined. Request metadata doesn't clear a category determined from catalog information on keyed package reads. Supports `$filter` with `eq` on [List packages](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/copilotpackages-list#filter-by-availability-category). Not sortable. Inherited from copilotPackage. |
 | `categories` | String collection | Collection of category tags that classify the package by functionality or domain \(e.g., Development, Productivity\). |
 | `createdDateTime` | DateTimeOffset | The date and time that the agent package was created. Inherited from copilotPackage. |
 | `deployedTo` | [packageAcquireStatus](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/resources/copilotpackage#packageacquirestatus-enumeration) | Enum value indicating the current deployment scope of the package. Inherited from copilotPackage. |
@@ -63,6 +66,7 @@ Access to the Package Management API requires a [Microsoft Agent 365](https://ww
 | `owners` | [packageAccessEntity](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/resources/packageaccessentity) collection | Collection of accountable users and groups that own the package. Not updatable after creation. Inherited from copilotPackage. |
 | `platform` | String | The host platform this package targets \(e.g., teams, outlook, web\). Inherited from copilotPackage. |
 | `publisher` | String | Name of the organization or entity that published this package. Inherited from copilotPackage. |
+| `requestState` | [copilotPackageRequestState](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/resources/copilotpackage#copilotpackagerequeststate-enumeration) | Nullable. Read-only. The combined State of a pending requested package. Null on ordinary catalog and keyed package reads. Supports `$filter` with `eq` on [List packages](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/copilotpackages-list#filter-by-requested-package-state). Not sortable. Inherited from copilotPackage. |
 | `requestStatus` | [copilotPackageRequestStatus](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/resources/copilotpackage#copilotpackagerequeststatus-enumeration) | Nullable. Status of the request associated with this package. Supports `$filter` with `eq` on [List packages](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/copilotpackages-list). Inherited from copilotPackage. |
 | `requestType` | [copilotPackageRequestType](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/resources/copilotpackage#copilotpackagerequesttype-enumeration) | Nullable. Kind of request associated with this package. Supports `$filter` with `eq` on [List packages](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/copilotpackages-list). Inherited from copilotPackage. |
 | `sensitivity` | String | Sensitivity classification level indicating data handling requirements or compliance restrictions for the package. |
@@ -84,6 +88,7 @@ Access to the Package Management API requires a [Microsoft Agent 365](https://ww
 | `appId` | String | Associated Azure AD application registration ID for this package. Inherited from copilotPackage. |
 | `assetId` | String | Identifier used to reference this package in the asset store. Inherited from copilotPackage. |
 | `availableTo` | [packageAllowStatus](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/resources/copilotpackage#packageallowstatus-enumeration) | Enum value specifying which users or groups within the tenant can access this package. Inherited from copilotPackage. |
+| `catalogStatus` | [copilotPackageStatusCategory](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/resources/copilotpackage#copilotpackagestatuscategory-enumeration) | Nullable. Read-only. The Registry status category of a catalog package. Null on requested-package list results or when the category can't be determined. Request metadata doesn't clear a category determined from catalog information on keyed package reads. Supports `$filter` with `eq` on [List packages](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/copilotpackages-list#filter-by-availability-category). Not sortable. Inherited from copilotPackage. |
 | `categories` | String collection | Collection of category tags that classify the package by functionality or domain \(e.g., Development, Productivity\). |
 | `createdDateTime` | DateTimeOffset | The date and time that the agent package was created. Inherited from copilotPackage. |
 | `deployedTo` | [packageAcquireStatus](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/resources/copilotpackage#packageacquirestatus-enumeration) | Enum value indicating the current deployment scope of the package. Inherited from copilotPackage. |
@@ -103,6 +108,7 @@ Access to the Package Management API requires a [Microsoft Agent 365](https://ww
 | `platform` | String | The host platform this package targets \(e.g., teams, outlook, web\). Inherited from copilotPackage. |
 | `publisher` | String | Name of the organization or entity that published this package. Inherited from copilotPackage. |
 | `requestMetadata` | [copilotPackageRequestMetadata](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/resources/copilotpackagerequestmetadata) | Nullable request details when loaded. Null on a regular detail read doesn't prove that no pending requests exist. See the linked type for version-specific availability and loading requirements. |
+| `requestState` | [copilotPackageRequestState](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/resources/copilotpackage#copilotpackagerequeststate-enumeration) | Nullable. Read-only. The combined State of a pending requested package. Null on ordinary catalog and keyed package reads. Supports `$filter` with `eq` on [List packages](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/copilotpackages-list#filter-by-requested-package-state). Not sortable. Inherited from copilotPackage. |
 | `requestStatus` | [copilotPackageRequestStatus](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/resources/copilotpackage#copilotpackagerequeststatus-enumeration) | Nullable. Status of the request associated with this package. Supports `$filter` with `eq` on [List packages](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/copilotpackages-list). Inherited from copilotPackage. |
 | `requestType` | [copilotPackageRequestType](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/resources/copilotpackage#copilotpackagerequesttype-enumeration) | Nullable. Kind of request associated with this package. Supports `$filter` with `eq` on [List packages](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/copilotpackages-list). Inherited from copilotPackage. |
 | `sensitivity` | String | Sensitivity classification level indicating data handling requirements or compliance restrictions for the package. |
@@ -141,6 +147,7 @@ The following JSON representation shows the resource type.
   "appId": "String",
   "assetId": "String",
   "availableTo": "String",
+  "catalogStatus": "String",
   "categories": ["String"],
   "createdDateTime": "DateTimeOffset",
   "deployedTo": "String",
@@ -167,6 +174,7 @@ The following JSON representation shows the resource type.
   ],
   "platform": "String",
   "publisher": "String",
+  "requestState": "String",
   "requestStatus": "String",
   "requestType": "String",
   "sensitivity": "String",
@@ -203,6 +211,7 @@ The following JSON representation shows the resource type.
   "appId": "String",
   "assetId": "String",
   "availableTo": "String",
+  "catalogStatus": "String",
   "categories": ["String"],
   "createdDateTime": "DateTimeOffset",
   "deployedTo": "String",
@@ -232,6 +241,7 @@ The following JSON representation shows the resource type.
   "requestMetadata": {
     "@odata.type": "microsoft.graph.copilotPackageRequestMetadata"
   },
+  "requestState": "String",
   "requestStatus": "String",
   "requestType": "String",
   "sensitivity": "String",

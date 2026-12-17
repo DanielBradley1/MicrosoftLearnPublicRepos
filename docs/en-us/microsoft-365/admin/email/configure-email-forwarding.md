@@ -18,7 +18,7 @@ Before you set up email forwarding, note the following:
 - Allow automatically forwarded messages to be sent to people on the remote domain. See [Manage remote domains](https://learn.microsoft.com/en-us/exchange/mail-flow-best-practices/remote-domains/manage-remote-domains) for details.
 - Once you set up email forwarding, only **new** emails sent to the **from** mailbox will be forwarded.
 - Email forwarding requires that the *from* account has a license unless it's a shared mailbox. If you're setting up email forwarding because the user has left your organization, another option is to [convert their mailbox to a shared mailbox](https://learn.microsoft.com/en-us/microsoft-365/admin/email/convert-user-mailbox-to-shared-mailbox?view=o365-worldwide). This way several people can access it. However, a shared mailbox can't exceed 50 GB.
-- You must be an Exchange administrator in Microsoft 365 to do these steps. For more information, see the article [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide).
+- You must be an Exchange administrator in Microsoft 365 to do these steps. For more information, see the article [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles).
 
 ## Configure email forwarding
 
@@ -37,7 +37,7 @@ Before you set up email forwarding, note the following:
 
    **To forward to multiple email addresses**, you can ask the user to set up a rule in Outlook to forward to the addresses. To learn more, see [Use rules to automatically forward messages](https://support.microsoft.com/office/45aa9664-4911-4f96-9663-ece42816d746).
 
-   Or, in the admin center, [create a distribution group](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/create-distribution-lists?view=o365-worldwide), [add the addresses to it](https://learn.microsoft.com/en-us/microsoft-365/admin/email/add-user-or-contact-to-distribution-list?view=o365-worldwide), and then set up forwarding to point to the DL using the instructions in this article.
+   Or, in the admin center, [create a distribution group](https://learn.microsoft.com/en-us/microsoft-365/identity/create-distribution-lists), [add the addresses to it](https://learn.microsoft.com/en-us/microsoft-365/admin/email/add-user-or-contact-to-distribution-list?view=o365-worldwide), and then set up forwarding to point to the DL using the instructions in this article.
 5. Don't delete the account of the user who's email you're forwarding or remove their license! If you do, email forwarding will stop.
 
 ## Related content
@@ -45,5 +45,5 @@ Before you set up email forwarding, note the following:
 [Create a shared mailbox](https://learn.microsoft.com/en-us/microsoft-365/admin/email/create-a-shared-mailbox?view=o365-worldwide) \(article\)  
 [Forward emails that are sent to a shared mailbox](https://learn.microsoft.com/en-us/microsoft-365/admin/email/configure-a-shared-mailbox#forward-emails-that-are-sent-to-a-shared-mailbox) \(article\)  
 [Send email from a different address](https://support.microsoft.com/office/ccba89cb-141c-4a36-8c56-6d16a8556d2e) \(article\)  
-[Change a user name and email address](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/change-a-user-name-and-email-address?view=o365-worldwide) \(article\)  
+[Change a user name and email address](https://learn.microsoft.com/en-us/microsoft-365/identity/change-a-user-name-and-email-address) \(article\)  
 [Control automatic external email forwarding in Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/security/office-365-security/outbound-spam-policies-external-email-forwarding) \(article\)

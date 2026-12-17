@@ -95,4 +95,4 @@ You can read about the Microsoft 365 connectivity test and provide feedback at t
 - [Microsoft 365 URLs and IP address ranges](https://learn.microsoft.com/en-us/microsoft-365/enterprise/urls-and-ip-address-ranges?view=o365-worldwide)
 - [Microsoft 365 IP Address and URL Web service](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-ip-web-service?view=o365-worldwide)
 - [Microsoft 365 network and performance tuning](https://learn.microsoft.com/en-us/microsoft-365/enterprise/network-planning-and-performance?view=o365-worldwide)
-- [Microsoft 365 Enterprise overview](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-overview?view=o365-worldwide)
+- [Microsoft 365 Enterprise overview](https://learn.microsoft.com/en-us/microsoft-365/tenant/microsoft-365-overview?view=o365-worldwide)

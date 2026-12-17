@@ -21,7 +21,7 @@ Microsoft is updating the Microsoft 365 admin center to display data locations f
 
 ## Advanced Data Residency Eligible Services
 
-###### **Table 1: Eligible Microsoft Purview Services for *Advanced Data Residency***
+### **Table 1: Eligible Microsoft Purview Services for *Advanced Data Residency***
 
 | Solution Area | Services | Components |
 | :--- | :--- | :--- |

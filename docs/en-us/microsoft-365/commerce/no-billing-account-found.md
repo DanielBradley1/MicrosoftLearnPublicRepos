@@ -9,7 +9,7 @@ If you're a Billing Administrator and can't buy or edit products, or if you're a
 
 ## Before you begin
 
-You must be a Global Administrator to do the steps described in this article. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide).
+You must be a Global Administrator to do the steps described in this article. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles?view=o365-worldwide).
 
 Caution
 
@@ -34,5 +34,5 @@ If you're not the first Global Administrator on the account, use the following s
 ## Related content
 
 [Understand billing accounts](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide) \(article\)  
-[About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide) \(article\)  
-[Assign admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/assign-admin-roles?view=o365-worldwide) \(article\)
+[About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles?view=o365-worldwide) \(article\)  
+[Assign admin roles](https://learn.microsoft.com/en-us/microsoft-365/identity/assign-admin-roles?view=o365-worldwide) \(article\)

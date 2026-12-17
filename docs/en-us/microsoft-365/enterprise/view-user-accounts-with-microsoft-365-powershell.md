@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/microsoft-365/enterprise/view-user-accounts-with-microsoft-365-powershell?view=o365-worldwide -->
-<!-- Sitemap-Last-Modified: 2025-01-09 -->
+<!-- Sitemap-Last-Modified: 2026-11-13 -->
 
 # View Microsoft 365 user accounts with PowerShell
 
@@ -15,7 +15,7 @@ The Azure Active Directory \(AzureAD\) PowerShell module is being deprecated and
 
 Also see [Install the Microsoft Graph PowerShell SDK](https://learn.microsoft.com/en-us/powershell/microsoftgraph/installation) and [Upgrade from Azure AD PowerShell to Microsoft Graph PowerShell](https://learn.microsoft.com/en-us/powershell/microsoftgraph/migration-steps) for information on how to install and upgrade to Microsoft Graph PowerShell, respectively.
 
-1. First, install the required software to use Microsoft Graph PowerShell. See [Connect to Microsoft 365 with Microsoft Graph PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/connect-to-microsoft-365-powershell?view=o365-worldwide) for more information.
+1. First, install the required software to use Microsoft Graph PowerShell. See [Connect to Microsoft 365 with Microsoft Graph PowerShell](https://learn.microsoft.com/en-us/microsoft-365/powershell/connect-to-microsoft-365-powershell?view=o365-worldwide) for more information.
 2. Then run the following cmdlet to connect to your organization with the required permission scope, which in this case is *User.ReadBasic.All*:
 
 ```powershell
@@ -138,4 +138,4 @@ The syntax for the **Where** cmdlet in these examples is **Where** \[user accoun
 
 [Manage Microsoft 365 with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/manage-microsoft-365-with-microsoft-365-powershell?view=o365-worldwide)
 
-[Get started with PowerShell for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/enterprise/getting-started-with-microsoft-365-powershell?view=o365-worldwide)
+[Get started with PowerShell for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/powershell/getting-started-with-microsoft-365-powershell?view=o365-worldwide)

@@ -11,14 +11,14 @@ These articles describe how to use PowerShell for Microsoft 365 to get informati
 
 - Get started with reporting using PowerShell for Microsoft 365:
 
-  - [Why you need to use PowerShell for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/enterprise/why-you-need-to-use-microsoft-365-powershell?view=o365-worldwide)
+  - [Why you need to use PowerShell for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/powershell/why-you-need-to-use-microsoft-365-powershell)
 
 - Reports for user accounts and licenses:
 
-  - [View Microsoft 365 licenses and services with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/view-licenses-and-services-with-microsoft-365-powershell?view=o365-worldwide)
-  - [View Microsoft 365 licensed and unlicensed users with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/view-licensed-and-unlicensed-users-with-microsoft-365-powershell?view=o365-worldwide)
-  - [View Microsoft 365 account license and service details with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/view-account-license-and-service-details-with-microsoft-365-powershell?view=o365-worldwide)
-  - [View Microsoft 365 user accounts with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/view-user-accounts-with-microsoft-365-powershell?view=o365-worldwide)
+  - [View Microsoft 365 licenses and services with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/identity/view-licenses-and-services-with-microsoft-365-powershell)
+  - [View Microsoft 365 licensed and unlicensed users with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/identity/view-licensed-and-unlicensed-users-with-microsoft-365-powershell)
+  - [View Microsoft 365 account license and service details with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/identity/view-account-license-and-service-details-with-microsoft-365-powershell)
+  - [View Microsoft 365 user accounts with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/identity/view-user-accounts-with-microsoft-365-powershell)
 
 - Reports for SharePoint:
 
@@ -31,10 +31,10 @@ These articles describe how to use PowerShell for Microsoft 365 to get informati
 
 ## Related articles
 
-[Manage Microsoft 365 with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/manage-microsoft-365-with-microsoft-365-powershell?view=o365-worldwide)
+[Manage Microsoft 365 with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/identity/manage-microsoft-365-with-microsoft-365-powershell)
 
-[Get started with PowerShell for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/enterprise/getting-started-with-microsoft-365-powershell?view=o365-worldwide)
+[Get started with PowerShell for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/powershell/getting-started-with-microsoft-365-powershell)
 
 [Manage SharePoint with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/manage-sharepoint-online-with-microsoft-365-powershell?view=o365-worldwide)
 
-[Manage Microsoft 365 user accounts, licenses, and groups with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/manage-user-accounts-and-licenses-with-microsoft-365-powershell?view=o365-worldwide)
+[Manage Microsoft 365 user accounts, licenses, and groups with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/identity/manage-user-accounts-and-licenses-with-microsoft-365-powershell)

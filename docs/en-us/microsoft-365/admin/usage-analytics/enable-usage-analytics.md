@@ -27,9 +27,9 @@ To enable the template app, you have to be a **Global administrator**.
 
 Important
 
-Microsoft recommends that you use roles with the fewest permissions. Using roles with the fewest permissions helps improve security for your organization. Global Administrator is a highly privileged role that should be limited to emergency scenarios when you can't use an existing role. For more information, see [About administrator roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles).
+Microsoft recommends that you use roles with the fewest permissions. Using roles with the fewest permissions helps improve security for your organization. Global Administrator is a highly privileged role that should be limited to emergency scenarios when you can't use an existing role. For more information, see [About administrator roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles).
 
-For more information, see [about admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide).
+For more information, see [about admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles).
 
 1. Sign in to the [Microsoft 365 admin center](https://admin.cloud.microsoft/).
 2. From the left navigation bar, select **... Show all**, and then select **Settings** to expand it.

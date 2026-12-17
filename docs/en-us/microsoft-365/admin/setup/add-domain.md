@@ -16,7 +16,7 @@ When you add a custom domain, Microsoft 365 supports registrars that are [**Doma
 
 If a registrar doesn't support **Domain Connect**, you need to manually confirm domain ownership and add DNS records. Sign in to your registrar and manually add the appropriate DNS records.
 
-To find your registrar, see [Find your domain registrar](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/find-your-domain-registrar?view=o365-worldwide). Once you determine your registrar, consult with the registrar to see if they support **Domain Connect**.
+To find your registrar, see [Find your domain registrar](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/find-your-domain-registrar?view=o365-worldwide). Once you determine your registrar, consult with the registrar to see if they support **Domain Connect**.
 
 Microsoft 365 services start working after you complete these tasks. Examples of Microsoft 365 services include:
 
@@ -56,11 +56,11 @@ If your registrar supports **Domain Connect** but you prefer to manually verify 
 
 - 
 
-  [![](https://learn.microsoft.com/en-us/microsoft-365/media/icons/software-18.svg?view=o365-worldwide)](#tabpanel_1_domain-connect)
+  [![](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/media/add-domain/software-18.svg?view=o365-worldwide)](#tabpanel_1_domain-connect)
 
 - 
 
-  [![](https://learn.microsoft.com/en-us/microsoft-365/media/icons/software-18.svg?view=o365-worldwide)](#tabpanel_1_manual)
+  [![](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/media/add-domain/software-18.svg?view=o365-worldwide)](#tabpanel_1_manual)
 
 To add a custom domain to Microsoft 365 by using [**Domain Connect**](#domain-connect), follow these steps:
 
@@ -225,11 +225,11 @@ To learn about your options for contacting support, see [Get support for Microso
 ## Related content
 
 - [Domains FAQ](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/domains-faq?view=o365-worldwide).
-- [What is a domain?](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/what-is-a-domain?view=o365-worldwide).
+- [What is a domain?](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/what-is-a-domain?view=o365-worldwide).
 - [Domain Connect](https://www.domainconnect.org/).
-- [Connect your domain by adding DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/create-dns-records-at-any-dns-hosting-provider?view=o365-worldwide).
-- [Buy a domain name in Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/buy-a-domain-name?view=o365-worldwide).
-- [Change nameservers to set up Microsoft 365 with any registrar](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/create-dns-records-at-any-dns-hosting-provider?view=o365-worldwide).
+- [Connect your domain by adding DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/create-dns-records-at-any-dns-hosting-provider?view=o365-worldwide).
+- [Buy a domain name in Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/buy-a-domain-name?view=o365-worldwide).
+- [Change nameservers to set up Microsoft 365 with any registrar](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/create-dns-records-at-any-dns-hosting-provider?view=o365-worldwide).
 - [Add or replace your onmicrosoft.com fallback domain in Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/add-or-replace-your-onmicrosoftcom-domain?view=o365-worldwide).
 - [Small business help & learning](https://go.microsoft.com/fwlink/?linkid=2224585).
 - [Microsoft 365 small business help](https://go.microsoft.com/fwlink/?linkid=2197659).

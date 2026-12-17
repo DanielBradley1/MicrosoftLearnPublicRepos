@@ -24,7 +24,7 @@ In the planning phase of your networking implementation:
 In the deployment phase of your networking implementation:
 
 - [Ensure your enterprise network is optimized for Microsoft 365 connectivity](https://learn.microsoft.com/en-us/microsoft-365/enterprise/set-up-network-for-microsoft-365?view=o365-worldwide)
-- [Add the DNS domains for your organization](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/add-domain?view=o365-worldwide)
+- [Add the DNS domains for your organization](https://learn.microsoft.com/en-us/microsoft-365/domains/add-domain?view=o365-worldwide)
 - [Optimize connectivity for remote workers using VPN split tunneling](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-vpn-split-tunnel?view=o365-worldwide)
 - [Configure CDN to improve network performance](https://learn.microsoft.com/en-us/microsoft-365/enterprise/office-365-cdn-quickstart?view=o365-worldwide)
 - [Optimize your connectivity to Microsoft 365 endpoints](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-ip-web-service?view=o365-worldwide)
@@ -47,7 +47,7 @@ If you are a network equipment vendor, join the [Microsoft 365 Networking Partne
 
 See how the Contoso Corporation, a fictional but representative multi-national business, [optimized their network devices and Internet connections](https://learn.microsoft.com/en-us/microsoft-365/enterprise/contoso-networking?view=o365-worldwide) for Microsoft 365 cloud services.
 
-![The Contoso Corporation.](https://learn.microsoft.com/en-us/microsoft-365/media/contoso-overview/contoso-icon.png?view=o365-worldwide)
+![The Contoso Corporation.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/networking-roadmap-microsoft-365/contoso-icon.png?view=o365-worldwide)
 
 ## Next step
 

@@ -27,7 +27,7 @@ To view usage reports, you must have one of the following permissions:
 
   Important
 
-  Microsoft recommends that you use roles with the fewest permissions. Using roles with the fewest permissions helps improve security for your organization. Global Administrator is a highly privileged role that should be limited to emergency scenarios when you can't use an existing role. For more information, see [About administrator roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles).
+  Microsoft recommends that you use roles with the fewest permissions. Using roles with the fewest permissions helps improve security for your organization. Global Administrator is a highly privileged role that should be limited to emergency scenarios when you can't use an existing role. For more information, see [About administrator roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles).
 - Exchange Administrator
 - SharePoint Administrator
 - Usage Summary Reports Reader \(with no user details\). By default, this role has read access to user, groups, and other settings in the Microsoft 365 admin center, because the role is based on Microsoft Entra.
@@ -37,7 +37,7 @@ To view usage reports, you must have one of the following permissions:
 - User Experience Success Manager \(with no user details\)
 - AI Administrator
 
-For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide) and [Assign admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/assign-admin-roles?view=o365-worldwide).
+For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles) and [Assign admin roles](https://learn.microsoft.com/en-us/microsoft-365/identity/assign-admin-roles).
 
 ## View the Reports dashboard
 
@@ -146,7 +146,7 @@ Global administrators can update the settings to display concealed information i
 
 Important
 
-Microsoft recommends that you use roles with the fewest permissions. Using roles with the fewest permissions helps improve security for your organization. Global Administrator is a highly privileged role that should be limited to emergency scenarios when you can't use an existing role. For more information, see [About administrator roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles).
+Microsoft recommends that you use roles with the fewest permissions. Using roles with the fewest permissions helps improve security for your organization. Global Administrator is a highly privileged role that should be limited to emergency scenarios when you can't use an existing role. For more information, see [About administrator roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles).
 
 It takes a few minutes for these changes to take effect. This setting also applies to the Microsoft 365 usage reports in [Microsoft Graph](https://learn.microsoft.com/en-us/graph/api/resources/report) and [Power BI](https://learn.microsoft.com/en-us/microsoft-365/admin/usage-analytics/usage-analytics) and to [the usage reports in Microsoft Teams Admin center](https://learn.microsoft.com/en-us/microsoftteams/teams-analytics-and-reports/teams-reporting-reference). Showing identifiable user information is a logged event in the Microsoft Purview portal audit log.
 

@@ -11,13 +11,13 @@ If you don't have a Microsoft 365 for business subscription, try this article: [
 
 ## Before you begin
 
-This article is for people who set password expiration policy for a business, school, or nonprofit. To complete these steps, sign in using your Microsoft 365 administrator account. [Overview in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/admin-overview/admin-center-overview?view=o365-worldwide).
+This article is for people who set password expiration policy for a business, school, or nonprofit. To complete these steps, sign in using your Microsoft 365 administrator account. [Overview in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/admin-center/admin-center-overview?view=o365-worldwide).
 
-You must be a [password administrator](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide) to perform these steps.
+You must be a [password administrator](https://learn.microsoft.com/en-us/microsoft-365/admin/admin-center/about-admin-roles?view=o365-worldwide) to perform these steps.
 
 Important
 
-Microsoft recommends that you use roles with the fewest permissions. Using lower permissioned accounts helps improve security for your organization. To learn more, see [About admin roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles).
+Microsoft recommends that you use roles with the fewest permissions. Using lower permissioned accounts helps improve security for your organization. To learn more, see [About admin roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/admin-center/about-admin-roles?view=o365-worldwide).
 
 ## Watch: Reset a business password for a user
 
@@ -67,7 +67,7 @@ If you forgot your password and can't sign in, take one of the following steps:
 
 - Ask your administrator to reset your password for you.
 - Make sure you've provided alternate contact information, including a mobile phone number.
-- Or [call Microsoft Support](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support?view=o365-worldwide).
+- Or [call Microsoft Support](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support).
 
 ## Reset passwords for up to 40 users at the same time
 
@@ -83,7 +83,7 @@ These steps work for a business with tens of users. If you have hundreds or thou
 
 Use PowerShell! Check out this post by Eyal Doron: [Managing passwords with PowerShell](https://go.microsoft.com/fwlink/?linkid=853696).
 
-For overview information, see [Manage Microsoft 365 with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/manage-microsoft-365-with-microsoft-365-powershell?view=o365-worldwide).
+For overview information, see [Manage Microsoft 365 with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/manage-microsoft-365-with-microsoft-365-powershell?view=o365-worldwide).
 
 ## Force a password change for all users in your business
 
@@ -118,5 +118,5 @@ The `userPrincipalName` must be in the Internet-style sign-in format where the u
 - [Small business help & learning](https://go.microsoft.com/fwlink/?linkid=2224585)
 - [Microsoft 365 small business help](https://go.microsoft.com/fwlink/?linkid=2197659)
 - [Assign admin roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/assign-admin-roles?view=o365-worldwide)
-- [Set up mobile devices for Microsoft 365 for business users](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/set-up-mobile-devices?view=o365-worldwide)
-- [Install Microsoft 365 apps](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/install-applications?view=o365-worldwide)
+- [Set up mobile devices for Microsoft 365 for business users](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/set-up-mobile-devices)
+- [Install Microsoft 365 apps](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/install-applications)

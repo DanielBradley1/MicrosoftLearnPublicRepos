@@ -34,7 +34,7 @@ Your invoice is a PDF that contains at least two pages:
 
 At the top of page one of your invoice, is the **Summary** section.
 
-![The Summary section on page one of the invoice.](https://learn.microsoft.com/en-us/microsoft-365/media/volume-licensing-invoices/vlinvoices-invoicesummary.png?view=o365-worldwide)
+![The Summary section on page one of the invoice.](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/media/volume-licensing-invoices/vlinvoices-invoicesummary.png?view=o365-worldwide)
 
 The following table explains the terms in the **Summary** section of your invoice.
 
@@ -53,7 +53,7 @@ The following table explains the terms in the **Summary** section of your invoic
 
 The addresses shown on your invoice might be different, depending on the size and configuration of your organization.
 
-![The Addresses section of the invoice.](https://learn.microsoft.com/en-us/microsoft-365/media/volume-licensing-invoices/vlinvoices-addresses.png?view=o365-worldwide)
+![The Addresses section of the invoice.](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/media/volume-licensing-invoices/vlinvoices-addresses.png?view=o365-worldwide)
 
 The following table explains the terms for the addresses section of your invoice.
 
@@ -70,19 +70,19 @@ The **Billing Summary** section gives the breakdown of the total amount due.
 
 Total=Charges-Commitment Usage \(if applicable\)+Sales Tax
 
-![The Billing Summary section of the invoice that explains how the total amount due is calculated.](https://learn.microsoft.com/en-us/microsoft-365/media/volume-licensing-invoices/vlinvoices-billingsummary.png?view=o365-worldwide)
+![The Billing Summary section of the invoice that explains how the total amount due is calculated.](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/media/volume-licensing-invoices/vlinvoices-billingsummary.png?view=o365-worldwide)
 
 ### Payment Instructions
 
 The **PAYMENT INSTRUCTIONS** section contains the account information you need to send your wire transfer payment. This account information varies by country/region.
 
-![The Payment Instructions section of the invoice that contains account information for where to send your wire transfer payment.](https://learn.microsoft.com/en-us/microsoft-365/media/volume-licensing-invoices/vlinvoices-paymentinstructions.png?view=o365-worldwide)
+![The Payment Instructions section of the invoice that contains account information for where to send your wire transfer payment.](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/media/volume-licensing-invoices/vlinvoices-paymentinstructions.png?view=o365-worldwide)
 
 ### Billing details by product
 
 Page two lists billing details by product, including unit price, quantity, commitment usage \(if applicable\), net charge, tax rate, tax amount, and total corresponding to each usage charge.
 
-![The Billing Details By Product section on page 2 of the invoice.](https://learn.microsoft.com/en-us/microsoft-365/media/volume-licensing-invoices/vlinvoices-billingdetailsbyproduct.png?view=o365-worldwide)
+![The Billing Details By Product section on page 2 of the invoice.](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/media/volume-licensing-invoices/vlinvoices-billingdetailsbyproduct.png?view=o365-worldwide)
 
 ## Overview of the invoice recon file
 

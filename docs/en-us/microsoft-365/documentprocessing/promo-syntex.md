@@ -13,7 +13,7 @@ Through December 2026, your organization can use [included monthly capacity](#in
 
 If you want to try some of these services, here are the steps to follow:
 
-1. [Set up pay-as-you-go billing](https://learn.microsoft.com/en-us/microsoft-365/commerce/services/pay-as-you-go-setup).
+1. [Set up pay-as-you-go billing](https://learn.microsoft.com/en-us/microsoft-365/commerce/pay-as-you-go-setup).
 2. [Turn on the document processing services you want to try](https://learn.microsoft.com/en-us/microsoft-365/documentprocessing/set-up-microsoft-syntex?view=o365-worldwide).
 3. [Start using the document processing services](https://learn.microsoft.com/en-us/microsoft-365/documentprocessing/syntex-overview?view=o365-worldwide#document-processing-services).
 

@@ -32,7 +32,7 @@ When you purchase Microsoft 365 Business Basic, you can use a domain you own or 
    Important
 
    If you purchase a domain during sign-up, you don't see the **Add a domain** step. Instead, go to [Add users](#add-users-and-assign-licenses).
-4. Follow the steps in the wizard to [Add DNS records to connect your domain](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/create-dns-records-at-any-dns-hosting-provider?view=o365-worldwide) that verifies you own the domain. If you know your domain host, see also [Add a domain to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/add-domain).
+4. Follow the steps in the wizard to [Add DNS records to connect your domain](https://learn.microsoft.com/en-us/microsoft-365/domains/create-dns-records-at-any-dns-hosting-provider) that verifies you own the domain. If you know your domain host, see also [Add a domain to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/domains/add-domain).
 
    If your hosting provider is GoDaddy or another host that is enabled with [domain connect](https://learn.microsoft.com/en-us/office365/admin/get-help-with-domains/domain-connect), the process is easy and you're automatically asked to sign in and let Microsoft authenticate on your behalf.
 
@@ -40,7 +40,7 @@ When you purchase Microsoft 365 Business Basic, you can use a domain you own or 
 
 ## Add users and assign licenses
 
-You can add users in the wizard, but you can also [add users later](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/add-users?view=o365-worldwide) in the admin center.
+You can add users in the wizard, but you can also [add users later](https://learn.microsoft.com/en-us/microsoft-365/identity/add-users) in the admin center.
 
 Any users you add in the wizard automatically get assigned a Microsoft 365 Business Basic license.
 
@@ -73,7 +73,7 @@ To set up services, you have to update some records at your DNS host or domain r
 ## Steps: Set up business email with a new domain
 
 1. From the **How you'll sign in** page on the Microsoft 365 Business Standard sign up, choose **Create a new business email account \(advanced\)**.
-2. Follow the steps to buy a new domain and enter the domain name you want to use \(like contoso.com\). After you complete buying your domain, you can [add users and licenses](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/add-users?view=o365-worldwide) and install your Microsoft 365 productivity apps in the admin center.
+2. Follow the steps to buy a new domain and enter the domain name you want to use \(like contoso.com\). After you complete buying your domain, you can [add users and licenses](https://learn.microsoft.com/en-us/microsoft-365/identity/add-users) and install your Microsoft 365 productivity apps in the admin center.
 
 ## Finish setting up
 

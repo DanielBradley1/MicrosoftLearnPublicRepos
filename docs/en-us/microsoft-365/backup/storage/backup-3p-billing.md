@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/microsoft-365/backup/storage/backup-3p-billing?view=o365-worldwide -->
-<!-- Sitemap-Last-Modified: 2025-08-20 -->
+<!-- Sitemap-Last-Modified: 2026-07-03 -->
 
 # Set up third-party billing for Microsoft 365 Backup Storage
 
@@ -41,7 +41,7 @@ Create a new Azure subscription with the same organization and Microsoft Entra t
 
    Important
 
-   Microsoft recommends that you use roles with the fewest permissions. Using roles with the fewest permissions helps improve security for your organization. Global Administrator is a highly privileged role that should be limited to emergency scenarios when you can't use an existing role. For more information, see [About administrator roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles).
+   Microsoft recommends that you use roles with the fewest permissions. Using roles with the fewest permissions helps improve security for your organization. Global Administrator is a highly privileged role that should be limited to emergency scenarios when you can't use an existing role. For more information, see [About administrator roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles).
 2. In the left navigation, select **Subscriptions**, and then select **Add**.
 3. On the **Add subscription** page, select an offer and complete the payment information and agreement.
 

@@ -66,6 +66,6 @@ Please see the articles on [Events](https://support.microsoft.com/office/5fe4da9
 
 [Performance in the modern SharePoint experience](https://learn.microsoft.com/en-us/sharepoint/modern-experience-performance)
 
-[Content delivery networks](https://learn.microsoft.com/en-us/microsoft-365/enterprise/content-delivery-networks?view=o365-worldwide)
+[Content delivery networks](https://learn.microsoft.com/en-us/microsoft-365/networking/content-delivery-networks)
 
-[Use the Office 365 Content Delivery Network \(CDN\) with SharePoint in Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/enterprise/use-microsoft-365-cdn-with-spo?view=o365-worldwide)
+[Use the Office 365 Content Delivery Network \(CDN\) with SharePoint in Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/networking/use-microsoft-365-cdn-with-spo)

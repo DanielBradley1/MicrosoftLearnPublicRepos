@@ -3,7 +3,7 @@
 
 # Manage your Microsoft business billing profiles
 
-A billing profile contains payment method and invoice information associated with your Microsoft business billing account. You use a billing profile to pay for business products and services that you buy from Microsoft. A billing profile is automatically created when a billing account is created, and you can add new billing profiles at any time. For information about billing accounts, see [Understand your Microsoft billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide).
+A billing profile contains payment method and invoice information associated with your Microsoft business billing account. You use a billing profile to pay for business products and services that you buy from Microsoft. A billing profile is automatically created when a billing account is created, and you can add new billing profiles at any time. For information about billing accounts, see [Understand your Microsoft billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-billing-accounts?view=o365-worldwide).
 
 Important
 
@@ -11,7 +11,7 @@ This article only applies to customers with a Microsoft Customer Agreement billi
 
 ## Before you begin
 
-- [Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts).
+- [Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts).
 - You must have a Microsoft Customer Agreement \(MCA\) billing account type, and be a billing profile owner or contributor to do the tasks in this article. For more information, see [What are billing profile roles?](#what-are-billing-profile-roles).
 
 Note
@@ -36,7 +36,7 @@ The following table lists the terms shown on the billing profile details page.
 | Billing profile ID | A read-only field that contains the unique identifier for the billing profile. |
 | Name | The name of your billing profile. To change the name, select **Edit name**. |
 | Status | A read-only field that shows the status of the billing profile. |
-| Billing account | The billing account associated with the billing profile. To view details about the billing account, select the link. For more information about billing accounts, see [Understand billing accounts](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide). |
+| Billing account | The billing account associated with the billing profile. To view details about the billing account, select the link. For more information about billing accounts, see [Understand billing accounts](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-billing-accounts?view=o365-worldwide). |
 | My role | A read-only field that shows your billing profile role. |
 | Bill-to address | Contains the contact name, address, email address, and phone number for the billing profile. To make changes to the address details, select **Edit**. |
 | Ship-to address | Contains the contact name, address, email address, and phone number for the ship-to address. To make changes to the address details, select **Edit**. |
@@ -147,7 +147,7 @@ You can also add a new payment method by using the **Add payment method** link u
 
 ## Related content
 
-[Understand billing accounts](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide) \(article\)  
+[Understand billing accounts](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-billing-accounts?view=o365-worldwide) \(article\)  
 [Pay your Microsoft business invoice by using a credit or debit card](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/pay-for-your-subscription?view=o365-worldwide) \(article\)  
 [Pay your invoice by using a wire transfer](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/pay-by-wire-transfer?view=o365-worldwide) \(article\)  
 [Manage payment methods](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-payment-methods?view=o365-worldwide) \(article\)

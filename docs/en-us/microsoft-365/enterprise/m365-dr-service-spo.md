@@ -575,11 +575,11 @@ Connect-SPOService -URL "https://$tenantGeo-admin.sharepoint.com" -Credential $c
 Set-SPOMultiGeoExperience
 ```
 
-![Set-SPOMultiGeoExperience.](https://learn.microsoft.com/en-us/microsoft-365/media/set-spo-multigeo.jpg?view=o365-worldwide)
+![Set-SPOMultiGeoExperience.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/m365-dr-service-spo/set-spo-multigeo.jpg?view=o365-worldwide)
 
 This operation usually takes about an hour while we perform various publish backs in the service and restamp your *Tenant*. After at least 1 hour, please perform a Get-SPOMultiGeoExperience. This shows you whether this *Geography* location is in SPO mode.
 
-![Image of Set-SPOMultiGeoExperience.](https://learn.microsoft.com/en-us/microsoft-365/media/get-spo-multigeo.jpg?view=o365-worldwide)
+![Image of Set-SPOMultiGeoExperience.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/m365-dr-service-spo/get-spo-multigeo.jpg?view=o365-worldwide)
 
 Note
 

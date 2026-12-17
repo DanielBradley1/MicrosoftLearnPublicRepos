@@ -5,11 +5,11 @@
 
 ## What are self-service sign-up subscriptions?
 
-There are a limited number of free self-service sign-up subscriptions available for users in your organization to sign up for. A user can only sign up for and use a self-service sign-up subscription for themselves. You manage self-service sign-up subscriptions by blocking users from signing up, and by deleting free subscriptions that users signed up for. For more information about self-service sign-up and the available subscriptions, see [Using up self-service sign in your organization](https://learn.microsoft.com/en-us/microsoft-365/admin/misc/self-service-sign-up?view=o365-worldwide).
+There are a limited number of free self-service sign-up subscriptions available for users in your organization to sign up for. A user can only sign up for and use a self-service sign-up subscription for themselves. You manage self-service sign-up subscriptions by blocking users from signing up, and by deleting free subscriptions that users signed up for. For more information about self-service sign-up and the available subscriptions, see [Using up self-service sign in your organization](https://learn.microsoft.com/en-us/microsoft-365/admin/misc/self-service-sign-up).
 
 ## Before you begin
 
-You must be at least a Billing Administrator to perform the tasks in this article. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide).
+You must be at least a Billing Administrator to perform the tasks in this article. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/commerce/admin-center/about-admin-roles?view=o365-worldwide).
 
 ## View a list of self-service sign-up subscriptions
 

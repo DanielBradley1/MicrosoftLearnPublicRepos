@@ -29,15 +29,15 @@ With the free subscription you can synchronize with on-premises directories, set
 
 If you want enhanced AD DS functionality, bi-directional synchronization, and other management capabilities, you can upgrade your free subscription to a paid premium subscription. For the details, see [Microsoft Entra editions](https://azure.microsoft.com/pricing/details/active-directory/).
 
-For more information about Microsoft 365 and Microsoft Entra ID, see [Microsoft 365 identity models](https://learn.microsoft.com/en-us/microsoft-365/enterprise/deploy-identity-solution-identity-model?view=o365-worldwide).
+For more information about Microsoft 365 and Microsoft Entra ID, see [Microsoft 365 identity models](https://learn.microsoft.com/en-us/microsoft-365/identity/deploy-identity-solution-identity-model?view=o365-worldwide).
 
 ## Extend the capabilities of your Microsoft 365 tenant
 
 | **Feature** | **Description** |
 | :--- | :--- |
-| Custom apps  <br> | You can grant individual apps access to your Microsoft 365 data, such as mail, calendars, contacts, users, groups, files, and folders. You can also authorize these apps at the **Microsoft Entra DC admin** level and make them available to your entire company by registering the apps in Microsoft Entra ID. For more information, see [Custom Apps and Microsoft Entra ID for Microsoft 365 administrators](https://learn.microsoft.com/en-us/microsoft-365/enterprise/integrated-apps-and-azure-ads?view=o365-worldwide).  <br>For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?).  <br>Also see [Single sign-on](https://learn.microsoft.com/en-us/azure/active-directory/manage-apps/what-is-single-sign-on).  <br> |
+| Custom apps  <br> | You can grant individual apps access to your Microsoft 365 data, such as mail, calendars, contacts, users, groups, files, and folders. You can also authorize these apps at the **Microsoft Entra DC admin** level and make them available to your entire company by registering the apps in Microsoft Entra ID. For more information, see [Custom Apps and Microsoft Entra ID for Microsoft 365 administrators](https://learn.microsoft.com/en-us/microsoft-365/enterprise/integrated-apps-and-azure-ads).  <br>For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles?view=o365-worldwide).  <br>Also see [Single sign-on](https://learn.microsoft.com/en-us/azure/active-directory/manage-apps/what-is-single-sign-on).  <br> |
 | Power Apps  <br> | Power Apps are focused apps for mobile devices that can connect to your existing data sources like SharePoint lists and other data apps. See [Create a Power App for a list in SharePoint Online](https://support.office.com/article/9338b2d2-67ac-4b81-8e67-97da27e5e9ab) and the [Power Apps page](https://powerapps.microsoft.com/) for details.  <br> |
 
 ## See also
 
-[Microsoft 365 Enterprise overview](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-overview?view=o365-worldwide)
+[Microsoft 365 Enterprise overview](https://learn.microsoft.com/en-us/microsoft-365/tenant/microsoft-365-overview?view=o365-worldwide)

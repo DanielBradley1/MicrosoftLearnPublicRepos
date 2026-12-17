@@ -44,7 +44,7 @@ Global Administrators have almost unlimited access to your organization's settin
    d. Under **Send email alerts** \(optional\):
 
 
-   - Add recipients \(only [mail-enabled security groups](https://learn.microsoft.com/en-us/microsoft-365/admin/email/create-edit-or-delete-a-security-group) are currently supported\).
+   - Add recipients \(only [mail-enabled security groups](https://learn.microsoft.com/en-us/microsoft-365/commerce/identity/create-edit-or-delete-a-security-group?view=o365-worldwide) are currently supported\).
    - Set the budget percentage that triggers alerts.
 
      - If selected, 100% is enabled by default.

@@ -11,7 +11,7 @@ Auto-claim policies are currently only available on a product-by-product basis.
 
 ## Before you begin
 
-You must be a Global Administrator to manage Auto-claim policies at the organization level. User, License and Global admins can create and manage auto-claim policies in the **Auto-claim policy** tab under **Licenses**. For more information, see [About Microsoft 365 admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide).
+You must be a Global Administrator to manage Auto-claim policies at the organization level. User, License and Global admins can create and manage auto-claim policies in the **Auto-claim policy** tab under **Licenses**. For more information, see [About Microsoft 365 admin roles](https://learn.microsoft.com/en-us/microsoft-365/commerce/admin-center/about-admin-roles?view=o365-worldwide).
 
 Caution
 
@@ -172,6 +172,6 @@ You can periodically return to the **Auto-claim policy** tab to see a list of us
 
 ## Related content
 
-[Assign licenses to users](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users?view=o365-worldwide) \(article\)  
+[Assign licenses to users](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users) \(article\)  
 [Buy or remove subscription licenses](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/buy-licenses?view=o365-worldwide) \(article\)  
 [Understand subscriptions and licenses in Microsoft 365 for business](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/subscriptions-and-licenses?view=o365-worldwide) \(article\)

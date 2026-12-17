@@ -26,7 +26,7 @@ To sign up for and purchase Microsoft 365 Apps for business, complete the follow
 
 Important
 
-The person who signs up for Microsoft 365 for business \(usually the business owner\) automatically becomes the technical administrator of the organization. You can add other people as admins if you want help with managing your Microsoft 365 services. For more information, see [Assign admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/assign-admin-roles?view=o365-worldwide).
+The person who signs up for Microsoft 365 for business \(usually the business owner\) automatically becomes the technical administrator of the organization. You can add other people as admins if you want help with managing your Microsoft 365 services. For more information, see [Assign admin roles](https://learn.microsoft.com/en-us/microsoft-365/identity/assign-admin-roles).
 
 1. On the [For business page](https://go.microsoft.com/fwlink/?linkid=2181424), see what's included. Under Microsoft 365 Apps for business, select **Buy now**.
 2. On **You've selected Microsoft 365 Apps for business**, enter an email address that you already use. Microsoft uses this email address to communicate with you during setup. It's also the address where Microsoft sends you information about your bill and renewals. Then select **Set up account**.
@@ -71,7 +71,7 @@ You can add a business domain at any point to access the rest of the functionali
 - Bookings appointment scheduling and Meeting recordings
 - Shared document storage with OneDrive
 
-Follow these steps to [finish setting up](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/setup-apps-for-business?view=o365-worldwide) your Microsoft 365 Apps for business subscription. You can also [add a domain](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/add-domain?view=o365-worldwide) when you're ready.
+Follow these steps to [finish setting up](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/setup-apps-for-business?view=o365-worldwide) your Microsoft 365 Apps for business subscription. You can also [add a domain](https://learn.microsoft.com/en-us/microsoft-365/domains/add-domain) when you're ready.
 
 ### Option 2: Add a domain
 
@@ -101,7 +101,7 @@ To provide customers with the greatest amount of flexibility, different payment 
 
 #### How does recurring billing work?
 
-When recurring billing is on, your subscription continues to be billed each year on the day you subscribed. You can turn it off or back on again in the admin center if your subscription is active. For more information, see [Manage recurring billing in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/renew-your-subscription?view=o365-worldwide).
+When recurring billing is on, your subscription continues to be billed each year on the day you subscribed. You can turn it off or back on again in the admin center if your subscription is active. For more information, see [Manage recurring billing in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/renew-your-subscription).
 
 #### How do I change my business name?
 

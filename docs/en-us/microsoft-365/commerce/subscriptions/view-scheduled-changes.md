@@ -9,8 +9,8 @@ As an admin, you can use the Microsoft 365 admin center to manage subscriptions 
 
 ## Before you begin
 
-- [Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts).
-- You must have a Microsoft Customer Agreement \(MCA\) billing account type, and you must be a Billing account owner or contributor, or a Billing profile owner or contributor to do the tasks in this article. For information about billing account and billing profile roles, see [Understand your Microsoft business billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide) and [Manage your Microsoft business billing profiles](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-billing-profiles?view=o365-worldwide).
+- [Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts).
+- You must have a Microsoft Customer Agreement \(MCA\) billing account type, and you must be a Billing account owner or contributor, or a Billing profile owner or contributor to do the tasks in this article. For information about billing account and billing profile roles, see [Understand your Microsoft business billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/manage-billing-accounts?view=o365-worldwide) and [Manage your Microsoft business billing profiles](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/manage-billing-profiles?view=o365-worldwide).
 
 Note
 

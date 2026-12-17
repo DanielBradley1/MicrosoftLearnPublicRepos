@@ -18,16 +18,16 @@ Select from these topics:
 - [**Connect to all Microsoft 365 services in a single PowerShell window**](https://learn.microsoft.com/en-us/microsoft-365/enterprise/connect-to-all-microsoft-365-services-in-a-single-windows-powershell-window?view=o365-worldwide)
 
   You can manage Microsoft 365 in separate windows for Skype for Business Online, SharePoint Online, Microsoft Exchange Online, and Microsoft 365 accounts and licenses. Or, you can manage them all from a single window. This article explains how.
-- [**Use PowerShell to create reports in Microsoft 365**](https://learn.microsoft.com/en-us/microsoft-365/enterprise/use-windows-powershell-to-create-reports-in-microsoft-365?view=o365-worldwide)
+- [**Use PowerShell to create reports in Microsoft 365**](https://learn.microsoft.com/en-us/microsoft-365/enterprise/use-windows-powershell-to-create-reports-in-microsoft-365)
 
   Start here if you've installed the PowerShell for Microsoft 365 modules and want to learn about using automation commands to create reports quickly.
-- [**Cmdlet references for Microsoft 365 services**](https://learn.microsoft.com/en-us/microsoft-365/enterprise/cmdlet-references-for-microsoft-365-services?view=o365-worldwide)
+- [**Cmdlet references for Microsoft 365 services**](https://learn.microsoft.com/en-us/microsoft-365/enterprise/cmdlet-references-for-microsoft-365-services)
 
   Learn about the cmdlets for the PowerShell for Microsoft 365 modules.
-- [**Microsoft 365 community resources for PowerShell**](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-powershell-community-resources?view=o365-worldwide)
+- [**Microsoft 365 community resources for PowerShell**](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-powershell-community-resources)
 
   Start here to connect to the PowerShell community and get more information about using PowerShell for Microsoft 365.
 
 ## Related topics
 
-[Manage Microsoft 365 with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/manage-microsoft-365-with-microsoft-365-powershell?view=o365-worldwide)
+[Manage Microsoft 365 with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/identity/manage-microsoft-365-with-microsoft-365-powershell?view=o365-worldwide)

@@ -9,7 +9,7 @@ This article only applies to customers with a Microsoft Online Subscription Agre
 
 ## Before you begin
 
-You must be at least a Billing Administrator to do the steps described in this article. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide).
+You must be at least a Billing Administrator to do the steps described in this article. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles?view=o365-worldwide).
 
 Note
 
@@ -41,7 +41,7 @@ When you look for an add-on to buy, the list only includes add-ons that are avai
 
 ## Manage an add-on
 
-You manage a standalone add-on subscription the same way that you manage any other subscription - on the [Your products](https://go.microsoft.com/fwlink/p/?linkid=842054) page. For example, you can [buy or remove licenses](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/buy-licenses?view=o365-worldwide), [manage recurring billing](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/renew-your-subscription?view=o365-worldwide), and [edit or replace payment methods](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-payment-methods?view=o365-worldwide) for standalone add-on subscriptions.
+You manage a standalone add-on subscription the same way that you manage any other subscription - on the [Your products](https://go.microsoft.com/fwlink/p/?linkid=842054) page. For example, you can [buy or remove licenses](https://learn.microsoft.com/en-us/microsoft-365/commerce/buy-licenses?view=o365-worldwide), [manage recurring billing](https://learn.microsoft.com/en-us/microsoft-365/commerce/renew-your-subscription?view=o365-worldwide), and [edit or replace payment methods](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-payment-methods?view=o365-worldwide) for standalone add-on subscriptions.
 
 To manage a traditional add-on, you go to the subscription that contains it and make your changes there. Use the following steps to manage a traditional add-on.
 
@@ -57,13 +57,13 @@ To manage a traditional add-on, you go to the subscription that contains it and 
 
 ## Remove an add-on
 
-To remove a standalone add-on, you [cancel the subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/cancel-your-subscription?view=o365-worldwide), just like any other subscription, or you can [turn off Recurring billing](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/renew-your-subscription?view=o365-worldwide).
+To remove a standalone add-on, you [cancel the subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/cancel-your-subscription?view=o365-worldwide), just like any other subscription, or you can [turn off Recurring billing](https://learn.microsoft.com/en-us/microsoft-365/commerce/renew-your-subscription?view=o365-worldwide).
 
-You can't remove a traditional add-on. If you want to remove a traditional add-on, [contact support](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support?view=o365-worldwide).
+You can't remove a traditional add-on. If you want to remove a traditional add-on, [contact support](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support).
 
 ## Related content
 
 [Add more SharePoint storage to your subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/add-storage-space?view=o365-worldwide) \(article\)  
-[Buy or remove subscription licenses](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/buy-licenses?view=o365-worldwide) \(article\)  
-[Manage recurring billing in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/renew-your-subscription?view=o365-worldwide) \(article\)  
-[Manage payment methods for Microsoft business accounts](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-payment-methods?view=o365-worldwide) \(article\)
+[Buy or remove subscription licenses](https://learn.microsoft.com/en-us/microsoft-365/commerce/buy-licenses?view=o365-worldwide) \(article\)  
+[Manage recurring billing in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/renew-your-subscription?view=o365-worldwide) \(article\)  
+[Manage payment methods for Microsoft business accounts](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-payment-methods?view=o365-worldwide) \(article\)

@@ -48,7 +48,7 @@ To complete the in-place upgrade deployment of Windows 11 Enterprise, Contoso im
 
 Here is Contoso's in-place upgrade and ongoing updates deployment architecture.
 
-![Contoso's Windows 11 Enterprise deployment infrastructure.](https://learn.microsoft.com/en-us/microsoft-365/media/contoso-win11/contoso-win11-fig1.png?view=o365-worldwide)
+![Contoso's Windows 11 Enterprise deployment infrastructure.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/contoso-win11/contoso-win11-fig1.png?view=o365-worldwide)
 
 This infrastructure consists of:
 
@@ -62,10 +62,10 @@ This infrastructure consists of:
 
 ## Next step
 
-Learn how Contoso is leveraging its Configuration Manager infrastructure to [deploy and keep current Microsoft 365 Apps for enterprise](https://learn.microsoft.com/en-us/microsoft-365/enterprise/contoso-o365pp?view=o365-worldwide) across its organization.
+Learn how Contoso is leveraging its Configuration Manager infrastructure to [deploy and keep current Microsoft 365 Apps for enterprise](https://learn.microsoft.com/en-us/microsoft-365/enterprise/contoso-o365pp) across its organization.
 
 ## See also
 
 [Windows 11 Enterprise](https://learn.microsoft.com/en-us/windows/deployment/)
 
-[Microsoft 365 for enterprise overview](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-overview?view=o365-worldwide)
+[Microsoft 365 for enterprise overview](https://learn.microsoft.com/en-us/microsoft-365/tenant/microsoft-365-overview?view=o365-worldwide)

@@ -7,7 +7,7 @@ For more small business content, see [Small business help & learning](https://go
 
 ## Add users and assign licenses
 
-You can add users in the wizard, but you can also [add users later](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/add-users?view=o365-worldwide) in the admin center.
+You can add users in the wizard, but you can also [add users later](https://learn.microsoft.com/en-us/microsoft-365/identity/add-users) in the admin center.
 
 1. Go to the admin center at [https://admin.cloud.microsoft](https://go.microsoft.com/fwlink/p/?linkid=2024339).
 
@@ -55,7 +55,7 @@ To take a tour of Microsoft 365 and learn how to use all the Microsoft 365 mobil
 
 ## Add a custom domain
 
-You can also add a custom domain, like *contoso.com*, to your account to personalize the emails if you didn't already. For more information, see [add a domain](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/add-domain?view=o365-worldwide).
+You can also add a custom domain, like *contoso.com*, to your account to personalize the emails if you didn't already. For more information, see [add a domain](https://learn.microsoft.com/en-us/microsoft-365/domains/add-domain).
 
 ## Finish setting up
 

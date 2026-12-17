@@ -27,7 +27,7 @@ Note
 
 For more information about the security and performance considerations of direct connectivity to Microsoft 365 endpoints, see [Microsoft 365 Network Connectivity Principles](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-network-connectivity-principles?view=o365-worldwide).
 
-![Screenshot that shows connecting to Microsoft 365 through firewalls and proxies.](https://learn.microsoft.com/en-us/microsoft-365/media/34d402f3-f502-42a0-8156-24a7c4273fa5.png?view=o365-worldwide)
+![Screenshot that shows connecting to Microsoft 365 through firewalls and proxies.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/managing-office-365-endpoints/34d402f3-f502-42a0-8156-24a7c4273fa5.png?view=o365-worldwide)
 
 **Figure 1 - Simple enterprise network perimeter**
 
@@ -105,7 +105,7 @@ Select the link at the bottom to indicate if the article was helpful or not and 
 
 ### How do I determine the location of my tenant?
 
-**Tenant location** is best determined using our [datacenter map](https://learn.microsoft.com/en-us/microsoft-365/enterprise/m365-dr-services-data-location?view=o365-worldwide).
+**Tenant location** is best determined using our [datacenter map](https://learn.microsoft.com/en-us/microsoft-365/data-residency/m365-dr-services-data-location?view=o365-worldwide).
 
 ### Am I peering appropriately with Microsoft?
 

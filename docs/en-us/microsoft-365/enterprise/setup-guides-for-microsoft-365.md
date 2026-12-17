@@ -40,7 +40,7 @@ To reach the **Advanced deployment guides & assistance** page:
 2. Find the *Training, guides & assistance* card and select **Advanced deployment guides & assistance**.
 3. If you don't see that card, access the page directly at [https://aka.ms/advanceddeploymentguides](https://aka.ms/advanceddeploymentguides).
 
-   ![This screenshot shows the training & guides card in the Microsoft 365 admin center.](https://learn.microsoft.com/en-us/microsoft-365/media/setup-guides-for-microsoft-365/thumbnail_adg-trainingcard.png?view=o365-worldwide)
+   ![This screenshot shows the training & guides card in the Microsoft 365 admin center.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/setup-guides-for-microsoft-365/thumbnail-adg-trainingcard.png?view=o365-worldwide)
 
 ## Guides for initial setup
 

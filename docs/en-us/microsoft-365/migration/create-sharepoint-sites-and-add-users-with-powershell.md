@@ -152,6 +152,6 @@ You're now ready to run the UsersAndGroup.ps1 script to add users and groups to 
 
 [Manage SharePoint site groups with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/manage-sharepoint-site-groups-with-powershell?view=o365-worldwide)
 
-[Manage Microsoft 365 with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/manage-microsoft-365-with-microsoft-365-powershell?view=o365-worldwide)
+[Manage Microsoft 365 with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/identity/manage-microsoft-365-with-microsoft-365-powershell)
 
-[Getting started with PowerShell for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/enterprise/getting-started-with-microsoft-365-powershell?view=o365-worldwide)
+[Getting started with PowerShell for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/powershell/getting-started-with-microsoft-365-powershell)

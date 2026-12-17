@@ -27,7 +27,7 @@ These features are available to all users with one of these plans. Some features
 - Places Management portal \(requires specific permissions described [here](https://learn.microsoft.com/en-us/microsoft-365/places/what-is-places/set-up-your-account-places-admin)
 - Places explorer
 - Places finder
-- Places analytics \(with some limitations. Also requires specific enablement described [here](https://learn.microsoft.com/en-us/microsoft-365/places/enable-places-analytics/enable-places-analytics)
+- Places analytics, for buildings that meet the [Places analytics license requirements](#places-analytics-license-requirements). Also requires [specific enablement](https://learn.microsoft.com/en-us/microsoft-365/places/enable-places-analytics/enable-places-analytics).
 
 ## Premium features
 
@@ -35,7 +35,7 @@ The following features used to require a Teams Premium license. As of April 1st,
 
 - **Individual desk booking** shifts from a per-user to a per-space licensing model. To ensure a smooth transition, customers with active Teams Premium subscriptions continue to enjoy premium features until renewal.
 - **Auto-release** requires rooms and desks to have a space license
-- **Occupancy reports** in Places analytics requires rooms and desks to have a space license. Other analytics features don't require any other license.
+- **Places analytics** requires Teams Premium \(purchased before April 1, 2026, until renewal\), or a Microsoft Teams Shared Space subscription and at least 10 licensed individual desks in the building. For details, see [Places analytics license requirements](#places-analytics-license-requirements).
 
 ## Supported space licenses
 
@@ -45,8 +45,8 @@ The following features used to require a Teams Premium license. As of April 1st,
 
 | Space type | Places features | License required |
 | --- | --- | --- |
-| Room | Autorelease, Occupancy reports | MTR, MTSS or MTSS-SS |
-| Individual desk | Booking, Autorelease, Occupancy reports | MTSS or MTSS-SS |
+| Room | Autorelease | MTR, MTSS or MTSS-SS |
+| Individual desk | Booking, Autorelease | MTSS or MTSS-SS |
 
 Note
 
@@ -55,6 +55,35 @@ If you use an MTSS license for a Teams common area phone, you can’t use the 3 
 Note
 
 For detailed instructions on purchasing and assigning **Microsoft Teams Shared Space licenses for desks**, see [Buy and set up Teams Shared Space licenses for desks](https://learn.microsoft.com/en-us/microsoft-365/places/what-is-places/buy-set-up-teams-shared-space-licenses-desks).
+
+## Places analytics license requirements
+
+Users with a supported user license can view Places analytics without an extra license. However, Places generates analytics for a building only when your organization meets **one** of the following requirements:
+
+- Your organization has a Teams Premium subscription that was purchased before April 1, 2026. This option covers all buildings, and no licensed desks are needed. It applies only until the subscription renews. After renewal, the building must meet the licensed-desk requirement below.
+- Your organization has a Microsoft Teams Shared Space subscription, and the building has at least **10 individual desks** that are each assigned a qualifying license.
+
+The following licenses qualify when they're assigned to an individual desk:
+
+- Microsoft Teams Shared Space \(MTSS\) or Microsoft Teams Shared Space – Single Space \(MTSS-SS\), including Education versions
+- Microsoft 365 or Office 365 \(E3, E5\)
+- Microsoft 365 or Office 365 for Education \(A3, A5\)
+- Microsoft Teams Rooms Pro
+
+Bookable desks, drop-in desks, and desks with no booking type set all count toward the 10 desks. Licenses assigned to meeting rooms, desk pools, or common area phones don't count.
+
+| Analytics view | Requirement |
+| --- | --- |
+| Building \(work plans and intended headcount\) | Teams Premium \(purchased before April 1, 2026, until renewal\), or at least one building in your organization with 10 or more licensed desks |
+| Room analytics | Teams Premium \(purchased before April 1, 2026, until renewal\), or the room's building has 10 or more licensed desks |
+| Desk pool analytics | Teams Premium \(purchased before April 1, 2026, until renewal\), or the desk pool's building has 10 or more licensed desks |
+| Desk analytics | Teams Premium \(purchased before April 1, 2026, until renewal\), or the desk's building has 10 or more licensed desks |
+
+When a building meets these requirements, occupancy reports work for all rooms, desk pools, and desks in that building. Rooms and desks don't need their own space license for occupancy reports.
+
+Note
+
+After you assign licenses to desks, allow up to two days for analytics to appear. If a building doesn't meet these requirements, its analytics views show **Something went wrong** or **Data unavailable**.
 
 ## AI features
 
@@ -75,7 +104,7 @@ AI-driven features such as Copilot room booking require a Microsoft Copilot lice
 | Places management | Manage Places properties, modes, and policies through a management experience. | Places management portal; PowerShell; Microsoft Graph | Core | Core |
 | Individual desk booking | Allow users to select and book individual desks in advance for their day in the office. | Calendar in new Outlook; Calendar in Teams | Teams Premium | Space license |
 | Autorelease | Automatically release reserved rooms and desks when they're unoccupied. | Rooms, desks, and desk pools | Teams Premium | Space license |
-| Places analytics | Visualize intended and actual occupancy data for buildings, rooms, and workspaces. | Places app | Teams Premium | Occupancy reports require a space license |
+| Places analytics | Visualize intended and actual occupancy data for buildings, rooms, and workspaces. | Places app | Teams Premium | Teams Premium \(purchased before April 1, 2026, until renewal\), or a Microsoft Teams Shared Space subscription and 10 or more licensed individual desks in the building. |
 | Quick book | Get room recommendations and quickly add rooms to meetings that don’t yet have one. | Calendar in new Outlook; Calendar in Teams; Places app | Teams Premium | Microsoft Copilot license |
 | Copilot room booking | Use Copilot to recommend rooms based on multiple factors and rebook rooms when meetings change or conflicts arise. | Calendar in new Outlook; Calendar in Teams | Microsoft Copilot license | Microsoft Copilot license |
 

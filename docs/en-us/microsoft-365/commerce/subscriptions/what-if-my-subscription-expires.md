@@ -127,7 +127,7 @@ We recommend that you [back up your data](https://learn.microsoft.com/en-us/micr
 
 Important
 
-If you explicitly delete a subscription, it skips the Expired and Disabled statuses and SharePoint Online data and content, including OneDrive, is immediately deleted. To learn how to cancel, see [Cancel your subscription in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/cancel-your-subscription?view=o365-worldwide). If you want your subscription data to be deleted before the typical **Disabled** status is over, you can [close your account](https://learn.microsoft.com/en-us/microsoft-365/commerce/close-your-account?view=o365-worldwide).
+If you explicitly delete a subscription, it skips the Expired and Disabled statuses and SharePoint Online data and content, including OneDrive, is immediately deleted. To learn how to cancel, see [Cancel your subscription in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/cancel-your-subscription?view=o365-worldwide). If you want your subscription data to be deleted before the typical **Disabled** status is over, you can [close your account](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/close-your-account?view=o365-worldwide).
 
 ## What happens when your trial ends
 

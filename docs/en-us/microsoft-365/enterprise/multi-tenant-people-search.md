@@ -7,7 +7,7 @@ The multitenant Organization \(MTO\) People Search is a collaboration feature th
 
 Learn more about [Cross Tenant Synchronization](https://learn.microsoft.com/en-us/entra/identity/multi-tenant-organizations/cross-tenant-synchronization-overview)
 
-![Azure AD Sync.](https://learn.microsoft.com/en-us/microsoft-365/media/mt-people-search/aad-sync.png?view=o365-worldwide)
+![Azure AD Sync.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/multi-tenant-people-search/aad-sync.png?view=o365-worldwide)
 
 > *Fig 1: Microsoft Entra cross tenant synchronization illustration*
 
@@ -15,7 +15,7 @@ Learn more about [Cross Tenant Synchronization](https://learn.microsoft.com/en-u
 
 Megan's user account has been synced from the *Fabrikam* tenant to the target tenant, *Contoso*. Nestor from Contoso would like to search and view Megan's people card in Teams. After Megan's account has been synced, Nestor can search and discover Megan's people card in any of the Microsoft 365 apps.
 
-![Limited people card.](https://learn.microsoft.com/en-us/microsoft-365/media/mt-people-search/limited-people-card.png?view=o365-worldwide)
+![Limited people card.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/multi-tenant-people-search/limited-people-card.png?view=o365-worldwide)
 
 > *Fig 2: User can view a limited people card*
 

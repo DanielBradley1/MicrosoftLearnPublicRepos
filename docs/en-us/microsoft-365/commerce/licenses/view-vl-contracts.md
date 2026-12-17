@@ -128,11 +128,11 @@ The **Contract details** panel displays information about your License ID contra
 
 The tabs on **Contract details** panel contain detailed information for the following areas:
 
-| Tab name | Description |  |
-| --- | --- | --- |
-| Offerings | Lists the types of products and services, including SA, available for purchase under the specific contract. |  |
-| Contacts | A **static** list of the contact information on the agreement document submitted to Microsoft, including which contact was the initial online administrator.  <br>  <br>Contacts named on an agreement do not get an online VL role unless they are assigned one by the online administrator.  <br>  <br>**Important:** Any agreement contact information changes to Primary Contact, Notices Contact, or Bill To Contact submitted after the original agreement is set up are **not reflected** here, and do not result in an online role in admin center being assigned.  <br>  <br>For more information, see [Manage volume licensing user roles](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/manage-user-roles-vl?view=o365-worldwide) to learn how to see which VL users have admin center access, how to add new users, and how to remove permissions for users who no longer need access. |  |
-| Tenants | The list of tenants where online services are activated or if the services need to be activated This only applies to Enterprise, Enterprise Subscription, Campus, Schools, and US Gov \(USG\). |  |
+| Tab name | Description |
+| --- | --- |
+| Offerings | Lists the types of products and services, including SA, available for purchase under the specific contract. |
+| Contacts | A **static** list of the contact information on the agreement document submitted to Microsoft, including which contact was the initial online administrator.  <br>  <br>Contacts named on an agreement do not get an online VL role unless they are assigned one by the online administrator.  <br>  <br>**Important:** Any agreement contact information changes to Primary Contact, Notices Contact, or Bill To Contact submitted after the original agreement is set up are **not reflected** here, and do not result in an online role in admin center being assigned.  <br>  <br>For more information, see [Manage volume licensing user roles](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/manage-user-roles-vl?view=o365-worldwide) to learn how to see which VL users have admin center access, how to add new users, and how to remove permissions for users who no longer need access. |
+| Tenants | The list of tenants where online services are activated or if the services need to be activated This only applies to Enterprise, Enterprise Subscription, Campus, Schools, and US Gov \(USG\). |
 
 ## Find the Licensing Solution Partner for a volume licensing contract
 

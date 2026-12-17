@@ -26,7 +26,7 @@ The primary goal of a more secure password system is password diversity. You wan
 - Maintain a 14-character minimum length requirement. \(Even though Microsoft 365 requires at least eight characters, for stronger security, we recommend a minimum of 14 characters.\)
 - Don't use easy-to-guess passwords like `abcdefg` or `password`
 - Educate users to not reuse their organization passwords for nonwork purposes
-- Enforce registration for [multifactor authentication](https://learn.microsoft.com/en-us/microsoft-365/admin/security-and-compliance/set-up-multi-factor-authentication?view=o365-worldwide)
+- Enforce registration for [multifactor authentication](https://learn.microsoft.com/en-us/microsoft-365/admin/misc/set-up-multi-factor-authentication?view=o365-worldwide)
 - Enable identity protection risk policies
 - Configure password resets paired with an authentication app.
 
@@ -55,7 +55,7 @@ One of the most important messages to get across to users in your organization i
 
 Make sure your users update contact and security information, like an alternate email address, phone number, or a device registered for push notifications, so they can respond to security challenges and be notified of security events. Updated contact and security information helps users verify their identity if they ever forget their password, or if someone else tries to take over their account. It also provides an out of band notification channel for security events such as sign-in attempts or changed passwords.
 
-To learn more, see [Set up multifactor authentication](https://learn.microsoft.com/en-us/microsoft-365/admin/security-and-compliance/set-up-multi-factor-authentication?view=o365-worldwide).
+To learn more, see [Set up multifactor authentication](https://learn.microsoft.com/en-us/microsoft-365/admin/misc/set-up-multi-factor-authentication?view=o365-worldwide).
 
 ### Enable risk based multifactor authentication
 
@@ -63,8 +63,8 @@ Risk-based multifactor authentication ensures that when our system detects suspi
 
 ## Related content
 
-- [Set password expiration policy for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/set-password-expiration-policy?view=o365-worldwide)
-- [Reset passwords](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/reset-passwords?view=o365-worldwide)
-- [Let users reset their own passwords](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/let-users-reset-passwords?view=o365-worldwide)
-- [Resend a user's password - Admin Help](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/reset-passwords?view=o365-worldwide)
+- [Set password expiration policy for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/set-password-expiration-policy)
+- [Reset passwords](https://learn.microsoft.com/en-us/microsoft-365/admin/identity/reset-passwords?view=o365-worldwide)
+- [Let users reset their own passwords](https://learn.microsoft.com/en-us/microsoft-365/admin/identity/let-users-reset-passwords?view=o365-worldwide)
+- [Resend a user's password - Admin Help](https://learn.microsoft.com/en-us/microsoft-365/admin/identity/reset-passwords?view=o365-worldwide)
 - [Small business help & learning](https://go.microsoft.com/fwlink/?linkid=2224585)

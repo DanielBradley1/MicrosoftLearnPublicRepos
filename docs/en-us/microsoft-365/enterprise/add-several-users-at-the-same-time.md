@@ -48,11 +48,11 @@ You can download [this sample spreadsheet](https://www.microsoft.com/download/de
 
 Save the file with a new name, and specify CSV format.
 
-![An image of how to save a file in Excel in CSV format.](https://learn.microsoft.com/en-us/microsoft-365/media/35a86ebe-63ab-4b4d-9a92-e177de33ebae.png?view=o365-worldwide)
+![An image of how to save a file in Excel in CSV format.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/add-several-users-at-the-same-time/35a86ebe-63ab-4b4d-9a92-e177de33ebae.png?view=o365-worldwide)
 
 When you save the file, you'll probably get a prompt that some features in your workbook will be lost if you save the file in CSV format. This is okay. Click **Yes** to continue.
 
-![A picture of the prompt you might get from Excel asking if you really want to save the file as a CSV format.](https://learn.microsoft.com/en-us/microsoft-365/media/51032a81-690c-45ef-bfc5-09ea7f790e98.png?view=o365-worldwide)
+![A picture of the prompt you might get from Excel asking if you really want to save the file as a CSV format.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/add-several-users-at-the-same-time/51032a81-690c-45ef-bfc5-09ea7f790e98.png?view=o365-worldwide)
 
 ### Tips for formatting your spreadsheet
 

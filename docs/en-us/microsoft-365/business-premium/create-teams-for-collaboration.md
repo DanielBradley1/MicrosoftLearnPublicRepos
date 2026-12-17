@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/microsoft-365/business-premium/create-teams-for-collaboration?view=o365-worldwide -->
-<!-- Sitemap-Last-Modified: 2024-05-31 -->
+<!-- Sitemap-Last-Modified: 2026-11-26 -->
 
 # Use Microsoft Teams for collaboration
 
@@ -65,7 +65,7 @@ Learn more about Microsoft Teams at [Microsoft Teams technical documentation](ht
 
 Note
 
-You must be an admin to create an organization-wide team. For more information, see [About admin roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles).
+You must be an admin to create an organization-wide team. For more information, see [About admin roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles).
 
 ## Next step
 

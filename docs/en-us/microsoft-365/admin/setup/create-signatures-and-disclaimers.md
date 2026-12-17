@@ -72,5 +72,5 @@ For information about organization-wide message disclaimers and signatures, incl
 - [Complete training series for small businesses and users who are new to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/business-video/?view=o365-worldwide)
 - [Migrate email and contacts to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/migrate-email-and-contacts-admin?view=o365-worldwide)
 - [User email settings](https://learn.microsoft.com/en-us/microsoft-365/admin/email/office-365-user-email-settings?view=o365-worldwide)
-- [Overview of the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/admin-overview/admin-center-overview?view=o365-worldwide)
+- [Overview of the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin-center/admin-center-overview)
 - [Procedures for mail flow rules in Exchange Server](https://learn.microsoft.com/en-us/exchange/policy-and-compliance/mail-flow-rules/mail-flow-rule-procedures)

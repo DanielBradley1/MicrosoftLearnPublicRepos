@@ -17,9 +17,9 @@ Important
 
 ## Before you begin
 
-- [Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts).
-- If you have a Microsoft Customer Agreement \(MCA\) billing account type, you must be a Billing account owner or contributor, or a Billing profile owner or contributor to do the tasks in this article. For more information about billing account and billing profile roles, see [Understand your Microsoft business billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide) and [Manage your Microsoft business billing profiles](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-billing-profiles?view=o365-worldwide).
-- If you have a Microsoft Online Subscription Agreement \(MOSA\), you must be at least a Billing Administrator to do the tasks in this article. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide).
+- [Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts).
+- If you have a Microsoft Customer Agreement \(MCA\) billing account type, you must be a Billing account owner or contributor, or a Billing profile owner or contributor to do the tasks in this article. For more information about billing account and billing profile roles, see [Understand your Microsoft business billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-billing-accounts?view=o365-worldwide) and [Manage your Microsoft business billing profiles](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-billing-profiles?view=o365-worldwide).
+- If you have a Microsoft Online Subscription Agreement \(MOSA\), you must be at least a Billing Administrator to do the tasks in this article. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/commerce/admin-center/about-admin-roles?view=o365-worldwide).
 - If you have an MCA billing account type and you're a Billing profile owner or contributor, you can use the billing profile backed by a credit or debit card or invoice payment to make purchases or pay bills. If you're a Billing invoice manager, you can only use a billing profile to pay bills. To learn more about billing profiles and roles, see [Manage your Microsoft business billing profiles](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-billing-profiles?view=o365-worldwide).
 
 Note
@@ -31,7 +31,7 @@ Note
 Additional information for SEPA Direct Debit users in Europe:
 
 - SEPA Direct Debit is connected to the specific billing account where it is set up. If you have multiple billing accounts and want to use SEPA Direct Debit, you need to add this payment method separately to each account.
-- If you have an MCA billing account type, you must have the Billing Administrator role to add or manage SEPA Direct Debit payment method. You can learn more about administrative roles in Microsoft 365 Admin Center [here](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide).
+- If you have an MCA billing account type, you must have the Billing Administrator role to add or manage SEPA Direct Debit payment method. You can learn more about administrative roles in Microsoft 365 Admin Center [here](https://learn.microsoft.com/en-us/microsoft-365/commerce/admin-center/about-admin-roles?view=o365-worldwide).
 
 ## View your payment methods
 
@@ -46,7 +46,7 @@ The **Payment methods** page lists the payment methods associated with your acco
 
 The following screenshot shows an example of the **Payment methods** page that includes the first table that contains the payment methods you own, and have added. The second table lists the payment methods associated with a billing profile for the selected billing account.
 
-[![Screenshot of the Payment methods page that shows payment methods and billing profiles for the selected billing account.](https://learn.microsoft.com/en-us/microsoft-365/media/m365-billing-payment-methods.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/m365-billing-payment-methods.png?view=o365-worldwide#lightbox)
+[![Screenshot of the Payment methods page that shows payment methods and billing profiles for the selected billing account.](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/media/manage-payment-methods/m365-billing-payment-methods.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/media/manage-payment-methods/m365-billing-payment-methods.png?view=o365-worldwide#lightbox)
 
 ## Add a payment method
 
@@ -158,7 +158,7 @@ If a payment method is attached to any subscriptions or billing profiles, you mu
 | **My credit or debit card was declined.** | If you pay by credit or debit card, and your card is declined, you receive an email that says Microsoft was unable to process the payment. Double-check that the card details—card number, expiration date, name on the card, and address, including city, state, and ZIP code—appear exactly as they do on the card and your statement. You can update your card information and resubmit the payment.  <br>  <br>Also confirm you have sufficient funds in your account to support the payment.  <br>  <br>For more information, see [What if I have an outstanding balance?](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/pay-for-your-subscription?view=o365-worldwide#what-if-i-have-an-outstanding-balance)  <br>  <br>If you continue to see the "declined" message, contact your bank. It's possible that your card isn't active, or you might have insufficient funds. |
 | **I want to update a credit or debit card number.** | You can't change the card on an existing payment method. If you want to replace a credit or debit card number, [replace it with a different payment method](#replace-a-payment-method), which moves all active subscriptions from the payment method to the new one. |
 | **I only have one credit or debit card on my account and I want to remove it.** | If you only have one payment method, follow the steps in [Delete a payment method](#delete-a-payment-method). |
-| **I can't add my credit or debit card.** | You must use a payment method issued from the same country/region as your tenant. If you have trouble entering your credit or debit card information, first contact your bank/credit or debit card company to see if they have any security measures that may be blocking the addition. If that does not solve the issue, you can [contact support](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support?view=o365-worldwide). |
+| **I can't add my credit or debit card.** | You must use a payment method issued from the same country/region as your tenant. If you have trouble entering your credit or debit card information, first contact your bank/credit or debit card company to see if they have any security measures that may be blocking the addition. If that does not solve the issue, you can [contact support](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support). |
 
 ## Related content
 
@@ -167,6 +167,6 @@ If a payment method is attached to any subscriptions or billing profiles, you mu
 [View your invoice in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/view-your-bill-or-invoice?view=o365-worldwide) \(article\)  
 [Manage your Microsoft business billing profiles](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-billing-profiles?view=o365-worldwide) \(article\)  
 [Change your billing frequency](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/change-payment-frequency?view=o365-worldwide) \(article\)  
-[Upgrade or change to a different Microsoft 365 for business plan](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/upgrade-to-different-plan?view=o365-worldwide) \(article\)  
-[Cancel your subscription in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/cancel-your-subscription?view=o365-worldwide) \(article\)  
-[Get support for Microsoft 365 for business](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support?view=o365-worldwide) \(article\)
+[Upgrade or change to a different Microsoft 365 for business plan](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/upgrade-to-different-plan?view=o365-worldwide) \(article\)  
+[Cancel your subscription in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/cancel-your-subscription?view=o365-worldwide) \(article\)  
+[Get support for Microsoft 365 for business](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support) \(article\)

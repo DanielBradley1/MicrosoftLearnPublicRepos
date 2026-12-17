@@ -11,7 +11,7 @@ You can install Microsoft Entra Connect on an on-premises server, but you can al
 - Azure offers better site availability with less effort.
 - You can reduce the number of on-premises servers in your organization.
 
-This solution requires connectivity between your on-premises network and your Azure virtual network. For more information, see [Connect an on-premises network to a Microsoft Azure virtual network](https://learn.microsoft.com/en-us/microsoft-365/enterprise/connect-an-on-premises-network-to-a-microsoft-azure-virtual-network?view=o365-worldwide).
+This solution requires connectivity between your on-premises network and your Azure virtual network. For more information, see [Connect an on-premises network to a Microsoft Azure virtual network](https://learn.microsoft.com/en-us/microsoft-365/networking/connect-an-on-premises-network-to-a-microsoft-azure-virtual-network?view=o365-worldwide).
 
 Note
 
@@ -21,7 +21,7 @@ This article describes synchronization of a single domain in a single forest. Mi
 
 The following diagram shows Microsoft Entra Connect running on a virtual machine in Azure \(the directory sync server\) that synchronizes an on-premises AD DS forest to a Microsoft 365 subscription.
 
-![Microsoft Entra Connect tool on a virtual machine in Azure synchronizing on-premises accounts to the Microsoft Entra tenant of a Microsoft 365 subscription with traffic flow.](https://learn.microsoft.com/en-us/microsoft-365/media/cp-dirsyncoverview.png?view=o365-worldwide)
+![Microsoft Entra Connect tool on a virtual machine in Azure synchronizing on-premises accounts to the Microsoft Entra tenant of a Microsoft 365 subscription with traffic flow.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/deploy-microsoft-365-directory-synchronization-dirsync-in-microsoft-azure/cp-dirsyncoverview.png?view=o365-worldwide)
 
 In the diagram, there are two networks connected by a site-to-site VPN or ExpressRoute connection. There's an on-premises network where AD DS domain controllers are located, and there's an Azure virtual network with a directory sync server, which is a virtual machine running [Microsoft Entra Connect](https://www.microsoft.com/download/details.aspx?id=47594). There are two main traffic flows originating from the directory sync server:
 
@@ -34,7 +34,7 @@ This solution describes synchronization of a single Active Directory domain, in 
 
 There are two major steps when you deploy this solution:
 
-1. Create an Azure virtual network and establish a site-to-site VPN connection to your on-premises network. For more information, see [Connect an on-premises network to a Microsoft Azure virtual network](https://learn.microsoft.com/en-us/microsoft-365/enterprise/connect-an-on-premises-network-to-a-microsoft-azure-virtual-network?view=o365-worldwide).
+1. Create an Azure virtual network and establish a site-to-site VPN connection to your on-premises network. For more information, see [Connect an on-premises network to a Microsoft Azure virtual network](https://learn.microsoft.com/en-us/microsoft-365/networking/connect-an-on-premises-network-to-a-microsoft-azure-virtual-network?view=o365-worldwide).
 2. Install [Microsoft Entra Connect](https://www.microsoft.com/download/details.aspx?id=47594) on a domain-joined virtual machine in Azure, and then synchronize the on-premises AD DS to Microsoft 365. This involves:
 
    - Creating an Azure Virtual Machine to run Microsoft Entra Connect.
@@ -98,7 +98,7 @@ To create and configure the Azure virtual network, see [Tutorial: Create and man
 
 This is your resulting configuration.
 
-![Phase 1 of the directory sync server for Microsoft 365 hosted in Azure.](https://learn.microsoft.com/en-us/microsoft-365/media/aab6a9a4-eb78-4d85-9b96-711e6de420d7.png?view=o365-worldwide)
+![Phase 1 of the directory sync server for Microsoft 365 hosted in Azure.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/deploy-microsoft-365-directory-synchronization-dirsync-in-microsoft-azure/aab6a9a4-eb78-4d85-9b96-711e6de420d7.png?view=o365-worldwide)
 
 This figure shows an on-premises network connected to an Azure virtual network through a site-to-site VPN or ExpressRoute connection.
 
@@ -118,7 +118,7 @@ For Microsoft Entra Connect to gain access to Internet resources, you must confi
 
 This is your resulting configuration.
 
-![Phase 2 of the directory sync server for Microsoft 365 hosted in Azure.](https://learn.microsoft.com/en-us/microsoft-365/media/9d8c9349-a207-4828-9b2b-826fe9c06af3.png?view=o365-worldwide)
+![Phase 2 of the directory sync server for Microsoft 365 hosted in Azure.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/deploy-microsoft-365-directory-synchronization-dirsync-in-microsoft-azure/9d8c9349-a207-4828-9b2b-826fe9c06af3.png?view=o365-worldwide)
 
 This figure shows the directory sync server virtual machine in the cross-premises Azure virtual network.
 
@@ -135,7 +135,7 @@ Setup creates the **AAD\_xxxxxxxxxxxx** account in the Local Users organizationa
 
 This is your resulting configuration.
 
-![Phase 3 of the directory sync server for Microsoft 365 hosted in Azure.](https://learn.microsoft.com/en-us/microsoft-365/media/3f692b62-b77c-4877-abee-83c7edffa922.png?view=o365-worldwide)
+![Phase 3 of the directory sync server for Microsoft 365 hosted in Azure.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/deploy-microsoft-365-directory-synchronization-dirsync-in-microsoft-azure/3f692b62-b77c-4877-abee-83c7edffa922.png?view=o365-worldwide)
 
 This figure shows the directory sync server with Microsoft Entra Connect in the cross-premises Azure virtual network.
 
@@ -155,7 +155,7 @@ Microsoft Entra Connect adds accounts to your Microsoft 365 subscription from th
 
 [Microsoft 365 solution and architecture center](https://learn.microsoft.com/en-us/previous-versions/microsoft-365/solutions/)
 
-[Connect an on-premises network to a Microsoft Azure virtual network](https://learn.microsoft.com/en-us/microsoft-365/enterprise/connect-an-on-premises-network-to-a-microsoft-azure-virtual-network?view=o365-worldwide)
+[Connect an on-premises network to a Microsoft Azure virtual network](https://learn.microsoft.com/en-us/microsoft-365/networking/connect-an-on-premises-network-to-a-microsoft-azure-virtual-network?view=o365-worldwide)
 
 [Download Microsoft Entra Connect](https://www.microsoft.com/download/details.aspx?id=47594)
 

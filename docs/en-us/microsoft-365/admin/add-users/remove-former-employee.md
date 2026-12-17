@@ -20,7 +20,7 @@ To complete the steps in this series, you use these Microsoft 365 capabilities a
 
 ## Solution: Remove a former employee
 
-![Screenshot: Steps for removing a former employee from your organization.](https://learn.microsoft.com/en-us/microsoft-365/media/delete-user-account.png?view=o365-worldwide)
+![Screenshot: Steps for removing a former employee from your organization.](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/media/remove-former-employee/delete-user-account.png?view=o365-worldwide)
 
 | Step | Why do this step |
 | --- | --- |
@@ -49,6 +49,6 @@ If you're using Microsoft Entra ID, see the [Remove-MgUser](https://learn.micros
 ## Related content
 
 - [Restore a user](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/restore-user?view=o365-worldwide)
-- [Assign or unassign licenses for users in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users?view=o365-worldwide)
+- [Assign or unassign licenses for users in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users)
 - [Remove-CalendarEvents](https://learn.microsoft.com/en-us/powershell/module/exchangepowershell/remove-calendarevents)
 - [Microsoft 365 small business help](https://go.microsoft.com/fwlink/?linkid=2197659) \(on YouTube\)

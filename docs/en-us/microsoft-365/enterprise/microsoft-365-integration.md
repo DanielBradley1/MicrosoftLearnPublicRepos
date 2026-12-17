@@ -22,27 +22,27 @@ You can also use the Microsoft Entra advisors for customized setup guidance in t
 
 ## Before you begin
 
-Before you integrate Microsoft 365 and an on-premises environment, you also need to do [network planning and performance tuning](https://learn.microsoft.com/en-us/microsoft-365/enterprise/network-planning-and-performance?view=o365-worldwide). You want to understand the available [identity models](https://learn.microsoft.com/en-us/microsoft-365/enterprise/deploy-identity-solution-identity-model?view=o365-worldwide).
+Before you integrate Microsoft 365 and an on-premises environment, you also need to do [network planning and performance tuning](https://learn.microsoft.com/en-us/microsoft-365/networking/network-planning-and-performance?view=o365-worldwide). You want to understand the available [identity models](https://learn.microsoft.com/en-us/microsoft-365/identity/deploy-identity-solution-identity-model?view=o365-worldwide).
 
-See [manage Microsoft 365 accounts](https://learn.microsoft.com/en-us/microsoft-365/enterprise/manage-microsoft-365-accounts?view=o365-worldwide) for a list of tools you can use to manage Microsoft 365 user accounts.
+See [manage Microsoft 365 accounts](https://learn.microsoft.com/en-us/microsoft-365/identity/manage-microsoft-365-accounts?view=o365-worldwide) for a list of tools you can use to manage Microsoft 365 user accounts.
 
 ## Integrate Microsoft 365 with AD DS
 
-If you have existing user accounts in AD DS, you don't want to re-create all of those accounts in Microsoft 365 and risk introducing differences or errors between the environments. Directory synchronization helps you mirror those accounts between your on-premises and online environments. With directory synchronization, your users don't have to remember new information for each environment, and you don't have to create or update accounts twice. You need to [prepare your on-premises directory](https://learn.microsoft.com/en-us/microsoft-365/enterprise/prepare-for-directory-synchronization?view=o365-worldwide) for directory synchronization.
+If you have existing user accounts in AD DS, you don't want to re-create all of those accounts in Microsoft 365 and risk introducing differences or errors between the environments. Directory synchronization helps you mirror those accounts between your on-premises and online environments. With directory synchronization, your users don't have to remember new information for each environment, and you don't have to create or update accounts twice. You need to [prepare your on-premises directory](https://learn.microsoft.com/en-us/microsoft-365/identity/prepare-for-directory-synchronization?view=o365-worldwide) for directory synchronization.
 
-![Use directory synchronization to keep on-premises and online user account information synchronized.](https://learn.microsoft.com/en-us/microsoft-365/media/microsoft-365-integration/directory-synchronization.png?view=o365-worldwide)
+![Use directory synchronization to keep on-premises and online user account information synchronized.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/microsoft-365-integration/directory-synchronization.png?view=o365-worldwide)
 
 If you want users to be able to sign in to Microsoft 365 with their on-premises credentials, you can also configure SSO. With SSO, Microsoft 365 is configured to trust the on-premises environment for user authentication.
 
-![With single sign-on, the same account is available in both the on-premises and online environments.](https://learn.microsoft.com/en-us/microsoft-365/media/microsoft-365-integration/single-sign-on.png?view=o365-worldwide)
+![With single sign-on, the same account is available in both the on-premises and online environments.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/microsoft-365-integration/single-sign-on.png?view=o365-worldwide)
 
 ### Directory synchronization with or without password hash synchronization or pass-through authentication \(PTA\)
 
 A user signs in to their on-premises environment with their user account \(domain\\username\). When they go to Microsoft 365, they must sign in again with their work or school account \(user@domain.com\). The user name is the same in both environments. When you add PHS or PTA, the user has the same password for both environments. The user has to provide those credentials again when logging on to Microsoft 365. Directory synchronization with PHS is the most commonly used directory synchronization.
 
-To set up directory synchronization, use Microsoft Entra Connect. For instructions, see [Set up directory synchronization for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/enterprise/set-up-directory-synchronization?view=o365-worldwide) and [Microsoft Entra Connect with express settings](https://learn.microsoft.com/en-us/azure/active-directory/hybrid/how-to-connect-install-express).
+To set up directory synchronization, use Microsoft Entra Connect. For instructions, see [Set up directory synchronization for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/identity/set-up-directory-synchronization?view=o365-worldwide) and [Microsoft Entra Connect with express settings](https://learn.microsoft.com/en-us/azure/active-directory/hybrid/how-to-connect-install-express).
 
-Learn more about [preparing for directory synchronization to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/enterprise/prepare-for-directory-synchronization?view=o365-worldwide).
+Learn more about [preparing for directory synchronization to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/identity/prepare-for-directory-synchronization?view=o365-worldwide).
 
 ### Directory synchronization with SSO
 

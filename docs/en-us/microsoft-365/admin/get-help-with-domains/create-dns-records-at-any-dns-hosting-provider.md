@@ -13,7 +13,7 @@ If you don't add a custom domain to Microsoft 365, your organization can instead
 
 If you want to change the email domain of existing user accounts, follow the steps described in [Change your email address to use your custom domain using the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/email/change-email-address#change-your-email-address-to-use-your-custom-domain-using-the-microsoft-365-admin-center).
 
-For more information on domains, see [Domains FAQ](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/domains-faq?view=o365-worldwide).
+For more information on domains, see [Domains FAQ](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/domains-faq?view=o365-worldwide).
 
 ## Registrars and Domain Connect
 
@@ -28,21 +28,21 @@ To find your registrar, see [Find your domain registrar](https://learn.microsoft
 
 For instructions on how to manually add DNS records at specific registrars, see the following articles:
 
-- [Connect your DNS records at IONOS to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/create-dns-records-at-ionos-com?view=o365-worldwide).
-- [Connect your DNS records at 123-reg.co.uk to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/create-dns-records-at-123-reg-co-uk?view=o365-worldwide).
-- [Connect your DNS records at Amazon Web Services \(AWS\) to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/create-dns-records-at-aws?view=o365-worldwide).
-- [Connect your DNS records at Cloudflare to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/create-dns-records-at-cloudflare?view=o365-worldwide).
-- [Connect your DNS records at GoDaddy to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/create-dns-records-at-godaddy?view=o365-worldwide).
-- [Connect your DNS records at Namecheap to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/create-dns-records-at-namecheap?view=o365-worldwide).
-- [Connect your DNS records at Network Solutions to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/create-dns-records-at-network-solutions?view=o365-worldwide).
-- [Connect your DNS records at OVH to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/create-dns-records-at-ovh?view=o365-worldwide).
-- [Connect your DNS records at web.com to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/create-dns-records-at-web-com?view=o365-worldwide).
-- [Connect your DNS records at Wix to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/create-dns-records-at-wix?view=o365-worldwide).
-- [Create DNS records for Microsoft using Windows-based DNS](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/create-dns-records-using-windows-based-dns?view=o365-worldwide).
+- [Connect your DNS records at IONOS to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/create-dns-records-at-ionos-com?view=o365-worldwide).
+- [Connect your DNS records at 123-reg.co.uk to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/create-dns-records-at-123-reg-co-uk?view=o365-worldwide).
+- [Connect your DNS records at Amazon Web Services \(AWS\) to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/create-dns-records-at-aws?view=o365-worldwide).
+- [Connect your DNS records at Cloudflare to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/create-dns-records-at-cloudflare?view=o365-worldwide).
+- [Connect your DNS records at GoDaddy to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/create-dns-records-at-godaddy?view=o365-worldwide).
+- [Connect your DNS records at Namecheap to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/create-dns-records-at-namecheap?view=o365-worldwide).
+- [Connect your DNS records at Network Solutions to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/create-dns-records-at-network-solutions?view=o365-worldwide).
+- [Connect your DNS records at OVH to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/create-dns-records-at-ovh?view=o365-worldwide).
+- [Connect your DNS records at web.com to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/create-dns-records-at-web-com?view=o365-worldwide).
+- [Connect your DNS records at Wix to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/create-dns-records-at-wix?view=o365-worldwide).
+- [Create DNS records for Microsoft using Windows-based DNS](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/create-dns-records-using-windows-based-dns?view=o365-worldwide).
 
 ## Step 1: Add a domain and verify domain ownership
 
-First, add a custom domain to Microsoft 365 and verify domain ownership. For detailed instructions on how to add a custom domain to Microsoft 365, see [Add a domain to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/add-domain?view=o365-worldwide#add-a-domain).
+First, add a custom domain to Microsoft 365 and verify domain ownership. For detailed instructions on how to add a custom domain to Microsoft 365, see [Add a domain to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/add-domain?view=o365-worldwide#add-a-domain).
 
 ## Step 2: Connect to Microsoft services by adding DNS records
 
@@ -419,8 +419,8 @@ To learn about your options for contacting support, see [Get support for Microso
 ## Related content
 
 - [Help and learning for small business](https://go.microsoft.com/fwlink/?linkid=2224585).
-- [Domains FAQ](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/domains-faq).
-- [Add a domain to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/add-domain?view=o365-worldwide).
+- [Domains FAQ](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/domains-faq?view=o365-worldwide).
+- [Add a domain to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/add-domain?view=o365-worldwide).
 - [Change nameservers to set up Microsoft 365 with any domain registrar](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/create-dns-records-at-any-dns-hosting-provider?view=o365-worldwide).
 - [Find and fix issues after adding your domain or DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/find-and-fix-issues?view=o365-worldwide) \(article\).
 - [Manage domains](https://learn.microsoft.com/en-us/admin) \(link page\).

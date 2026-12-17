@@ -744,7 +744,7 @@ The following example is an overview where links are automatically rewritten by 
 
 The following diagram illustrates the workflow when SharePoint receives a request for a page containing assets from a public origin.
 
-![Workflow diagram: Retrieving Office 365 CDN assets from a public origin.](https://learn.microsoft.com/en-us/microsoft-365/media/o365-cdn/o365-cdn-public-steps-transparent.png?view=o365-worldwide)
+![Workflow diagram: Retrieving Office 365 CDN assets from a public origin.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/use-microsoft-365-cdn-with-spo/o365-cdn-public-steps-transparent.png?view=o365-worldwide)
 
 Tip
 

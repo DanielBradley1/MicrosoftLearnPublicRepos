@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/microsoft-365/enterprise/introduction-to-performance-tuning-for-sharepoint-online?view=o365-worldwide -->
-<!-- Sitemap-Last-Modified: 2024-05-17 -->
+<!-- Sitemap-Last-Modified: 2026-11-27 -->
 
 # Introduction to performance tuning for SharePoint
 
@@ -88,7 +88,7 @@ Regardless of which version of SharePoint \(and which network\) you're using, th
 - Many files
 - Large physical distance to the server
 
-One feature that you can use in SharePoint in Microsoft 365 is the Microsoft 365 CDN \(Content Delivery Network\). A CDN is basically a distributed collection of servers deployed across multiple datacenters. With a CDN, content on pages can be hosted on a server close to the client even if the client is far away from the originating SharePoint server. Microsoft will be using this feature more in the future to store local instances of pages that can't be customized, for example, the SharePoint admin home page. For more information about CDNs, see [Content delivery networks](https://learn.microsoft.com/en-us/microsoft-365/enterprise/content-delivery-networks?view=o365-worldwide).
+One feature that you can use in SharePoint in Microsoft 365 is the Microsoft 365 CDN \(Content Delivery Network\). A CDN is basically a distributed collection of servers deployed across multiple datacenters. With a CDN, content on pages can be hosted on a server close to the client even if the client is far away from the originating SharePoint server. Microsoft will be using this feature more in the future to store local instances of pages that can't be customized, for example, the SharePoint admin home page. For more information about CDNs, see [Content delivery networks](https://learn.microsoft.com/en-us/microsoft-365/networking/content-delivery-networks).
 
 Something that you need to be aware of but have no control over is the connection speed of your ISP. A simple speed test tool tells you the connection speed.
 
@@ -107,7 +107,7 @@ Check out the following articles for different SharePoint page customization tec
 - [Image optimization for SharePoint](https://learn.microsoft.com/en-us/microsoft-365/enterprise/image-optimization-for-sharepoint-online?view=o365-worldwide)
 - [Delay loading images and JavaScript in SharePoint](https://learn.microsoft.com/en-us/microsoft-365/enterprise/delay-loading-images-and-javascript-in-sharepoint-online?view=o365-worldwide)
 - [Minification and bundling in SharePoint](https://learn.microsoft.com/en-us/microsoft-365/enterprise/minification-and-bundling-in-sharepoint-online?view=o365-worldwide)
-- [Use the Office 365 Content Delivery Network \(CDN\) with SharePoint](https://learn.microsoft.com/en-us/microsoft-365/enterprise/use-microsoft-365-cdn-with-spo?view=o365-worldwide)
+- [Use the Office 365 Content Delivery Network \(CDN\) with SharePoint](https://learn.microsoft.com/en-us/microsoft-365/networking/use-microsoft-365-cdn-with-spo)
 - [Using Content Search Web Part instead of Content Query Web Part to improve performance in SharePoint](https://learn.microsoft.com/en-us/microsoft-365/enterprise/using-content-search-web-part-instead-of-content-query-web-part-to-improve-perfo?view=o365-worldwide)
 - [Capacity planning and load testing SharePoint](https://learn.microsoft.com/en-us/microsoft-365/enterprise/capacity-planning-and-load-testing-sharepoint-online?view=o365-worldwide)
 - [Diagnosing performance issues with SharePoint](https://learn.microsoft.com/en-us/microsoft-365/enterprise/diagnosing-performance-issues-with-sharepoint-online?view=o365-worldwide)

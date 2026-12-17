@@ -27,7 +27,7 @@ This is how Contoso set up their mobile device management infrastructure:
 - Set Intune as the Mobile Device Management \(MDM\) authority, and use Intune on Azure to administer content and manage the devices
 - Created Microsoft Entra groups for devices for enrollment and Intune settings and device-based Conditional Access policies
 
-  For more information, see [Contoso Conditional Access policies](https://learn.microsoft.com/en-us/microsoft-365/enterprise/contoso-identity?view=o365-worldwide#conditional-access-policies-for-zero-trust-identity-and-device-access).
+  For more information, see [Contoso Conditional Access policies](https://learn.microsoft.com/en-us/microsoft-365/identity/contoso-identity?view=o365-worldwide#conditional-access-policies-for-zero-trust-identity-and-device-access).
 - Enabled the Apple device platform to support employees with iPads, iMacs, and iPhones, and corporate-owned iPhones
 - Created Contoso-specific terms and conditions policies, which are seen during the installation of the Company Portal for Contoso on mobile devices
 - For devices that aren't enrolled, implemented a set of Mobile Application Management \(MAM\) policies to require authentication for access to Microsoft 365 services
@@ -46,14 +46,14 @@ Contoso enrolled deployed PCs and company-owned smartphones and tablets by addin
 
 Here is the Contoso mobile device management deployment architecture.
 
-![Contoso mobile device management deployment infrastructure.](https://learn.microsoft.com/en-us/microsoft-365/media/contoso-mdm/contoso-mdm-fig1.png?view=o365-worldwide)
+![Contoso mobile device management deployment infrastructure.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/contoso-mdm/contoso-mdm-fig1.png?view=o365-worldwide)
 
 ## Next step
 
-Learn how Contoso uses the [information protection capabilities](https://learn.microsoft.com/en-us/microsoft-365/enterprise/contoso-info-protect?view=o365-worldwide) of Microsoft 365 for enterprise to classify, identify, and protect crucial digital assets across its organization.
+Learn how Contoso uses the [information protection capabilities](https://learn.microsoft.com/en-us/microsoft-365/enterprise/contoso-info-protect) of Microsoft 365 for enterprise to classify, identify, and protect crucial digital assets across its organization.
 
 ## See also
 
 [Device management for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/enterprise/device-management-roadmap-microsoft-365?view=o365-worldwide)
 
-[Microsoft 365 for enterprise overview](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-overview?view=o365-worldwide)
+[Microsoft 365 for enterprise overview](https://learn.microsoft.com/en-us/microsoft-365/tenant/microsoft-365-overview?view=o365-worldwide)

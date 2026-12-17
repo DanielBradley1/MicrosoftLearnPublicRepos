@@ -99,4 +99,4 @@ To confirm that the group has been successfully purged, run the *Get-MgDirectory
 
 [Allow members to send as or send on behalf of a Microsoft 365 group](https://learn.microsoft.com/en-us/previous-versions/microsoft-365/solutions/allow-members-to-send-as-or-send-on-behalf-of-group)
 
-[Manage Microsoft 365 Groups with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/manage-microsoft-365-groups-with-powershell?view=o365-worldwide)
+[Manage Microsoft 365 Groups with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/manage-microsoft-365-groups-with-powershell)

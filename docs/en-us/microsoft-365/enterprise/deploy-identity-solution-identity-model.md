@@ -32,7 +32,7 @@ A cloud-only identity uses user accounts that exist only in Microsoft Entra ID. 
 
 Here are the basic components of cloud-only identity.
 
-![Basic components of cloud-only identity.](https://learn.microsoft.com/en-us/microsoft-365/media/about-microsoft-365-identity/cloud-only-identity.png?view=o365-worldwide)
+![Basic components of cloud-only identity.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/deploy-identity-solution-identity-model/cloud-only-identity.png?view=o365-worldwide)
 
 Both on-premises and remote \(online\) users use their Microsoft Entra user accounts and passwords to access Microsoft 365 cloud services. Microsoft Entra authenticates user credentials based on its stored user accounts and passwords.
 
@@ -50,7 +50,7 @@ When you implement hybrid identity, your on-premises AD DS is the authoritative 
 
 Here are the components of hybrid identity.
 
-![Components of hybrid identity.](https://learn.microsoft.com/en-us/microsoft-365/media/about-microsoft-365-identity/hybrid-identity.png?view=o365-worldwide)
+![Components of hybrid identity.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/deploy-identity-solution-identity-model/hybrid-identity.png?view=o365-worldwide)
 
 The Microsoft Entra tenant has a copy of the AD DS accounts. In this configuration, both on-premises and remote users accessing Microsoft 365 cloud services authenticate against Microsoft Entra ID.
 
@@ -92,7 +92,7 @@ There are two types of managed authentication:
 
 With PHS, you synchronize your AD DS user accounts with Microsoft 365 and manage your users on-premises. Hashes of user passwords are synchronized from your AD DS to Microsoft Entra ID so that the users have the same password on-premises and in the cloud. This is the simplest way to enable authentication for AD DS identities in Microsoft Entra ID.
 
-![Password hash synchronization \(PHS\).](https://learn.microsoft.com/en-us/microsoft-365/media/plan-for-directory-synchronization/phs-authentication.png?view=o365-worldwide)
+![Password hash synchronization \(PHS\).](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/deploy-identity-solution-identity-model/phs-authentication.png?view=o365-worldwide)
 
 When passwords are changed or reset on-premises, the new password hashes are synchronized to Microsoft Entra ID so that your users can always use the same password for cloud resources and on-premises resources. The user passwords are never sent to Microsoft Entra ID or stored in Microsoft Entra ID in clear text. Some premium features of Microsoft Entra ID, such as Identity Protection, require PHS regardless of which authentication method is selected.
 
@@ -102,7 +102,7 @@ See [choosing the right authentication method](https://learn.microsoft.com/en-us
 
 PTA provides a simple password validation for Microsoft Entra authentication services using a software agent running on one or more on-premises servers to validate the users directly with your AD DS. With PTA, you synchronize AD DS user accounts with Microsoft 365 and manage your users on-premises.
 
-![Pass-through authentication \(PTA\).](https://learn.microsoft.com/en-us/microsoft-365/media/plan-for-directory-synchronization/pta-authentication.png?view=o365-worldwide)
+![Pass-through authentication \(PTA\).](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/deploy-identity-solution-identity-model/pta-authentication.png?view=o365-worldwide)
 
 PTA allows your users to sign in to both on-premises and Microsoft 365 resources and applications using their on-premises account and password. This configuration validates users passwords directly against your on-premises AD DS without storing password hashes in Microsoft Entra ID.
 
@@ -130,6 +130,6 @@ You don't use the Microsoft 365 admin center or PowerShell for Microsoft 365 to 
 
 ## Next step
 
-[![Protect your Microsoft 365 privileged accounts.](https://learn.microsoft.com/en-us/microsoft-365/media/deploy-identity-solution-overview/protect-your-global-administrator-accounts.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/enterprise/protect-your-global-administrator-accounts?view=o365-worldwide)
+![Protect your Microsoft 365 privileged accounts.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/deploy-identity-solution-identity-model/protect-your-global-administrator-accounts.png?view=o365-worldwide)
 
-Continue with [Step 2](https://learn.microsoft.com/en-us/microsoft-365/enterprise/protect-your-global-administrator-accounts?view=o365-worldwide) to secure your global administrator accounts.
+Continue with [Step 2](https://learn.microsoft.com/en-us/microsoft-365/enterprise/protect-your-global-administrator-accounts) to secure your global administrator accounts.

@@ -26,11 +26,11 @@ When DAP is enabled, you have no control over the number of Global Administrator
 
 Note
 
-- If you remove DAP \(Global Administrator role\) from a partner, we recommend that you contact them to discuss future service delivery. For example, you can create a user account with lower privileges and share that account information with your partner. Learn more about [adding users](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/add-users?view=o365-worldwide) and [assigning admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/assign-admin-roles?view=o365-worldwide).
+- If you remove DAP \(Global Administrator role\) from a partner, we recommend that you contact them to discuss future service delivery. For example, you can create a user account with lower privileges and share that account information with your partner. Learn more about [adding users](https://learn.microsoft.com/en-us/microsoft-365/identity/add-users?view=o365-worldwide) and [assigning admin roles](https://learn.microsoft.com/en-us/microsoft-365/identity/assign-admin-roles?view=o365-worldwide).
 - Even with the Global Administrator role removed, the partner can still make purchases on your behalf. We recommend that you contact the partner to ask them to remove that ability in the Partner Center.
 
 ## Related content
 
 - [Manage partner relationships](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-partners?view=o365-worldwide) \(article\)\\
-- [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide) \(article\)\\
+- [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles?view=o365-worldwide) \(article\)\\
 - [Delegated admin privileges in Microsoft Entra ID](https://learn.microsoft.com/en-us/partner-center/customers-revoke-admin-privileges#delegated-admin-privileges-in-azure-ad) \(article\)

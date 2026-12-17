@@ -5,7 +5,7 @@
 
 In the network connectivity space, understanding failure rates is crucial for maintaining consistent connectivity and enhancing user experience. This article aims to explain two significant failure rates: the **Connection Error Rate** and the **WSS Error Rate**. Both metrics are prominently displayed on the new **Connection Blockers** page in Microsoft 365 network connectivity page in the admin center. This is a tenant level summarization of network connection failures experienced by your tenant users when they connect to Microsoft 365 services using Microsoft 365 apps on Windows devices with OneDrive for Business installed, the objective is to keep these failure rates low.
 
-![Microsoft 365 network connectivity connection blockers tool.](https://learn.microsoft.com/en-us/microsoft-365/media/m365-mac-perf/m365-mac-perf-connection-blockers-main.png?view=o365-worldwide)
+![Microsoft 365 network connectivity connection blockers tool.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/office-365-network-mac-perf-connection-blockers/m365-mac-perf-connection-blockers-main.png?view=o365-worldwide)
 
 ## Connection Error Rate
 

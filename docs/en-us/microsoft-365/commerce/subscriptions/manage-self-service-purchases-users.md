@@ -89,4 +89,4 @@ You can view a list of all self-service acquired subscriptions.
 
 For common questions about self-service purchases, see [Self-service purchases FAQ](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/self-service-purchase-faq?view=o365-worldwide).
 
-If you have questions or need help with self-service purchases, [contact support](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support?view=o365-worldwide).
+If you have questions or need help with self-service purchases, [contact support](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support).

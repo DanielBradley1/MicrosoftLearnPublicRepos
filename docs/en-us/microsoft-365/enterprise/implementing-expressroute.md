@@ -114,7 +114,7 @@ Once you understand the services and their associated network traffic flows, you
 
 The following diagram below shows each location where people will be using Microsoft 365 from along with the inbound and outbound routing advertisements to Microsoft 365:
 
-![Screenshot that shows ExpressRoute regional geographic meet-me.](https://learn.microsoft.com/en-us/microsoft-365/media/d866b36b-49bf-416b-af1b-d054e24989d2.png?view=o365-worldwide)
+![Screenshot that shows ExpressRoute regional geographic meet-me.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/implementing-expressroute/d866b36b-49bf-416b-af1b-d054e24989d2.png?view=o365-worldwide)
 
 For outbound traffic, the people access Microsoft 365 in one of three ways:
 
@@ -122,7 +122,7 @@ For outbound traffic, the people access Microsoft 365 in one of three ways:
 2. Through a meet-me location in Hong Kong Special Administrative Region for the people in Hong Kong SAR.
 3. Through the internet in Bangladesh where there are fewer people and no ExpressRoute circuit provisioned.
 
-![Screenshot that shows Outbound connections for regional diagram.](https://learn.microsoft.com/en-us/microsoft-365/media/8319943d-08f0-4781-9ef3-d23de2ad4671.png?view=o365-worldwide)
+![Screenshot that shows Outbound connections for regional diagram.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/implementing-expressroute/8319943d-08f0-4781-9ef3-d23de2ad4671.png?view=o365-worldwide)
 
 Similarly, the inbound network traffic from Microsoft 365 returns in one of three ways:
 
@@ -130,7 +130,7 @@ Similarly, the inbound network traffic from Microsoft 365 returns in one of thre
 2. Through a meet-me location in Hong Kong Special Administrative Region for the people in Hong Kong SAR.
 3. Through the internet in Bangladesh where there are fewer people and no ExpressRoute circuit provisioned.
 
-![Screenshot that shows Inbound connections for regional diagram.](https://learn.microsoft.com/en-us/microsoft-365/media/d6d6160d-bf28-4de3-a787-186c7432b306.png?view=o365-worldwide)
+![Screenshot that shows Inbound connections for regional diagram.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/implementing-expressroute/d6d6160d-bf28-4de3-a787-186c7432b306.png?view=o365-worldwide)
 
 ### Determine the appropriate meet-me location
 
@@ -155,13 +155,13 @@ The first diagram shows an example of a customer with two physical locations in 
 1. Closest proximity to the people in their organization.
 2. Closest in proximity to a Microsoft datacenter where Microsoft 365 is hosted.
 
-![Screenshot that shows ExpressRoute US geographic meet-me.](https://learn.microsoft.com/en-us/microsoft-365/media/5ec38274-b317-4ec1-91c8-90c2a7fd32ca.png?view=o365-worldwide)
+![Screenshot that shows ExpressRoute US geographic meet-me.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/implementing-expressroute/5ec38274-b317-4ec1-91c8-90c2a7fd32ca.png?view=o365-worldwide)
 
 Expanding this concept slightly further, the second diagram shows an example multi-national customer faced with similar information and decision making. This customer has a small office in Bangladesh with only a small team of 10 people focused on growing their footprint in the region. There's a meet-me location in Chennai and a Microsoft datacenter with Microsoft 365 hosted in Chennai so a meet-me location would make sense; however, for 10 people, the expense of the extra circuit is burdensome. As you look at your network, you'll need to determine if the latency involved in sending your network traffic across your network is more effective than spending the capital to acquire another ExpressRoute circuit.
 
 Alternatively, the 10 people in Bangladesh might experience better performance with their network traffic sent over the internet to the Microsoft network than they would routing on their internal network as we showed in the introductory diagrams and reproduced below.
 
-![Screenshot that shows Outbound connections for regional diagram.](https://learn.microsoft.com/en-us/microsoft-365/media/8319943d-08f0-4781-9ef3-d23de2ad4671.png?view=o365-worldwide)
+![Screenshot that shows Outbound connections for regional diagram.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/implementing-expressroute/8319943d-08f0-4781-9ef3-d23de2ad4671.png?view=o365-worldwide)
 
 ## Create your ExpressRoute for Microsoft 365 implementation plan
 
@@ -192,7 +192,7 @@ Add details to your plan about which people will be affected by what type of out
 
 Skype for Business Online also has specific extra network requirements, which are detailed in the article [Media Quality and Network Connectivity Performance in Skype for Business Online](https://support.office.com/article/Media-Quality-and-Network-Connectivity-Performance-in-Skype-for-Business-Online-5fe3e01b-34cf-44e0-b897-b0b2a83f0917).
 
-Read the section [Bandwidth planning for Azure ExpressRoute](#bandwidth-planning-for-azure-expressroute). When performing a bandwidth assessment with your pilot users, you can use our guide [Microsoft 365 performance tuning using baselines and performance history](https://learn.microsoft.com/en-us/microsoft-365/enterprise/performance-tuning-using-baselines-and-history?view=o365-worldwide).
+Read the section [Bandwidth planning for Azure ExpressRoute](#bandwidth-planning-for-azure-expressroute). When performing a bandwidth assessment with your pilot users, you can use our guide [Microsoft 365 performance tuning using baselines and performance history](https://learn.microsoft.com/en-us/microsoft-365/enterprise/performance-tuning-using-baselines-and-history).
 
 #### Plan for high availability requirements
 
@@ -252,7 +252,7 @@ To begin, we'll examine a few different situations associated with the following
 1. While the perimeter network is secure, there's no Source NAT available for incoming requests.
 2. The servers in the New Jersey data center are able to see both internet and ExpressRoute routes.
 
-![Screenshot that shows ExpressRoute connectivity overview.](https://learn.microsoft.com/en-us/microsoft-365/media/8f074af6-ef38-44e8-bc5a-8b4d981fbb20.png?view=o365-worldwide)
+![Screenshot that shows ExpressRoute connectivity overview.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/implementing-expressroute/8f074af6-ef38-44e8-bc5a-8b4d981fbb20.png?view=o365-worldwide)
 
 We also have suggestions on how to fix them.
 
@@ -266,7 +266,7 @@ The following diagram illustrates the asymmetric network path taken when your ne
 - The server on your network routes the return traffic to Microsoft 365 through any available ExpressRoute network connection.
 - The result is an Asymmetric path for that flow to Microsoft 365, resulting in a broken connection.
 
-![Screenshot that shows ExpressRoute Asymmetric routing problem 1.](https://learn.microsoft.com/en-us/microsoft-365/media/9c210c2a-e0ea-4180-8ede-1bf41746ce7a.png?view=o365-worldwide)
+![Screenshot that shows ExpressRoute Asymmetric routing problem 1.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/implementing-expressroute/9c210c2a-e0ea-4180-8ede-1bf41746ce7a.png?view=o365-worldwide)
 
 ##### Solution 1a: Source NAT
 
@@ -275,7 +275,7 @@ Simply adding a source NAT to the inbound request resolves this misconfigured ne
 1. The incoming request continues to enter through the New Jersey data center's perimeter network. This time Source NAT is available.
 2. The response from the server routes back toward the IP associated with the Source NAT instead of the original IP address, resulting in the response returning along the same network path.
 
-![Screenshot that shows ExpressRoute Asymmetric routing solution 1.](https://learn.microsoft.com/en-us/microsoft-365/media/0e87a155-f8de-48ed-92ac-27367b727a82.png?view=o365-worldwide)
+![Screenshot that shows ExpressRoute Asymmetric routing solution 1.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/implementing-expressroute/0e87a155-f8de-48ed-92ac-27367b727a82.png?view=o365-worldwide)
 
 ##### Solution 1b: Route Scoping
 
@@ -284,7 +284,7 @@ Alternatively, you can choose to not allow the ExpressRoute BGP prefixes to be a
 1. The incoming request continues to enter through the New Jersey data center's perimeter network. This time the prefixes advertised from Microsoft over the ExpressRoute circuit aren't available to the New Jersey data center.
 2. The response from the server routes back toward the IP associated with the original IP address over the only route available, resulting in the response returning along the same network path.
 
-![Screenshot that shows ExpressRoute Asymmetric routing solution 2.](https://learn.microsoft.com/en-us/microsoft-365/media/9cb4b2bf-7aa6-487a-bc02-e02af8a979f6.png?view=o365-worldwide)
+![Screenshot that shows ExpressRoute Asymmetric routing solution 2.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/implementing-expressroute/9cb4b2bf-7aa6-487a-bc02-e02af8a979f6.png?view=o365-worldwide)
 
 #### Problem 2: Cloud to on-premises connection over ExpressRoute
 
@@ -296,7 +296,7 @@ The following diagram illustrates the asymmetric network path taken when your ne
 - The computer on your network routes the return traffic to Microsoft 365 through any available ExpressRoute network connection.
 - The result is an Asymmetric connection to Microsoft 365.
 
-![Screenshot that shows ExpressRoute Asymmetric routing problem 2.](https://learn.microsoft.com/en-us/microsoft-365/media/f6fd155b-bbb7-472a-846e-039a99f09913.png?view=o365-worldwide)
+![Screenshot that shows ExpressRoute Asymmetric routing problem 2.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/implementing-expressroute/f6fd155b-bbb7-472a-846e-039a99f09913.png?view=o365-worldwide)
 
 ##### Solution 2: Source NAT
 
@@ -305,7 +305,7 @@ Simply adding a source NAT to the inbound request resolves this misconfigured ne
 1. The incoming request continues to enter through the New York data center's perimeter network. This time Source NAT is available.
 2. The response from the server routes back toward the IP associated with the Source NAT instead of the original IP address, resulting in the response returning along the same network path.
 
-![Screenshot that shows ExpressRoute Asymmetric routing solution 3.](https://learn.microsoft.com/en-us/microsoft-365/media/a5d2b90d-a3ec-4047-afbf-6e6e99f376a7.png?view=o365-worldwide)
+![Screenshot that shows ExpressRoute Asymmetric routing solution 3.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/implementing-expressroute/a5d2b90d-a3ec-4047-afbf-6e6e99f376a7.png?view=o365-worldwide)
 
 ### Paper verify that the network design has path symmetry
 
@@ -317,7 +317,7 @@ It helps to do this paper walk-through of routes with a second person. Explain t
 
 ### Design Client Connectivity Configuration
 
-![Screenshot that shows using PAC files with ExpressRoute.](https://learn.microsoft.com/en-us/microsoft-365/media/7cfa6482-dbae-416a-ae6f-a45e5f4de23b.png?view=o365-worldwide)
+![Screenshot that shows using PAC files with ExpressRoute.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/implementing-expressroute/7cfa6482-dbae-416a-ae6f-a45e5f4de23b.png?view=o365-worldwide)
 
 If you're using a proxy server for internet bound traffic, then you need to adjust any PAC or client configuration files to ensure client computers on your network are correctly configured to send the ExpressRoute traffic you desire to Microsoft 365 without transiting your proxy server, and the remaining traffic, including some Microsoft 365 traffic, is sent to the relevant proxy. Read our guide on [managing Microsoft 365 endpoints](https://learn.microsoft.com/en-us/microsoft-365/enterprise/managing-office-365-endpoints?view=o365-worldwide), for example, PAC files.
 
@@ -577,7 +577,7 @@ Identify which inbound or outbound services failed during testing. Get specifica
 
 Run PSPing with a network trace to each customer endpoint and evaluate source and destination IP addresses to validate that they are as expected. Run telnet to any mail host that you expose on port 25 and verify that SNAT is hiding the original source IP address if this is expected.
 
-Keep in mind that while deploying Microsoft 365 with an ExpressRoute connection you'll need to ensure both the network configuration for ExpressRoute is optimally designed and you've also optimized the other components on your network such as client computers. In addition to using this planning guide to troubleshoot the steps you may have missed, we also have written a [Performance troubleshooting plan for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/enterprise/performance-troubleshooting-plan?view=o365-worldwide).
+Keep in mind that while deploying Microsoft 365 with an ExpressRoute connection you'll need to ensure both the network configuration for ExpressRoute is optimally designed and you've also optimized the other components on your network such as client computers. In addition to using this planning guide to troubleshoot the steps you may have missed, we also have written a [Performance troubleshooting plan for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/enterprise/performance-troubleshooting-plan).
 
 ## Related content
 
@@ -587,7 +587,7 @@ Keep in mind that while deploying Microsoft 365 with an ExpressRoute connection 
 - [Optimizing your network for Skype for Business Online](https://support.office.com/article/b363bdca-b00d-4150-96c3-ec7eab5a8a43)
 - [ExpressRoute and QoS in Skype for Business Online](https://support.office.com/article/20c654da-30ee-4e4f-a764-8b7d8844431d)
 - [Call flow using ExpressRoute](https://support.office.com/article/413acb29-ad83-4393-9402-51d88e7561ab)
-- [Microsoft 365 performance tuning using baselines and performance history](https://learn.microsoft.com/en-us/microsoft-365/enterprise/performance-tuning-using-baselines-and-history?view=o365-worldwide)
-- [Performance troubleshooting plan for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/enterprise/performance-troubleshooting-plan?view=o365-worldwide)
+- [Microsoft 365 performance tuning using baselines and performance history](https://learn.microsoft.com/en-us/microsoft-365/enterprise/performance-tuning-using-baselines-and-history)
+- [Performance troubleshooting plan for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/enterprise/performance-troubleshooting-plan)
 - [Microsoft 365 URLs and IP address ranges](https://learn.microsoft.com/en-us/microsoft-365/enterprise/urls-and-ip-address-ranges?view=o365-worldwide)
 - [Microsoft 365 network and performance tuning](https://learn.microsoft.com/en-us/microsoft-365/enterprise/network-planning-and-performance?view=o365-worldwide)

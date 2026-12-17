@@ -301,7 +301,7 @@ This example creates a new user account for Elizabeth Brunner with the following
 - License: `contoso:ENTERPRISEPREMIUM` \(E5\)
 - Location: Australia \(AU\)
 
-First, [connect to your Microsoft 365 tenant](https://learn.microsoft.com/en-us/microsoft-365/enterprise/connect-to-microsoft-365-powershell?view=o365-worldwide) using Microsoft Graph Powershell.
+First, [connect to your Microsoft 365 tenant](https://learn.microsoft.com/en-us/microsoft-365/powershell/connect-to-microsoft-365-powershell?view=o365-worldwide) using Microsoft Graph Powershell.
 
 After you connect, use the following syntax to create an individual account:
 
@@ -324,7 +324,7 @@ $EmsSku = Get-MgSubscribedSku -All | Where SkuPartNumber -eq 'ENTERPRISEPREMIUM'
 Set-MgUserLicense -UserId $user.Id -AddLicenses @{SkuId = $EmsSku.SkuId} -RemoveLicenses @()
 ```
 
-For more information about creating new user accounts and finding LicenseAssignment values in Azure AD PowerShell, see [Create user accounts with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/create-user-accounts-with-microsoft-365-powershell?view=o365-worldwide) and [View licenses and services with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/view-licenses-and-services-with-microsoft-365-powershell?view=o365-worldwide).
+For more information about creating new user accounts and finding LicenseAssignment values in Azure AD PowerShell, see [Create user accounts with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/identity/create-user-accounts-with-microsoft-365-powershell?view=o365-worldwide) and [View licenses and services with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/identity/view-licenses-and-services-with-microsoft-365-powershell?view=o365-worldwide).
 
 Note
 

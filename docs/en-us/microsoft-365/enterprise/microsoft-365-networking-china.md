@@ -21,7 +21,7 @@ For enterprises with global Microsoft 365 tenants and a corporate presence in Ch
 
 China ISPs have regulated offshore connections to the global public Internet that go through perimeter devices that are prone to high-levels of cross-border network congestion. This congestion creates packet loss and latency for all Internet traffic going into and out of China.
 
-![Screenshot that shows Microsoft 365 traffic - unoptimized.](https://learn.microsoft.com/en-us/microsoft-365/media/o365-networking/china-o365-unoptimized.png?view=o365-worldwide)
+![Screenshot that shows Microsoft 365 traffic - unoptimized.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/microsoft-365-networking-china/china-o365-unoptimized.png?view=o365-worldwide)
 
 Packet loss and latency are detrimental to the performance of network services, especially services that require large data exchanges \(such as large file transfers\) or requiring near real-time performance \(audio and video applications\).
 
@@ -44,7 +44,7 @@ As a first step, it's crucial that you follow our benchmark network guidance at 
 
 For information about how to selectively route Microsoft 365 traffic, see [Managing Microsoft 365 endpoints](https://learn.microsoft.com/en-us/microsoft-365/enterprise/managing-office-365-endpoints?view=o365-worldwide). For a list of all worldwide Microsoft 365 URLs and IP addresses, see [Microsoft 365 URLs and IP address ranges](https://learn.microsoft.com/en-us/microsoft-365/enterprise/urls-and-ip-address-ranges?view=o365-worldwide).
 
-![Screenshot that shows Microsoft 365 traffic - optimized.](https://learn.microsoft.com/en-us/microsoft-365/media/o365-networking/china-o365-optimized.png?view=o365-worldwide)
+![Screenshot that shows Microsoft 365 traffic - optimized.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/microsoft-365-networking-china/china-o365-optimized.png?view=o365-worldwide)
 
 ## User best practices
 
@@ -78,7 +78,7 @@ You need to consider how to leverage these network improvements, given that the 
 
 Sending Teams real-time media audio and video traffic over the public internet, which uses the higher quality connectivity, can result in considerable cost savings, because it's free versus paying to send that traffic over a private network. There might be similar additional benefits if users are also using SDWAN or VPN clients. Some organizations might also prefer to have more of their data traverse public internet connections as a general practice.
 
-The same options could apply to SDWAN or VPN configurations. For example, a user is using an SDWAN or VPN to route Microsoft 365 traffic to the corporate network and then leveraging the private extension of that network to avoid cross-border congestion. The user's SDWAN or VPN can now be configured to exclude Teams meeting and calling real-time traffic from the VPN routing. This VPN configuration is referred to as split tunneling. See [VPN split tunneling for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-vpn-implement-split-tunnel) for more information.
+The same options could apply to SDWAN or VPN configurations. For example, a user is using an SDWAN or VPN to route Microsoft 365 traffic to the corporate network and then leveraging the private extension of that network to avoid cross-border congestion. The user's SDWAN or VPN can now be configured to exclude Teams meeting and calling real-time traffic from the VPN routing. This VPN configuration is referred to as split tunneling. See [VPN split tunneling for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-vpn-implement-split-tunnel?view=o365-worldwide) for more information.
 
 You can also continue to use your SDWAN or VPN for all Microsoft 365 traffic, including for Microsoft Teams real-time traffic. Microsoft has no recommendations on the use of SDWAN or VPN solutions.
 

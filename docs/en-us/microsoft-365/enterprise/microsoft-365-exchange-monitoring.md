@@ -22,7 +22,7 @@ Exchange Online monitoring supports the following organization-level scenarios:
 
   Active user count is measured by a single activity, for example, when a user reads an email. It only accounts for the last 30 minutes of activity.
 
-- **App connectivity**: Estimated connectivity is based on the percentage of successful, synthetic connections between your organization's devices and Exchange Online, and might include issues outside of Microsoft's control. To learn more, see [Microsoft 365 Connectivity Optics](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-connectivity-optics?view=o365-worldwide).
+- **App connectivity**: Estimated connectivity is based on the percentage of successful, synthetic connections between your organization's devices and Exchange Online, and might include issues outside of Microsoft's control. To learn more, see [Microsoft 365 Connectivity Optics](https://learn.microsoft.com/en-us/microsoft-365/networking/microsoft-365-connectivity-optics).
 - **Basic Authentication and Modern Authentication**: The number of users successfully validated in the Exchange Online service.
 - **Mail flow**: The number of messages successfully delivered to a mailbox without any delay after the message reached the Microsoft 365 network.
 - **Open Outlook for the Web**: The number of users successfully signed in and started Outlook on the web.

@@ -27,7 +27,7 @@ The *Data Location Card* displays:
 | **License Count** | Number of active *ADR* licenses assigned to the *Tenant* |
 | **License Expiration** | Expiration date of *ADR* licenses assigned to the *Tenant* |
 
-![Screenshot of Data Location Card showing ADR license information.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/data-residency/m365-dlc-adr-license-information-0725.png?view=o365-worldwide)
+![Screenshot of Data Location Card showing ADR license information.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/m365-dr-adr-license-management/m365-dlc-adr-license-information-0725.png?view=o365-worldwide)
 
 Note
 
@@ -97,7 +97,7 @@ If a *Tenant* falls below the required number of *ADR* licenses, a warning notif
 
 A link to Marketplace is provided within the message to assist with procurement of *ADR* licenses.
 
-![Screenshot of Data Location Card showing insufficient ADR seat coverage warning.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/data-residency/m365-dlc-adr-insufficient-seat-coverage-cropped-0725.png?view=o365-worldwide)
+![Screenshot of Data Location Card showing insufficient ADR seat coverage warning.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/m365-dr-adr-license-management/m365-dlc-adr-insufficient-seat-coverage-cropped-0725.png?view=o365-worldwide)
 
 If this warning appears:
 
@@ -119,7 +119,7 @@ A warning appears:
 
 A link to Marketplace is provided within the message to assist with procurement of *ADR* licenses.
 
-![Screenshot of Data Location Card showing ADR licenses expiring warning.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/data-residency/m365-dlc-adr-licenses-expiring-cropped-0725.png?view=o365-worldwide)
+![Screenshot of Data Location Card showing ADR licenses expiring warning.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/m365-dr-adr-license-management/m365-dlc-adr-licenses-expiring-cropped-0725.png?view=o365-worldwide)
 
 ### On expiration date
 
@@ -129,7 +129,7 @@ A message appears:
 
 A link to Marketplace is provided within the message to assist with procurement of *ADR* licenses.
 
-![Screenshot of Data Location Card showing ADR licenses expired message.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/data-residency/m365-dlc-adr-licenses-expired-cropped-0725.png?view=o365-worldwide)
+![Screenshot of Data Location Card showing ADR licenses expired message.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/m365-dr-adr-license-management/m365-dlc-adr-licenses-expired-cropped-0725.png?view=o365-worldwide)
 
 ## Grace period
 

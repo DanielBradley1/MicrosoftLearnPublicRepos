@@ -3,7 +3,7 @@
 
 # Connect your DNS records at IONOS to Microsoft 365
 
-**[Check the Domains FAQ](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/domains-faq?view=o365-worldwide)** if you don't find what you're looking for.
+**[Check the Domains FAQ](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/domains-faq?view=o365-worldwide)** if you don't find what you're looking for.
 
 If IONOS is your DNS hosting provider, follow the steps in this article to verify your domain and set up DNS records for email, Microsoft Teams Online, and so on.
 
@@ -33,15 +33,15 @@ Follow these steps to automatically verify and set up your IONOS domain with Mic
 
 1. In the Microsoft 365 admin center, select **Settings** > [**Domains**](https://go.microsoft.com/fwlink/p/?linkid=834818), and select the domain you want to set up.
 
-   ![Select your domain in Microsoft 365.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-ionos/ionos-domainconnects-1.png?view=o365-worldwide)
+   ![Select your domain in Microsoft 365.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ionos-com/ionos-domainconnects-1.png?view=o365-worldwide)
 2. Select the three dots \(more actions\) > choose **Start setup**.
 
-   ![Select Start setup.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-ionos/ionos-domainconnects-2.png?view=o365-worldwide)
+   ![Select Start setup.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ionos-com/ionos-domainconnects-2.png?view=o365-worldwide)
 3. On the How do you want to connect your domain? page, select **Continue**.
 4. On the Add DNS records page, select **Add DNS records**.
 5. On the IONOS sign-in page, sign in to your account, and select **Connect**, and **Allow**.
 
-   ![Select Connect, and then Allow.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-ionos/ionos-domainconnects-3.png?view=o365-worldwide)
+   ![Select Connect, and then Allow.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ionos-com/ionos-domainconnects-3.png?view=o365-worldwide)
 
    This completes your domain setup for Microsoft 365.
 
@@ -51,11 +51,11 @@ After you add these records at IONOS, your domain will be set up to work with Mi
 
 Caution
 
-IONOS doesn't allow a domain to have both an MX record and a top-level Autodiscover CNAME record. This limits the ways in which you can configure Exchange Online for Microsoft. There's a workaround, but we recommend employing it **only** if you already have experience with creating subdomains at IONOS. If despite this [service limitation](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/domains-faq?view=o365-worldwide) you choose to manage your own Microsoft DNS records at IONOS, follow the steps in this article to verify your domain and to set up DNS records for email, Microsoft Teams Online, and so on.
+IONOS doesn't allow a domain to have both an MX record and a top-level Autodiscover CNAME record. This limits the ways in which you can configure Exchange Online for Microsoft. There's a workaround, but we recommend employing it **only** if you already have experience with creating subdomains at IONOS. If despite this [service limitation](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/domains-faq?view=o365-worldwide) you choose to manage your own Microsoft DNS records at IONOS, follow the steps in this article to verify your domain and to set up DNS records for email, Microsoft Teams Online, and so on.
 
 Note
 
-When creating or updating DNS records, it typically takes about 15 minutes for DNS changes to take effect. However, it can occasionally take longer for a DNS record change to update across the Internet's DNS system. If you're having trouble with mail flow or other issues after adding DNS records, see [Find and fix issues after adding your domain or DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/find-and-fix-issues?view=o365-worldwide).
+When creating or updating DNS records, it typically takes about 15 minutes for DNS changes to take effect. However, it can occasionally take longer for a DNS record change to update across the Internet's DNS system. If you're having trouble with mail flow or other issues after adding DNS records, see [Find and fix issues after adding your domain or DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/find-and-fix-issues?view=o365-worldwide).
 
 ### Add a TXT record for verification
 
@@ -68,23 +68,23 @@ This record is used only to verify that you own your domain; it doesn't affect a
 1. To get started, go to your domains page at IONOS by using [this link](https://login.ionos.com/). Follow the prompt to sign in.
 2. Select **Menu**, and then select **Domains and SSL**.
 
-   ![Select Domains and SSL.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-ionos/ionos-domains-1.png?view=o365-worldwide)
+   ![Select Domains and SSL.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ionos-com/ionos-domains-1.png?view=o365-worldwide)
 3. Under **Actions** for the domain that you want to update, select the gear control, and then select **DNS**.
 
-   ![Select DNS from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-ionos/ionos-domains-2.png?view=o365-worldwide)
+   ![Select DNS from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ionos-com/ionos-domains-2.png?view=o365-worldwide)
 4. Select **Add record**.
 
-   ![Screenshot of where you select Add record to add a domain verification TXT record.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-ionos/ionos-domains-3.png?view=o365-worldwide)
+   ![Screenshot of where you select Add record to add a domain verification TXT record.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ionos-com/ionos-domains-3.png?view=o365-worldwide)
 5. Select the **TXT** section.
 
-   ![Select the TXT section.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-ionos/ionos-domains-4.png?view=o365-worldwide)
+   ![Select the TXT section.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ionos-com/ionos-domains-4.png?view=o365-worldwide)
 6. On the Add a DNS record page, in the boxes for the new record, type or copy and paste the values from the following table.
    | Host name | Value | TTL |
    | --- | --- | --- |
-   | \(Leave this field blank\) | MS=ms *XXXXXXXX*  <br>NOTE: This is an example. Use your specific **Destination or Points to Address** value here, from the table. [How do I find this?](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/information-for-dns-records?view=o365-worldwide) | 1 hour |
+   | \(Leave this field blank\) | MS=ms *XXXXXXXX*  <br>NOTE: This is an example. Use your specific **Destination or Points to Address** value here, from the table. [How do I find this?](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/information-for-dns-records?view=o365-worldwide) | 1 hour |
 7. Select **Save**.
 
-   ![Screenshot of where you select Save to add a TXT verification record.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-ionos/ionos-domains-5.png?view=o365-worldwide)
+   ![Screenshot of where you select Save to add a TXT verification record.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ionos-com/ionos-domains-5.png?view=o365-worldwide)
 
    Wait a few minutes before you continue, so that the record you just created can update across the Internet.
 
@@ -95,49 +95,49 @@ To verify the record in Microsoft 365:
 1. In the admin center, go to the **Settings** > [**Domains**](https://go.microsoft.com/fwlink/p/?linkid=834818).
 2. On the Domains page, select the domain that you're verifying, and select **Start setup**.
 
-   ![Select Start setup.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-ionos/ionos-domainconnects-2.png?view=o365-worldwide)
+   ![Select Start setup.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ionos-com/ionos-domainconnects-2.png?view=o365-worldwide)
 3. Select **Continue**.
 4. On the **Verify domain** page, select **Verify**.
 
 Note
 
-When creating or updating DNS records, it typically takes about 15 minutes for DNS changes to take effect. However, it can occasionally take longer for a DNS record change to update across the Internet's DNS system. If you're having trouble with mail flow or other issues after adding DNS records, see [Find and fix issues after adding your domain or DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/find-and-fix-issues?view=o365-worldwide).
+When creating or updating DNS records, it typically takes about 15 minutes for DNS changes to take effect. However, it can occasionally take longer for a DNS record change to update across the Internet's DNS system. If you're having trouble with mail flow or other issues after adding DNS records, see [Find and fix issues after adding your domain or DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/find-and-fix-issues?view=o365-worldwide).
 
 ### Add an MX record so email for your domain will come to Microsoft
 
 1. To get started, go to your domains page at IONOS by using [this link](https://login.ionos.com/). Follow the prompt to sign in.
 2. Select **Menu**, and then select **Domains and SSL**.
 
-   ![Select Domains and SSL.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-ionos/ionos-domains-1.png?view=o365-worldwide)
+   ![Select Domains and SSL.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ionos-com/ionos-domains-1.png?view=o365-worldwide)
 3. Under **Actions** for the domain that you want to update, select the gear control, and then select **DNS**.
 
-   ![Select DNS from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-ionos/ionos-domains-2.png?view=o365-worldwide)
+   ![Select DNS from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ionos-com/ionos-domains-2.png?view=o365-worldwide)
 4. Select **Add record**.
 
-   ![Screenshot of where you select Add record to add an MX record.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-ionos/ionos-domains-3.png?view=o365-worldwide)
+   ![Screenshot of where you select Add record to add an MX record.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ionos-com/ionos-domains-3.png?view=o365-worldwide)
 5. Select the **MX** section.
 
-   ![Select the MX section.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-ionos/ionos-domains-mx.png?view=o365-worldwide)
+   ![Select the MX section.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ionos-com/ionos-domains-mx.png?view=o365-worldwide)
 6. On the Add a DNS record page, in the boxes for the new record, type or copy and paste the values from the following table.
    | Host name | Points to | Priority | TTL |
    | --- | --- | --- | --- |
-   | @ | *<domain-key>*.mail.protection.outlook.com  <br>NOTE: Get your <domain-key> from your Microsoft account. [How do I find this?](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/information-for-dns-records?view=o365-worldwide) | 10  <br>For more information about priority, see [What is MX priority?](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/domains-faq?view=o365-worldwide) | 1 hour |
+   | @ | *<domain-key>*.mail.protection.outlook.com  <br>NOTE: Get your <domain-key> from your Microsoft account. [How do I find this?](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/information-for-dns-records?view=o365-worldwide) | 10  <br>For more information about priority, see [What is MX priority?](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/domains-faq?view=o365-worldwide) | 1 hour |
 7. Select **Save**.
 
-   ![Screenshot of where you select Save to add an MX record.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-ionos/ionos-domains-mx-save.png?view=o365-worldwide)
+   ![Screenshot of where you select Save to add an MX record.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ionos-com/ionos-domains-mx-save.png?view=o365-worldwide)
 8. If there are any MX records already listed, delete each of them by selecting the **Delete record** trash can on the **Add record** page.
 
-   ![Select Delete record.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-ionos/ionos-domains-delete.png?view=o365-worldwide)
+   ![Select Delete record.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ionos-com/ionos-domains-delete.png?view=o365-worldwide)
 
 ### Add the CNAME record required for Microsoft
 
 1. To get started, go to your domains page at IONOS by using [this link](https://login.ionos.com/). Follow the prompt to sign in.
 2. Select **Menu**, and then select **Domains and SSL**.
 
-   ![Select Domains and SSL.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-ionos/ionos-domains-1.png?view=o365-worldwide)
+   ![Select Domains and SSL.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ionos-com/ionos-domains-1.png?view=o365-worldwide)
 3. Under **Actions** for the domain that you want to update, select the gear control, and then select **DNS**.
 
-   ![Select DNS from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-ionos/ionos-domains-2.png?view=o365-worldwide)
+   ![Select DNS from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ionos-com/ionos-domains-2.png?view=o365-worldwide)
 
    Now you'll create two subdomains and set an **Alias** value for each.
 
@@ -146,10 +146,10 @@ When creating or updating DNS records, it typically takes about 15 minutes for D
    First, you'll create the Autodiscover subdomain.
 4. Select **Subdomains**.
 
-   ![Select Subdomain.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-ionos/ionos-domains-subdomains.png?view=o365-worldwide)
+   ![Select Subdomain.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ionos-com/ionos-domains-subdomains.png?view=o365-worldwide)
 5. Select **Add subdomain**.
 
-   ![Select Add subdomains.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-ionos/ionos-domains-add-subdomains.png?view=o365-worldwide)
+   ![Select Add subdomains.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ionos-com/ionos-domains-add-subdomains.png?view=o365-worldwide)
 6. In the **Add subdomain** box for the new subdomain, type or copy and paste only the **Add subdomain** value from the following table. \(You'll add the **Alias** value in a later step.\)
    | Add subdomain | Alias |
    | --- | --- |
@@ -166,28 +166,28 @@ When creating or updating DNS records, it typically takes about 15 minutes for D
 
 Important
 
-You can't have more than one TXT record for SPF for a domain. If your domain has more than one SPF record, you'll get email errors, and delivery and spam classification issues. If you already have an SPF record for your domain, don't create a new one for Microsoft. Instead, add the required Microsoft values to the current record so that you have a *single* SPF record that includes both sets of values. Need examples? Check out these [External Domain Name System records for Microsoft](https://learn.microsoft.com/en-us/microsoft-365/enterprise/external-domain-name-system-records?view=o365-worldwide). To validate your SPF record, you can use one of these[SPF validation tools](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/domains-faq?view=o365-worldwide).
+You can't have more than one TXT record for SPF for a domain. If your domain has more than one SPF record, you'll get email errors, and delivery and spam classification issues. If you already have an SPF record for your domain, don't create a new one for Microsoft. Instead, add the required Microsoft values to the current record so that you have a *single* SPF record that includes both sets of values. Need examples? Check out these [External Domain Name System records for Microsoft](https://learn.microsoft.com/en-us/microsoft-365/admin/networking/external-domain-name-system-records?view=o365-worldwide). To validate your SPF record, you can use one of these[SPF validation tools](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/domains-faq?view=o365-worldwide).
 
 1. To get started, go to your domains page at IONOS by using [this link](https://login.ionos.com/). Follow the prompt to sign in.
 2. Select **Menu**, and then select **Domains and SSL**.
 
-   ![Select Domains and SSL.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-ionos/ionos-domains-1.png?view=o365-worldwide)
+   ![Select Domains and SSL.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ionos-com/ionos-domains-1.png?view=o365-worldwide)
 3. Under **Actions** for the domain that you want to update, select the gear control, and then select **DNS**.
 
-   ![Select DNS from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-ionos/ionos-domains-2.png?view=o365-worldwide)
+   ![Select DNS from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ionos-com/ionos-domains-2.png?view=o365-worldwide)
 4. Select **Add record**.
 
-   ![Screenshot of where you select Add record to add an SPF TXT record.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-ionos/ionos-domains-3.png?view=o365-worldwide)
+   ![Screenshot of where you select Add record to add an SPF TXT record.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ionos-com/ionos-domains-3.png?view=o365-worldwide)
 5. Select the **SPF \(TXT\)** section.
 
-   ![Select the SPF \(TXT\) section.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-ionos/ionos-domains-spftxt.png?view=o365-worldwide)
+   ![Select the SPF \(TXT\) section.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ionos-com/ionos-domains-spftxt.png?view=o365-worldwide)
 6. In the boxes for the new record, type or copy and paste the values from the following table.
    | Type | Host name | Value | TTL |
    | --- | --- | --- | --- |
    | SPF \(TXT\) | \(Leave this field empty.\) | v=spf1 include:spf.protection.outlook.com -all  <br>**Note:** We recommend copying and pasting this entry, so that all of the spacing stays correct. | 1 hour |
 7. Select **Save**.
 
-   ![Screenshot of where you select Save to add an SPF TXT record.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-ionos/ionos-domains-spftxt-save.png?view=o365-worldwide)
+   ![Screenshot of where you select Save to add an SPF TXT record.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ionos-com/ionos-domains-spftxt-save.png?view=o365-worldwide)
 
 ## Advanced option: Microsoft Teams
 
@@ -198,10 +198,10 @@ Only select this option if your organization uses Microsoft Teams for online com
 1. To get started, go to your domains page at IONOS by using [this link](https://login.ionos.com/). Sign in.
 2. Select **Menu**, and then select **Domains and SSL**.
 
-   ![Select Domains and SSL.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-ionos/ionos-domains-1.png?view=o365-worldwide)
+   ![Select Domains and SSL.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ionos-com/ionos-domains-1.png?view=o365-worldwide)
 3. Under **Actions** for the domain that you want to update, select the gear control, and then select **DNS**.
 
-   ![Select DNS from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-ionos/ionos-domains-2.png?view=o365-worldwide)
+   ![Select DNS from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ionos-com/ionos-domains-2.png?view=o365-worldwide)
 
    Now you'll create two subdomains and set an **Alias** value for each.
 
@@ -210,10 +210,10 @@ Only select this option if your organization uses Microsoft Teams for online com
    First, you'll create the lyncdiscover subdomain.
 4. Select **Subdomains**.
 
-   ![Select Subdomain.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-ionos/ionos-domains-subdomains.png?view=o365-worldwide)
+   ![Select Subdomain.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ionos-com/ionos-domains-subdomains.png?view=o365-worldwide)
 5. Select **Add subdomain**.
 
-   ![Select Add subdomains.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-ionos/ionos-domains-add-subdomains.png?view=o365-worldwide)
+   ![Select Add subdomains.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ionos-com/ionos-domains-add-subdomains.png?view=o365-worldwide)
 6. In the **Add subdomain** box for the new subdomain, type or copy and paste only the **Add subdomain** value from the following table. \(You'll add the **Alias** value in a later step.\)
    | Add subdomain | Alias |
    | --- | --- |
@@ -232,7 +232,7 @@ Only select this option if your organization uses Microsoft Teams for online com
 12. Under **Actions** for the subdomain that you created, select the gear control, and then select **DNS** from the drop-down list.
 13. Select **Add record**.
 
-    ![Screenshot of where you select Add record to add CNAME records for Microsoft Teams.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-ionos/ionos-domains-3.png?view=o365-worldwide)
+    ![Screenshot of where you select Add record to add CNAME records for Microsoft Teams.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ionos-com/ionos-domains-3.png?view=o365-worldwide)
 14. Select the **CNAME** section.
 15. in the **Alias:** box, type or copy and paste only the **Alias** value from the following table.
     | Create Subdomain | Alias |
@@ -245,16 +245,16 @@ Only select this option if your organization uses Microsoft Teams for online com
 1. To get started, go to your domains page at IONOS by using [this link](https://login.ionos.com/). Sign in.
 2. Select **Menu**, and then select **Domains and SSL**.
 
-   ![Select Domains and SSL.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-ionos/ionos-domains-1.png?view=o365-worldwide)
+   ![Select Domains and SSL.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ionos-com/ionos-domains-1.png?view=o365-worldwide)
 3. Under **Actions** for the domain that you want to update, select the gear control, and then select **DNS**.
 
-   ![Select DNS from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-ionos/ionos-domains-2.png?view=o365-worldwide)
+   ![Select DNS from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ionos-com/ionos-domains-2.png?view=o365-worldwide)
 4. Select **Add record**.
 
-   ![Screenshot of where you select Add record to add an SRV record.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-ionos/ionos-domains-3.png?view=o365-worldwide)
+   ![Screenshot of where you select Add record to add an SRV record.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ionos-com/ionos-domains-3.png?view=o365-worldwide)
 5. Select the **SRV** section.
 
-   ![Select the SRV section.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-ionos/ionos-domains-srv.png?view=o365-worldwide)
+   ![Select the SRV section.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ionos-com/ionos-domains-srv.png?view=o365-worldwide)
 6. In the boxes for the new record, type or copy and paste the values from the following table.
    | Type | Service | Protocol | Host name | Points to | Priority | Weight | Port | TTL |
    | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -262,12 +262,12 @@ Only select this option if your organization uses Microsoft Teams for online com
    | SRV | \_sipfederationtls | tcp | \(Leave this field empty.\) | sipfed.online.lync.com | 100 | 1 | 5061 | 1 hour |
 7. Select **Save**.
 
-   ![Screenshot of where you select Save to add an SRV record.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-ionos/ionos-domains-srv-save.png?view=o365-worldwide)
+   ![Screenshot of where you select Save to add an SRV record.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ionos-com/ionos-domains-srv-save.png?view=o365-worldwide)
 8. Add the other SRV record.
 
 Note
 
-When creating or updating DNS records, it typically takes about 15 minutes for DNS changes to take effect. However, it can occasionally take longer for a DNS record change to update across the Internet's DNS system. If you're having trouble with mail flow or other issues after adding DNS records, see [Find and fix issues after adding your domain or DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/find-and-fix-issues?view=o365-worldwide).
+When creating or updating DNS records, it typically takes about 15 minutes for DNS changes to take effect. However, it can occasionally take longer for a DNS record change to update across the Internet's DNS system. If you're having trouble with mail flow or other issues after adding DNS records, see [Find and fix issues after adding your domain or DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/find-and-fix-issues?view=o365-worldwide).
 
 ## Advanced option: Intune and Mobile Device Management for Microsoft 365
 
@@ -282,10 +282,10 @@ Follow the subdomain procedure that you used for the other CNAME records, and su
 1. To get started, go to your domains page at IONOS by using [this link](https://login.ionos.com/). Follow the prompt to sign in.
 2. Select **Menu**, and then select **Domains and SSL**.
 
-   ![Select Domains and SSL.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-ionos/ionos-domains-1.png?view=o365-worldwide)
+   ![Select Domains and SSL.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ionos-com/ionos-domains-1.png?view=o365-worldwide)
 3. Under **Actions** for the domain that you want to update, select the gear control, and then select **DNS**.
 
-   ![Select DNS from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-ionos/ionos-domains-2.png?view=o365-worldwide)
+   ![Select DNS from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ionos-com/ionos-domains-2.png?view=o365-worldwide)
 
    Now you'll create two subdomains and set an **Alias** value for each.
 
@@ -294,10 +294,10 @@ Follow the subdomain procedure that you used for the other CNAME records, and su
    First, you'll create the lyncdiscover subdomain.
 4. Select **Subdomains**.
 
-   ![Select Subdomain.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-ionos/ionos-domains-subdomains.png?view=o365-worldwide)
+   ![Select Subdomain.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ionos-com/ionos-domains-subdomains.png?view=o365-worldwide)
 5. Select **Add subdomain**.
 
-   ![Select Add subdomains.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-ionos/ionos-domains-add-subdomains.png?view=o365-worldwide)
+   ![Select Add subdomains.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ionos-com/ionos-domains-add-subdomains.png?view=o365-worldwide)
 6. In the **Add subdomain** box for the new subdomain, type or copy and paste only the **Add subdomain** value from the following table. \(You'll add the **Alias** value in a later step.\)
    | Add subdomain | Alias |
    | --- | --- |
@@ -316,7 +316,7 @@ Follow the subdomain procedure that you used for the other CNAME records, and su
 12. Under **Actions** for the **enterpriseenrollment** subdomain that you created, select the gear control, and then select **DNS** from the drop-down list.
 13. Select **Add record**.
 
-    ![Screenshot of where you select Add record to add CNAME records for Mobile Device Management.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-ionos/ionos-domains-3.png?view=o365-worldwide)
+    ![Screenshot of where you select Add record to add CNAME records for Mobile Device Management.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ionos-com/ionos-domains-3.png?view=o365-worldwide)
 14. Select the **CNAME** section.
 15. in the **Alias:** box, type or copy and paste only the **Alias** value from the following table.
     | Create Subdomain | Alias |

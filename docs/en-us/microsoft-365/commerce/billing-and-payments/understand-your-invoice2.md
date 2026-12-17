@@ -5,13 +5,13 @@
 
 Check out all of our small business content on [Small business help & learning](https://go.microsoft.com/fwlink/?linkid=2224585).
 
-This article only applies to customers with a Microsoft Online Services Agreement \(MOSA\) billing account type. If you have a Microsoft Customer Agreement \(MCA\) billing account type, see [Understand your invoice for your MCA account](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/understand-your-invoice?view=o365-worldwide). [Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts).
+This article only applies to customers with a Microsoft Online Services Agreement \(MOSA\) billing account type. If you have a Microsoft Customer Agreement \(MCA\) billing account type, see [Understand your invoice for your MCA account](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/understand-your-mca-invoice?view=o365-worldwide). [Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts).
 
 The invoice for your Microsoft business subscription provides a summary of the charges and instructions for how to pay your bill. You can [view your online invoice](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/view-your-bill-or-invoice?view=o365-worldwide) in the Microsoft 365 admin center. You can also download a copy of your invoice in the Portable Document Format \(.PDF\) to send via email. If you want to receive the invoice .PDF as an attachment in the email notification, see [Receive your organization's invoices as email attachments](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-billing-notifications?view=o365-worldwide#receive-your-organizations-invoices-as-email-attachments).
 
 ## Before you begin
 
-You must be at least a Billing Administrator to do the steps described in this article. For more information, see [About admin roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide).
+You must be at least a Billing Administrator to do the steps described in this article. For more information, see [About admin roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/admin-center/about-admin-roles?view=o365-worldwide).
 
 ## Watch: Understand your invoice
 
@@ -45,11 +45,11 @@ If the amount billed is different than expected, that can happen for few reasons
 
 Your invoice is a .PDF that contains at least two pages. Page one of your invoice contains the billing summary, which includes general information about the invoice, order, amount due, and payment instructions, if applicable. For details about what this information looks like in your invoice, see [Understand page one of your invoice](#understand-page-one-of-your-invoice).
 
-![Page one of the invoice .PDF that shows the high-level information about your order.](https://learn.microsoft.com/en-us/microsoft-365/media/understand-your-invoice2/invoice-page-1.png?view=o365-worldwide)
+![Page one of the invoice .PDF that shows the high-level information about your order.](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/media/understand-your-mosa-invoice/invoice-page-1.png?view=o365-worldwide)
 
 Page two of your invoice contains details about the billing activity for each subscription during the service period. For details about what this information looks like in your invoice, see [Understand page two of your invoice](#understand-page-two-of-your-invoice).
 
-![Page two of the invoice .PDF that shows billing activity for each subscription.](https://learn.microsoft.com/en-us/microsoft-365/media/understand-your-invoice2/invoice-page-2.png?view=o365-worldwide)
+![Page two of the invoice .PDF that shows billing activity for each subscription.](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/media/understand-your-mosa-invoice/invoice-page-2.png?view=o365-worldwide)
 
 ## Understand the invoice header
 
@@ -67,13 +67,13 @@ The footer appears at the bottom of every invoice page and includes Microsoft bu
 
 Page one of your invoice contains address information for your organization, high-level details about your order, a summary of invoice totals, and instructions about how to pay your invoice.
 
-![The main section on page one of the invoice.](https://learn.microsoft.com/en-us/microsoft-365/media/understand-your-invoice2/invoice-page1-details.png?view=o365-worldwide)
+![The main section on page one of the invoice.](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/media/understand-your-mosa-invoice/invoice-page1-details.png?view=o365-worldwide)
 
 ### Addresses
 
 Three addresses appear at the top of the first page of your invoice. The **Sold-To** address is the name and address of the organization that bought the subscription. The **Bill-To** address is the address of your billing department. **Service Usage Address** is the address where the service is used. Usually, these addresses are the same. However, depending on the size and configuration of your organization, these addresses might be different.
 
-To update the **Sold-To** address, see [Change your organization's address, technical contact, and more](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/change-address-contact-and-more?view=o365-worldwide)**. To update your Bill-To** or **Service Usage Address**, see [Change your billing addresses](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/change-your-billing-addresses?view=o365-worldwide).
+To update the **Sold-To** address, see [Change your organization's address, technical contact, and more](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/change-address-contact-and-more)**. To update your Bill-To** or **Service Usage Address**, see [Change your billing addresses](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/change-your-billing-addresses?view=o365-worldwide).
 
 #### Order Details
 
@@ -117,19 +117,19 @@ The product name for your subscription is at the top of page two of your invoice
 
 ### New charges
 
-![The New charges section on page two of the invoice.](https://learn.microsoft.com/en-us/microsoft-365/media/understand-your-invoice2/invoice-new-charges.png?view=o365-worldwide)
+![The New charges section on page two of the invoice.](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/media/understand-your-mosa-invoice/invoice-new-charges.png?view=o365-worldwide)
 
 The **New charges** section shows the service period during which charges, discounts, credits, and taxes were added. It shows the number of licenses included during the service period, the price per license, and the number of days in the service period.
 
 ### Previous charges
 
-![The Previous charges section on page two of the invoice.](https://learn.microsoft.com/en-us/microsoft-365/media/understand-your-invoice2/invoice-previous-charges.png?view=o365-worldwide)
+![The Previous charges section on page two of the invoice.](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/media/understand-your-mosa-invoice/invoice-previous-charges.png?view=o365-worldwide)
 
 The **Previous charges** section shows a credit for charges you paid for the previous invoice. If you made a change during the previous billing period, your invoice includes the **Previous charges** section. For example, if you added or removed licenses mid-term, the **Previous charges** section shows the number of licenses for that service period, together with the monthly price per license, the number of days in the service period, the charges, and other amounts that apply.
 
 ### Charges during this billing period
 
-![The Charges during this billing period section on page two of your invoice.](https://learn.microsoft.com/en-us/microsoft-365/media/understand-your-invoice2/invoice-charges-this-period.png?view=o365-worldwide)
+![The Charges during this billing period section on page two of your invoice.](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/media/understand-your-mosa-invoice/invoice-charges-this-period.png?view=o365-worldwide)
 
 The **Charges during this billing period** section shows changes to your subscription made during this billing period. If you made a change during the previous billing period, your invoice also includes the **Changes during this billing period** section. For example, if you added or removed licenses mid-term, the **Charges during this billing period** section lists the changes to the subscription and when they occurred. The charges or refunds owed to you because of those changes are prorated for the number of days affected during the billing period.
 
@@ -153,7 +153,7 @@ You can't add a PO number to an existing invoice. The PO number will appear on a
 ## Related content
 
 [View your invoice in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/view-your-bill-or-invoice?view=o365-worldwide) \(article\)  
-[Understand your invoice for your Microsoft MCA billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/understand-your-invoice?view=o365-worldwide) \(article\)  
+[Understand your invoice for your Microsoft MCA billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/understand-your-mca-invoice?view=o365-worldwide) \(article\)  
 [Pay your Microsoft business invoice by using a credit or debit card](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/pay-for-your-subscription?view=o365-worldwide) \(article\)  
 [Pay your invoice by using a wire transfer](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/pay-by-wire-transfer?view=o365-worldwide) \(article\)  
 [Manage payment methods for Microsoft business accounts](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-payment-methods?view=o365-worldwide) \(article\)  

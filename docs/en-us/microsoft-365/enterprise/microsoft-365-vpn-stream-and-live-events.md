@@ -25,7 +25,7 @@ Using this solution, there might be service elements that don't resolve to the I
 
 Note
 
-While Ultra Low Latency \(ULL\) doesn't necessitate special VPN requirements, we recommend you configure your network regardless given that an event may fall back to standard streaming protocols, which may require these changes. All network configuration requirements should be covered in the general Microsoft 365 Teams guidance in [Microsoft 365 URLs and IP address ranges](https://learn.microsoft.com/en-us/microsoft-365/enterprise/urls-and-ip-address-ranges).
+While Ultra Low Latency \(ULL\) doesn't necessitate special VPN requirements, we recommend you configure your network regardless given that an event may fall back to standard streaming protocols, which may require these changes. All network configuration requirements should be covered in the general Microsoft 365 Teams guidance in [Microsoft 365 URLs and IP address ranges](https://learn.microsoft.com/en-us/microsoft-365/enterprise/urls-and-ip-address-ranges?view=o365-worldwide).
 
 Important
 

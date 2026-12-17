@@ -11,8 +11,8 @@ If you're an enterprise customer and you have more than one tenant, you can simp
 
 ## Before you begin
 
-- [Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts).
-- You must have a Microsoft Customer Agreement \(MCA\) billing account type, and you must be a Billing account owner to do the tasks in this article. For information about billing account roles, see [Understand your Microsoft business billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide).
+- [Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts).
+- You must have a Microsoft Customer Agreement \(MCA\) billing account type, and you must be a Billing account owner to do the tasks in this article. For information about billing account roles, see [Understand your Microsoft business billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-billing-accounts?view=o365-worldwide).
 - You must be a Global Administrator to do the steps described in [Accept or decline an invitation for Provisioning access to your associated billing tenant](#accept-or-decline-an-invitation-for-provisioning-access-to-your-associated-billing-tenant).
 
 Caution
@@ -72,7 +72,7 @@ If the **Provisioning** access setting is turned on, a unique link is created fo
 4. In the **Assign role** pane, search for the associated billing tenant, select a role, then enter the email address of the users to whom you want to assign a role.
 5. Select **Assign.**
 
-The user receives an email with a link to review the role assignment request. After they accept the role, they have access to your billing account. For information about billing account roles, see [Understand your Microsoft billing accounts](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide).
+The user receives an email with a link to review the role assignment request. After they accept the role, they have access to your billing account. For information about billing account roles, see [Understand your Microsoft billing accounts](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-billing-accounts?view=o365-worldwide).
 
 Important
 
@@ -116,5 +116,5 @@ If you later decide to revoke the **Provisioning** access, you can use the same 
 
 ## Related articles
 
-[Understand your Microsoft business billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide) \(article\)  
+[Understand your Microsoft business billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-billing-accounts?view=o365-worldwide) \(article\)  
 [Manage your Microsoft business billing profiles](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-billing-profiles?view=o365-worldwide)\(article\)

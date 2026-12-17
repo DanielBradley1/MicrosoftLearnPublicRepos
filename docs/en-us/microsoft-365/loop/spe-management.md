@@ -71,7 +71,7 @@ Get-SPOContainer -OwningApplicationId 'a187e399-0c36-4b98-8f04-1edc167a0996' | W
 
 ## Migrations
 
-Currently, there's no supported method to transfer an existing SharePoint Embedded container between Microsoft 365 tenants, for example, in scenarios involving mergers or acquisitions. Within a Multi-Geo tenant, you can [move eligible SharePoint Embedded container sites to another geography](https://learn.microsoft.com/en-us/microsoft-365/enterprise/m365-dr-service-spo?view=o365-worldwide#move-a-sharepoint-site-or-sharepoint-embedded-container-site).
+Currently, there's no supported method to transfer an existing SharePoint Embedded container between Microsoft 365 tenants, for example, in scenarios involving mergers or acquisitions. Within a Multi-Geo tenant, you can [move eligible SharePoint Embedded container sites to another geography](https://learn.microsoft.com/en-us/microsoft-365/data-residency/m365-dr-service-spo#move-a-sharepoint-site-or-sharepoint-embedded-container-site).
 
 ## Related articles
 

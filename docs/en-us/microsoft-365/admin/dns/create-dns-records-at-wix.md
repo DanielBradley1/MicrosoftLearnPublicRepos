@@ -9,7 +9,7 @@ After you add these records at Wix, your domain will be set up to work with Micr
 
 Note
 
-When creating or updating DNS records, it typically takes about 15 minutes for DNS changes to take effect. However, it can occasionally take longer for a DNS record change to update across the Internet's DNS system. If you're having trouble with mail flow or other issues after adding DNS records, see [Find and fix issues after adding your domain or DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/find-and-fix-issues?view=o365-worldwide).
+When creating or updating DNS records, it typically takes about 15 minutes for DNS changes to take effect. However, it can occasionally take longer for a DNS record change to update across the Internet's DNS system. If you're having trouble with mail flow or other issues after adding DNS records, see [Find and fix issues after adding your domain or DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/find-and-fix-issues?view=o365-worldwide).
 
 ## Add a TXT record for verification
 
@@ -25,17 +25,17 @@ Note
 3. From the left-hand navigation bar, select **Domains**.
 4. Find the domain you wish to configure, select the three dots **\(...\)**, and then select **Manage DNS Records** from the dropdown list.
 
-   [![Screenshot of where you select Manage DNS Records from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-wix/wix-domains-1.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-wix/wix-domains-1.png?view=o365-worldwide#lightbox)
+   [![Screenshot of where you select Manage DNS Records from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-wix/wix-domains-1.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-wix/wix-domains-1.png?view=o365-worldwide#lightbox)
 5. Select **+ Add Record** in the **TXT \(Text\)** row of the DNS editor.
 
-   [![Screenshot of where you select Add record to add a domain verification TXT record.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-wix/wix-domains-txt-add-record.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-wix/wix-domains-txt-add-record.png?view=o365-worldwide#lightbox)
+   [![Screenshot of where you select Add record to add a domain verification TXT record.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-wix/wix-domains-txt-add-record.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-wix/wix-domains-txt-add-record.png?view=o365-worldwide#lightbox)
 6. In the boxes for the new record, enter or copy and paste the values from the following table. Use the TXT value you copied earlier \(MS=ms*XXXXXXXX*\).
    | Host Name | TXT Value | TTL |
    | --- | --- | --- |
-   | Automatically populated \(leave blank\) | MS=ms*XXXXXXXX*  <br>**Note:** This text is an example. Use your specific **Destination or Points to Address** value here, from the table. For more information, see [Gather the information you need to create DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/information-for-dns-records?view=o365-worldwide). | One Hour |
+   | Automatically populated \(leave blank\) | MS=ms*XXXXXXXX*  <br>**Note:** This text is an example. Use your specific **Destination or Points to Address** value here, from the table. For more information, see [Gather the information you need to create DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/information-for-dns-records?view=o365-worldwide). | One Hour |
 7. Select **Save**.
 
-   [![Screenshot of where you select Save to add domain verification TXT record.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-wix/wix-domains-txt-save.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-wix/wix-domains-txt-save.png?view=o365-worldwide#lightbox)
+   [![Screenshot of where you select Save to add domain verification TXT record.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-wix/wix-domains-txt-save.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-wix/wix-domains-txt-save.png?view=o365-worldwide#lightbox)
 
    Wait a few minutes before you continue, so that the record you created can update across the Internet.
 
@@ -48,13 +48,13 @@ To verify the record in Microsoft 365:
 3. Under **Settings**, select [**Domains**](https://admin.cloud.microsoft/?#/Domains).
 4. In the **Domains** page, select the domain that you're verifying, and select **Start setup**.
 
-   [![Screenshot of where you select Start setup.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-ionos/ionos-domainconnects-2.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-ionos/ionos-domainconnects-2.png?view=o365-worldwide#lightbox)
+   [![Screenshot of where you select Start setup.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-wix/ionos-domainconnects-2.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-wix/ionos-domainconnects-2.png?view=o365-worldwide#lightbox)
 5. Select **Continue**.
 6. On the **Verify domain** page, select **Verify**.
 
 Note
 
-When creating or updating DNS records, it typically takes about 15 minutes for DNS changes to take effect. However, it can occasionally take longer for a DNS record change to update across the Internet's DNS system. If you're having trouble with mail flow or other issues after adding DNS records, see [Find and fix issues after adding your domain or DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/find-and-fix-issues?view=o365-worldwide).
+When creating or updating DNS records, it typically takes about 15 minutes for DNS changes to take effect. However, it can occasionally take longer for a DNS record change to update across the Internet's DNS system. If you're having trouble with mail flow or other issues after adding DNS records, see [Find and fix issues after adding your domain or DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/find-and-fix-issues?view=o365-worldwide).
 
 ## Add an MX record so email for your domain comes to Microsoft
 
@@ -62,20 +62,20 @@ When creating or updating DNS records, it typically takes about 15 minutes for D
 2. From the left-hand navigation bar, select **Domains**.
 3. Find the domain you wish to configure, select the three dots **\(...\)**, and then select **Manage DNS Records** from the dropdown list.
 
-   ![Select Manage DNS Records from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-wix/wix-domains-1.png?view=o365-worldwide)
+   ![Select Manage DNS Records from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-wix/wix-domains-1.png?view=o365-worldwide)
 4. Under **MX \(Mail exchange\)**, select the link **connect a business email**.
 
-   [![Screenshot of where you select Edit MX Records.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-wix/wix-domains-edit-mx-records.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-wix/wix-domains-edit-mx-records.png?view=o365-worldwide#lightbox)
+   [![Screenshot of where you select Edit MX Records.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-wix/wix-domains-edit-mx-records.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-wix/wix-domains-edit-mx-records.png?view=o365-worldwide#lightbox)
 5. Choose **Other** from the drop-down list, and select **+ Add record**.
 
-   [![Screenshot of where you select Other from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-wix/wix-domains-other.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-wix/wix-domains-other.png?view=o365-worldwide#lightbox)
+   [![Screenshot of where you select Other from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-wix/wix-domains-other.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-wix/wix-domains-other.png?view=o365-worldwide#lightbox)
 6. In the boxes for the new record, enter or copy and paste the values from the following table:
    | Host Name | Points to | Priority | TTL |
    | --- | --- | --- | --- |
-   | Automatically populated | *<domain-key>*.mail.protection.outlook.com  <br>**Note:** Get your *<domain-key>* from your Microsoft account. For more information, see [Gather the information you need to create DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/information-for-dns-records?view=o365-worldwide). | 0  <br>For more information about priority, see [What is MX priority?](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/domains-faq?view=o365-worldwide) | One Hour |
+   | Automatically populated | *<domain-key>*.mail.protection.outlook.com  <br>**Note:** Get your *<domain-key>* from your Microsoft account. For more information, see [Gather the information you need to create DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/information-for-dns-records?view=o365-worldwide). | 0  <br>For more information about priority, see [What is MX priority?](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/domains-faq?view=o365-worldwide) | One Hour |
 7. If there are any other MX records listed, delete each of them.
 
-   [![Screenshot of where you select Delete to remove other MX records.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-wix/wix-domains-mx-delete.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-wix/wix-domains-mx-delete.png?view=o365-worldwide#lightbox)
+   [![Screenshot of where you select Delete to remove other MX records.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-wix/wix-domains-mx-delete.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-wix/wix-domains-mx-delete.png?view=o365-worldwide#lightbox)
 8. Select **Save**.
 
 ## Add the CNAME record required for Microsoft
@@ -84,17 +84,17 @@ When creating or updating DNS records, it typically takes about 15 minutes for D
 2. From the left-hand navigation bar, select **Domains**.
 3. Find the domain you wish to configure, select the three dots **\(...\)**, and then select **Manage DNS Records** from the dropdown list.
 
-   ![Select Manage DNS Records from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-wix/wix-domains-1.png?view=o365-worldwide)
+   ![Select Manage DNS Records from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-wix/wix-domains-1.png?view=o365-worldwide)
 4. Select **+ Add Record** in the **CNAME \(Aliases\)** row of the DNS editor for the CNAME record.
 
-   [![Screenshot of where you select Add a record to add a CNAME record.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-wix/wix-domains-cname-add-record.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-wix/wix-domains-cname-add-record.png?view=o365-worldwide#lightbox)
+   [![Screenshot of where you select Add a record to add a CNAME record.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-wix/wix-domains-cname-add-record.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-wix/wix-domains-cname-add-record.png?view=o365-worldwide#lightbox)
 5. In the boxes for the new record, enter or copy and paste the values from the following table:
    | Host Name | Value | TTL |
    | --- | --- | --- |
    | autodiscover | autodiscover.outlook.com | One Hour |
 6. Select **Save**.
 
-   [![Screenshot of where you select Save to add a CNAME record.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-wix/wix-domains-cname-save.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-wix/wix-domains-cname-save.png?view=o365-worldwide#lightbox)
+   [![Screenshot of where you select Save to add a CNAME record.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-wix/wix-domains-cname-save.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-wix/wix-domains-cname-save.png?view=o365-worldwide#lightbox)
 
    Wait a few minutes before you continue, so that the record you created can update across the Internet.
 
@@ -108,10 +108,10 @@ You can't have more than one TXT record for SPF for a domain. If your domain has
 2. From the left-hand navigation bar, select **Domains**.
 3. Find the domain you wish to configure, select the three dots **\(...\)**, and then select **Manage DNS Records** from the dropdown list.
 
-   ![Select Manage DNS Records from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-wix/wix-domains-1.png?view=o365-worldwide)
+   ![Select Manage DNS Records from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-wix/wix-domains-1.png?view=o365-worldwide)
 4. Select **+ Add Record** in the **TXT \(Text\)** row of the DNS editor.
 
-   [![Screenshot of where you select Add a record to add an SPF TXT record.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-wix/wix-domains-txt-add-record.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-wix/wix-domains-txt-add-record.png?view=o365-worldwide#lightbox)
+   [![Screenshot of where you select Add a record to add an SPF TXT record.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-wix/wix-domains-txt-add-record.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-wix/wix-domains-txt-add-record.png?view=o365-worldwide#lightbox)
 
    Note
 
@@ -122,7 +122,7 @@ You can't have more than one TXT record for SPF for a domain. If your domain has
    | \[leave this blank\] | v=spf1 include:spf.protection.outlook.com -all  <br>**Note:** We recommend copying and pasting this entry, so that all of the spacing stays correct. | One Hour |
 6. Select **Save**.
 
-   [![Screenshot of where you select Save to add an SPF TXT record.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-wix/wix-domains-txt-save.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-wix/wix-domains-txt-save.png?view=o365-worldwide#lightbox)
+   [![Screenshot of where you select Save to add an SPF TXT record.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-wix/wix-domains-txt-save.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-wix/wix-domains-txt-save.png?view=o365-worldwide#lightbox)
 
    Wait a few minutes before you continue, so that the record you created can update across the Internet.
 
@@ -136,10 +136,10 @@ Only select this option if your organization uses Microsoft Teams for online com
 2. From the left-hand navigation bar, select **Domains**.
 3. Find the domain you wish to configure, select the three dots **\(...\)**, and then select **Manage DNS Records** from the dropdown list.
 
-   ![Select Manage DNS Records from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-wix/wix-domains-1.png?view=o365-worldwide)
+   ![Select Manage DNS Records from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-wix/wix-domains-1.png?view=o365-worldwide)
 4. Select **+ Add Record** in the **SRV** row of the DNS editor.
 
-   [![Screenshot of where you select Add a record to add an SRV record.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-wix/wix-domains-srv-add-record.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-wix/wix-domains-srv-add-record.png?view=o365-worldwide#lightbox)
+   [![Screenshot of where you select Add a record to add an SRV record.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-wix/wix-domains-srv-add-record.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-wix/wix-domains-srv-add-record.png?view=o365-worldwide#lightbox)
 5. In the boxes for the new record, enter or copy and paste the values from the first row in the table:
    | Service | Protocol | Host name | Weight | Port | Target | Priority | TTL |
    | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -147,12 +147,12 @@ Only select this option if your organization uses Microsoft Teams for online com
    | sipfed | tcp | Automatically populated | 1 | 5061 | sipfed.online.lync.com | 100 | One Hour |
 6. Select **Save**.
 
-   [![Screenshot of where you select Save to add a SRV record.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-wix/wix-domains-srv-save.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-wix/wix-domains-srv-save.png?view=o365-worldwide#lightbox)
+   [![Screenshot of where you select Save to add a SRV record.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-wix/wix-domains-srv-save.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-wix/wix-domains-srv-save.png?view=o365-worldwide#lightbox)
 7. Add the other SRV record by copying the values from the second row of the table.
 
 Note
 
-When creating or updating DNS records, it typically takes about 15 minutes for DNS changes to take effect. However, it can occasionally take longer for a DNS record change to update across the Internet's DNS system. If you're having trouble with mail flow or other issues after adding DNS records, see [Find and fix issues after adding your domain or DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/find-and-fix-issues?view=o365-worldwide).
+When creating or updating DNS records, it typically takes about 15 minutes for DNS changes to take effect. However, it can occasionally take longer for a DNS record change to update across the Internet's DNS system. If you're having trouble with mail flow or other issues after adding DNS records, see [Find and fix issues after adding your domain or DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/find-and-fix-issues?view=o365-worldwide).
 
 ### Add the two required CNAME records for Microsoft Teams
 
@@ -163,12 +163,12 @@ When creating or updating DNS records, it typically takes about 15 minutes for D
    | CNAME | lyncdiscover | webdir.online.lync.com.  <br>**This value MUST end with a period \(.\)** | One Hour |
 2. Select **Save**.
 
-   [![Screenshot of where you select Save to add CNAME records for Microsoft Teams.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-wix/wix-domains-cname-save.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-wix/wix-domains-cname-save.png?view=o365-worldwide#lightbox)
+   [![Screenshot of where you select Save to add CNAME records for Microsoft Teams.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-wix/wix-domains-cname-save.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-wix/wix-domains-cname-save.png?view=o365-worldwide#lightbox)
 3. Add the other CNAME record by copying the values from the second row of the table.
 
 Note
 
-When creating or updating DNS records, it typically takes about 15 minutes for DNS changes to take effect. However, it can occasionally take longer for a DNS record change to update across the Internet's DNS system. If you're having trouble with mail flow or other issues after adding DNS records, see [Find and fix issues after adding your domain or DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/find-and-fix-issues?view=o365-worldwide).
+When creating or updating DNS records, it typically takes about 15 minutes for DNS changes to take effect. However, it can occasionally take longer for a DNS record change to update across the Internet's DNS system. If you're having trouble with mail flow or other issues after adding DNS records, see [Find and fix issues after adding your domain or DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/find-and-fix-issues?view=o365-worldwide).
 
 ## Advanced option: Intune and Mobile Device Management for Microsoft 365
 
@@ -180,10 +180,10 @@ This service helps you secure and remotely manage mobile devices that connect to
 2. From the left-hand navigation bar, select **Domains**.
 3. Find the domain you wish to configure, select the three dots **\(...\)**, and then select **Manage DNS Records** from the dropdown list.
 
-   ![Select Manage DNS Records from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-wix/wix-domains-1.png?view=o365-worldwide)
+   ![Select Manage DNS Records from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-wix/wix-domains-1.png?view=o365-worldwide)
 4. Select **+ Add Record** in the **CNAME \(Aliases\)** row of the DNS editor for the CNAME record.
 
-   [![Screenshot of where you select Add a record to add CNAME records for Mobile Device Management.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-wix/wix-domains-cname-add-record.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-wix/wix-domains-cname-add-record.png?view=o365-worldwide#lightbox)
+   [![Screenshot of where you select Add a record to add CNAME records for Mobile Device Management.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-wix/wix-domains-cname-add-record.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-wix/wix-domains-cname-add-record.png?view=o365-worldwide#lightbox)
 5. Enter the values from the first row in the following table.
    | Type | Host | Value | TTL |
    | --- | --- | --- | --- |
@@ -191,16 +191,16 @@ This service helps you secure and remotely manage mobile devices that connect to
    | CNAME | enterpriseenrollment | enterpriseenrollment.manage.microsoft.com.  <br>**This value MUST end with a period \(.\)** | One Hour |
 6. Select **Save**.
 
-   [![Screenshot of where you select Save to add CNAME records for Mobile Device Management.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-wix/wix-domains-cname-save.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-wix/wix-domains-cname-save.png?view=o365-worldwide#lightbox)
+   [![Screenshot of where you select Save to add CNAME records for Mobile Device Management.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-wix/wix-domains-cname-save.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-wix/wix-domains-cname-save.png?view=o365-worldwide#lightbox)
 7. Add the other CNAME record by copying the values from the second row of the table.
 
 Note
 
-When creating or updating DNS records, it typically takes about 15 minutes for DNS changes to take effect. However, it can occasionally take longer for a DNS record change to update across the Internet's DNS system. If you're having trouble with mail flow or other issues after adding DNS records, see [Find and fix issues after adding your domain or DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/find-and-fix-issues?view=o365-worldwide).
+When creating or updating DNS records, it typically takes about 15 minutes for DNS changes to take effect. However, it can occasionally take longer for a DNS record change to update across the Internet's DNS system. If you're having trouble with mail flow or other issues after adding DNS records, see [Find and fix issues after adding your domain or DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/find-and-fix-issues?view=o365-worldwide).
 
 ## Support
 
-**[Check the Domains FAQ](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/domains-faq?view=o365-worldwide)** if you don't find what you're looking for.
+**[Check the Domains FAQ](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/domains-faq?view=o365-worldwide)** if you don't find what you're looking for.
 
 Tip
 

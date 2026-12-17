@@ -5,11 +5,11 @@
 
 Check out [Microsoft 365 small business help](https://go.microsoft.com/fwlink/?linkid=2197659) on YouTube.
 
-This article explains how to manage profile photos and photo update settings on user accounts and [Microsoft 365 Groups](https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/office-365-groups?view=o365-worldwide).
+This article explains how to manage profile photos and photo update settings on user accounts and [Microsoft 365 Groups](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/office-365-groups?view=o365-worldwide).
 
 ## Before you begin
 
-You must be a [Global Administrator](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide) to complete these steps.
+You must be a [Global Administrator](https://learn.microsoft.com/en-us/microsoft-365/admin/admin-center/about-admin-roles?view=o365-worldwide) to complete these steps.
 
 Important
 
@@ -27,10 +27,10 @@ Here are some points to keep in mind:
 1. In the Microsoft 365 admin center, go to **Users** > [Active users](https://go.microsoft.com/fwlink/p/?linkid=834822).
 2. On the **Active users** page, select the user by clicking on their display name. In the details flyout that opens, select **Change photo** under their existing photo placeholder or photo at the top of the flyout.
 
-   [![The Change user action in the properties of the user account in the Microsoft 365 admin center.](https://learn.microsoft.com/en-us/microsoft-365/media/user-photo-user-properties.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/user-photo-user-properties.png?view=o365-worldwide#lightbox)
-3. In the **Change photo** flyout that opens, select ![](https://learn.microsoft.com/en-us/microsoft-365/media/m365-cc-sc-import-icon.png?view=o365-worldwide) **Choose photo**.
+   [![The Change user action in the properties of the user account in the Microsoft 365 admin center.](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/media/change-user-profile-photos/user-photo-user-properties.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/media/change-user-profile-photos/user-photo-user-properties.png?view=o365-worldwide#lightbox)
+3. In the **Change photo** flyout that opens, select ![](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/media/change-user-profile-photos/m365-cc-sc-import-icon.png?view=o365-worldwide) **Choose photo**.
 4. In the **File upload** dialog that opens, find and select the photo, and then select **Open**.
-5. On the **Change photo** flyout, select **Save changes**, and then select ![](https://learn.microsoft.com/en-us/microsoft-365/media/m365-cc-sc-back-icon.png?view=o365-worldwide) **Back** to return to the details flyout, or ![](https://learn.microsoft.com/en-us/microsoft-365/media/m365-cc-sc-remove-selection-icon.png?view=o365-worldwide) **Close** to return to the **Active users** page
+5. On the **Change photo** flyout, select **Save changes**, and then select ![](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/media/change-user-profile-photos/m365-cc-sc-back-icon.png?view=o365-worldwide) **Back** to return to the details flyout, or ![](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/media/change-user-profile-photos/m365-cc-sc-remove-selection-icon.png?view=o365-worldwide) **Close** to return to the **Active users** page
 
 Tip
 

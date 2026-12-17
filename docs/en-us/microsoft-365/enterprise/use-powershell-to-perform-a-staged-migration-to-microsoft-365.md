@@ -219,7 +219,7 @@ Activate Microsoft 365 user accounts for the migrated accounts by assigning lice
   - **Alias:** autodiscover
   - **Target:** autodiscover.outlook.com
 
-    For more information, see [Add DNS records to connect your domain](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/create-dns-records-at-any-dns-hosting-provider?view=o365-worldwide).
+    For more information, see [Add DNS records to connect your domain](https://learn.microsoft.com/en-us/microsoft-365/domains/create-dns-records-at-any-dns-hosting-provider).
 
 - **Decommission on-premises Exchange servers.** After you've verified that all email is being routed directly to the Microsoft 365 mailboxes, and you no longer need to maintain your on-premises email organization or don't plan on implementing an SSO solution, you can uninstall Exchange from your servers and remove your on-premises Exchange organization.
 

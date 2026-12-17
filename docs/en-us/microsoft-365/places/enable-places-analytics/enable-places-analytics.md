@@ -3,12 +3,16 @@
 
 # Enable Places analytics
 
-Microsoft Places analytics provide a comprehensive view of planned versus actual occupancy for buildings, rooms, and desk pools. These insights help real estate and facilities managers and administrators optimize space management and improve employee experiences.
+Microsoft Places analytics provide a comprehensive view of planned versus actual occupancy for buildings, rooms, desk pools, and desks. These insights help real estate and facilities managers and administrators optimize space management and improve employee experiences.
 
 Setting up Places analytics consists of two steps:
 
 1. Give users access to analytics.
 2. Enable buildings for analytics.
+
+## Before you begin
+
+Make sure that each building you plan to enable meets the [Places analytics license requirements](https://learn.microsoft.com/en-us/microsoft-365/places/what-is-places/license-requirements#places-analytics-license-requirements): your organization has Teams Premium \(purchased before April 1, 2026, until renewal\), or your organization has a Microsoft Teams Shared Space subscription and the building has at least 10 individual desks that are each assigned a qualifying license, such as Microsoft Teams Shared Space or Microsoft Teams Shared Space – Single Space. Licenses assigned to meeting rooms and desk pools don't count. If a building doesn't meet these requirements, Places doesn't generate analytics for it, even if you enable the building in Step 2.
 
 ## Step 1 - Give users access to analytics
 
@@ -21,7 +25,7 @@ Otherwise, you can create or use another mail-enabled security group for this pu
 Important
 
 - If you plan to use a standard security group, your configuration might not work as expected. To ensure proper functionality, the security group must be configured as a mail-enabled security group.
-- Before April 1, 2026, users needed a Teams Premium license to access Places Analytics. This is no longer required.
+- Users in this group don't need their own Teams Premium license to view Places analytics. However, Places generates analytics data only for buildings that meet the requirements in [Before you begin](#before-you-begin).
 
 Once the security group is ready, use [Set-PlacesSettings](https://learn.microsoft.com/en-us/microsoft-365/places/powershell/set-placessettings).
 

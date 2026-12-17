@@ -9,7 +9,7 @@ If someone leaves your organization, or if you can't change a user's information
 
 ## Before you begin
 
-- You need to be a [user administrator](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide#commonly-used-microsoft-365-admin-center-roles&preserve-view=true) for the business or school to delete user accounts.
+- You need to be a [user administrator](https://learn.microsoft.com/en-us/microsoft-365/admin/admin-center/about-admin-roles?view=o365-worldwide) for the business or school to delete user accounts.
 - You have 30 days to [restore](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/restore-user?view=o365-worldwide) the account before the user's data is permanently deleted.
 - If you want to keep the user's OneDrive data, move it to a different location. You can even move the data up to 30 days after deleting the account. See [Get access to and back up a former user's data](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/remove-former-employee-step-4?view=o365-worldwide). You don't need to move their SharePoint files; you'll still have access to them.
 - If you want to keep the user's email, **BEFORE** you delete the account, move the email to a different location. If you've already deleted the account: if it's been less than 30 days you can restore it, then move the email data, then delete the account. See [Get access to and back up a former user's data](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/remove-former-employee-step-5?view=o365-worldwide).
@@ -17,7 +17,7 @@ If someone leaves your organization, or if you can't change a user's information
 
 ## Stop paying for their license, and choose what to do with their email and OneDrive content
 
-If you're a [user administrator, SharePoint administrator and an Exchange online administrator](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide), when you delete a user you can give another user access to their email and choose what to do with their OneDrive content.
+If you're a [user administrator, SharePoint administrator and an Exchange online administrator](https://learn.microsoft.com/en-us/microsoft-365/admin/admin-center/about-admin-roles?view=o365-worldwide), when you delete a user you can give another user access to their email and choose what to do with their OneDrive content.
 
 ### Things to consider
 
@@ -40,17 +40,17 @@ Since the guided experience walks through the steps to delete a user, here's how
 
 2. Select the user that you want to delete to open their account details. The following screenshot shows details for a fictitious user account called "User Two":
 
-   [![Screenshot showing user account details.](https://learn.microsoft.com/en-us/microsoft-365/media/delete-a-user/manage-user-flyout.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/delete-a-user/manage-user-flyout.png?view=o365-worldwide#lightbox)
+   [![Screenshot showing user account details.](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/media/delete-a-user/manage-user-flyout.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/media/delete-a-user/manage-user-flyout.png?view=o365-worldwide#lightbox)
 3. On the **Delete user** page, select what you want to do with the user's license and email and OneDrive accounts. The following screenshot shows options for our example User Two:
 
-   [![Screenshot showing options to select when deleting a user account.](https://learn.microsoft.com/en-us/microsoft-365/media/delete-a-user/delete-user-options.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/delete-a-user/delete-user-options.png?view=o365-worldwide#lightbox)
+   [![Screenshot showing options to select when deleting a user account.](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/media/delete-a-user/delete-user-options.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/media/delete-a-user/delete-user-options.png?view=o365-worldwide#lightbox)
 4. Select **Delete user**.
 
 ## User management admin: Delete one or more users from Microsoft 365
 
 Important
 
-Don't delete a user's account if you've [converted it to a shared mailbox](https://learn.microsoft.com/en-us/microsoft-365/admin/email/convert-user-mailbox-to-shared-mailbox?view=o365-worldwide) or if you've set up email forwarding on the account. Those functions still need the account. A shared mailbox doesn't require a license. If you've converted the account to a shared mailbox you can [Stop paying for the license](#stop-paying-for-the-license). If you've set up email forwarding on the account, you can't remove the license. Doing so will stop email forwarding and deactivate the mailbox.
+Don't delete a user's account if you've [converted it to a shared mailbox](https://learn.microsoft.com/en-us/microsoft-365/admin/email/convert-user-mailbox-to-shared-mailbox) or if you've set up email forwarding on the account. Those functions still need the account. A shared mailbox doesn't require a license. If you've converted the account to a shared mailbox you can [Stop paying for the license](#stop-paying-for-the-license). If you've set up email forwarding on the account, you can't remove the license. Doing so will stop email forwarding and deactivate the mailbox.
 
 1. In the Microsoft 365 admin center, go to **Users** > **Active users**. \(Or go directly to the [Active users page](https://go.microsoft.com/fwlink/p/?linkid=834822).\)
 
@@ -84,10 +84,10 @@ See the [Remove-MgUser](https://learn.microsoft.com/en-us/powershell/module/micr
 Here are the most common issues people encounter when deleting a user:
 
 - **You get an error message along the lines of "User cannot be deleted. Please try again later."** Double-check whether the account has email forwarding set up on it, or it's been converted to a shared mailbox. Both of these will cause that error. Don't delete the account if it has email forwarding or it's been converted to a shared mailbox.
-- **You don't have the appropriate permissions to delete a user**. People who are [user management admins](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide) can delete users. Usually this is the technical support in your school or business.
+- **You don't have the appropriate permissions to delete a user**. People who are [user management admins](https://learn.microsoft.com/en-us/microsoft-365/admin/admin-center/about-admin-roles?view=o365-worldwide) can delete users. Usually this is the technical support in your school or business.
 - **You delete the user but their name continues appear in your global address book**. This happens when a business is using Active Directory. You must delete the users account from Active Directory. For instructions, see [Delete a User Account.](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/cc753730\(v=ws.11\)).
 
-**Do you want to delete Microsoft 365 from your computer? Go to [Cancel your subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/cancel-your-subscription?view=o365-worldwide).**
+**Do you want to delete Microsoft 365 from your computer? Go to [Cancel your subscription](https://learn.microsoft.com/en-us/microsoft-365/admin/commerce/cancel-your-subscription?view=o365-worldwide).**
 
 ## Related content
 
@@ -95,4 +95,4 @@ Here are the most common issues people encounter when deleting a user:
 - [Permanently delete a mailbox](https://learn.microsoft.com/en-us/exchange/permanently-delete-a-mailbox-exchange-2013-help)
 - [Remove a former employee from Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/remove-former-employee?view=o365-worldwide)
 - [Delete a User Account](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/cc753730\(v=ws.11\)) \(article\): Use these instructions if your business uses **Active Directory** that is synchronizing with Microsoft Entra ID. You can't do it through Microsoft 365.
-- [Get support for Microsoft 365 for business](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support?view=o365-worldwide)
+- [Get support for Microsoft 365 for business](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support)

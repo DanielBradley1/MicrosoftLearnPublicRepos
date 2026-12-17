@@ -27,7 +27,7 @@ The [Product Terms](https://www.microsoft.com/licensing/terms/product/Privacyand
 
 - Australia, Brazil, Canada, France, Germany, India, Japan, Norway, Qatar, South Africa, South Korea, Sweden, Switzerland, United Arab Emirates, United Kingdom, United States, or European Union
 
-Select commercial *Tenants* in France, Germany, Norway, Sweden, or Switzerland can configure whether the in-country commitment is active. Review the [data residency setting for commercial customers in select geographies](https://learn.microsoft.com/en-us/microsoft-365/enterprise/m365-dr-product-terms?view=o365-worldwide#data-residency-setting-for-commercial-customers-in-select-geographies) before deciding whether you need another offering.
+Select *Commercial Tenants* can configure whether the in-country commitment is active. Review the [Data Residency Setting for customers in select Geographies](https://learn.microsoft.com/en-us/microsoft-365/enterprise/m365-dr-product-terms-dr-setting?view=o365-worldwide) before deciding whether you need another offering.
 
 ### European Union Data Boundary \(EUDB\)
 
@@ -46,7 +46,7 @@ Use the following questions to determine if you need additional *Data Residency*
 
 ### Do you need expanded service coverage?
 
-If you require *Data Residency* commitments for services beyond Exchange Online, SharePoint, OneDrive, Microsoft Teams, and Microsoft 365 Copilot, consider:
+If you require *Data Residency* commitments for services beyond Exchange Online, SharePoint, OneDrive, Microsoft Teams, and Microsoft Copilot, consider:
 
 - **EUDB**: If you're in a country or region in the EU or EFTA and are eligible, *EUDB* covers expanded services including Microsoft Defender for Office P1, Exchange Online Protection, Office for the web, Viva Connections, and Microsoft Purview.
 - ***ADR***: If you're in an eligible [*Local Region Geography*](https://learn.microsoft.com/en-us/microsoft-365/enterprise/m365-dr-key-terms-definitions?view=o365-worldwide#table-12-key-terms-and-definitions), *ADR* provides commitments for expanded services within your specific country or region.

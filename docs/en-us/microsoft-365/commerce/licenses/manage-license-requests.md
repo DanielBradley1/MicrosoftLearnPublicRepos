@@ -5,7 +5,7 @@
 
 Note
 
-The information in this article only applies to self-service purchased products and services. To learn more, see [Self-service purchase FAQ](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/self-service-purchase-faq?view=o365-worldwide).
+The information in this article only applies to self-service purchased products and services. To learn more, see [Self-service purchase FAQ](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/self-service-purchase-faq?view=o365-worldwide).
 
 If you turn off self-service purchases in your organization, you can set up a self-service license request process to control how users request licenses for blocked products. This article explains how to:
 
@@ -17,13 +17,13 @@ When a user tries to make a self-service purchase for a product that you blocked
 
 Note
 
-If you block users from making self-service purchases, Microsoft doesn't send them marketing emails. Also, if they're using a trial version of a product, they don't see recommendations to buy it. To learn more, see [Manage self-service purchases \(Admin\)](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/manage-self-service-purchases-admins?view=o365-worldwide).
+If you block users from making self-service purchases, Microsoft doesn't send them marketing emails. Also, if they're using a trial version of a product, they don't see recommendations to buy it. To learn more, see [Manage self-service purchases \(Admin\)](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/manage-self-service-purchases-admins?view=o365-worldwide).
 
 To see and manage license requests, use the **Requests** tab on the **Licensing** page in the admin center. The list shows the name of the product requested, name of the person requesting a license, date requested, and status of the request. You can filter the list to show requests that are pending or completed. Requests are held for 12 months.
 
 ## Before you begin
 
-- You must be at least a User Administrator or a License Administrator to complete the tasks in this article. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide).
+- You must be at least a User Administrator or a License Administrator to complete the tasks in this article. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/commerce/admin-center/about-admin-roles?view=o365-worldwide).
 - If you're a partner who's an Admin On Behalf Of \(AOBO\) a customer, you must have a role that's set to Global Administrator to complete the tasks in this article.
 
 Caution
@@ -73,7 +73,7 @@ When you return to the **Requests** list, you see the message **You're using you
 6. To assign licenses based on group membership, select **Assign license by adding people to the following security group**.
 
    - A grayed-out option typically signifies that the security groups are either unlicensed or not yet configured.
-   - For more information about how to assign licenses to a security group, see [Assign or unassign licenses to a group using the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/manage-group-licenses?view=o365-worldwide).
+   - For more information about how to assign licenses to a security group, see [Assign or unassign licenses to a group using the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/manage-group-licenses).
    - When multiple security groups are available, select the one to which you want to assign licenses.
 
 7. When you're finished, select **Submit**. The details pane shows the details of the request.
@@ -97,7 +97,7 @@ If you don't have the authority within your organization to make decisions about
 
 ## Related content
 
-[Assign licenses to users](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users?view=o365-worldwide) \(article\)  
-[Move users to a different subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/move-users-different-subscription?view=o365-worldwide) \(article\)  
+[Assign licenses to users](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users) \(article\)  
+[Move users to a different subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/move-users-different-subscription?view=o365-worldwide) \(article\)  
 [Buy or remove subscription licenses](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/buy-licenses?view=o365-worldwide) \(article\)  
-[Self-service purchase FAQ](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/self-service-purchase-faq?view=o365-worldwide) \(article\)
+[Self-service purchase FAQ](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/self-service-purchase-faq?view=o365-worldwide) \(article\)

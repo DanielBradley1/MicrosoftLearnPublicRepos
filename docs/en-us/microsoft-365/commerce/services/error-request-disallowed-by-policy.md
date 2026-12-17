@@ -32,10 +32,10 @@ To fix this error, update the policy assignment to include the resource types yo
 
 Check out the following screenshots for each step in the Azure portal to guide you through the process.
 
-![Screenshot of the Assign Policy page in Azure portal with policy configuration options.](https://learn.microsoft.com/en-us/microsoft-365/media/services/azure-assign-policy.png?view=o365-worldwide)
+![Screenshot of the Assign Policy page in Azure portal with policy configuration options.](https://learn.microsoft.com/en-us/microsoft-365/commerce/services/media/error-request-disallowed-by-policy/azure-assign-policy.png?view=o365-worldwide)
 
-![Screenshot of the Policy Assignments page displaying available policies in the Azure portal.](https://learn.microsoft.com/en-us/microsoft-365/media/services/azure-policy-assignments.png?view=o365-worldwide)
+![Screenshot of the Policy Assignments page displaying available policies in the Azure portal.](https://learn.microsoft.com/en-us/microsoft-365/commerce/services/media/error-request-disallowed-by-policy/azure-policy-assignments.png?view=o365-worldwide)
 
-![Screenshot of the Allowed resource types configuration page in Azure portal.](https://learn.microsoft.com/en-us/microsoft-365/media/services/azure-allowed-resource-types.png?view=o365-worldwide)
+![Screenshot of the Allowed resource types configuration page in Azure portal.](https://learn.microsoft.com/en-us/microsoft-365/commerce/services/media/error-request-disallowed-by-policy/azure-allowed-resource-types.png?view=o365-worldwide)
 
-## ![Screenshot of the Assign Policy page showing specific policy assignment details in Azure portal.](https://learn.microsoft.com/en-us/microsoft-365/media/services/azure-assign-policy-full-page.png?view=o365-worldwide)
+## ![Screenshot of the Assign Policy page showing specific policy assignment details in Azure portal.](https://learn.microsoft.com/en-us/microsoft-365/commerce/services/media/error-request-disallowed-by-policy/azure-assign-policy-full-page.png?view=o365-worldwide)

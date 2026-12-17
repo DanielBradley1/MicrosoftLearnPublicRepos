@@ -21,7 +21,7 @@ These are the network elements that link Contoso offices across the globe:
 
 Figure 1 shows the Contoso networking infrastructure and its connections to the internet.
 
-![The Contoso network.](https://learn.microsoft.com/en-us/microsoft-365/media/contoso-networking/contoso-networking-fig1.png?view=o365-worldwide)
+![The Contoso network.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/contoso-networking/contoso-networking-fig1.png?view=o365-worldwide)
 
 **Figure 1: The Contoso network**
 
@@ -53,7 +53,7 @@ Contoso architected its line-of-business application and server intranet infrast
 
 Figure 2 shows the percentage of network traffic capacity used when accessing servers across the Contoso intranet.
 
-![The Contoso infrastructure for internal applications.](https://learn.microsoft.com/en-us/microsoft-365/media/contoso-networking/contoso-networking-fig2.png?view=o365-worldwide)
+![The Contoso infrastructure for internal applications.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/contoso-networking/contoso-networking-fig2.png?view=o365-worldwide)
 
 **Figure 2: The Contoso infrastructure for internal applications**
 
@@ -87,7 +87,7 @@ Successful adoption of Microsoft 365 for enterprise services by Contoso users de
 
 ## Next step
 
-Learn how Contoso is [leveraging its on-premises Active Directory Domain Services in the cloud](https://learn.microsoft.com/en-us/microsoft-365/enterprise/contoso-identity?view=o365-worldwide) for employees and federating authentication for customers and business partners.
+Learn how Contoso is [leveraging its on-premises Active Directory Domain Services in the cloud](https://learn.microsoft.com/en-us/microsoft-365/identity/contoso-identity?view=o365-worldwide) for employees and federating authentication for customers and business partners.
 
 ## See also
 
@@ -95,4 +95,4 @@ Learn how Contoso is [leveraging its on-premises Active Directory Domain Service
 
 [Microsoft 365 network connectivity principles](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-network-connectivity-principles?view=o365-worldwide)
 
-[Microsoft 365 for enterprise overview](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-overview?view=o365-worldwide)
+[Microsoft 365 for enterprise overview](https://learn.microsoft.com/en-us/microsoft-365/tenant/microsoft-365-overview?view=o365-worldwide)

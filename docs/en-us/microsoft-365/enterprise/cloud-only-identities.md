@@ -5,11 +5,11 @@
 
 *This article applies to both Microsoft 365 Enterprise and Office 365 Enterprise.*
 
-If you have chosen the cloud-only identity model, you already have a Microsoft Entra tenant for your Microsoft 365 subscription to store all of your users, groups, and contacts. After setting up protection for administrator accounts in [Step 2](https://learn.microsoft.com/en-us/microsoft-365/enterprise/protect-your-global-administrator-accounts?view=o365-worldwide) and user accounts in [Step 3](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-secure-sign-in?view=o365-worldwide) of this solution, you're now ready to begin creating the new accounts and groups that your organization needs.
+If you have chosen the cloud-only identity model, you already have a Microsoft Entra tenant for your Microsoft 365 subscription to store all of your users, groups, and contacts. After setting up protection for administrator accounts in [Step 2](https://learn.microsoft.com/en-us/microsoft-365/enterprise/protect-your-global-administrator-accounts) and user accounts in [Step 3](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-secure-sign-in) of this solution, you're now ready to begin creating the new accounts and groups that your organization needs.
 
 Here are the basic components of cloud-only identity.
 
-![The basic components of cloud-only identity.](https://learn.microsoft.com/en-us/microsoft-365/media/about-microsoft-365-identity/cloud-only-identity.png?view=o365-worldwide)
+![The basic components of cloud-only identity.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/cloud-only-identities/cloud-only-identity.png?view=o365-worldwide)
 
 Users and their user accounts in organizations can be categorized in a number of ways. For example, some are employees and have a permanent status. Some are vendors, contractors, or partners that have a temporary status. Some are external users that have no user accounts but must still be granted access to specific services and resources to support interaction and collaboration. For example:
 

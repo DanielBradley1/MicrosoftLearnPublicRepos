@@ -18,7 +18,7 @@ You create and manage groups with:
 - [The Microsoft 365 admin center](https://learn.microsoft.com/en-us/admin)
 - PowerShell
 
-  - [Manage Microsoft 365 groups with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/manage-microsoft-365-groups-with-powershell?view=o365-worldwide)
+  - [Manage Microsoft 365 groups with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/manage-microsoft-365-groups-with-powershell)
 
 - [Microsoft Entra admin center](https://learn.microsoft.com/en-us/azure/active-directory/fundamentals/active-directory-groups-create-azure-portal)
 

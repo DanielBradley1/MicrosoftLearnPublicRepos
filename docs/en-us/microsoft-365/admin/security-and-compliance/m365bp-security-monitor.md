@@ -7,7 +7,7 @@ In Microsoft 365 Business Premium or the standalone version of [Microsoft Defend
 
 Security tasks are typically done by members of the Security Administrators and Security Operators roles. For more information, see the following articles:
 
-- [Learn more about admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide)
+- [Learn more about admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles)
 - [Assign security roles and permissions](https://learn.microsoft.com/en-us/defender-business/mdb-roles-permissions)
 
 Tip

@@ -11,8 +11,8 @@ To set up a cross-premises Azure virtual network using a site-to-site virtual pr
 
 Here is your resulting configuration.
 
-![The virtual network now hosts virtual machines that are accessible from the on-premises network.](https://learn.microsoft.com/en-us/microsoft-365/media/86ab63a6-bfae-4f75-8470-bd40dff123ac.png?view=o365-worldwide)
+![The virtual network now hosts virtual machines that are accessible from the on-premises network.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/connect-an-on-premises-network-to-a-microsoft-azure-virtual-network/86ab63a6-bfae-4f75-8470-bd40dff123ac.png?view=o365-worldwide)
 
 ## Next step
 
-[Deploy Microsoft 365 Directory Synchronization in Microsoft Azure](https://learn.microsoft.com/en-us/microsoft-365/enterprise/deploy-microsoft-365-directory-synchronization-dirsync-in-microsoft-azure?view=o365-worldwide)
+[Deploy Microsoft 365 Directory Synchronization in Microsoft Azure](https://learn.microsoft.com/en-us/microsoft-365/identity/deploy-microsoft-365-directory-synchronization-dirsync-in-microsoft-azure?view=o365-worldwide)

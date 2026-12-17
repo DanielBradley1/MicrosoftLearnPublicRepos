@@ -24,7 +24,7 @@ When you convert a user's mailbox to a shared mailbox, all of the existing email
 
 1. In the admin center, go to the **Users** > [Active users](https://go.microsoft.com/fwlink/p/?linkid=834822) page.
 2. Select the user. On the **Mail** tab, select **Convert to shared mailbox** and select **Convert**.
-3. If the mailbox is smaller than 50 GB, you can [remove the license from the user](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users?view=o365-worldwide), and stop paying for it. Don't delete the user's account. The shared mailbox needs it there as an anchor. If you are converting the mailbox of an employee that is leaving your organization, you should take additional steps to make sure that they cannot log in anymore. Please see [Remove a former employee from Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/remove-former-employee?view=o365-worldwide).
+3. If the mailbox is smaller than 50 GB, you can [remove the license from the user](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users?view=o365-worldwide), and stop paying for it. Don't delete the user's account. The shared mailbox needs it there as an anchor. If you are converting the mailbox of an employee that is leaving your organization, you should take additional steps to make sure that they cannot log in anymore. Please see [Remove a former employee from Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/identity/remove-former-employee).
 
 For everything else you need to know about shared mailboxes, see [About shared mailboxes](https://learn.microsoft.com/en-us/microsoft-365/admin/email/about-shared-mailboxes?view=o365-worldwide) and [Create a shared mailbox](https://learn.microsoft.com/en-us/microsoft-365/admin/email/create-a-shared-mailbox?view=o365-worldwide).
 
@@ -32,7 +32,7 @@ For everything else you need to know about shared mailboxes, see [About shared m
 
 After deleting a user account, follow these steps to convert their old mailbox to a share mailbox:
 
-1. [Restore the user's account](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/restore-user?view=o365-worldwide).
+1. [Restore the user's account](https://learn.microsoft.com/en-us/microsoft-365/identity/restore-user).
 2. Make sure a Microsoft 365 license is assigned to it.
 3. Reset the user's password.
 4. It can take up to 24 hours for their mailbox to be re-created.

@@ -68,7 +68,7 @@ Review our [definitions for different types of customer data](https://go.microso
 <details>
 <summary>Select to expand</summary>
 
-The performance of Microsoft 365 isn't simply proportional to a *Tenant* user's distance to data center locations. Microsoft's continued investments in its global cloud network, global cloud infrastructure, and the Microsoft 365 services architecture help provide users with a singular, consistent experience independent of where *Customer Data* is stored at rest. If your users are experiencing performance issues, you should troubleshoot those in depth. Microsoft has published guidance for Microsoft 365 customers to plan for and optimize end-user performance on the [Office Support web site](https://learn.microsoft.com/en-us/microsoft-365/enterprise/network-planning-and-performance?view=o365-worldwide).
+The performance of Microsoft 365 isn't simply proportional to a *Tenant* user's distance to data center locations. Microsoft's continued investments in its global cloud network, global cloud infrastructure, and the Microsoft 365 services architecture help provide users with a singular, consistent experience independent of where *Customer Data* is stored at rest. If your users are experiencing performance issues, you should troubleshoot those in depth. Microsoft has published guidance for Microsoft 365 customers to plan for and optimize end-user performance on the [Office Support web site](https://learn.microsoft.com/en-us/microsoft-365/networking/network-planning-and-performance?view=o365-worldwide).
 </details>
 
 ### How does Microsoft help me comply with my national, regional, and industry-specific regulations?

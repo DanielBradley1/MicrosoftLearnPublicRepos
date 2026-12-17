@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/microsoft-365/enterprise/cmdlet-references-for-microsoft-365-services?view=o365-worldwide -->
-<!-- Sitemap-Last-Modified: 2025-09-09 -->
+<!-- Sitemap-Last-Modified: 2026-11-30 -->
 
 # Cmdlet references for Microsoft 365 services
 
@@ -9,13 +9,13 @@ This article provides cmdlet references for the various Microsoft 365 services a
 
 Note
 
-To connect to all services at once, see [Connect to all Microsoft 365 services in a single Windows PowerShell window](https://learn.microsoft.com/en-us/microsoft-365/enterprise/connect-to-all-microsoft-365-services-in-a-single-windows-powershell-window?view=o365-worldwide).
+To connect to all services at once, see [Connect to all Microsoft 365 services in a single Windows PowerShell window](https://learn.microsoft.com/en-us/microsoft-365/powershell/connect-to-all-microsoft-365-services-in-a-single-windows-powershell-window).
 
 ## Microsoft Graph PowerShell cmdlets
 
 The Microsoft Graph PowerShell for Graph cmdlet reference topics are in the Reference section of the [Microsoft Graph PowerShell for Graph](https://learn.microsoft.com/en-us/powershell/microsoftgraph/overview) documentation.
 
-For Microsoft 365 PowerShell connection instructions, see [Connect to Microsoft 365 with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/connect-to-microsoft-365-powershell?view=o365-worldwide).
+For Microsoft 365 PowerShell connection instructions, see [Connect to Microsoft 365 with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/powershell/connect-to-microsoft-365-powershell).
 
 ## Exchange Online PowerShell cmdlets
 
@@ -47,6 +47,6 @@ For connection instructions for Security & Compliance PowerShell, see [Connect t
 
 ## See also
 
-[Manage Microsoft 365 with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/manage-microsoft-365-with-microsoft-365-powershell?view=o365-worldwide)
+[Manage Microsoft 365 with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/identity/manage-microsoft-365-with-microsoft-365-powershell)
 
-[Get started with PowerShell for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/enterprise/getting-started-with-microsoft-365-powershell?view=o365-worldwide)
+[Get started with PowerShell for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/powershell/getting-started-with-microsoft-365-powershell)

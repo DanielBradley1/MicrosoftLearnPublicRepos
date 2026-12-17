@@ -7,7 +7,7 @@ On the Microsoft 365 **Active teams and groups** page, you can create groups of 
 
 ## Before you begin
 
-User management administrators have permissions to create, edit, or delete security groups; for more information about administrator roles, see [Assigning admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/assign-admin-roles?view=o365-worldwide).
+User management administrators have permissions to create, edit, or delete security groups; for more information about administrator roles, see [Assigning admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/email/assign-admin-roles?view=o365-worldwide).
 
 There are also [Groups in Exchange Online and SharePoint Online](#groups-in-exchange-online-and-sharepoint-online) that you can use to send email or assign permissions to a group of users, and [Groups in Exchange Online and SharePoint Online](#groups-in-exchange-online-and-sharepoint-online) that grant users rights and access to sites and site collections.
 
@@ -44,7 +44,7 @@ There are also [Groups in Exchange Online and SharePoint Online](#groups-in-exch
 
 ## Groups in Exchange Online and SharePoint Online
 
-If you want to create groups of users so you can send email to them all at the same time, you can do that in the Exchange admin center by going to **Admin** > **Exchange** > **Recipients** > [**Groups**](https://go.microsoft.com/fwlink/?linkid=2183233). Next, select **Add a group**. Then, choose the type of group you want to create. For more information, see [Compare types of groups in Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/compare-groups).
+If you want to create groups of users so you can send email to them all at the same time, you can do that in the Exchange admin center by going to **Admin** > **Exchange** > **Recipients** > [**Groups**](https://go.microsoft.com/fwlink/?linkid=2183233). Next, select **Add a group**. Then, choose the type of group you want to create. For more information, see [Compare types of groups in Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/email/compare-groups?view=o365-worldwide).
 
 After you create distribution groups and mail-enabled security groups in the [Exchange admin center](https://go.microsoft.com/fwlink/p/?linkid=2059104), their names and user lists appear on the **Security groups** page. You can delete these groups in both locations, but you can edit them only in the Exchange admin center. Dynamic distribution groups don't show up on the **Security groups** page.
 
@@ -62,10 +62,10 @@ No. This is just one more way you can manage security for your organization. You
 
 ### Can I send email to a security group?
 
-Yes. But if you want to use groups for email and collaboration, we recommend that you [create a Microsoft 365 group](https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/create-groups?view=o365-worldwide) instead.
+Yes. But if you want to use groups for email and collaboration, we recommend that you [create a Microsoft 365 group](https://learn.microsoft.com/en-us/microsoft-365/admin/email/create-groups?view=o365-worldwide) instead.
 
 ## Related content
 
-[Create a group in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/create-groups?view=o365-worldwide) \(article\)  
-[Explaining Microsoft 365 Groups to your users](https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/explain-groups-knowledge-worker?view=o365-worldwide) \(article\)  
-[Manage a group in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/manage-groups?view=o365-worldwide) \(article\)
+[Create a group in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/email/create-groups?view=o365-worldwide) \(article\)  
+[Explaining Microsoft 365 Groups to your users](https://learn.microsoft.com/en-us/microsoft-365/admin/email/explain-groups-knowledge-worker?view=o365-worldwide) \(article\)  
+[Manage a group in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/email/manage-groups?view=o365-worldwide) \(article\)

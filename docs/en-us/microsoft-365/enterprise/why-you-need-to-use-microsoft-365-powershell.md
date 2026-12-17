@@ -41,7 +41,7 @@ After you learn these basic skills, you don't have to list your mailbox users by
 
 The Microsoft 365 admin center displays much useful information, but it doesn't display all the possible information that Microsoft 365 stores about users, licenses, mailboxes, and sites. Here's an example for *users and groups* in the Microsoft 365 admin center:
 
-![Example of the display of users and groups in the Microsoft 365 admin center.](https://learn.microsoft.com/en-us/microsoft-365/media/o365-powershell-users-and-groups.png?view=o365-worldwide)
+![Example of the display of users and groups in the Microsoft 365 admin center.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/why-you-need-to-use-microsoft-365-powershell/o365-powershell-users-and-groups.png?view=o365-worldwide)
 
 This view provides the information that you need in many cases. However, there are times when you need more. For example, Microsoft 365 licensing \(and the Microsoft 365 features available to a user\) depends in part on the user's geographic location. The policies and features that you can extend to a user who lives in the United States might not be the same as those that you can extend to a user in India or Belgium. Follow these steps in the Microsoft 365 admin center to determine a user's geographic location:
 
@@ -50,7 +50,7 @@ This view provides the information that you need in many cases. However, there a
 3. In the details display, select **additional details**.
 4. Scroll until you find the heading **Country or region**:
 
-   ![Example of the region information for a user in the Microsoft 365 admin center.](https://learn.microsoft.com/en-us/microsoft-365/media/o365-powershell-usage-location.png?view=o365-worldwide)
+   ![Example of the region information for a user in the Microsoft 365 admin center.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/why-you-need-to-use-microsoft-365-powershell/o365-powershell-usage-location.png?view=o365-worldwide)
 5. Write the user's display name and location on a piece of paper, or copy and paste it into Notepad.
 
 You must repeat this procedure for each user. If you have many users, this process can be tedious. With PowerShell, you can display this information for all of your users by using the following commands.
@@ -157,7 +157,7 @@ The Microsoft 365 admin center is intended to provide access to common, useful a
 
 For example, the Skype for Business Online admin center provides a few options for creating custom meeting invitations:
 
-![Example of the display of custom meeting invitations in the Skype for Business Online Admin center.](https://learn.microsoft.com/en-us/microsoft-365/media/o365-powershell-meeting-invitation.png?view=o365-worldwide)
+![Example of the display of custom meeting invitations in the Skype for Business Online Admin center.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/why-you-need-to-use-microsoft-365-powershell/o365-powershell-meeting-invitation.png?view=o365-worldwide)
 
 With these settings, you can add a touch of personalization and professionalism to meeting invitations. But there's more to meeting-configuration settings than simply creating custom meeting invitations. For example, by default, meetings allow:
 
@@ -202,7 +202,7 @@ For the last example, say you have several hundred SharePoint sites, and you don
 3. On the site, select **Share**.
 4. In the **Share** dialog box, select the link that shows all the users who have permissions to the site:
 
-   ![Example of viewing the members of a SharePoint site in the SharePoint Admin center.](https://learn.microsoft.com/en-us/microsoft-365/media/o365-powershell-view-permissions.png?view=o365-worldwide)
+   ![Example of viewing the members of a SharePoint site in the SharePoint Admin center.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/why-you-need-to-use-microsoft-365-powershell/o365-powershell-view-permissions.png?view=o365-worldwide)
 5. In the **Shared With** dialog box, select **Advanced**.
 6. Scroll down the list of users, find and select Ken Myer \(assuming he has permissions to the site\), and then select **Remove User Permissions**.
 
@@ -234,7 +234,7 @@ The interpretation of this PowerShell command is: Get all the SharePoint sites i
 
 The Microsoft 365 admin center provides several ways to filter your data to easily locate a targeted subset of information. For example, Exchange makes it easy to filter on practically any property of a user mailbox. For example, here's the list of mailboxes for all the users who live in the city of Bloomington:
 
-![Example of doing an advanced search in the Microsoft 365 admin center for the list of mailboxes for all the users who live in the city of Bloomington.](https://learn.microsoft.com/en-us/microsoft-365/media/o365-powershell-advanced-search.png?view=o365-worldwide)
+![Example of doing an advanced search in the Microsoft 365 admin center for the list of mailboxes for all the users who live in the city of Bloomington.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/why-you-need-to-use-microsoft-365-powershell/o365-powershell-advanced-search.png?view=o365-worldwide)
 
 The [Exchange admin center](https://go.microsoft.com/fwlink/p/?linkid=2059104) also lets you combine filter criteria. For example, you can find the mailboxes for all the people who live in Bloomington and work in the Finance department.
 
@@ -308,7 +308,7 @@ The interpretation of this PowerShell command is: Get all the users in the curre
 
 The Microsoft 365 admin center lets you view lists of data. Here's an example of the Skype for Business Online admin center displaying a list of users who have been enabled for Skype for Business Online:
 
-![Example of the Skype for Business Online Admin center displaying a list of users who have been enabled for Skype for Business Online.](https://learn.microsoft.com/en-us/microsoft-365/media/o365-powershell-lync-users.png?view=o365-worldwide)
+![Example of the Skype for Business Online Admin center displaying a list of users who have been enabled for Skype for Business Online.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/why-you-need-to-use-microsoft-365-powershell/o365-powershell-lync-users.png?view=o365-worldwide)
 
 To save that information to a file, you must paste it into a document or Microsoft Excel worksheet. Either case might require additional formatting. Additionally, the Microsoft 365 admin center doesn't provide a way to directly print the displayed list.
 
@@ -320,7 +320,7 @@ Get-CsOnlineUser | Select DisplayName, UserPrincipalName, UsageLocation | Export
 
 Here's an example of the results:
 
-![Example of a table imported into an Excel worksheet for Skype for Business Online user data that was saved to a comma-separated values file.](https://learn.microsoft.com/en-us/microsoft-365/media/o365-powershell-data-in-excel.png?view=o365-worldwide)
+![Example of a table imported into an Excel worksheet for Skype for Business Online user data that was saved to a comma-separated values file.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/why-you-need-to-use-microsoft-365-powershell/o365-powershell-data-in-excel.png?view=o365-worldwide)
 
 The interpretation of this PowerShell command is: Get all the Skype for Business Online users in the current Microsoft 365 subscription \(**Get-CsOnlineUser**\); obtain only the user name, UPN, and location \(**Select DisplayName, UserPrincipalName, UsageLocation**\); and then save that information in a CSV file named C:\\Logs\\SfBUsers.csv \(**Export-Csv -Path "C:\\Logs\\SfBUsers.csv" -NoTypeInformation**\).
 
@@ -334,7 +334,7 @@ Get-CsOnlineUser | Select DisplayName, UserPrincipalName, UsageLocation | Out-Pr
 
 Here's what your printed document will look like:
 
-![Example of a printed document that was the output of a PowerShell command sent directly to the default printer in Windows.](https://learn.microsoft.com/en-us/microsoft-365/media/o365-powershell-printed-data.png?view=o365-worldwide)
+![Example of a printed document that was the output of a PowerShell command sent directly to the default printer in Windows.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/why-you-need-to-use-microsoft-365-powershell/o365-powershell-printed-data.png?view=o365-worldwide)
 
 The interpretation of this PowerShell command is: Get all the Skype for Business Online users in the current Microsoft 365 subscription; obtain only the user name, UPN, and location; and then send that information to the default Windows printer \(**Out-Printer**\).
 
@@ -404,6 +404,6 @@ The interpretation of this PowerShell script is:
 
 [Get started with PowerShell for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/enterprise/getting-started-with-microsoft-365-powershell?view=o365-worldwide)
 
-[Manage Microsoft 365 user accounts, licenses, and groups with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/manage-user-accounts-and-licenses-with-microsoft-365-powershell?view=o365-worldwide)
+[Manage Microsoft 365 user accounts, licenses, and groups with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/identity/manage-user-accounts-and-licenses-with-microsoft-365-powershell?view=o365-worldwide)
 
-[Use Windows PowerShell to create reports in Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/enterprise/use-windows-powershell-to-create-reports-in-microsoft-365?view=o365-worldwide)
+[Use Windows PowerShell to create reports in Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/enterprise/use-windows-powershell-to-create-reports-in-microsoft-365)

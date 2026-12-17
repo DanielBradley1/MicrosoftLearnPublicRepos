@@ -31,13 +31,13 @@ To create a distribution group in the Microsoft 365 admin center, follow these s
 
 For more information about distribution groups, see the following articles:
 
-- [Add a user or contact to a distribution list](https://learn.microsoft.com/en-us/microsoft-365/admin/email/add-user-or-contact-to-distribution-list?view=o365-worldwide).
+- [Add a user or contact to a distribution list](https://learn.microsoft.com/en-us/microsoft-365/admin/email/add-user-or-contact-to-distribution-list).
 - [Use contact groups \(formerly distribution lists\) in Outlook](https://support.microsoft.com/office/1c97fcb2-0ed4-41e6-b401-58f9d7d40e39).
 - [Distribution list issues](https://learn.microsoft.com/en-us/office365/troubleshoot/groups/distribution-list-issues).
 
 ## Related content
 
-- [User email settings](https://learn.microsoft.com/en-us/microsoft-365/admin/email/office-365-user-email-settings?view=o365-worldwide).
-- [Create, edit, or delete a security group in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/email/create-edit-or-delete-a-security-group?view=o365-worldwide).
-- [Create a shared mailbox](https://learn.microsoft.com/en-us/microsoft-365/admin/email/create-a-shared-mailbox?view=o365-worldwide).
+- [User email settings](https://learn.microsoft.com/en-us/microsoft-365/admin/email/office-365-user-email-settings).
+- [Create, edit, or delete a security group in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/create-edit-or-delete-a-security-group?view=o365-worldwide).
+- [Create a shared mailbox](https://learn.microsoft.com/en-us/microsoft-365/admin/email/create-a-shared-mailbox).
 - [Small business help & learning](https://go.microsoft.com/fwlink/?linkid=2224585).

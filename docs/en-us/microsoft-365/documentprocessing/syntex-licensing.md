@@ -17,7 +17,7 @@ For Government Community Cloud \(GCC\) organizations, pay-as-you-go licensing-an
 
 - **No upfront license purchase**: Use services as needed-only pay when services are used. Learn more about [pay-as-you-go pricing](https://learn.microsoft.com/en-us/microsoft-365/documentprocessing/syntex-pay-as-you-go-services?view=o365-worldwide).
 - **Organization-wide access**: Any user in your tenant can use the services, provided they have a Microsoft 365 license.
-- **Azure-based billing**: Use your active Azure subscription for billing. Learn more about [setting up billing](https://learn.microsoft.com/en-us/microsoft-365/commerce/services/pay-as-you-go-setup) and the [terms of service](https://learn.microsoft.com/en-us/legal/microsoft-365/microsoft-syntex-pay-as-you-go-terms).
+- **Azure-based billing**: Use your active Azure subscription for billing. Learn more about [setting up billing](https://learn.microsoft.com/en-us/microsoft-365/commerce/pay-as-you-go-setup) and the [terms of service](https://learn.microsoft.com/en-us/legal/microsoft-365/microsoft-syntex-pay-as-you-go-terms).
 
 ## Document processing services
 

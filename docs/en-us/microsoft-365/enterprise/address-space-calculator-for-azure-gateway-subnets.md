@@ -156,4 +156,4 @@ Write-Host "Your gateway address prefix is: " $dx
 
 ## Related topics
 
-[Manage Microsoft 365 with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/manage-microsoft-365-with-microsoft-365-powershell?view=o365-worldwide)
+[Manage Microsoft 365 with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/identity/manage-microsoft-365-with-microsoft-365-powershell?view=o365-worldwide)

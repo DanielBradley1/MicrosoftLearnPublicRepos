@@ -48,7 +48,7 @@ As Microsoft 365 evolves, changes, and new features are introduced, the sign-up 
 
      Important
 
-     The person that signs up for Microsoft 365 for business automatically becomes the technical administrator of the organization. You can add other administrators later to help manage your Microsoft 365 services. For more information, see [Assign admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/assign-admin-roles?view=o365-worldwide).
+     The person that signs up for Microsoft 365 for business automatically becomes the technical administrator of the organization. You can add other administrators later to help manage your Microsoft 365 services. For more information, see [Assign admin roles](https://learn.microsoft.com/en-us/microsoft-365/identity/assign-admin-roles).
 
 5. At the **Tell us about yourself** page, enter your information, and then select **Next**.
 
@@ -97,7 +97,7 @@ Note
 If you have a Microsoft Customer Agreement \(MCA\) billing account type with Microsoft, you automatically receive a product called **Microsoft Entra ID Free**. This product improves your tenant management and security by tracking new tenants created with the same billing account. There's no charge for this product and there's no other action you need to take. To learn more about this product, see the following articles:
 
 - [Microsoft Entra ID Free](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/microsoft-entra-id-free).
-- [Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts).
+- [Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts#view-my-billing-accounts).
 
 ### Option 1: Simplified Sign-up
 
@@ -139,7 +139,7 @@ With option 2, you create a new custom business domain or attach an existing cus
 To add a domain and create a business email account, see the following articles:
 
 - [Set up Microsoft 365 Business Standard](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/setup-business-standard?view=o365-worldwide).
-- [Add a domain to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/add-domain?view=o365-worldwide).
+- [Add a domain to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/domains/add-domain).
 
 ## Microsoft 365 Business Standard Frequently asked questions \(FAQ\)
 

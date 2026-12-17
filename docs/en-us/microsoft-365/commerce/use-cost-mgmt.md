@@ -12,7 +12,7 @@ Looking for information on Copilot Cowork or Work IQ API billing? These services
 ## Before you begin
 
 - [Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts).
-- You must have a Microsoft Customer Agreement \(MCA\) billing account type and have any billing account role, or any billing profile role to use the features described in this article. For information about billing account roles, see [What are billing account roles?](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide#what-are-billing-account-roles). For information about billing profile roles, see [What are billing profile roles?](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-billing-profiles?view=o365-worldwide#what-are-billing-profile-roles)
+- You must have a Microsoft Customer Agreement \(MCA\) billing account type and have any billing account role, or any billing profile role to use the features described in this article. For information about billing account roles, see [What are billing account roles?](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide#what-are-billing-account-roles). For information about billing profile roles, see [What are billing profile roles?](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-profiles?view=o365-worldwide#what-are-billing-profile-roles)
 
 ## What is cost management?
 

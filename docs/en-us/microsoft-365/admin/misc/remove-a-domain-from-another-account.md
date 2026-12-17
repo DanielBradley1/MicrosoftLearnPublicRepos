@@ -3,7 +3,7 @@
 
 # Perform an internal admin takeover
 
-**[Check the Domains FAQ](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/domains-faq?view=o365-worldwide)** if you don't find what you're looking for.
+**[Check the Domains FAQ](https://learn.microsoft.com/en-us/microsoft-365/admin/misc/domains-faq?view=o365-worldwide)** if you don't find what you're looking for.
 
 If you are an admin and want to take over an unmanaged account created by a self-service user signup, you can do this by performing an internal admin takeover.
 
@@ -52,5 +52,5 @@ If self-service is enabled in your account, users can subscribe to free services
 
 YouTube: [3 steps to do an IT Admin Takeover for Power BI and Microsoft 365](https://www.youtube.com/watch?v=xt5EsrQBZZk) \(video\)  
 [Admin takeover in Microsoft Entra ID](https://learn.microsoft.com/en-us/azure/active-directory/users-groups-roles/domains-admin-takeover) \(article\)  
-[Using self-service sign up in your organization](https://learn.microsoft.com/en-us/microsoft-365/admin/misc/self-service-sign-up?view=o365-worldwide) \(article\)  
+[Using self-service sign up in your organization](https://learn.microsoft.com/en-us/microsoft-365/admin/misc/self-service-sign-up) \(article\)  
 [Understanding the Power BI service administrator role](https://learn.microsoft.com/en-us/power-bi/service-admin-role) \(article\)

@@ -19,7 +19,7 @@ To add, modify, or remove domains, you must be a [Domain Name Administrator](htt
 
 Important
 
-The person who signs up for Microsoft 365 for business automatically becomes the technical administrator of the organization. You can add other administrators later to help manage your Microsoft 365 services. For more information, see [Assign admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/assign-admin-roles?view=o365-worldwide).
+The person who signs up for Microsoft 365 for business automatically becomes the technical administrator of the organization. You can add other administrators later to help manage your Microsoft 365 services. For more information, see [Assign admin roles](https://learn.microsoft.com/en-us/microsoft-365/identity/assign-admin-roles).
 
 ## Watch: Add an existing domain to your Microsoft 365 Business Standard subscription
 
@@ -32,11 +32,11 @@ The person who signs up for Microsoft 365 for business automatically becomes the
 ## Add an existing domain to your Microsoft 365 Business Standard subscription
 
 1. If you don't have a Microsoft 365 Business Standard subscription yet, sign up for one by following the steps in [Sign up for Microsoft 365 Business Standard](https://learn.microsoft.com/en-us/microsoft-365/admin/simplified-signup/signup-business-standard?view=o365-worldwide).
-2. Once you're signed up for Microsoft 365 Business Standard, follow the steps in the article [Add a custom domain to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/add-domain?view=o365-worldwide) to add a domain to your account. These steps also guide you through the process of connecting your domain to Microsoft 365 by adding the necessary DNS records.
+2. Once you're signed up for Microsoft 365 Business Standard, follow the steps in the article [Add a custom domain to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/domains/add-domain) to add a domain to your account. These steps also guide you through the process of connecting your domain to Microsoft 365 by adding the necessary DNS records.
 
 ## Add users and assign licenses
 
-Assigning licenses to your users gives them access to the services included in your subscription. After you add your domain, you can add users and assign licenses to them through the [Microsoft 365 admin center](https://go.microsoft.com/fwlink/p/?linkid=2024339). To add users and assign licenses, follow the steps in [Add users and assign licenses](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/add-users?view=o365-worldwide).
+Assigning licenses to your users gives them access to the services included in your subscription. After you add your domain, you can add users and assign licenses to them through the [Microsoft 365 admin center](https://go.microsoft.com/fwlink/p/?linkid=2024339). To add users and assign licenses, follow the steps in [Add users and assign licenses](https://learn.microsoft.com/en-us/microsoft-365/identity/add-users).
 
 If your subscription already has existing users, make sure that licenses are also assigned to them.
 

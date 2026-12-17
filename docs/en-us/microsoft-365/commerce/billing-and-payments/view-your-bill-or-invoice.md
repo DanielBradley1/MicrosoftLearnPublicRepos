@@ -7,9 +7,9 @@ Note
 
 This article only applies to Microsoft business subscriptions. If you have an app, game, or nonbusiness subscription, see [View your Microsoft Store order history](https://support.microsoft.com/account-billing/view-your-microsoft-store-order-history-aafefe88-3ec2-ce28-e0b6-eff1d5cc8170).
 
-You can view or download your invoice or billing statement for your Microsoft business subscription in the Microsoft 365 admin center. If you need help with interpreting the charges that you see on your invoice, [find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts). Then, for a detailed walkthrough of the billing statement, see either [Understand your invoice for your Microsoft MCA billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/understand-your-invoice?view=o365-worldwide) or [Understand your invoice for your Microsoft MOSA billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/understand-your-invoice2?view=o365-worldwide).
+You can view or download your invoice or billing statement for your Microsoft business subscription in the Microsoft 365 admin center. If you need help with interpreting the charges that you see on your invoice, [find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts). Then, for a detailed walkthrough of the billing statement, see either [Understand your invoice for your Microsoft MCA billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/understand-your-mca-invoice?view=o365-worldwide) or [Understand your invoice for your Microsoft MOSA billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/understand-your-mosa-invoice?view=o365-worldwide).
 
-**Have a problem with your invoice?** [Contact support for business products](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support?view=o365-worldwide).
+**Have a problem with your invoice?** [Contact support for business products](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support).
 
 Important
 
@@ -19,7 +19,7 @@ Check out all of our small business content on [Small business help & learning](
 
 ## Before you begin
 
-- You must be at least a Billing Administrator to do the steps described in this article. For more information, see [About admin roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide).
+- You must be at least a Billing Administrator to do the steps described in this article. For more information, see [About admin roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/admin-center/about-admin-roles?view=o365-worldwide).
 - You must be able to sign in to the [Microsoft 365 admin center](https://go.microsoft.com/fwlink/p/?linkid=2024339). If you have trouble signing in, see [Microsoft 365 Administration troubleshooting](https://learn.microsoft.com/en-us/microsoft-365/troubleshoot/o365-admin-welcome).
 
 ## Watch: View, download, or print your bill or invoice
@@ -83,15 +83,15 @@ You can download your tax receipt in certain jurisdictions from the **Billing** 
 
 ## Related tasks
 
-- Need to contact support? See [Get support for Microsoft 365 for business](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support?view=o365-worldwide)
+- Need to contact support? See [Get support for Microsoft 365 for business](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support)
 - Need to pay your invoice? See [Pay your Microsoft business invoice by using a credit or debit card](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/pay-for-your-subscription?view=o365-worldwide) or [Pay your invoice by using a wire transfer](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/pay-by-wire-transfer?view=o365-worldwide).
 - Need to change who your invoice is sent to? See [Manage billing notifications and invoice attachment settings in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-billing-notifications?view=o365-worldwide).
 - Need to add or update a credit card? See [Manage payment methods for Microsoft business accounts](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-payment-methods?view=o365-worldwide).
-- Need to cancel your subscription? See [Cancel your subscription in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/cancel-your-subscription?view=o365-worldwide).
+- Need to cancel your subscription? See [Cancel your subscription in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/cancel-your-subscription?view=o365-worldwide).
 
 ## Related content
 
-[Understand your invoice for your Microsoft MCA billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/understand-your-invoice?view=o365-worldwide) \(article\)  
-[Understand your invoice for your Microsoft MOSA billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/understand-your-invoice2?view=o365-worldwide) \(article\)  
+[Understand your invoice for your Microsoft MCA billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/understand-your-mca-invoice?view=o365-worldwide) \(article\)  
+[Understand your invoice for your Microsoft MOSA billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/understand-your-mosa-invoice?view=o365-worldwide) \(article\)  
 [Billing information for Microsoft 365 for business in Mexico](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/mexico-billing-info?view=o365-worldwide) \(article\)  
 [Minecraft: Education Edition payment options](https://learn.microsoft.com/en-us/education/windows/school-get-minecraft) \(article\)

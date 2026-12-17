@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/microsoft-365/baseline-security-mode/baseline-security-mode-settings?view=o365-worldwide -->
-<!-- Sitemap-Last-Modified: 2026-11-12 -->
+<!-- Sitemap-Last-Modified: 2026-11-17 -->
 
 # Baseline security mode settings
 
@@ -35,7 +35,7 @@ Baseline security mode settings support role-based access control \(RBAC\), so t
 
 - [Office Apps administrator role](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference).
 - [SharePoint administrator role](https://learn.microsoft.com/en-us/sharepoint/sharepoint-admin-role).
-- [Exchange Administrator role](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-exchange-online-admin-role?view=o365-worldwide).
+- [Exchange Administrator role](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-exchange-online-admin-role).
 - [Teams administrator role](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference).
 
 For more information, see [Microsoft Entra built-in roles](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference).
@@ -64,6 +64,21 @@ To access **Baseline Security Mode** settings, follow these steps:
 4. In the **Org Settings** page, select the [**Security and Privacy**](https://go.microsoft.com/fwlink/p/?linkid=2072756) tab.
 5. In the **Security and Privacy** tab, select **Baseline Security Mode**.
 
+## Settings
+
+- [Authentication](#tabpanel_1_authentication)
+- [Applications](#tabpanel_1_applications)
+- [Files](#tabpanel_1_files)
+- [Room devices](#tabpanel_1_room-devices)
+
+\(existing Authentication intro, Important alert and 21 settings, unchanged\)
+
+\(existing Applications intro and 12 settings, unchanged\)
+
+\(existing text, unchanged\)
+
+\(existing text, unchanged\)
+
 ## Authentication
 
 This section outlines the options available to block insecure authentication methods in the Microsoft 365 admin center.
@@ -80,6 +95,7 @@ This behavior doesn't represent a security incident and has no effect on tenant 
 | **Block legacy authentication flows** | Block authentication requests that use legacy protocols that don't support multifactor authentication. Based on analysis, most credential stuffing attacks use legacy authentication and most password spray attacks use legacy authentication protocols. You can help stop these attacks by disabling or blocking basic authentication.  <br>  <br>For more information, see [Block legacy authentication with Conditional Access](https://learn.microsoft.com/en-us/entra/identity/conditional-access/policy-block-legacy-authentication)  <br>  <br>You must be a member of the [Security administrator](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference) or the [Conditional access administrator](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference) roles to perform this task. |
 | **[Block addition of new password credentials to apps](https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/block-password-addition)** | To increase security, block the addition of password credentials on applications. Passwords are one of the weakest methods of service authentication and are vulnerable to compromise by bad actors. Switching to a more secure method improves security and reduces management overhead.  <br>  <br>For more information, see [Restrict password usage on Microsoft Entra apps](https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/block-password-addition).  <br>  <br>You must be a member of the [Security administrator](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference), [Application administrator](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference), or the [Cloud Application administrator](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference) roles to perform this task. |
 | **[Restrict end-user consent to Microsoft 365 certified and single tenant apps with low risk permissions](https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/configure-user-consent)** | Update your Microsoft Entra user consent settings to restrict users to grant access to applications created in your tenant or from the [Microsoft 365 certified list](https://learn.microsoft.com/en-us/microsoft-365-app-certification/saas/saas-apps). Microsoft works with Microsoft 365 developer partners to provide this information so organizations can expedite and inform decisions about apps and add-ins their users can use.  <br>  <br>For more information, see [Configure how users consent to applications](https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/configure-user-consent?pivots=portal)  <br>  <br>You must be a member of the [Security administrator](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference) or the [Privileged role administrator](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference) roles to perform this task. |
+| **New apps require assignment of the tenants allowed to access them** | Require apps in your tenant to specify an allow list of the tenants they can authenticate from. Apps that accept tokens from any Microsoft Entra tenant expand your attack surface, because any external tenant, including a malicious one, can try to access them. Update those apps to declare their allowed tenants.  <br>  <br>For more information, see [Restrict multitenant Microsoft Entra apps](https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/restrict-multitenant-apps).  <br>  <br>You must be a member of the [Security administrator](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference#security-administrator), [Application administrator](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference#application-administrator), or the [Cloud Application administrator](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference#cloud-application-administrator) roles to perform this task. |
 | **Block basic authentication** | Basic authentication is an outdated and insecure method that transmits user credentials in a way that can easily be intercepted and stolen. When you block basic authentication prompts, this setting helps protect your users from credential theft, especially during phishing attacks or when accessing services over insecure networks. When you enable this setting, users no longer see prompts for basic authentication. This setting reduces the risk of credential theft and enforces more secure authentication methods.  <br>  <br>For more information, see [Block basic authentication in Microsoft 365 apps](https://learn.microsoft.com/en-us/microsoft-365/baseline-security-mode/block-basic-authentication?view=o365-worldwide). |
 | **Block insecure protocols for file opens** | When users open files from locations using insecure protocols like HTTP or FTP, sensitive data can be exposed because these protocols transmit information in plain text. Blocking these protocols helps prevent attackers from intercepting credentials or other confidential data during file access. When you enable this setting, users are prevented from opening files from locations that use HTTP or FTP. This setting helps enforce secure data transmission practices and reduces exposure to man-in-the-middle attacks.  <br>  <br>For more information, see [Block insecure protocols for file opens](https://learn.microsoft.com/en-us/microsoft-365/baseline-security-mode/block-insecure-protocols-file-opens?view=o365-worldwide). |
 | **Block FrontPage Remote Procedure Call \(FPRPC\) protocol for file opens** | FrontPage Remote Procedure Call \(FPRPC\) is an outdated protocol that was used for remote web page authoring. While no longer widely used, attackers can still exploit FPRPC to execute arbitrary commands or compromise a system through specially crafted files or network traffic. Microsoft 365 apps now block FPRPC by default in favor of HTTPS. Enabling this setting ensures users in your environment can't override the default configuration.  <br>  <br>For more information, see [Block FrontPage Server Extensions Remote Procedure Call \(FPRPC\) for file opens in Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/baseline-security-mode/block-server-extensions-protocol-file-opens?view=o365-worldwide). |

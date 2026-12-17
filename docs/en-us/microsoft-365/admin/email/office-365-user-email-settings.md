@@ -9,8 +9,8 @@ As the admin of an organization, you can manage user email settings in Microsoft
 
 If you already registered a business email domain and need to activate email in Microsoft 365, use the setup flow first. After setup is complete, return to this article to manage mailbox settings.
 
-1. Add and verify your domain by following [Add a custom domain to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/add-domain?view=o365-worldwide).
-2. Add users and assign licenses by following [Add users and assign licenses](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/add-users?view=o365-worldwide).
+1. Add and verify your domain by following [Add a custom domain to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/domains/add-domain).
+2. Add users and assign licenses by following [Add users and assign licenses](https://learn.microsoft.com/en-us/microsoft-365/identity/add-users).
 3. Sign in to Outlook by following [Set up Outlook for Microsoft 365 for business email](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/setup-outlook?view=o365-worldwide).
 
 ## Manage email settings
@@ -25,7 +25,7 @@ This table explains the various email settings you can change for a user in Micr
 
 | Mail setting | Description |
 | --- | --- |
-| Mailbox permissions | **Read and manage permissions** - Set whether people can read and manage other people's mailboxes. You can also set **Send as permissions** and **Send on behalf of permissions** for a person. For more details, see [Give mailbox permissions to another user in Microsoft 365 - Admin Help](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/give-mailbox-permissions-to-another-user?view=o365-worldwide). |
+| Mailbox permissions | **Read and manage permissions** - Set whether people can read and manage other people's mailboxes. You can also set **Send as permissions** and **Send on behalf of permissions** for a person. For more details, see [Give mailbox permissions to another user in Microsoft 365 - Admin Help](https://learn.microsoft.com/en-us/microsoft-365/identity/give-mailbox-permissions-to-another-user). |
 | Email apps | Choose the apps a user can use to access their Microsoft email. |
 | Show in global address list | Enable or disable the visibility of the user's mailbox in the organization's address list. |
 | Email forwarding | Add a forwarding email address to a user. Use this feature if the person has multiple email addresses and they want to receive emails at all their email addresses. For more details, see [Configure email forwarding in Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/email/configure-email-forwarding?view=o365-worldwide). |

@@ -531,7 +531,7 @@ For the tenants that provisioned after June 2023, the OneDrive and SharePoint CC
 #### Tenant-level
 
 1. Download the latest SharePoint Management Shell\([link](https://go.microsoft.com/fwlink/p/?LinkId=255251)\).
-2. Connect to SharePoint as a [SharePoint Administrator](https://learn.microsoft.com/en-us/sharepoint/sharepoint-admin-role) permission or [higher](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles) in Microsoft 365. To learn how, see [Getting started with SharePoint Management Shell](https://learn.microsoft.com/en-us/powershell/sharepoint/sharepoint-online/connect-sharepoint-online).
+2. Connect to SharePoint as a [SharePoint Administrator](https://learn.microsoft.com/en-us/sharepoint/sharepoint-admin-role) permission or [higher](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles) in Microsoft 365. To learn how, see [Getting started with SharePoint Management Shell](https://learn.microsoft.com/en-us/powershell/sharepoint/sharepoint-online/connect-sharepoint-online).
 3. Run the following cmdlets:
 
    ```powershell
@@ -691,7 +691,7 @@ To enable & customize the policy \(check the comprehensive guide [here](https://
 
 Once done, the user is able to search and initiate chats with external users by searching for their full email address inside Teams client. Here are more tips for searching for the external user:
 
-- If you're using customized domain instead of the Microsoft default domain, ensure that SRV records are configured, see guidance [here](https://learn.microsoft.com/en-us/microsoft-365/enterprise/external-domain-name-system-records#external-dns-records-required-for-teams).
+- If you're using customized domain instead of the Microsoft default domain, ensure that SRV records are configured, see guidance [here](https://learn.microsoft.com/en-us/microsoft-365/networking/external-domain-name-system-records#external-dns-records-required-for-teams).
 - The external user’s tenant admin also needs to enable this feature and allow your tenant domain on their side.
 - When searching for the external user, use their Email address. If search results return more than one several entries, choose the one with "\(External\)" suffix. By default, users’ UPN/SIP address is the same as their Email address, but some tenant admins might specifically configure them differently, in such case, try to search for their UPN/SIP address.
 

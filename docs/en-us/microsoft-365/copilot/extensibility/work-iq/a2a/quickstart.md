@@ -240,6 +240,10 @@ To maintain conversation state, pass the `contextId` from the previous response 
 }
 ```
 
+### Handle a task that needs user interaction
+
+A task can pause for connected-service sign-in, action confirmation, or additional input. Handle `TASK_STATE_AUTH_REQUIRED` and `TASK_STATE_INPUT_REQUIRED` rather than treating every response as a completed answer. See [Handle authentication and input requests](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/a2a/handle-task-interactions) for response examples and same-task continuation.
+
 ### Key protocol details \(A2A v1.0\)
 
 - **JSON-RPC envelope required:** every request must include `jsonrpc`, `id`, `method`, `params`.

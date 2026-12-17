@@ -37,7 +37,7 @@ There are three ways to plan for and deploy the products, features, and componen
 
 - **In partnership with FastTrack**. With FastTrack, Microsoft engineers help you move to the cloud at your own pace. See [FastTrack for Microsoft 365](https://fasttrack.microsoft.com/microsoft365).
 - With the help of Microsoft Consulting Services or a [Microsoft partner](https://partner.microsoft.com/). Consultants can analyze your current infrastructure and help you develop a plan to incorporate all the software and services of Microsoft 365 for enterprise.
-- **Do it yourself**. Start with the [Networking roadmap](https://learn.microsoft.com/en-us/microsoft-365/enterprise/networking-roadmap-microsoft-365?view=o365-worldwide) to build out or verify your existing infrastructure and productivity workloads.
+- **Do it yourself**. Start with the [Networking roadmap](https://learn.microsoft.com/en-us/microsoft-365/networking/networking-roadmap-microsoft-365?view=o365-worldwide) to build out or verify your existing infrastructure and productivity workloads.
 
 ## Additional Microsoft 365 products
 
@@ -47,7 +47,7 @@ There are three ways to plan for and deploy the products, features, and componen
 
 ## Microsoft 365 training
 
-![Microsoft 365 Fundamentals training.](https://learn.microsoft.com/en-us/microsoft-365/media/microsoft-365-overview/m365-fundamentals.png?view=o365-worldwide)
+![Microsoft 365 Fundamentals training.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/microsoft-365-overview/m365-fundamentals.png?view=o365-worldwide)
 
 To learn more about Microsoft 365 and work toward a Microsoft 365 certification, you can start with [Microsoft 365 Fundamentals](https://learn.microsoft.com/en-us/training/courses/ms-900t01/).
 

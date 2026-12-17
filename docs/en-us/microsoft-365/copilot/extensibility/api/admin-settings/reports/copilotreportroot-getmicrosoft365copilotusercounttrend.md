@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/reports/copilotreportroot-getmicrosoft365copilotusercounttrend -->
-<!-- Sitemap-Last-Modified: 2026-07-16 -->
+<!-- Sitemap-Last-Modified: 2026-11-17 -->
 
 # copilotReportRoot: getMicrosoft365CopilotUserCountTrend
 
@@ -16,6 +16,16 @@ This API is available in the following [national cloud deployments](https://lear
 | Global service | US Government L4 | US Government L5 \(DOD\) | China operated by 21Vianet |
 | --- | --- | --- | --- |
 | ✅ | ❌ | ❌ | ❌ |
+
+This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
+
+| Global service | US Government L4 | US Government L5 \(DOD\) | China operated by 21Vianet |
+| --- | --- | --- | --- |
+| ✅ | ✅ | ✅ | ❌ |
+
+Tip
+
+National cloud availability for this API differs between API version 1.0 and beta. Use the version selector at the top of the page to check availability for a different version.
 
 ## Permissions
 

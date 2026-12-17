@@ -29,7 +29,7 @@ A domain is a unique name that appears after the **@** sign in email addresses, 
 
 Using a custom domain like **contoso.com** with Microsoft 365 can help build credibility and recognition for your brand. It might also enhance your email reputation, depending on our email provider reducing the likelihood of your emails being marked as spam.
 
-You can [buy a domain in Microsoft 365 and Microsoft 365 can set it up automatically](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/buy-a-domain-name?view=o365-worldwide), or you can buy or bring one you already own from a domain registrar.
+You can [buy a domain in Microsoft 365 and Microsoft 365 can set it up automatically](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/buy-a-domain-name?view=o365-worldwide), or you can buy or bring one you already own from a domain registrar.
 
 ## Is it possible to connect a domain with Personal or Family offerings?
 
@@ -94,17 +94,17 @@ If you added a contoso.com domain to a Microsoft 365 subscription, you can also 
 
 ## How do I transfer a domain from Microsoft 365 to another host?
 
-For the procedure to transfer a domain, see [Transfer a domain from Microsoft to another host](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/transfer-a-domain-from-microsoft-to-another-host?view=o365-worldwide).
+For the procedure to transfer a domain, see [Transfer a domain from Microsoft to another host](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/transfer-a-domain-from-microsoft-to-another-host?view=o365-worldwide).
 
 ## How do I pilot Microsoft 365 from my custom domain?
 
-For the procedure to pilot Microsoft 365 email functionality from a custom domain to a Microsoft 365 mailbox, see [Pilot Microsoft 365 from my custom domain](https://learn.microsoft.com/en-us/microsoft-365/admin/misc/pilot-microsoft-365-from-my-custom-domain?view=o365-worldwide).
+For the procedure to pilot Microsoft 365 email functionality from a custom domain to a Microsoft 365 mailbox, see [Pilot Microsoft 365 from my custom domain](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/pilot-microsoft-365-from-my-custom-domain?view=o365-worldwide).
 
 ## Why do I have an "onmicrosoft.com" domain?
 
 Microsoft 365 creates a domain for you, like *contoso.onmicrosoft.com*, when you sign up with the service. The user ID that you create when you sign up includes the domain, like *alan@contoso.onmicrosoft.com*.
 
-If you want to have your email look like *alan@contoso.com*, [buy the domain](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/buy-a-domain-name?view=o365-worldwide). If you already own a domain, follow the steps in [Add your users and domain to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/add-domain?view=o365-worldwide).
+If you want to have your email look like *alan@contoso.com*, [buy the domain](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/buy-a-domain-name?view=o365-worldwide). If you already own a domain, follow the steps in [Add your users and domain to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/add-domain?view=o365-worldwide).
 
 - **You can replace your onmicrosoft.com domain after sign-up.** While you can't rename or remove an existing onmicrosoft.com domain, you can [create a new one and make it your default onmicrosoft.com domain \(your "fallback domain"\)](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/add-or-replace-your-onmicrosoftcom-domain?view=o365-worldwide). For example, if the initial domain you chose was *fourthcoffee.onmicrosoft.com*, if needed you can create a new onmicrosoft.com domain called *fourthcoffeecorp.onmicrosoft.com* and set it to be your fallback domain.
 - **You might not be able to change your SharePoint domain name.** Your SharePoint domain name is based on your onmicrosoft.com domain name. The ability to [change the SharePoint domain name](https://learn.microsoft.com/en-us/sharepoint/change-your-sharepoint-domain-name) is available for organizations whose total number of SharePoint sites and OneDrive accounts is fewer than 10,000. If you have more sites than 10,000 accounts, a limited invite-based preview is available.

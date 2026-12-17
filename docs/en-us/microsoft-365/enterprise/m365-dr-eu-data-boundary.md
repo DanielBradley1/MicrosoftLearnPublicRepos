@@ -32,6 +32,10 @@ Microsoft 365 customers with a sign-up location in a country or region in the EU
 
 You can check your *Tenant's* country or region in the [Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/change-address-contact-and-more).
 
+**Microsoft 365 Copilot Cowork**
+
+For Microsoft 365 *Tenants* in scope for the *EU Data Boundary*, inference for Cowork prompts and responses runs within the boundary when Cowork uses models hosted by Microsoft, OpenAI or Anthropic. If the *Tenant* allows [flex routing](https://learn.microsoft.com/en-us/copilot/manage/copilot-flex-routing), inference may run outside the boundary during periods of peak demand.
+
 ## Data types in scope
 
 The EU Data Boundary covers the following data categories:

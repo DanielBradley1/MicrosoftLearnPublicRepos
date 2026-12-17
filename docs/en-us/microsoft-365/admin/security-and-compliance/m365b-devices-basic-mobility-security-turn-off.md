@@ -7,12 +7,12 @@ You can't completely turn off or disable Basic Mobility and Security in your org
 
 - **Remove security group assignments from all Basic Mobility and Security policies**: This method works up to a certain point, because a policy must be assigned to at least one security group. You have the following options:
 
-  - Create a new security group with no members and assign all policies to that group. For security group creation instructions, see [Create, edit, or delete a security group](https://learn.microsoft.com/en-us/microsoft-365/admin/email/create-edit-or-delete-a-security-group?view=o365-worldwide).
+  - Create a new security group with no members and assign all policies to that group. For security group creation instructions, see [Create, edit, or delete a security group](https://learn.microsoft.com/en-us/microsoft-365/identity/create-edit-or-delete-a-security-group).
   - Assign the policy to no one \(select **We'll save this policy, but it won't be applied to any devices in your organization**\).
 
 - **Remove all Basic Mobility and Security policies**: This option works up to a certain point, because you can't remove the last remaining policy in the organization. You have the following options:
 
-  - Create a new security group with no members and assign the last remaining policy to that group. For security group creation instructions, see [Create, edit, or delete a security group](https://learn.microsoft.com/en-us/microsoft-365/admin/email/create-edit-or-delete-a-security-group?view=o365-worldwide).
+  - Create a new security group with no members and assign the last remaining policy to that group. For security group creation instructions, see [Create, edit, or delete a security group](https://learn.microsoft.com/en-us/microsoft-365/identity/create-edit-or-delete-a-security-group).
   - Assign the last remaining policy to no one \(select **We'll save this policy, but it won't be applied to any devices in your organization**\).
   - Create a new policy with no restrictions assigned to no one or an empty security group, and then remove all other policies.
 

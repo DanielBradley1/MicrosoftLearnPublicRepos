@@ -102,7 +102,7 @@ Points to address or value: EnterpriseRegistration.windows.net
 
 Tip
 
-Need help with setting up the CNAME records? We provide instructions to create CNAME records for different Microsoft 365 services at many domain registrars. You can use these instructions as a starting point to create the CNAME records for Basic Mobility and Security. For more information, see [Add DNS records to connect your domain](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/create-dns-records-at-any-dns-hosting-provider?view=o365-worldwide).
+Need help with setting up the CNAME records? We provide instructions to create CNAME records for different Microsoft 365 services at many domain registrars. You can use these instructions as a starting point to create the CNAME records for Basic Mobility and Security. For more information, see [Add DNS records to connect your domain](https://learn.microsoft.com/en-us/microsoft-365/domains/create-dns-records-at-any-dns-hosting-provider).
 
 If you're unfamiliar with DNS configuration, contact your domain registrar and ask for help.
 
@@ -148,7 +148,7 @@ The **Organization Setting** tab on the **Basic Mobility and Security** page at 
   The following security group types are supported:
 
 
-  - **User groups**: To create user security groups in the Microsoft 365 admin center, see [Create, edit, or delete a security group](https://learn.microsoft.com/en-us/microsoft-365/admin/email/create-edit-or-delete-a-security-group?view=o365-worldwide)
+  - **User groups**: To create user security groups in the Microsoft 365 admin center, see [Create, edit, or delete a security group](https://learn.microsoft.com/en-us/microsoft-365/identity/create-edit-or-delete-a-security-group)
 
     Business Basic and Business Standard include Microsoft Entra Free, which supports creating **assigned user groups** \(not dynamic user groups\), although the built-in **All Users** dynamic user group is available. To create assigned user groups in the Microsoft Entra admin center, see [Create a basic group and add members](https://learn.microsoft.com/en-us/entra/fundamentals/how-to-manage-groups#create-a-basic-group-and-add-members). Use the following settings:
 
@@ -240,7 +240,7 @@ If you'd rather use [Security & Compliance PowerShell](https://learn.microsoft.c
           You might need to decrease the font size in the PowerShell window and run the command again to clearly see all of the values. For example, click in the window and use the scroll wheel on your mouse to scroll down, and then run the command again.
 
 
-          You can't use [Microsoft 365 Groups](https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/office-365-groups?view=o365-worldwide) \(the *GroupTypes* property value is `Unified`\).
+          You can't use [Microsoft 365 Groups](https://learn.microsoft.com/en-us/microsoft-365/identity/office-365-groups) \(the *GroupTypes* property value is `Unified`\).
 
 
           Values that you specify for the *ExclusionList* parameter overwrite existing values. Refer back to Step 1 to see how to view the complete list of security groups.

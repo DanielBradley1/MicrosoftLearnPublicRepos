@@ -13,7 +13,7 @@ Use this guide in the following scenarios:
 
 The instructions in this article are only applicable in these scenarios. Don't use the instructions for other scenarios, for example, when the Switch plans wizard is available. When the Switch plans wizard is available, use it to transfer data between two Microsoft 365 accounts instead of the manual method. For example:
 
-- [Changing your subscription plan](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/upgrade-to-different-plan?view=o365-worldwide) and can use the Switch plans wizard.
+- [Changing your subscription plan](https://learn.microsoft.com/en-us/microsoft-365/admin/commerce/upgrade-to-different-plan?view=o365-worldwide) and can use the Switch plans wizard.
 - Transferring to a new subscription plan in the same subscription family even when the Switch plans wizard doesn't work.
 
 Caution
@@ -54,7 +54,7 @@ If you're using new domain names in your new subscription, perform the following
 
 3. Create new users with your new custom domain names.
 
-For more information, see [Add a custom domain to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/add-domain?view=o365-worldwide).
+For more information, see [Add a custom domain to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/add-domain?view=o365-worldwide).
 
 ### 3. If you're moving a custom domain from an old subscription to a new subscription, remove your custom domain from your old subscription
 
@@ -107,7 +107,7 @@ After you open two browser sessions, you can manually transfer data for the foll
 
 ### 6. Cancel the old subscription
 
-Verify that your new subscription is working and all data is transferred to your new account. Once you confirm everything is working, [contact customer support](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support?view=o365-worldwide) to cancel your old subscription.
+Verify that your new subscription is working and all data is transferred to your new account. Once you confirm everything is working, [contact customer support](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support) to cancel your old subscription.
 
 ## Manually transfer administrative settings between subscriptions
 

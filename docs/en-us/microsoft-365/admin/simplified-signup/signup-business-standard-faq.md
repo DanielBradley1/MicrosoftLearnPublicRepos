@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/microsoft-365/admin/simplified-signup/signup-business-standard-faq?view=o365-worldwide -->
-<!-- Sitemap-Last-Modified: 2026-08-24 -->
+<!-- Sitemap-Last-Modified: 2026-12-10 -->
 
 # Sign up for Microsoft 365 Business Standard FAQ
 
@@ -30,7 +30,7 @@ To provide you with the greatest amount of flexibility, Microsoft 365 offers dif
 
 ## How does recurring billing work?
 
-When recurring billing is on, your subscription automatically renews at the end of each billing term. If your subscription is active, you can turn recurring billing off or on in the [Microsoft 365 admin center](https://go.microsoft.com/fwlink/p/?linkid=2024339). For more information, see [Manage recurring billing in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/renew-your-subscription?view=o365-worldwide).
+When recurring billing is on, your subscription automatically renews at the end of each billing term. If your subscription is active, you can turn recurring billing off or on in the [Microsoft 365 admin center](https://go.microsoft.com/fwlink/p/?linkid=2024339). For more information, see [Manage recurring billing in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/renew-your-subscription).
 
 ## What do I do if I want to change my business name?
 

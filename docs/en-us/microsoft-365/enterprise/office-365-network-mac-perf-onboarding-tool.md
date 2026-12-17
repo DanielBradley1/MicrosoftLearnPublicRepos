@@ -29,7 +29,7 @@ Important
 
 It's important to sign in to your Microsoft 365 tenant as all test reports are shared with your administrator and uploaded to the tenant while you're signed in.
 
-![Screenshot of the Connectivity test tool.](https://learn.microsoft.com/en-us/microsoft-365/media/m365-mac-perf/m365-mac-perf-test-tool-page.png?view=o365-worldwide)
+![Screenshot of the Connectivity test tool.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/office-365-network-mac-perf-onboarding-tool/m365-mac-perf-test-tool-page.png?view=o365-worldwide)
 
 Network insights in the Microsoft 365 admin center [https://admin.cloud.microsoft/#/networkperformance](https://admin.cloud.microsoft/#/networkperformance) are based on regular in-product measurements for your Microsoft 365 tenant, aggregated each day. In comparison, network insights from the Microsoft 365 network connectivity test tool [https://connectivity.m365.cloud.microsoft](https://connectivity.m365.cloud.microsoft/)are run locally in the tool.
 
@@ -79,7 +79,7 @@ There are two parts to the Microsoft 365 network connectivity test: the web site
 
 You'll be prompted to download the advanced client test application from the web site after the web browser tests have completed. Open and run the file when prompted.
 
-![Screenshot of the Advanced tests client application.](https://learn.microsoft.com/en-us/microsoft-365/media/m365-mac-perf/m365-mac-perf-open-run-file.png?view=o365-worldwide)
+![Screenshot of the Advanced tests client application.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/office-365-network-mac-perf-onboarding-tool/m365-mac-perf-open-run-file.png?view=o365-worldwide)
 
 ### Start the advanced tests client application
 
@@ -105,23 +105,23 @@ Test reports \(excluding any personal identification\) are shared with Microsoft
 
 You can choose users to share your report with. Being able to choose is enabled by default, but it can be disabled by your administrator.
 
-![Screenshot that shows the sharing a link to your test results with a user.](https://learn.microsoft.com/en-us/microsoft-365/media/m365-mac-perf/m365-mac-perf-share-to-user.png?view=o365-worldwide)
+![Screenshot that shows the sharing a link to your test results with a user.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/office-365-network-mac-perf-onboarding-tool/m365-mac-perf-share-to-user.png?view=o365-worldwide)
 
 ### Sharing with anyone using a ReportID link
 
 You can share your test report with anyone by providing access to a ReportID link. This link generates a URL that you can send to someone so that they can bring up the test report without signing in. This sharing is disabled by default and must be enabled by your administrator.
 
-![Screenshot that shows the sharing a link to your test results.](https://learn.microsoft.com/en-us/microsoft-365/media/m365-mac-perf/m365-mac-perf-share-link.png?view=o365-worldwide)
+![Screenshot that shows the sharing a link to your test results.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/office-365-network-mac-perf-onboarding-tool/m365-mac-perf-share-link.png?view=o365-worldwide)
 
 ## Network Connectivity Test Results
 
 The results are shown in the **Summary** and **Details** tabs. The summary tab shows a map of the detected network perimeter and a comparison of the network assessment to other Microsoft 365 customers nearby. It also allows for sharing of the test report. Here's what the summary results view looks like:
 
-![Screenshot of the network connectivity test tool summary results.](https://learn.microsoft.com/en-us/microsoft-365/media/m365-mac-perf/m365-mac-perf-summary-page.png?view=o365-worldwide)
+![Screenshot of the network connectivity test tool summary results.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/office-365-network-mac-perf-onboarding-tool/m365-mac-perf-summary-page.png?view=o365-worldwide)
 
 Here's an example of the details tab output. On the details tab, we show a green circle check mark if the result was compared favorably. We show a red triangle exclamation point if the result exceeded a threshold indicating a network insight. The following sections describe each of the details tab results rows and explain the thresholds used for network insights.
 
-![Screenshot of the network connectivity test tool example test results.](https://learn.microsoft.com/en-us/microsoft-365/media/m365-mac-perf/m365-mac-perf-all-details.png?view=o365-worldwide)
+![Screenshot of the network connectivity test tool example test results.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/office-365-network-mac-perf-onboarding-tool/m365-mac-perf-all-details.png?view=o365-worldwide)
 
 ### Your location information
 
@@ -279,13 +279,13 @@ In reports generated in different versions, the addresses you see above may also
 
 When you're signed in you can review previous reports that you have run. You can also share them or delete them from the list.
 
-![Screenshot that shows the list of reports.](https://learn.microsoft.com/en-us/microsoft-365/media/m365-mac-perf/m365-mac-perf-reports-list.png?view=o365-worldwide)
+![Screenshot that shows the list of reports.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/office-365-network-mac-perf-onboarding-tool/m365-mac-perf-reports-list.png?view=o365-worldwide)
 
 ## Network health status
 
 This shows any significant health issues with Microsoft's global network, which might affect Microsoft 365 customers.
 
-![Network health status.](https://learn.microsoft.com/en-us/microsoft-365/media/m365-mac-perf/m365-mac-perf-status-page.png?view=o365-worldwide)
+![Network health status.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/office-365-network-mac-perf-onboarding-tool/m365-mac-perf-status-page.png?view=o365-worldwide)
 
 ## Testing from the Command Line
 
@@ -341,20 +341,20 @@ Reports can be accessed in the following ways:
 
 The reports are available on the below screen once the Assistant has finished scanning the user's machine. To access these reports, simply select on the “View log” option to view them.
 
-![Screenshot of the Microsoft Support and Recovery Assistant wizard.](https://learn.microsoft.com/en-us/microsoft-365/media/m365-mac-perf/m365-mac-perf-sara1.png?view=o365-worldwide)
+![Screenshot of the Microsoft Support and Recovery Assistant wizard.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/office-365-network-mac-perf-onboarding-tool/m365-mac-perf-sara1.png?view=o365-worldwide)
 
 Connectivity test results and Telemetry data are collected and uploaded to the **uploadlogs** folder. To access this folder, use one of the following methods:
 
 - Open Run \(**Windows logo key + R**\), and run the **%localappdata%/saralogs/uploadlogs** command as follows:
 
-  ![Screenshot that shows the Run dialog for locating output.](https://learn.microsoft.com/en-us/microsoft-365/media/m365-mac-perf/m365-mac-perf-sara2.png?view=o365-worldwide)
+  ![Screenshot that shows the Run dialog for locating output.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/office-365-network-mac-perf-onboarding-tool/m365-mac-perf-sara2.png?view=o365-worldwide)
 - In File Explorer, type C:\\Users<UserName>\\AppData\\Local\\saralogs\\uploadlogs and press **Enter** as follows:
 
-  ![Screenshot that shows the Windows Explorer Address Bar for output.](https://learn.microsoft.com/en-us/microsoft-365/media/m365-mac-perf/m365-mac-perf-sara3.png?view=o365-worldwide)
+  ![Screenshot that shows the Windows Explorer Address Bar for output.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/office-365-network-mac-perf-onboarding-tool/m365-mac-perf-sara3.png?view=o365-worldwide)
 
 **Note:** <UserName> is the user's Windows profile name. To view the information about the test results and telemetry, double-click and open the files.
 
-![Windows Explorer SARA Output Files.](https://learn.microsoft.com/en-us/microsoft-365/media/m365-mac-perf/m365-mac-perf-sara3.png?view=o365-worldwide)
+![Windows Explorer SARA Output Files.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/office-365-network-mac-perf-onboarding-tool/m365-mac-perf-sara3.png?view=o365-worldwide)
 
 ### Types of result files
 

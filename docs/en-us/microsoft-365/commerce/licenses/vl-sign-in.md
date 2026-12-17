@@ -16,11 +16,11 @@ Assign VL roles by using one of the following options:
 
 Note
 
-Global Administrators in the admin center don't have access to VL features. The VL agreement administrator adds any users, including Global Administrators, who might want access to specific license IDs. For more information, see [Commonly used Microsoft 365 admin center roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide#commonly-used-microsoft-365-admin-center-roles) and [Volume licensing roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide#volume-licensing-roles).
+Global Administrators in the admin center don't have access to VL features. The VL agreement administrator adds any users, including Global Administrators, who might want access to specific license IDs. For more information, see [Commonly used Microsoft 365 admin center roles](https://learn.microsoft.com/en-us/microsoft-365/commerce/admin-center/about-admin-roles?view=o365-worldwide#commonly-used-microsoft-365-admin-center-roles) and [Volume licensing roles](https://learn.microsoft.com/en-us/microsoft-365/commerce/admin-center/about-admin-roles?view=o365-worldwide#volume-licensing-roles).
 
 Important
 
-Microsoft recommends that you use roles with the fewest permissions. Using roles with the fewest permissions helps improve security for your organization. Global Administrator is a highly privileged role that should be limited to emergency scenarios when you can't use an existing role. For more information, see [About administrator roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles).
+Microsoft recommends that you use roles with the fewest permissions. Using roles with the fewest permissions helps improve security for your organization. Global Administrator is a highly privileged role that should be limited to emergency scenarios when you can't use an existing role. For more information, see [About administrator roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/admin-center/about-admin-roles?view=o365-worldwide).
 
 ## Where to sign in to view and manage your volume licenses
 
@@ -88,11 +88,11 @@ As of January 19, 2026, VL users must use separate Microsoft Entra IDs for publi
 
 For example, before January 19, 2026, user Parker McLean, could sign in to the Microsoft 365 admin center by using his public cloud Entra ID, and he could access both his public and government enrollments, as shown in the following diagram:
 
-[![Diagram of the previous volume licensing sign-in flow using a single Entra ID for both public and government cloud access.](https://learn.microsoft.com/en-us/microsoft-365/media/vl-old-signin-flow.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/vl-old-signin-flow.png?view=o365-worldwide#lightbox)
+[![Diagram of the previous volume licensing sign-in flow using a single Entra ID for both public and government cloud access.](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/media/vl-sign-in/vl-old-signin-flow.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/media/vl-sign-in/vl-old-signin-flow.png?view=o365-worldwide#lightbox)
 
 Now, Parker must maintain two separate Entra IDs to sign in to the appropriate Microsoft 365 admin center for each environment, as shown in the following diagram:
 
-[![Diagram of the new volume licensing sign-in flow using separate Entra IDs for public and government cloud access.](https://learn.microsoft.com/en-us/microsoft-365/media/vl-new-signin-flow.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/vl-new-signin-flow.png?view=o365-worldwide#lightbox)
+[![Diagram of the new volume licensing sign-in flow using separate Entra IDs for public and government cloud access.](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/media/vl-sign-in/vl-new-signin-flow.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/media/vl-sign-in/vl-new-signin-flow.png?view=o365-worldwide#lightbox)
 
 ### Find out if this change affects you \(for users\)
 
@@ -101,7 +101,7 @@ As a VL user, you can tell if this change affects you if you receive either of t
 - You receive an email with the subject "Action Required: Ensure Correct Account Access by January 19th, 2026."
 - When you sign in to the Microsoft 365 admin center, you see a banner that says "Some users may lose access to certain VL contracts due to a mismatch between the Microsoft Entra ID's cloud and the contract's cloud," as shown in the following screenshot:
 
-[![Screenshot of the banner displayed in the Microsoft 365 admin center if you have VL contracts that are at risk of losing access.](https://learn.microsoft.com/en-us/microsoft-365/media/vl-at-risk-access-banner.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/vl-at-risk-access-banner.png?view=o365-worldwide#lightbox)
+[![Screenshot of the banner displayed in the Microsoft 365 admin center if you have VL contracts that are at risk of losing access.](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/media/vl-sign-in/vl-at-risk-access-banner.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/media/vl-sign-in/vl-at-risk-access-banner.png?view=o365-worldwide#lightbox)
 
 If you receive either of these signals, your access is affected. You must fix the issue to avoid losing access to your VL contracts.
 
@@ -116,7 +116,7 @@ If you're a VL user affected by the change to cross-cloud access, use the follow
 3. At the top of the **Contracts** page, you see a banner that says, "Some users may lose access to certain VL contracts due to a mismatch between their Microsoft Entra ID's cloud and the contract's cloud." Select **View my access at risk**.
 4. On the **Contracts** page, the list shows License IDs that have the **ACCESS AT RISK** tag.
 
-[![Screenshot of a VL contract with the ACCESS AT RISK tag.](https://learn.microsoft.com/en-us/microsoft-365/media/vl-access-at-risk-contract.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/vl-access-at-risk-contract.png?view=o365-worldwide#lightbox)
+[![Screenshot of a VL contract with the ACCESS AT RISK tag.](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/media/vl-sign-in/vl-access-at-risk-contract.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/media/vl-sign-in/vl-access-at-risk-contract.png?view=o365-worldwide#lightbox)
 
 #### Step 2. Create a new Microsoft Entra ID and send the details to your admin
 
@@ -136,16 +136,16 @@ As a VL admin, you can view a list of all your users who are at risk of losing a
 1. In the admin center, on the **Billing** > **Your products** > [Volume licensing](https://go.microsoft.com/fwlink/p/?linkid=2244144) page, you see a banner at the top that says "Some users may lose access to certain VL contracts due to a mismatch between their Microsoft Entra ID's cloud and the contract's cloud." Select **View users at risk**.
 
    <span class="mx-imgBorder">
-   <a href="https://learn.microsoft.com/en-us/microsoft-365/media/vl-at-risk-contracts-banner.png?view=o365-worldwide#lightbox" data-linktype="relative-path">
-   <img src="https://learn.microsoft.com/en-us/microsoft-365/media/vl-at-risk-contracts-banner.png?view=o365-worldwide" alt="Screenshot of the banner displayed in the Microsoft 365 admin center if you have users who are at risk." data-linktype="relative-path">
+   <a href="https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/media/vl-sign-in/vl-at-risk-contracts-banner.png?view=o365-worldwide#lightbox" data-linktype="relative-path">
+   <img src="https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/media/vl-sign-in/vl-at-risk-contracts-banner.png?view=o365-worldwide" alt="Screenshot of the banner displayed in the Microsoft 365 admin center if you have users who are at risk." data-linktype="relative-path">
    </a>
    </span>
 
 2. The **Manage Assignments** page opens and shows a list of all affected users with the **ACCESS AT RISK** tag. To see a list of all their VL contracts that are at risk, select **View access**.
 
    <span class="mx-imgBorder">
-   <a href="https://learn.microsoft.com/en-us/microsoft-365/media/vl-access-at-risk-contract.png?view=o365-worldwide#lightbox" data-linktype="relative-path">
-   <img src="https://learn.microsoft.com/en-us/microsoft-365/media/vl-access-at-risk-user.png?view=o365-worldwide" alt="Screenshot of a VL user with the ACCESS AT RISK tag." data-linktype="relative-path">
+   <a href="https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/media/vl-sign-in/vl-access-at-risk-contract.png?view=o365-worldwide#lightbox" data-linktype="relative-path">
+   <img src="https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/media/vl-sign-in/vl-access-at-risk-user.png?view=o365-worldwide" alt="Screenshot of a VL user with the ACCESS AT RISK tag." data-linktype="relative-path">
    </a>
    </span>
 

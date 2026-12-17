@@ -36,7 +36,7 @@ Loop components and Loop workspaces are a core service integrated into SharePoin
 
 ### Scoping Cloud Policy with Microsoft 365 Groups
 
-To apply Cloud Policy settings to specific users, assign the policy to a Microsoft 365 group. For steps to create a group, see [Create a Microsoft 365 group](https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/create-groups). You can also use security or dynamic groups; see [Create, edit, or delete a security group](https://learn.microsoft.com/en-us/microsoft-365/admin/email/create-edit-or-delete-a-security-group) and [Create dynamic groups in Microsoft Entra ID](https://learn.microsoft.com/en-us/azure/active-directory/external-identities/use-dynamic-groups). If you're applying the policy to all users in the tenant, you can skip group setup.
+To apply Cloud Policy settings to specific users, assign the policy to a Microsoft 365 group. For steps to create a group, see [Create a Microsoft 365 group](https://learn.microsoft.com/en-us/microsoft-365/identity/create-groups). You can also use security or dynamic groups; see [Create, edit, or delete a security group](https://learn.microsoft.com/en-us/microsoft-365/identity/create-edit-or-delete-a-security-group) and [Create dynamic groups in Microsoft Entra ID](https://learn.microsoft.com/en-us/azure/active-directory/external-identities/use-dynamic-groups). If you're applying the policy to all users in the tenant, you can skip group setup.
 
 ## Available policy settings
 

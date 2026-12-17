@@ -17,8 +17,8 @@ Once you've deployed Microsoft 365, you can maintain Microsoft 365 connectivity 
 
 ## Related content
 
-- [Configure Microsoft 365 Enterprise services and applications](https://learn.microsoft.com/en-us/microsoft-365/enterprise/configure-services-and-applications?view=o365-worldwide)
-- [Get your organization ready for Microsoft 365 Enterprise](https://learn.microsoft.com/en-us/microsoft-365/enterprise/get-your-organization-ready-for-office-365?view=o365-worldwide)
+- [Configure Microsoft 365 Enterprise services and applications](https://learn.microsoft.com/en-us/microsoft-365/tenant/configure-services-and-applications?view=o365-worldwide)
+- [Get your organization ready for Microsoft 365 Enterprise](https://learn.microsoft.com/en-us/microsoft-365/tenant/get-your-organization-ready-for-office-365?view=o365-worldwide)
 - [Network planning and performance tuning for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/enterprise/network-planning-and-performance?view=o365-worldwide)
-- [Microsoft 365 integration with on-premises environments](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-integration?view=o365-worldwide)
+- [Microsoft 365 integration with on-premises environments](https://learn.microsoft.com/en-us/microsoft-365/tenant/microsoft-365-integration?view=o365-worldwide)
 - [Managing Microsoft 365 endpoints](https://learn.microsoft.com/en-us/microsoft-365/enterprise/managing-office-365-endpoints?view=o365-worldwide)

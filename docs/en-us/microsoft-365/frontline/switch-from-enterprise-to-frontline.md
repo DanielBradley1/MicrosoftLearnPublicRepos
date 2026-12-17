@@ -198,7 +198,7 @@ Identify and back up or prepare data that users want to keep. Follow the guidanc
 - Teams
 - OneDrive
 
-For more information, see [Back up data before changing plans](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/move-users-different-subscription#back-up-data-before-changing-microsoft-365-for-business-plans).
+For more information, see [Back up data before changing plans](https://learn.microsoft.com/en-us/microsoft-365/commerce/move-users-different-subscription#back-up-data-before-changing-microsoft-365-for-business-plans).
 
 ## Switch users to a Microsoft 365 F plan
 
@@ -206,7 +206,7 @@ You can use the Microsoft 365 admin center to manually change plans or a scripte
 
 Avoid removing an existing license for a user and then reassigning a new one at a later point in time. Doing this can affect a user's data. To learn more, see [What happens to a user's data when you remove their license?](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users?view=o365-worldwide#what-happens-to-a-users-data-when-you-remove-their-license).
 
-For step-by-step guidance on how to change plans in the Microsoft admin center, see [Change plans manually](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/upgrade-to-different-plan#change-plans-manually).
+For step-by-step guidance on how to change plans in the Microsoft admin center, see [Change plans manually](https://learn.microsoft.com/en-us/microsoft-365/commerce/upgrade-to-different-plan#change-plans-manually).
 
 ## What to do after switching plans
 

@@ -13,7 +13,7 @@ If you're using a personal Microsoft account and you need to update your informa
 
 ## Before you begin
 
-You must have an appropriate role, such as [user administrator](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles#commonly-used-microsoft-365-admin-center-roles) to perform the tasks described in this article.
+You must have an appropriate role, such as [user administrator](https://learn.microsoft.com/en-us/microsoft-365/admin/admin-center/about-admin-roles?view=o365-worldwide) to perform the tasks described in this article.
 
 ## Watch: Change a user's email address, display name, or email alias
 
@@ -29,14 +29,14 @@ Check out this video and others on our [YouTube channel](https://go.microsoft.co
 
 ## Change a user's email address
 
-You must be a [user administrator](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide#commonly-used-microsoft-365-admin-center-roles&preserve-view=true).
+You must be a [user administrator](https://learn.microsoft.com/en-us/microsoft-365/admin/admin-center/about-admin-roles?view=o365-worldwide).
 
 1. In the [Microsoft 365 admin center](https://go.microsoft.com/fwlink/p/?linkid=2024339), go to the **Users** > **Active users** page.
 
 1. In the [Microsoft 365 admin center](https://go.microsoft.com/fwlink/p/?linkid=850627), go to the **Users** > **Active users** page.
 
 1. Select the user's name. On the **Account** tab, select **Manage username and email**.
-2. In the **Username**, edit the information. Then, make sure the correct domain is selected in the **Domains** box. If you need to add a domain, see [Add a domain to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/add-domain).
+2. In the **Username**, edit the information. Then, make sure the correct domain is selected in the **Domains** box. If you need to add a domain, see [Add a domain to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/domains/add-domain?view=o365-worldwide).
 3. Select **Done**.
 
 Important
@@ -45,7 +45,7 @@ If you get an error message, see [Resolve error messages](#resolve-error-message
 
 ## Change a user's display name
 
-You must be a [user administrator](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide#commonly-used-microsoft-365-admin-center-roles&preserve-view=true).
+You must be a [user administrator](https://learn.microsoft.com/en-us/microsoft-365/admin/admin-center/about-admin-roles?view=o365-worldwide).
 
 1. In the [Microsoft 365 admin center](https://go.microsoft.com/fwlink/p/?linkid=2024339), go to the **Users** > **Active users** page.
 
@@ -59,13 +59,13 @@ You must be a [user administrator](https://learn.microsoft.com/en-us/microsoft-3
 
 ## Add an email alias
 
-For more information on adding an email alias, see [Add another email alias for a Microsoft 365 business subscription user](https://learn.microsoft.com/en-us/microsoft-365/admin/email/add-another-email-alias-for-a-user?view=o365-worldwide).
+For more information on adding an email alias, see [Add another email alias for a Microsoft 365 business subscription user](https://learn.microsoft.com/en-us/microsoft-365/admin/email/add-another-email-alias-for-a-user).
 
 ## Resolve error messages
 
 ### "A parameter cannot be found that matches parameter name 'EmailAddresses"
 
-If you get the error message "A parameter cannot be found that matches parameter name 'EmailAddresses'", it means that it's taking a bit longer to finish setting up your tenant, or your custom domain if you recently added one. The setup process can take up to four hours. Wait a while so the setup process has time to finish, and then try again. If the problem persists, contact [support](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support?view=o365-worldwide) and ask them to do a full sync for you.
+If you get the error message "A parameter cannot be found that matches parameter name 'EmailAddresses'", it means that it's taking a bit longer to finish setting up your tenant, or your custom domain if you recently added one. The setup process can take up to four hours. Wait a while so the setup process has time to finish, and then try again. If the problem persists, contact [support](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support) and ask them to do a full sync for you.
 
 ### "We're sorry, the user couldn't be edited. Review the user information and try again"
 
@@ -89,8 +89,8 @@ This change affects the person's **userPrincipalName** attribute and has no bear
 
 ## Related content
 
-[Add a domain](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/add-domain?view=o365-worldwide) \(article\)  
+[Add a domain](https://learn.microsoft.com/en-us/microsoft-365/admin/domains/add-domain?view=o365-worldwide) \(article\)  
 [Admins: Reset a password for one or more users](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/reset-passwords?view=o365-worldwide) \(article\)  
-[Add another email address to a user](https://learn.microsoft.com/en-us/microsoft-365/admin/email/add-another-email-alias-for-a-user?view=o365-worldwide) \(article\)  
-[Create a shared mailbox](https://learn.microsoft.com/en-us/microsoft-365/admin/email/create-a-shared-mailbox?view=o365-worldwide) \(article\)  
+[Add another email address to a user](https://learn.microsoft.com/en-us/microsoft-365/admin/email/add-another-email-alias-for-a-user) \(article\)  
+[Create a shared mailbox](https://learn.microsoft.com/en-us/microsoft-365/admin/email/create-a-shared-mailbox) \(article\)  
 [Microsoft 365 small business help](https://go.microsoft.com/fwlink/?linkid=2197659) \(YouTube\)

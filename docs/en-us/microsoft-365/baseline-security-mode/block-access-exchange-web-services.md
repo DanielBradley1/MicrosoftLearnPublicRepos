@@ -9,7 +9,7 @@ If you have enabled this setting but need to revert to the default behavior \(al
 
 Note
 
-You need to be a member of the [Exchange Administrator role](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-exchange-online-admin-role?view=o365-worldwide) or Global Administrator to be able to configure this setting.
+You need to be a member of the [Exchange Administrator role](https://learn.microsoft.com/en-us/microsoft-365/identity/about-exchange-online-admin-role) or Global Administrator to be able to configure this setting.
 
 ## Why this setting matters
 

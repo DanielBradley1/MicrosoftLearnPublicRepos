@@ -14,7 +14,7 @@ If you're the Microsoft Whiteboard administrator for your organization, you can 
 
 In order to configure privacy settings, you must first ensure that Whiteboard is enabled for your organization. For more information, see [Manage access to Whiteboard](https://learn.microsoft.com/en-us/microsoft-365/whiteboard/manage-whiteboard-access-organizations?view=o365-worldwide).
 
-To configure the level of diagnostic data, sign in to the [Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/admin-overview/admin-center-overview) with your administrator account. From the admin center home page, go to **Show all > Settings > Org settings > Whiteboard**.
+To configure the level of diagnostic data, sign in to the [Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin-center/admin-center-overview) with your administrator account. From the admin center home page, go to **Show all > Settings > Org settings > Whiteboard**.
 
 To configure the availability of optional connected experiences, use the [Office cloud policy service](https://learn.microsoft.com/en-us/deployoffice/admincenter/overview-office-cloud-policy-service) in the [Microsoft 365 Apps admin center](https://config.office.com). Sign in with your administrator account and go to **Customization > Policy Management**. The policy you want to configure is named: **Allow the use of additional optional connected experiences in Office**.
 

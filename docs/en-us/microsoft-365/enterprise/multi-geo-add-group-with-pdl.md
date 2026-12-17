@@ -26,7 +26,7 @@ For example:
 New-UnifiedGroup -DisplayName MultiGeoEUR -Alias "MultiGeoEUR" -AccessType Public -MailboxRegion EUR 
 ```
 
-![Screenshot of New-UnifiedGroup PowerShell cmdlet with syntax.](https://learn.microsoft.com/en-us/microsoft-365/media/multi-geo-new-group-with-pdl-powershell.png?view=o365-worldwide)
+![Screenshot of New-UnifiedGroup PowerShell cmdlet with syntax.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/multi-geo-add-group-with-pdl/multi-geo-new-group-with-pdl-powershell.png?view=o365-worldwide)
 
 Note
 

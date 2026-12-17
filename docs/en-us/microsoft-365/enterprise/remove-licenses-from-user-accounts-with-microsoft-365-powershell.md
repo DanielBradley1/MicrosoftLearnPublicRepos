@@ -7,7 +7,7 @@
 
 Note
 
-[Learn how to remove licenses from user accounts](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users?view=o365-worldwide) with the Microsoft 365 admin center. For a list of additional resources, see [Manage users and groups](https://learn.microsoft.com/en-us/admin).
+[Learn how to remove licenses from user accounts](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users) with the Microsoft 365 admin center. For a list of additional resources, see [Manage users and groups](https://learn.microsoft.com/en-us/admin).
 
 ## Use the Microsoft Graph PowerShell SDK
 
@@ -84,4 +84,4 @@ Another way to free up a license is by deleting the user account. For more infor
 
 [Manage Microsoft 365 with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/manage-microsoft-365-with-microsoft-365-powershell?view=o365-worldwide)
 
-[Getting started with PowerShell for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/enterprise/getting-started-with-microsoft-365-powershell?view=o365-worldwide)
+[Getting started with PowerShell for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/powershell/getting-started-with-microsoft-365-powershell?view=o365-worldwide)

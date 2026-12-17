@@ -15,7 +15,7 @@ You can assign licenses to user accounts either individually or automatically th
 
 To assign Microsoft 365 licenses to individual user accounts, you can use:
 
-- [The Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users?view=o365-worldwide)
+- [The Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users)
 - [PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/assign-licenses-to-user-accounts-with-microsoft-365-powershell?view=o365-worldwide)
 - The Microsoft Entra admin center
 
@@ -37,5 +37,5 @@ With the appropriate set of user accounts that have been assigned licenses, you'
 
 - [Implement security](https://learn.microsoft.com/en-us/defender-office-365/mdo-about)
 - [Deploy client software, such as Microsoft 365 Apps](https://learn.microsoft.com/en-us/DeployOffice/deployment-guide-microsoft-365-apps)
-- [Set up device management](https://learn.microsoft.com/en-us/microsoft-365/enterprise/device-management-roadmap-microsoft-365?view=o365-worldwide)
-- [Configure services and applications](https://learn.microsoft.com/en-us/microsoft-365/enterprise/configure-services-and-applications?view=o365-worldwide)
+- [Set up device management](https://learn.microsoft.com/en-us/microsoft-365/devices/device-management-roadmap-microsoft-365?view=o365-worldwide)
+- [Configure services and applications](https://learn.microsoft.com/en-us/microsoft-365/tenant/configure-services-and-applications?view=o365-worldwide)

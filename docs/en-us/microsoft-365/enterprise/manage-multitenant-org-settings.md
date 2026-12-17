@@ -80,7 +80,7 @@ There are a couple of reasons that calendar sharing enablement might not work as
 
 3. "Failed to get all domain names for \[tenant\]. This is an issue with how \[tenant\] has their primary domain name configured."
 
-   This error typically requires the partner \[tenant\] to manage the status of their default domain here: [https://admin.microsoft.com/#/Domains](https://admin.microsoft.com/#/Domains). Additional details regarding domain troubleshooting can be found here: [Manage domains](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/find-and-fix-issues)
+   This error typically requires the partner \[tenant\] to manage the status of their default domain here: [https://admin.microsoft.com/#/Domains](https://admin.microsoft.com/#/Domains). Additional details regarding domain troubleshooting can be found here: [Manage domains](https://learn.microsoft.com/en-us/microsoft-365/domains/find-and-fix-issues?view=o365-worldwide)
 4. "Failed to create a new organization relationship with \[tenant\]. This could be due to a duplicate organization relationship."
 
    The Multitenant admin portal creates or updates an organization relationship that includes the partner tenant's accepted domains. In Exchange Online, an accepted domain can only be associated with one organization relationship. If an organization relationship already exists that includes one of the partner domains, creating another one can fail with a duplicate error.
@@ -142,7 +142,7 @@ There are a couple of reasons that calendar sharing enablement might not work as
    1. Validate the partner domain's DNS records and autodiscover configuration.
    2. Confirm the partner domain's autodiscover record points to the correct service:
 
-      1. If the partner tenant uses Exchange Online for mailboxes, the public \(external\) autodiscover CNAME record should typically point to the global Exchange Online endpoint, `autodiscover.outlook.com`. To learn how to add or update DNS records for Microsoft 365 services, see [Connect your domain by adding DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/create-dns-records-at-any-dns-hosting-provider?view=o365-worldwide&tabs=domain-connect&preserve-view=true).
+      1. If the partner tenant uses Exchange Online for mailboxes, the public \(external\) autodiscover CNAME record should typically point to the global Exchange Online endpoint, `autodiscover.outlook.com`. To learn how to add or update DNS records for Microsoft 365 services, see [Connect your domain by adding DNS records](https://learn.microsoft.com/en-us/microsoft-365/domains/create-dns-records-at-any-dns-hosting-provider?view=o365-worldwide&tabs=domain-connect&preserve-view=true).
       2. If the partner tenant uses a customer-managed Exchange deployment \(for example, Exchange Server on-premises or a hybrid configuration\), the autodiscover record should point to the tenant's published autodiscover endpoint.
 
    3. If you can reproduce the issue outside the portal, run `Get-FederationInformation` from Exchange Online PowerShell to validate federation and autodiscover for the domain. To learn more, see [Get-FederationInformation](https://learn.microsoft.com/en-us/powershell/module/exchangepowershell/get-federationinformation?view=exchange-ps&preserve-view=true). For example:
@@ -310,4 +310,4 @@ The added attributes are picked up by the cross-tenant sync jobs on the next syn
 
 For information on enabling GAL-based room discovery capability with newly supported attributes, see [Enable cross-tenant GAL-based room discovery for MTO](https://learn.microsoft.com/en-us/microsoft-365/enterprise/enable-cross-tenant-room-discovery-for-mto).
 
-Follow [this guidance](https://learn.microsoft.com/en-us/microsoft-365/enterprise/manage-multitenant-org-settings) to manually update CTS sync job schema for newly supported attributes.
+Follow [this guidance](https://learn.microsoft.com/en-us/microsoft-365/enterprise/manage-multitenant-org-settings?view=o365-worldwide) to manually update CTS sync job schema for newly supported attributes.

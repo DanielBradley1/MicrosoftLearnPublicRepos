@@ -48,7 +48,7 @@ To use Microsoft Graph PowerShell, you must use at least PowerShell version **5.
 
 Note
 
-These procedures are intended for users who are members of a Microsoft 365 admin role. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide).
+These procedures are intended for users who are members of a Microsoft 365 admin role. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles?view=o365-worldwide).
 
 ## Connect with Microsoft Graph PowerShell
 
@@ -116,5 +116,5 @@ You can accretively add permissions by repeating the **Connect-MgGraph** command
 
 ## See also
 
-- [Manage Microsoft 365 with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/manage-microsoft-365-with-microsoft-365-powershell?view=o365-worldwide)
+- [Manage Microsoft 365 with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/identity/manage-microsoft-365-with-microsoft-365-powershell?view=o365-worldwide)
 - [Get started with the Microsoft Graph PowerShell SDK](https://learn.microsoft.com/en-us/powershell/microsoftgraph/get-started)

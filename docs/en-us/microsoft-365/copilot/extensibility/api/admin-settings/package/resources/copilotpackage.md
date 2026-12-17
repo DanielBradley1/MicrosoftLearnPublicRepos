@@ -21,6 +21,7 @@ Access to the Package Management API requires a [Microsoft Agent 365](https://ww
 | `appId` | String | Associated Microsoft Entra AD application registration ID for this package. |
 | `assetId` | String | Identifier used to reference this package in the asset store. |
 | `availableTo` | [packageAllowStatus](#packageallowstatus-enumeration) | Enum value specifying which users or groups within the tenant can access this package \(`allowedForAll`, `allowedForSome`, `allowedForNone`\). |
+| `catalogStatus` | [copilotPackageStatusCategory](#copilotpackagestatuscategory-enumeration) | Nullable. Read-only. The Registry status category of a catalog package. Null on requested-package list results or when the category can't be determined. Request metadata doesn't clear a category determined from catalog information on keyed package reads. Supports `$filter` with `eq` on [List packages](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/copilotpackages-list#filter-by-availability-category). Not sortable. |
 | `createdDateTime` | DateTimeOffset | The date and time that the agent package was created. |
 | `deployedTo` | [packageAcquireStatus](#packageacquirestatus-enumeration) | Enum value indicating the current deployment scope of the package within the tenant \(`acquiredForAll`, `acquiredForSome`, `acquiredForNone`\). |
 | `displayName` | String | Human-readable name of the package shown to users and administrators. |
@@ -34,6 +35,7 @@ Access to the Package Management API requires a [Microsoft Agent 365](https://ww
 | `owners` | [packageAccessEntity](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/resources/packageaccessentity) collection | Collection of accountable users and groups that own the package. Not updatable after creation. |
 | `platform` | String | The host platform this package targets \(for example, `teams`, `outlook`, `web`\). Supports $filter with eq. |
 | `publisher` | String | Name of the organization or entity that published this package. |
+| `requestState` | [copilotPackageRequestState](#copilotpackagerequeststate-enumeration) | Nullable. Read-only. The combined State of a pending requested package. Null on ordinary catalog and keyed package reads. Supports `$filter` with `eq` on [List packages](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/copilotpackages-list#filter-by-requested-package-state). Not sortable. |
 | `requestStatus` | [copilotPackageRequestStatus](#copilotpackagerequeststatus-enumeration) | Nullable. Status of the request associated with this package. Supports `$filter` with `eq` on [List packages](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/copilotpackages-list). |
 | `requestType` | [copilotPackageRequestType](#copilotpackagerequesttype-enumeration) | Nullable. Kind of request associated with this package. Supports `$filter` with `eq` on [List packages](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/copilotpackages-list). |
 | `shortDescription` | String | Brief description providing an overview of the package's functionality and purpose. |
@@ -41,6 +43,42 @@ Access to the Package Management API requires a [Microsoft Agent 365](https://ww
 | `type` | [packageType](#packagetype-enumeration) | The type classification of the package, indicating whether it's first-party, third-party, shared, or LOB. |
 | `version` | String | Version string of the package \(for example, `1.2.3`\). Not updatable after creation. |
 | `zipFile` | Stream | The Copilot package file. |
+
+### copilotPackageRequestState enumeration
+
+| Value | Admin center State | Description |
+| :--- | :--- | :--- |
+| `pendingReview` | Pending review | The package is awaiting review. |
+| `pendingActivate` | Pending activate | The requested agent is awaiting activation. |
+| `pendingUpdate` | Pending update | A package update is awaiting review. |
+| `allowUserToInstall` | Allow user to install | A first-party package has a pending request to allow user installation. |
+| `blocked` | Blocked | The requested package is blocked. |
+| `notAvailable` | Not available | The requested package is available to no users. |
+| `available` | Available | No more specific review or availability state applies. This value doesn't promise availability to all users. |
+| `allUsers` | All users | The requested package is available to all users. |
+| `someUsers` | Some users | The requested package is available to selected users or groups. |
+| `unknownFutureValue` | Not a UI State | [Evolvable sentinel value](https://learn.microsoft.com/en-us/graph/best-practices-concept#handling-future-members-in-evolvable-enumerations). Not equivalent to `null`. |
+
+This state describes one pending requested package, not an individual user's request or approval history. A first-party request to allow installation takes precedence over blocking. Blocking then takes precedence over pending review or activation, pending update, and availability. Availability distinguishes no users, all users, and selected users. License assignment alone doesn't imply the **Some users** state.
+
+The state is `null` outside the requested-package list or when it can't be determined. Filtering on `unknownFutureValue` currently matches no states, never `null`. It doesn't expand the pending collection to include approved or rejected requests. For filter syntax, see [Filter by requested-package state](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/copilotpackages-list#filter-by-requested-package-state).
+
+### copilotPackageStatusCategory enumeration
+
+| Value | Admin center category | Description |
+| :--- | :--- | :--- |
+| `available` | Available | The package isn't blocked or awaiting required activation, isn't a draft, and is available to at least one user. |
+| `draft` | Draft | The package is a draft and is neither blocked nor awaiting required activation. Draft takes precedence over user availability. |
+| `notAvailable` | Not Available | The package isn't blocked or awaiting required activation, isn't a draft, and is available to no users. |
+| `unknownFutureValue` | Not a UI category | [Evolvable sentinel value](https://learn.microsoft.com/en-us/graph/best-practices-concept#handling-future-members-in-evolvable-enumerations). Not equivalent to `null`. |
+| `blocked` | Blocked | The catalog package is blocked, regardless of activation, draft status, or user availability. |
+| `notActivated` | Not activated | The catalog package is an agent that requires activation, isn't blocked, and hasn't been activated. |
+
+Blocking takes precedence over required activation, activation takes precedence over draft status, and draft status takes precedence over user availability. The category is `null` on requested-package list results or when there isn't enough catalog information to determine the applicable category. On keyed package reads, request metadata doesn't clear a category determined from catalog information. A `null` category doesn't match any business category filter; missing data isn't the same as `notAvailable`.
+
+The category uses current user availability, not a proposed assignment. It doesn't describe governance request history and doesn't guarantee that a particular user has the license or permissions needed to run the agent.
+
+This is an evolvable enumeration. The `blocked` and `notActivated` members were added after `unknownFutureValue`. Filtering on either new member requires `Prefer: include-unknown-enum-members`; without it, the request returns `400 Bad Request`. The header also opts in to receiving their named values. In other requests, those values are returned as `unknownFutureValue` when the header is absent. Filtering on `unknownFutureValue` without the header selects these later members. With the header, none of the currently defined business members match the sentinel filter.
 
 ### copilotPackageRequestStatus enumeration
 
@@ -104,6 +142,7 @@ The following JSON representation shows the resource type.
   "appId": "String",
   "assetId": "String",
   "availableTo": "String",
+  "catalogStatus": "String",
   "createdDateTime": "DateTimeOffset",
   "deployedTo": "String",
   "displayName": "String",
@@ -121,6 +160,7 @@ The following JSON representation shows the resource type.
   ],
   "platform": "String",
   "publisher": "String",
+  "requestState": "String",
   "requestStatus": "String",
   "requestType": "String",
   "shortDescription": "String",

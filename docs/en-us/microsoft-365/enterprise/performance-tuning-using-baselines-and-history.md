@@ -259,4 +259,4 @@ To tackle a performance problem, *right now*, you need to be taking a trace at t
 
 ## See also
 
-[Managing Office 365 endpoints](https://learn.microsoft.com/en-us/microsoft-365/enterprise/managing-office-365-endpoints?view=o365-worldwide)
+[Managing Office 365 endpoints](https://learn.microsoft.com/en-us/microsoft-365/networking/managing-office-365-endpoints)

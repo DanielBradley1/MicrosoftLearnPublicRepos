@@ -181,7 +181,7 @@ This workflow follows the same [OneDrive retention and deletion](https://learn.m
 | **Ownership reassignment** | Not supported \(move or copy files instead\) | Supported using the SharePoint Embedded [principal owner transfer](https://learn.microsoft.com/en-us/powershell/module/microsoft.online.sharepoint.powershell/set-spocontainer#principalownertransfer) capability |
 | **Recycle bin recovery** | Admin can [restore deleted OneDrive](https://learn.microsoft.com/en-us/sharepoint/restore-deleted-onedrive) during the recycle bin period | Admin can [restore the deleted container](https://learn.microsoft.com/en-us/sharepoint/dev/embedded/concepts/admin-exp/consuming-tenant-admin/ctaux#restore-a-container) during the recycle bin period |
 
-For the full offboarding process for a user, including email, OneDrive, and device management, see [Remove a former user](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/remove-former-employee).
+For the full offboarding process for a user, including email, OneDrive, and device management, see [Remove a former user](https://learn.microsoft.com/en-us/microsoft-365/identity/remove-former-employee).
 
 ## Related articles
 
@@ -190,4 +190,4 @@ For the full offboarding process for a user, including email, OneDrive, and devi
 - [Manage SharePoint Embedded containers](https://learn.microsoft.com/en-us/microsoft-365/loop/spe-management?view=o365-worldwide)
 - [Purview management for SharePoint Embedded containers](https://learn.microsoft.com/en-us/microsoft-365/loop/purview-management?view=o365-worldwide)
 - [OneDrive retention and deletion](https://learn.microsoft.com/en-us/sharepoint/retention-and-deletion)
-- [Remove a former user](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/remove-former-employee)
+- [Remove a former user](https://learn.microsoft.com/en-us/microsoft-365/identity/remove-former-employee)

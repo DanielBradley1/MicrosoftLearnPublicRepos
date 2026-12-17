@@ -3,6 +3,10 @@
 
 # Building analytics
 
+Important
+
+Building analytics requires Teams Premium \(purchased before April 1, 2026, until renewal\), or a Microsoft Teams Shared Space subscription and at least one building in your organization with 10 or more individual desks that are each assigned a qualifying license, such as Microsoft Teams Shared Space or Microsoft Teams Shared Space – Single Space. Licenses on meeting rooms and desk pools don't count. For details, see [Places analytics license requirements](https://learn.microsoft.com/en-us/microsoft-365/places/what-is-places/license-requirements#places-analytics-license-requirements).
+
 Work plan settings that allow employees to indicate their intent to come into the office, combined with actual building occupancy data, offer real estate and facility managers a valuable tool to understand, analyze, and optimize building space use.
 
 By comparing work plan data, which reflects employee intentions, with actual occupancy data, you can identify discrepancies between planned and real space usage.

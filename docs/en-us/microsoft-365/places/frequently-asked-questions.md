@@ -11,15 +11,15 @@ Yes, but only after renewal. Customers who purchased Teams Premium before April 
 
 #### Is a space license required to book rooms or workspaces?
 
-No. Users can continue to book rooms and workspaces \(also known as desk pools\) without any additional license. Furthermore, all users can now enjoy Places finder and Places explorer without any additional license. However, a space license is required to enable autorelease and specific analytics features.
+No. Users can continue to book rooms and workspaces \(also known as desk pools\) without any additional license. Furthermore, all users can now enjoy Places finder and Places explorer without any additional license. However, autorelease requires a space license, and Places analytics requires Teams Premium \(purchased before April 1, 2026, until renewal\) or at least 10 licensed individual desks in the building. For details, see [Places analytics license requirements](https://learn.microsoft.com/en-us/microsoft-365/places/what-is-places/license-requirements#places-analytics-license-requirements).
 
 #### Do floors, areas, or buildings need a space license? What about assigned desks?
 
-No. Licenses are only required for individual desks, and for autorelease and analytics on rooms and desks.
+No. Floors, areas, and buildings don't need their own license. Licenses are required for individual desk booking and for autorelease on rooms and desks. However, Places generates analytics for a building only if your organization has Teams Premium \(purchased before April 1, 2026, until renewal\) or the building has at least 10 licensed individual desks. When a building qualifies, occupancy reports work for all rooms, desk pools, and desks in it without a license on each room or desk.
 
 #### Which space licenses are supported?
 
-Individual desk booking requires a Microsoft Teams Shared Space License \(formerly named Teams Shared Device license\). See [Teams Shared Device license](https://learn.microsoft.com/en-us/microsoftteams/teams-add-on-licensing/teams-shared-device-license) for details. Autorelease and occupancy data in Places analytics require a Microsoft Teams Shared Space License or a Microsoft Teams Room license. See [Microsoft Teams Room license](https://learn.microsoft.com/en-us/microsoftteams/rooms/rooms-licensing) for details.
+Individual desk booking requires a Microsoft Teams Shared Space License \(formerly named Teams Shared Device license\). See [Teams Shared Device license](https://learn.microsoft.com/en-us/microsoftteams/teams-add-on-licensing/teams-shared-device-license) for details. Autorelease requires a Microsoft Teams Shared Space License or a Microsoft Teams Room license. See [Microsoft Teams Room license](https://learn.microsoft.com/en-us/microsoftteams/rooms/rooms-licensing) for details. Occupancy data in Places analytics doesn't need a license on each room or desk. Instead, it depends on whether the building meets the [Places analytics license requirements](https://learn.microsoft.com/en-us/microsoft-365/places/what-is-places/license-requirements#places-analytics-license-requirements). Licenses on meeting rooms don't count toward the 10 licensed individual desks that a building needs, but a Microsoft Teams Rooms Pro license assigned to a desk does.
 
 #### Can organizations enable Places finder only for specific user groups?
 
@@ -32,6 +32,15 @@ No. Room finder remains available and continues to be the default experience in 
 #### Do I need a space license for check-in?
 
 No. Checking in to a building, a room, or a desk doesn't require any additional license. However, checking in to a room or desk prevents it from being autoreleased if the room or desk has a space license. Otherwise, the autorelease policy may be ignored.
+
+#### Why doesn't Places analytics show any data for a building?
+
+The most common cause is that the building doesn't meet the [Places analytics license requirements](https://learn.microsoft.com/en-us/microsoft-365/places/what-is-places/license-requirements#places-analytics-license-requirements). When this happens, the analytics views show **Something went wrong** or **Data unavailable**. To check:
+
+1. Confirm whether your organization has a Teams Premium subscription that was purchased before April 1, 2026. Teams Premium counts only until the subscription renews. After renewal, the building must have the licensed desks described in the next step.
+2. Otherwise, confirm that your organization has a Microsoft Teams Shared Space subscription, and count the licensed individual desks in each building. Each building needs at least 10 desks that are each assigned one of the qualifying desk licenses listed in [Places analytics license requirements](https://learn.microsoft.com/en-us/microsoft-365/places/what-is-places/license-requirements#places-analytics-license-requirements). Bookable desks, drop-in desks, and desks with no booking type set all count. Licenses on meeting rooms and desk pools don't count.
+3. If you recently assigned desk licenses, wait up to two days for analytics to appear.
+4. Confirm that the building is enabled for analytics by running `Get-PlacesSettings -Collection Places -SpaceAnalyticsBuildingsList`. For details, see [Enable Places analytics](https://learn.microsoft.com/en-us/microsoft-365/places/enable-places-analytics/enable-places-analytics).
 
 ## Configure buildings and floors
 

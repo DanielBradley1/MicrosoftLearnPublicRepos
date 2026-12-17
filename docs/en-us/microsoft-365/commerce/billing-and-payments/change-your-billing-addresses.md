@@ -13,9 +13,9 @@ In most cases, these addresses are the same. If you need to change one or more o
 
 ## Before you begin
 
-- [Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts).
-- If you have a Microsoft Customer Agreement \(MCA\) billing account type, you must be a Billing account owner or contributor, or a Billing profile owner or contributor to do the tasks in this article. For more information about billing account and billing profile roles, see [Understand your Microsoft business billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide) and [Manage your Microsoft business billing profiles](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-billing-profiles?view=o365-worldwide).
-- If you have a Microsoft Online Services Agreement \(MOSA\) billing account type, you must be at least a Billing Administrator to do the tasks in this article. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide).
+- [Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts).
+- If you have a Microsoft Customer Agreement \(MCA\) billing account type, you must be a Billing account owner or contributor, or a Billing profile owner or contributor to do the tasks in this article. For more information about billing account and billing profile roles, see [Understand your Microsoft business billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-billing-accounts?view=o365-worldwide) and [Manage your Microsoft business billing profiles](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-billing-profiles?view=o365-worldwide).
+- If you have a Microsoft Online Services Agreement \(MOSA\) billing account type, you must be at least a Billing Administrator to do the tasks in this article. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/commerce/admin-center/about-admin-roles?view=o365-worldwide).
 
 Note
 
@@ -34,7 +34,7 @@ You can't change the country/region for your subscription. That's because the co
 
 ## Change your Bill-To address
 
-You can change your **Bill to** address in the Microsoft 365 admin center. However, the steps to change the address depend on the type of billing account that you have. [Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts).
+You can change your **Bill to** address in the Microsoft 365 admin center. However, the steps to change the address depend on the type of billing account that you have. [Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts).
 
 **If you have an MCA billing account type:**
 
@@ -59,7 +59,7 @@ You can change your **Bill to** address in the Microsoft 365 admin center. Howev
 
 ## Change your service usage address
 
-You can change the service usage address for a subscription. [Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts).
+You can change the service usage address for a subscription. [Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts).
 
 **If you have an MCA billing account type:**
 
@@ -84,7 +84,7 @@ You can change the service usage address for a subscription. [Find out what type
 ## Related content
 
 [View your invoice in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/view-your-bill-or-invoice?view=o365-worldwide) \(article\)  
-[Understand your invoice for your Microsoft MCA billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/understand-your-invoice?view=o365-worldwide) \(article\)  
-[Understand your invoice for your Microsoft MOSA billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/understand-your-invoice2?view=o365-worldwide) \(article\)  
+[Understand your invoice for your Microsoft MCA billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/understand-your-mca-invoice?view=o365-worldwide) \(article\)  
+[Understand your invoice for your Microsoft MOSA billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/understand-your-mosa-invoice?view=o365-worldwide) \(article\)  
 [Pay your Microsoft business invoice by using a credit or debit card](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/pay-for-your-subscription?view=o365-worldwide) \(article\)  
 [Pay your invoice by using a wire transfer](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/pay-by-wire-transfer?view=o365-worldwide) \(article\)

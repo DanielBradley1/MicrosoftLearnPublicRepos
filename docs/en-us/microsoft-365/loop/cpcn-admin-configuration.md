@@ -25,7 +25,7 @@ Tip
 
 Copilot Pages and Copilot Notebooks are a core service integrated into SharePoint and Microsoft 365. See [requirements](https://learn.microsoft.com/en-us/microsoft-365/loop/cpcn-requirements?view=o365-worldwide) to learn more about configuration requirements, service connections, and license requirements.
 
-To apply Cloud Policy to specific users instead of the entire tenant, see [Scoping Cloud Policy with Microsoft 365 Groups](https://learn.microsoft.com/en-us/microsoft-365/loop/loop-admin-configuration?view=o365-worldwide#scoping-cloud-policy-with-microsoft-365-groups). You can also apply Cloud Policy using security or dynamic groups, see [Create, edit, or delete a security group](https://learn.microsoft.com/en-us/microsoft-365/admin/email/create-edit-or-delete-a-security-group) and [Create dynamic groups in Microsoft Entra ID](https://learn.microsoft.com/en-us/azure/active-directory/external-identities/use-dynamic-groups). If you apply the policy to all users in the tenant, group setup isn't required.
+To apply Cloud Policy to specific users instead of the entire tenant, see [Scoping Cloud Policy with Microsoft 365 Groups](https://learn.microsoft.com/en-us/microsoft-365/loop/loop-admin-configuration?view=o365-worldwide#scoping-cloud-policy-with-microsoft-365-groups). You can also apply Cloud Policy using security or dynamic groups, see [Create, edit, or delete a security group](https://learn.microsoft.com/en-us/microsoft-365/identity/create-edit-or-delete-a-security-group) and [Create dynamic groups in Microsoft Entra ID](https://learn.microsoft.com/en-us/azure/active-directory/external-identities/use-dynamic-groups). If you apply the policy to all users in the tenant, group setup isn't required.
 
 ## Relationship to Loop components
 

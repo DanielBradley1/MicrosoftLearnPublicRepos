@@ -15,7 +15,7 @@ Additionally, if you want to try document processing models, you can create a co
 
 Note
 
-In a [Microsoft 365 Multi-Geo environment](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-multi-geo?view=o365-worldwide), if you have a single default content center in your central location, you can only provide a roll-up of model activity from within that location. You currently cannot get a roll-up of model activity across farm-boundaries in Multi-Geo environment.
+In a [Microsoft 365 Multi-Geo environment](https://learn.microsoft.com/en-us/microsoft-365/data-residency/microsoft-365-multi-geo), if you have a single default content center in your central location, you can only provide a roll-up of model activity from within that location. You currently cannot get a roll-up of model activity across farm-boundaries in Multi-Geo environment.
 
 ## Create a content center
 

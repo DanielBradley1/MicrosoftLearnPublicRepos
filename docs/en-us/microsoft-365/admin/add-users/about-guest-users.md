@@ -15,7 +15,7 @@ To add a guest, you need to have a role that allows you to create users in your 
 
 Important
 
-Use roles with the fewest permissions. Lower permissioned accounts help improve security for your organization. Global Administrator is a highly privileged role. Limit its use to emergency scenarios when you can't use an existing role. For more information, see [About admin roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles).
+Use roles with the fewest permissions. Lower permissioned accounts help improve security for your organization. Global Administrator is a highly privileged role. Limit its use to emergency scenarios when you can't use an existing role. For more information, see [About admin roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/admin-center/about-admin-roles?view=o365-worldwide).
 
 ## Add guests to Teams
 
@@ -44,7 +44,7 @@ In addition to Microsoft Teams and SharePoint, Microsoft 365 also supports guest
 - **Lists**: [External or guest sharing in OneDrive, SharePoint, and Lists](https://support.microsoft.com/office/external-or-guest-sharing-in-onedrive-sharepoint-and-lists-7aa070b8-d094-4921-9dd9-86392f2a79e7).
 - **OneDrive**: [External or guest sharing in OneDrive, SharePoint, and Lists](https://support.microsoft.com/office/external-or-guest-sharing-in-onedrive-sharepoint-and-lists-7aa070b8-d094-4921-9dd9-86392f2a79e7).
 - **Planner**: Applies to Web and mobile platforms. [Guest access in Microsoft Planner](https://support.microsoft.com/office/guest-access-in-microsoft-planner-cc5d7f96-dced-4da4-ab62-08c72d9759c6).
-- **Microsoft 365 Groups**: [Manage guest access in Microsoft 365 Groups](https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/manage-guest-access-in-groups?view=o365-worldwide).
+- **Microsoft 365 Groups**: [Manage guest access in Microsoft 365 Groups](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/manage-guest-access-in-groups?view=o365-worldwide).
 - **Viva Engage**: [Work with external groups in Viva Engage networks not aligned to native mode](https://learn.microsoft.com/en-us/viva/engage/work-with-external-users/create-and-manage-external-groups).
 
 For apps in Microsoft 365 like Word and Excel, the location of the output file controls guest access. For example, Microsoft SharePoint, Teams, and OneDrive.

@@ -15,7 +15,7 @@ Although you don't have control over network performance itself, it helps to und
 
 ### Major factors that affect network performance
 
-![Network Performance Factors.](https://learn.microsoft.com/en-us/microsoft-365/media/62a94322-3f1a-4d2d-bbdc-2aa0722d2d96.png?view=o365-worldwide)
+![Network Performance Factors.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/best-practices-for-using-office-365-on-a-slow-network/62a94322-3f1a-4d2d-bbdc-2aa0722d2d96.png?view=o365-worldwide)
 
 **Bandwidth and latency**: The two most important measures of network performance are bandwidth and latency:
 
@@ -115,7 +115,7 @@ For more information, see the section "More about managing large lists" in [Mana
 
 When you customize a web page, you may inadvertently cause poor performance with the page. A number of factors can have an impact, such as the complexity and size of the page, how many web parts are added, how many list or library items are initially displayed, and the way you code the page.
 
-For more information, see [Tune SharePoint performance](https://learn.microsoft.com/en-us/microsoft-365/enterprise/tune-sharepoint-online-performance?view=o365-worldwide).
+For more information, see [Tune SharePoint performance](https://learn.microsoft.com/en-us/microsoft-365/enterprise/tune-sharepoint-online-performance).
 
 ## Best practices for using Project Online
 
@@ -131,7 +131,7 @@ For more information, see [Tune Project Online performance](https://support.offi
 
 ## What's the best way to report problems?
 
-Microsoft continually improves the overall performance of Office 365 by monitoring the network, measuring bandwidth and latency, improving page load time, reducing disk I/O, redesigning pages to use Minimal Download Strategy, adding hardware to data centers and adding more data centers. For more information about checking your current status and reporting issues, see [How to check Office 365 service health](https://learn.microsoft.com/en-us/microsoft-365/enterprise/view-service-health?view=o365-worldwide).
+Microsoft continually improves the overall performance of Office 365 by monitoring the network, measuring bandwidth and latency, improving page load time, reducing disk I/O, redesigning pages to use Minimal Download Strategy, adding hardware to data centers and adding more data centers. For more information about checking your current status and reporting issues, see [How to check Office 365 service health](https://learn.microsoft.com/en-us/microsoft-365/enterprise/view-service-health).
 
 ## See also
 

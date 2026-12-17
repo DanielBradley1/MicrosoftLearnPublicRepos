@@ -69,8 +69,8 @@ You can migrate sites directly into individual satellite geo instances as needed
 
 Use the appropriate multi geo commands to move the site between geo instance of the same tenant.
 
-- To move OneDrive sites between instances, see [Move a OneDrive site.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/m365-dr-service-spo?view=o365-worldwide).
-- To move SharePoint sites between instances, see [Move a SharePoint site or SharePoint Embedded container site.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/m365-dr-service-spo?view=o365-worldwide).
+- To move OneDrive sites between instances, see [Move a OneDrive site.](https://learn.microsoft.com/en-us/microsoft-365/data-residency/m365-dr-service-spo).
+- To move SharePoint sites between instances, see [Move a SharePoint site or SharePoint Embedded container site.](https://learn.microsoft.com/en-us/microsoft-365/data-residency/m365-dr-service-spo).
 
 ## Support SharePoint features
 

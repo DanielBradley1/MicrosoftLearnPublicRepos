@@ -7,7 +7,7 @@ Note
 
 If your organization uses a hybrid Exchange environment, you should use the on-premises [Exchange admin center](https://go.microsoft.com/fwlink/p/?linkid=2059104) to create and manage shared mailboxes. See [Create shared mailboxes in the Exchange admin center](https://learn.microsoft.com/en-us/Exchange/collaboration/shared-mailboxes/create-shared-mailboxes?preserve-view=true.&view=exchserver-2019)
 
-If you're not sure if you should create a shared mailbox or a Microsoft 365 group for Outlook, see [Compare groups](https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/compare-groups?view=o365-worldwide) for some guidance. It's not possible to migrate a shared mailbox to a Microsoft 365 group.
+If you're not sure if you should create a shared mailbox or a Microsoft 365 group for Outlook, see [Compare groups](https://learn.microsoft.com/en-us/microsoft-365/identity/compare-groups) for some guidance. It's not possible to migrate a shared mailbox to a Microsoft 365 group.
 
 Create shared mailboxes so a group of people can monitor and send email from a common email addresses, like info@contoso.com. When a person in the group replies to a message sent to the shared mailbox, the email appears to be from the shared mailbox, not from the individual user.
 
@@ -30,7 +30,7 @@ Before creating a shared mailbox, be sure to read [About shared mailboxes](https
 
 Note
 
-By default, every new shared mailbox has sign-in blocked. For instructions on how to block sign-in for accounts using >[Microsoft Graph PowerShell](https://learn.microsoft.com/en-us/powershell/microsoftgraph/overview) \(including many accounts at the same time\), see [Block Microsoft 365 user accounts with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/block-user-accounts-with-microsoft-365-powershell?view=o365-worldwide).
+By default, every new shared mailbox has sign-in blocked. For instructions on how to block sign-in for accounts using >[Microsoft Graph PowerShell](https://learn.microsoft.com/en-us/powershell/microsoftgraph/overview) \(including many accounts at the same time\), see [Block Microsoft 365 user accounts with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/identity/block-user-accounts-with-microsoft-365-powershell).
 
 ## Which permissions should you use?
 
@@ -124,7 +124,7 @@ For step-by-step instructions on how to assign licenses, see [Assign licenses to
 3. One the **Licenses and Apps** tab, expand **Licenses** and uncheck the box for the license you want to remove.
 4. Select **Save changes**.
 5. When you return to the **Active users** page, the status of the shared mailbox will be **Unlicensed**.
-6. You're still paying for the license. To stop paying for it, [remove the license from your subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/buy-licenses?view=o365-worldwide).
+6. You're still paying for the license. To stop paying for it, [remove the license from your subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/buy-licenses).
 
 ## Related content
 

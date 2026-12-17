@@ -5,7 +5,7 @@
 
 This article describes how to update the phone number and email address for yourself as an administrator in Microsoft 365.
 
-- If you're looking for information about how to change your company's name, address, phone number, or technical contact information, see [Change your organization's address, technical contact email, and other information](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/change-address-contact-and-more?view=o365-worldwide).
+- If you're looking for information about how to change your company's name, address, phone number, or technical contact information, see [Change your organization's address, technical contact email, and other information](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/change-address-contact-and-more).
 - For more information about changing user contact information or removing former users, see the [Related content](#related-content) section.
 
 ## Update your phone number
@@ -26,17 +26,17 @@ This article describes how to update the phone number and email address for your
 
 For answers to billing questions, see:
 
-- [Change your billing addresses for Microsoft 365 for business](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/change-your-billing-addresses?view=o365-worldwide)
-- [Manage payment methods](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-payment-methods?view=o365-worldwide)
+- [Change your billing addresses for Microsoft 365 for business](https://learn.microsoft.com/en-us/microsoft-365/admin/commerce/change-your-billing-addresses?view=o365-worldwide)
+- [Manage payment methods](https://learn.microsoft.com/en-us/microsoft-365/admin/commerce/manage-payment-methods?view=o365-worldwide)
 
 ## Related content
 
-[Change a user name and email address](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/change-a-user-name-and-email-address?view=o365-worldwide)
+[Change a user name and email address](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/change-a-user-name-and-email-address?view=o365-worldwide)
 
-[Remove a former user](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/remove-former-employee?view=o365-worldwide)
+[Remove a former user](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/remove-former-employee?view=o365-worldwide)
 
-[Access and back up a former user's data](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/remove-former-employee-step-4?view=o365-worldwide)
+[Access and back up a former user's data](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/remove-former-employee-step-4?view=o365-worldwide)
 
-[Get support for Microsoft 365 for business](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support?view=o365-worldwide)
+[Get support for Microsoft 365 for business](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support)
 
 [Manage user authentication methods for Microsoft Entra multifactor authentication](https://learn.microsoft.com/en-us/entra/identity/authentication/howto-mfa-userdevicesettings)

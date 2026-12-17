@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/microsoft-365/admin/manage/configure-release-options?view=o365-worldwide -->
-<!-- Sitemap-Last-Modified: 2026-11-04 -->
+<!-- Sitemap-Last-Modified: 2026-11-17 -->
 
 # Configure new Standard and Deferred release options for Microsoft 365
 
@@ -43,7 +43,7 @@ Microsoft feature teams validate each new release first, followed by the Microso
 
 As shown in the following figure, you can now use a modern, audience-based release model that includes the Frontier program, Standard release, and Deferred release as release options.
 
-[![Figure displaying audience-based release audiences for Microsoft 365.](https://learn.microsoft.com/en-us/microsoft-365/media/audience-based-release-model.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/audience-based-model-expanded.png?view=o365-worldwide#lightbox)
+[![Figure displaying audience-based release audiences for Microsoft 365.](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/media/configure-release-options/audience-based-release-model.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/media/configure-release-options/audience-based-model-expanded.png?view=o365-worldwide#lightbox)
 
 For a comparison of release options, see the following table:
 
@@ -76,7 +76,7 @@ To configure Standard release and Deferred release options, you need one of the 
 - Security Admin
 - AI Admin
 
-For more information, see [About administrator roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide).
+For more information, see [About administrator roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/admin-center/about-admin-roles?view=o365-worldwide).
 
 ### Security groups
 
@@ -108,7 +108,7 @@ To assign users or [security groups](https://learn.microsoft.com/en-us/entra/fun
    - If you want to assign only a specific user or security group to Deferred release, select **Standard release**, search for the user or group, and select their name.
    - If you want to assign only a specific user or security group to Standard release, select **Deferred release**, search for the user or group, and select their name.
 
-     ![Screenshot of Deferred release in Microsoft 365 admin center.](https://learn.microsoft.com/en-us/microsoft-365/media/release-preferences-general-availability.png?view=o365-worldwide)
+     ![Screenshot of Deferred release in Microsoft 365 admin center.](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/media/configure-release-options/release-preferences-general-availability.png?view=o365-worldwide)
 
 5. Select **Save**.
 

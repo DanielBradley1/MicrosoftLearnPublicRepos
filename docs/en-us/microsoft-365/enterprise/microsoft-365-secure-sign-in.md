@@ -127,7 +127,7 @@ See the [steps to enable Microsoft Entra ID Protection](https://learn.microsoft.
 ## Admin technical resources for MFA and secure sign-ins
 
 - [MFA for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/security-and-compliance/multi-factor-authentication-microsoft-365?view=o365-worldwide)
-- [Deploy identity for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/enterprise/deploy-identity-solution-overview?view=o365-worldwide)
+- [Deploy identity for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/identity/deploy-identity-solution-overview)
 - [Azure Academy Microsoft Entra ID training videos](https://www.youtube.com/watch?v=pN8o0owHfI0&list=PL-V4YVm6AmwUFpC3rXr2i2piRQ708q_ia)
 - [Configure the Microsoft Entra multifactor authentication registration policy](https://learn.microsoft.com/en-us/azure/active-directory/identity-protection/howto-identity-protection-configure-mfa-policy)
 - [Identity and device access configurations](https://learn.microsoft.com/en-us/microsoft-365/security/office-365-security/zero-trust-identity-device-access-policies-overview?view=o365-worldwide)
@@ -138,5 +138,5 @@ See the [steps to enable Microsoft Entra ID Protection](https://learn.microsoft.
 
 Continue with Step 4 to deploy the identity infrastructure based on your chosen identity model:
 
-- [Cloud-only identity](https://learn.microsoft.com/en-us/microsoft-365/enterprise/cloud-only-identities?view=o365-worldwide)
-- [Hybrid identity](https://learn.microsoft.com/en-us/microsoft-365/enterprise/prepare-for-directory-synchronization?view=o365-worldwide)
+- [Cloud-only identity](https://learn.microsoft.com/en-us/microsoft-365/identity/cloud-only-identities)
+- [Hybrid identity](https://learn.microsoft.com/en-us/microsoft-365/identity/prepare-for-directory-synchronization)

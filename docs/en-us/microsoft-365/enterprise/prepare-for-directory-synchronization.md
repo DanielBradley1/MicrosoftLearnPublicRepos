@@ -5,7 +5,7 @@
 
 *This article applies to both Microsoft 365 Enterprise and Office 365 Enterprise.*
 
-If you chose the hybrid identity model and configured protection for administrator accounts in [Step 2](https://learn.microsoft.com/en-us/microsoft-365/enterprise/protect-your-global-administrator-accounts?view=o365-worldwide) and user accounts in [Step 3](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-secure-sign-in?view=o365-worldwide) of this solution, your next task is to deploy directory synchronization. The benefits of directory synchronization for your organization include:
+If you chose the hybrid identity model and configured protection for administrator accounts in [Step 2](https://learn.microsoft.com/en-us/microsoft-365/enterprise/protect-your-global-administrator-accounts) and user accounts in [Step 3](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-secure-sign-in) of this solution, your next task is to deploy directory synchronization. The benefits of directory synchronization for your organization include:
 
 - Reducing the administrative programs in your organization
 - Optionally enabling single sign-on scenario

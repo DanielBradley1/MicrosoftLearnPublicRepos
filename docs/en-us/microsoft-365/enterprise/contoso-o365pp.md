@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/microsoft-365/enterprise/contoso-o365pp?view=o365-worldwide -->
-<!-- Sitemap-Last-Modified: 2024-09-06 -->
+<!-- Sitemap-Last-Modified: 2026-11-27 -->
 
 # Microsoft 365 Apps for enterprise deployment for Contoso
 
@@ -58,10 +58,10 @@ Here is the Contoso Microsoft 365 Apps for enterprise installation and ongoing u
 
 ## Next step
 
-Learn how Contoso is [using Microsoft Intune](https://learn.microsoft.com/en-us/microsoft-365/enterprise/contoso-mdm?view=o365-worldwide) in Microsoft 365 for enterprise to manage its devices and the apps that they run across the organization.
+Learn how Contoso is [using Microsoft Intune](https://learn.microsoft.com/en-us/microsoft-365/devices/contoso-mdm) in Microsoft 365 for enterprise to manage its devices and the apps that they run across the organization.
 
 ## See also
 
 [Microsoft 365 Apps for enterprise](https://learn.microsoft.com/en-us/deployoffice/deployment-guide-microsoft-365-apps)
 
-[Microsoft 365 for enterprise overview](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-overview?view=o365-worldwide)
+[Microsoft 365 for enterprise overview](https://learn.microsoft.com/en-us/microsoft-365/tenant/microsoft-365-overview)

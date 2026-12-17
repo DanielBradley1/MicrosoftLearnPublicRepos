@@ -7,7 +7,7 @@
 
 ## Before you begin
 
-You must be a Global Administrator or a People Administrator to do the tasks in this article. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide).
+You must be a Global Administrator or a People Administrator to do the tasks in this article. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles).
 
 ## Properties in profile cards
 

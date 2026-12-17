@@ -15,7 +15,7 @@ Use the [Microsoft SharePoint Module](https://www.microsoft.com/download/details
 
 Note
 
-You can find a list of Microsoft 365 geo location codes [here](https://learn.microsoft.com/en-us/microsoft-365/enterprise/multi-geo-add-group-with-pdl?view=o365-worldwide#geo-location-codes).
+You can find a list of Microsoft 365 geo location codes [here](https://learn.microsoft.com/en-us/microsoft-365/data-residency/multi-geo-add-group-with-pdl?view=o365-worldwide#geo-location-codes).
 
 To allocate Storage Quota for a location, run cmdlet:
 
@@ -29,7 +29,7 @@ To view Storage Quota for the current geo location, run:
 Get-SPOGeoStorageQuota
 ```
 
-![Screenshot of PowerShell window showing Get-SPOGeoStorageQuota cmdlet.](https://learn.microsoft.com/en-us/microsoft-365/media/multi-geo-storage-quota.png?view=o365-worldwide)
+![Screenshot of PowerShell window showing Get-SPOGeoStorageQuota cmdlet.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/sharepoint-multi-geo-storage-quota/multi-geo-storage-quota.png?view=o365-worldwide)
 
 To view Storage Quota for all geo locations, run:
 

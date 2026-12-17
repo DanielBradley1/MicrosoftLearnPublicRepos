@@ -3,7 +3,7 @@
 
 # Internal admin takeover
 
-**[Check the Domains FAQ](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/domains-faq?view=o365-worldwide)** if you don't find what you're looking for.
+**[Check the Domains FAQ](https://learn.microsoft.com/en-us/microsoft-365/admin/domains/domains-faq?view=o365-worldwide)** if you don't find what you're looking for.
 
 If you're an administrator and you want to take over an unmanaged account that was created by a self-service user sign-up process, you can perform an internal administrator takeover by following the steps in this article.
 
@@ -19,7 +19,7 @@ When a user signs up for Microsoft 365 services by using an email address, the p
 
 Important
 
-Microsoft recommends that you use roles with the fewest permissions. Using roles with the fewest permissions helps improve security for your organization. Global Administrator is a highly privileged role that should be limited to emergency scenarios when you can't use an existing role. For more information, see [About administrator roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles).
+Microsoft recommends that you use roles with the fewest permissions. Using roles with the fewest permissions helps improve security for your organization. Global Administrator is a highly privileged role that should be limited to emergency scenarios when you can't use an existing role. For more information, see [About administrator roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/admin-center/about-admin-roles?view=o365-worldwide).
 
 If self-service is enabled in your account, users can subscribe to free services such as Power BI, on their own. These services are specifically for use in cases where a self-service user subscription created the unmanaged account you want to take over as admin. In Step 1, you create a user account for the domain you want to remove by using Power BI to launch the admin takeover wizard so you can become the admin for the unmanaged domain account.
 
@@ -44,11 +44,11 @@ If self-service is enabled in your account, users can subscribe to free services
 
    You have the admin privileges required to manage the account in the admin center. For example, you can manage account users and groups, purchase new subscriptions and make user assignments, and manage the account domains.
 
-   If you want to remove your domain from this account so you can add it to another account, see [Remove a domain from another account](https://learn.microsoft.com/en-us/microsoft-365/admin/misc/remove-a-domain-from-another-account?view=o365-worldwide).
+   If you want to remove your domain from this account so you can add it to another account, see [Remove a domain from another account](https://learn.microsoft.com/en-us/microsoft-365/admin/domains/remove-a-domain-from-another-account?view=o365-worldwide).
 
 ## Related content
 
 - [YouTube: Three steps to do an IT Admin Takeover for Power BI and Microsoft 365](https://www.youtube.com/watch?v=xt5EsrQBZZk)
 - [Admin takeover in Microsoft Entra ID](https://learn.microsoft.com/en-us/azure/active-directory/users-groups-roles/domains-admin-takeover)
-- [Using self-service sign up in your organization](https://learn.microsoft.com/en-us/microsoft-365/admin/misc/self-service-sign-up?view=o365-worldwide)
+- [Using self-service sign up in your organization](https://learn.microsoft.com/en-us/microsoft-365/admin/misc/self-service-sign-up)
 - [Understanding the Power BI service administrator role](https://learn.microsoft.com/en-us/power-bi/service-admin-role)

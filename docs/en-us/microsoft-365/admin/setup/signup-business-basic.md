@@ -23,7 +23,7 @@ To buy and sign up for a Microsoft 365 Business Basic subscription, complete the
 
 Important
 
-The person who signs up for Microsoft 365 for business \(usually the business owner\) automatically becomes the technical administrator of the organization. You can add other people as admins if you want help with managing your Microsoft 365 services. For more information, see [Assign admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/assign-admin-roles?view=o365-worldwide).
+The person who signs up for Microsoft 365 for business \(usually the business owner\) automatically becomes the technical administrator of the organization. You can add other people as admins if you want help with managing your Microsoft 365 services. For more information, see [Assign admin roles](https://learn.microsoft.com/en-us/microsoft-365/identity/assign-admin-roles).
 
 1. On the [For business page](https://go.microsoft.com/fwlink/?linkid=2181424), see what's included in Microsoft 365. Under Microsoft 365 Business Basic, select **Buy now**.
 2. On the **Microsoft 365 Business Basic** page, choose the number of users, subscription length, and billing term you prefer, and then select **Next**.
@@ -35,15 +35,15 @@ The person who signs up for Microsoft 365 for business \(usually the business ow
    Microsoft displays your company name in the Microsoft 365 admin center. This is where you manage users, licenses, and other features and services. Microsoft also includes it in any internal SharePoint site URLs.
 5. Under **Tell us about yourself**, fill out details about you and your company. Select **Next**.
 6. Help Microsoft make sure this is you. Choose a contact method and enter a number that Microsoft can use to reach you and select **Send Verification Code**. You receive either a text or a phone call, depending on your choice. Enter your code and select **Verify**.
-7. [Create a new account](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/setup-business-basic?view=o365-worldwide) by either accepting the suggested username or entering your own, adding a domain, and creating a password. The domain you choose is in the form `<domain>.onmicrosoft.com`. You can [add your own domain](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/add-domain?view=o365-worldwide) to your account later. Select **Next**.
+7. [Create a new account](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/setup-business-basic?view=o365-worldwide) by either accepting the suggested username or entering your own, adding a domain, and creating a password. The domain you choose is in the form `<domain>.onmicrosoft.com`. You can [add your own domain](https://learn.microsoft.com/en-us/microsoft-365/domains/add-domain) to your account later. Select **Next**.
 8. Select how many business licenses you want for your organization and select **Add payment method** and continue with checkout to **Place order**.
 9. On the **Confirmation details** page, Microsoft gives you some more info about your subscription. You can now go to the Microsoft 365 admin center to add users, install Office apps, invite your team to use Microsoft 365, and more. Microsoft also sends you an email with set-up steps.
 
-Follow these steps to [finish setting up](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/setup-apps-for-business?view=o365-worldwide) your Microsoft Business Basic subscription. You can also [add a domain](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/add-domain?view=o365-worldwide) when you're ready.
+Follow these steps to [finish setting up](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/setup-apps-for-business?view=o365-worldwide) your Microsoft Business Basic subscription. You can also [add a domain](https://learn.microsoft.com/en-us/microsoft-365/domains/add-domain) when you're ready.
 
 Note
 
-If you have a Microsoft Customer Agreement \(MCA\) billing account type with Microsoft, you automatically receive a product called Microsoft Entra ID Free. This product improves your tenant management and security by tracking new tenants created with the same billing account. There's no charge for this product, and there's no other action you need to take. To learn more about this product, see [Microsoft Entra ID Free](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/microsoft-entra-id-free). [Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts).
+If you have a Microsoft Customer Agreement \(MCA\) billing account type with Microsoft, you automatically receive a product called Microsoft Entra ID Free. This product improves your tenant management and security by tracking new tenants created with the same billing account. There's no charge for this product, and there's no other action you need to take. To learn more about this product, see [Microsoft Entra ID Free](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/microsoft-entra-id-free). [Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts#view-my-billing-accounts).
 
 ## Frequently asked questions
 
@@ -73,7 +73,7 @@ To provide customers with the greatest amount of flexibility, different payment 
 
 ### How does recurring billing work?
 
-When recurring billing is on, your subscription continues to be billed each year on the day you subscribed. You can turn it off or back on again in the admin center if your subscription is active. For more information, see [Manage recurring billing in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/renew-your-subscription?view=o365-worldwide).
+When recurring billing is on, your subscription continues to be billed each year on the day you subscribed. You can turn it off or back on again in the admin center if your subscription is active. For more information, see [Manage recurring billing in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/renew-your-subscription).
 
 ### How do I change my business name?
 

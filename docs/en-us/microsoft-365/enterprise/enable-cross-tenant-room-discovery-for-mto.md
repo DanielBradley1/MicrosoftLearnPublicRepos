@@ -22,7 +22,7 @@ Before you begin, ensure the following prerequisites:
 
 ## Step 1: Synchronize Meeting Rooms as B2B Collaboration Users from MTO Admin Portal.
 
-Follow [this guidance](https://learn.microsoft.com/en-us/microsoft-365/enterprise/sync-users-multi-tenant-orgs) to synchronize room objects from MTO admin portal.
+Follow [this guidance](https://learn.microsoft.com/en-us/microsoft-365/tenant/sync-users-multi-tenant-orgs) to synchronize room objects from MTO admin portal.
 
 ## Step 2: Update CTS Sync Job Schema for Room Attributes
 
@@ -33,7 +33,7 @@ To enable cross-tenant room discovery in a Multi-Tenant Organization \(MTO\), th
 
 These attributes allow the target tenant to correctly recognize synchronized objects as meeting rooms, rather than standard user mailboxes.
 
-Follow [this guidance](https://learn.microsoft.com/en-us/microsoft-365/enterprise/manage-multitenant-org-settings) to update CTS sync job schema for room attributes.
+Follow [this guidance](https://learn.microsoft.com/en-us/microsoft-365/tenant/manage-multitenant-org-settings) to update CTS sync job schema for room attributes.
 
 ## Step 3: Execute Dual-Write for Existing Meeting Rooms
 
@@ -204,7 +204,7 @@ Inbound connectors are required to enable cross tenant room booking, so rooms ca
 
 ## Step 5: Ensure Free/Busy \(Calendar Sharing\) Is Enabled
 
-For room availability to work correctly, calendar information sharing \(Free/Busy\) must be enabled between the same tenant pairs. If it's already enabled previously, you can skip this step. For more information, see [Manage calendar sharing for tenants in your MTO](https://learn.microsoft.com/en-us/microsoft-365/enterprise/manage-multitenant-org-settings).
+For room availability to work correctly, calendar information sharing \(Free/Busy\) must be enabled between the same tenant pairs. If it's already enabled previously, you can skip this step. For more information, see [Manage calendar sharing for tenants in your MTO](https://learn.microsoft.com/en-us/microsoft-365/tenant/manage-multitenant-org-settings).
 
 ## Summary: End-to-End Admin Flow
 

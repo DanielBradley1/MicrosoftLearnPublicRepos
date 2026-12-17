@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/microsoft-365/admin/usage-analytics/usage-analytics-faq?view=o365-worldwide -->
-<!-- Sitemap-Last-Modified: 2026-09-23 -->
+<!-- Sitemap-Last-Modified: 2026-11-17 -->
 
 # Microsoft 365 usage analytics overview FAQ
 
@@ -22,7 +22,7 @@ You must have one of the following roles to connect to the template app:
 - **Report reader**.
 - **Usage Summary Reports Reader**.
 
-For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide).
+For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles).
 
 Note
 

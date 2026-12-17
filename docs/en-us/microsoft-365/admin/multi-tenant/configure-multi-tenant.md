@@ -30,7 +30,7 @@ Note
 
 Delegated administrative access to a governed tenant doesn't automatically provide permission to manage every configuration setting. The administrator must also have the permissions required by the workloads and settings included in the baseline.
 
-For more information, see [About admin roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles).
+For more information, see [About admin roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/admin-center/about-admin-roles?view=o365-worldwide).
 
 ## Terminology
 
@@ -203,7 +203,7 @@ When a tenant shows as Drifted, select **Fix drifts** to open the experience for
 4. Review each drifted property, including its status, expected value, actual value, and last monitored time.
 5. Use **Show drifted values only** to focus the list on differences, if that option is available.
 
-[![Review expected and actual values for drifted settings in the Fix drifts experience.](https://learn.microsoft.com/en-us/microsoft-365/media/config-multi-tenant-01.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/config-multi-tenant-01.png?view=o365-worldwide#lightbox)
+[![Review expected and actual values for drifted settings in the Fix drifts experience.](https://learn.microsoft.com/en-us/microsoft-365/admin/multi-tenant/media/configure-multi-tenant/config-multi-tenant-01.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/multi-tenant/media/configure-multi-tenant/config-multi-tenant-01.png?view=o365-worldwide#lightbox)
 
 ## Fix configuration drift
 

@@ -203,7 +203,7 @@ As an example, the filter in Netmon may look like `.Protocol.IPv4.Address == 10.
 
 Tip
 
-Don't know if the IP address in your trace belongs to your DNS server? Try looking it up at the command line. Click **Start** > **Run** > and type **cmd**, or press **Windows Key** > and type **cmd**. At the prompt, type `nslookup <the IP address from the network trace>`. To test, use nslookup against your own computer's IP address. > To see a list of Microsoft's IP ranges, see [Microsoft 365 URLs and IP address ranges](https://learn.microsoft.com/en-us/microsoft-365/enterprise/urls-and-ip-address-ranges?view=o365-worldwide).
+Don't know if the IP address in your trace belongs to your DNS server? Try looking it up at the command line. Click **Start** > **Run** > and type **cmd**, or press **Windows Key** > and type **cmd**. At the prompt, type `nslookup <the IP address from the network trace>`. To test, use nslookup against your own computer's IP address. > To see a list of Microsoft's IP ranges, see [Microsoft 365 URLs and IP address ranges](https://learn.microsoft.com/en-us/microsoft-365/networking/urls-and-ip-address-ranges).
 
 If there's a problem, expect long Time Offsets to appear, in this case \(Outlook on the web\), particularly in TLS:TLS packets that show the passage of Application Data \(for example, in Netmon you can find application data packets via `.Protocol.TLS AND Description == "TLS:TLS Rec Layer-1 SSL Application Data"`\). You should see a smooth progression in the time across the session. If you see long delays when refreshing your Outlook on the web, this could be caused by a high degree of resets being sent.
 
@@ -211,7 +211,7 @@ If there's a problem, expect long Time Offsets to appear, in this case \(Outlook
 
 Latency is a measure that can change a lot depending on many variables, such upgrading aging devices, adding a large number of users to a network, and the percentage of overall bandwidth consumed by other tasks on a network connection.
 
-There are bandwidth calculators for Microsoft 365 available from this [Network planning and performance tuning for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/enterprise/network-planning-and-performance?view=o365-worldwide) page.
+There are bandwidth calculators for Microsoft 365 available from this [Network planning and performance tuning for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/networking/network-planning-and-performance) page.
 
 Need to measure the speed of your connection, or your ISP connection's bandwidth? Try this site \(or sites like it\): [Speedtest Official Site](https://www.speedtest.net/), or query your favorite search engine for the phrase **speed test**.
 
@@ -261,7 +261,7 @@ Latency, as seen in a Netmon trace, those extra milliseconds can add up, if ther
 
 Note
 
-Your IP address may be different than the IPs shown here, for example, your ping may return something more like 157.56.0.0/16 or a similar range. For a list of ranges used by Microsoft 365, check out [Microsoft 365 URLs and IP address ranges](https://learn.microsoft.com/en-us/microsoft-365/enterprise/urls-and-ip-address-ranges?view=o365-worldwide).
+Your IP address may be different than the IPs shown here, for example, your ping may return something more like 157.56.0.0/16 or a similar range. For a list of ranges used by Microsoft 365, check out [Microsoft 365 URLs and IP address ranges](https://learn.microsoft.com/en-us/microsoft-365/networking/urls-and-ip-address-ranges).
 
 Remember to expand all the nodes \(there's a button at the top for this\) if you want to search for, for example, 132.245.
 
@@ -466,6 +466,6 @@ We don't cover tools used in application-specific troubleshooting in this networ
 
 ## Related articles
 
-[Managing Microsoft 365 endpoints](https://learn.microsoft.com/en-us/microsoft-365/enterprise/managing-office-365-endpoints?view=o365-worldwide)
+[Managing Microsoft 365 endpoints](https://learn.microsoft.com/en-us/microsoft-365/networking/managing-office-365-endpoints)
 
-[Microsoft 365 endpoints FAQ](https://learn.microsoft.com/en-us/microsoft-365/enterprise/managing-office-365-endpoints?view=o365-worldwide)
+[Microsoft 365 endpoints FAQ](https://learn.microsoft.com/en-us/microsoft-365/networking/managing-office-365-endpoints)

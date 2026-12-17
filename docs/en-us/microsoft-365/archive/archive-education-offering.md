@@ -25,7 +25,7 @@ For customers that are subject to the pooled storage policy, they'll have access
 
 Important
 
-Microsoft recommends that you use roles with the fewest permissions. Using lower permissioned accounts helps improve security for your organization. Global Administrator is a highly privileged role that should be limited to emergency scenarios when you can't use an existing role. To learn more, see [About admin roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles).
+Microsoft recommends that you use roles with the fewest permissions. Using lower permissioned accounts helps improve security for your organization. Global Administrator is a highly privileged role that should be limited to emergency scenarios when you can't use an existing role. To learn more, see [About admin roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles).
 
 If the storage report isn't available, then it's possible that your tenant isn't subject to the pooled storage policy. To check if your tenant is subject to the pooled storage policy, see whether more than 50% of assigned licenses are EDU, or if more EDU licenses have been purchased than non-EDU licenses.
 

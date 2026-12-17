@@ -12,11 +12,11 @@ The *People settings* section in the Microsoft 365 admin center is a unified sin
 3. On the Org settings page, find the **Services** tab \(the list of service-specific settings\).
 4. Select **People settings** from the list of services.
 
-**Note:** To view or modify People settings, you must be a **Global Administrator** or have the **People Administrator** role in Microsoft 365 \([About admin roles in the Microsoft 365 admin center - Microsoft 365 admin \| Microsoft Learn](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles)\). The People Administrator role is a specialized admin role that allows managing people-centric features \(like updating profile card settings, pronouns, and name pronunciations\) without granting full global admin permissions. Global Readers can view these settings \(read-only\).
+**Note:** To view or modify People settings, you must be a **Global Administrator** or have the **People Administrator** role in Microsoft 365 \([About admin roles in the Microsoft 365 admin center - Microsoft 365 admin \| Microsoft Learn](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles)\). The People Administrator role is a specialized admin role that allows managing people-centric features \(like updating profile card settings, pronouns, and name pronunciations\) without granting full global admin permissions. Global Readers can view these settings \(read-only\).
 
 Important
 
-Microsoft recommends that you use roles with the fewest permissions. Using lower permissioned accounts helps improve security for your organization. Global Administrator is a highly privileged role that should be limited to emergency scenarios when you can't use an existing role. To learn more, see [About admin roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles).
+Microsoft recommends that you use roles with the fewest permissions. Using lower permissioned accounts helps improve security for your organization. Global Administrator is a highly privileged role that should be limited to emergency scenarios when you can't use an existing role. To learn more, see [About admin roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles).
 
 **To assign the People Administrator role to a user:**
 
@@ -30,5 +30,5 @@ Once the role is assigned, that user can navigate to **Settings > Org settings >
 The People settings section includes the settings for
 
 - [Profile card enrichment and customization](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/customize-profile-cards)
-- [Turn pronouns on or off for your organization](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/turn-pronouns-on-or-off)
+- [Turn pronouns on or off for your organization](https://learn.microsoft.com/en-us/microsoft-365/identity/turn-pronouns-on-or-off)
 - [User name pronunciation in Teams](https://learn.microsoft.com/en-us/microsoftteams/name-pronunciation)

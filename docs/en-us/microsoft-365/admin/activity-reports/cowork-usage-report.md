@@ -19,7 +19,7 @@ The details provided in the Cowork dashboard are calculated using a [methodology
 
 Important
 
-To view the reporting data in this dashboard, you need the appropriate permissions. For more information, see [Usage report permissions](https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/activity-reports#before-you-begin). For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles), [Assign admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/assign-admin-roles), and [Microsoft 365 usage reports overview](https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/activity-reports).
+To view the reporting data in this dashboard, you need the appropriate permissions. For more information, see [Usage report permissions](https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/activity-reports#before-you-begin). For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles), [Assign admin roles](https://learn.microsoft.com/en-us/microsoft-365/identity/assign-admin-roles), and [Microsoft 365 usage reports overview](https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/activity-reports).
 
 **To access the report:**
 

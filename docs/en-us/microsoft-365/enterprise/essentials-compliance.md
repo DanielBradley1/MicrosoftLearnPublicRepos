@@ -39,7 +39,7 @@ All Microsoft 365 apps and services support compliance with EU General Data Prot
 
 Multi-Geo is Microsoft 365 feature that allows organizations to span their storage over multiple geo locations and specify where to store users' data. For multinational customers with data residency requirements, you can use this feature to ensure that each user's data is stored in the geo location necessary for compliance. For more info about this feature, see [Multi-Geo Capabilities in OneDrive and SharePoint](https://learn.microsoft.com/en-us/office365/enterprise/multi-geo-capabilities-in-onedrive-and-sharepoint-online-in-office-365/).
 
-For more information about Microsoft 365 Multi-Geo, see [Microsoft 365 Multi-Geo](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-multi-geo).
+For more information about Microsoft 365 Multi-Geo, see [Microsoft 365 Multi-Geo](https://learn.microsoft.com/en-us/microsoft-365/data-residency/microsoft-365-multi-geo).
 
 ## Microsoft Purview
 

@@ -87,7 +87,7 @@ Third-party storage is enabled by default. If you don't want it available to you
 
 ## Related content
 
-- [Add storage space for your subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/add-storage-space?view=o365-worldwide) \(article\)
+- [Add storage space for your subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/add-storage-space) \(article\)
 - [Share files and folders with Microsoft 365 Business](https://support.microsoft.com/office/share-files-and-folders-with-microsoft-365-business-72f26d6c-bf9e-432c-8b96-e3c2437f5b65) \(video\)
 - [Upload and save files and folders to OneDrive](https://support.microsoft.com/office/a1397e56-61ec-4ed2-9dac-727bf8ac3357) \(article\)
 - [Upload files and folders to a SharePoint team site](https://support.microsoft.com/office/da549fb1-1fcb-4167-87d0-4693e93cb7a0) \(video\)

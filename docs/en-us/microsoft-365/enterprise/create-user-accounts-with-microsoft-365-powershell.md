@@ -21,7 +21,7 @@ When you create user accounts in PowerShell, certain account properties are alwa
 
 Note
 
-Also see [Learn how to create user accounts](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/add-users?view=o365-worldwide) by using the Microsoft 365 admin center.
+Also see [Learn how to create user accounts](https://learn.microsoft.com/en-us/microsoft-365/enterprise/add-users?view=o365-worldwide) by using the Microsoft 365 admin center.
 
 For a list of additional resources, see [Manage users and groups](https://learn.microsoft.com/en-us/admin).
 
@@ -31,7 +31,7 @@ Note
 
 The Azure Active Directory module is being replaced by the Microsoft Graph PowerShell SDK. You can use the Microsoft Graph PowerShell SDK to access all Microsoft Graph APIs. For more information, see [Get started with the Microsoft Graph PowerShell SDK](https://learn.microsoft.com/en-us/powershell/microsoftgraph/get-started).
 
-First, use a **Microsoft Entra DC admin** or **Cloud Application Admin** account to [connect to your Microsoft 365 tenant](https://learn.microsoft.com/en-us/microsoft-365/enterprise/connect-to-microsoft-365-powershell?view=o365-worldwide). The cmdlets in this article require the permission scope **User.ReadWrite.All** or one of the other permissions listed in the ['List subscribedSkus' Graph API reference page](https://learn.microsoft.com/en-us/graph/api/subscribedsku-list). Some commands in this article may require different permission scopes, in which case this will be noted in the relevant section.
+First, use a **Microsoft Entra DC admin** or **Cloud Application Admin** account to [connect to your Microsoft 365 tenant](https://learn.microsoft.com/en-us/microsoft-365/powershell/connect-to-microsoft-365-powershell?view=o365-worldwide). The cmdlets in this article require the permission scope **User.ReadWrite.All** or one of the other permissions listed in the ['List subscribedSkus' Graph API reference page](https://learn.microsoft.com/en-us/graph/api/subscribedsku-list). Some commands in this article may require different permission scopes, in which case this will be noted in the relevant section.
 
 ```powershell
 Connect-MgGraph -Scopes "User.ReadWrite.All"
@@ -105,4 +105,4 @@ New-MgUser -DisplayName "John Doe" -GivenName "John" -Surname "Doe" -UserPrincip
 
 [Manage Microsoft 365 with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/manage-microsoft-365-with-microsoft-365-powershell?view=o365-worldwide)
 
-[Getting started with PowerShell for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/enterprise/getting-started-with-microsoft-365-powershell?view=o365-worldwide)
+[Getting started with PowerShell for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/powershell/getting-started-with-microsoft-365-powershell?view=o365-worldwide)

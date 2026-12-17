@@ -35,13 +35,13 @@ To add DNS records at AWS, sign in to your AWS account and then go to the page w
 
    If a hosted zone for your domain doesn't exist, select **Create hosted zone** and complete the steps before moving to the next step.
 
-   [![Screenshot of Registered Domains where you select the Domain Name.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-aws/aws-domains-1.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-aws/aws-domains-1.png?view=o365-worldwide#lightbox)
+   [![Screenshot of Registered Domains where you select the Domain Name.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-aws/aws-domains-1.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-aws/aws-domains-1.png?view=o365-worldwide#lightbox)
 4. Select **Manage DNS**.
 
-   [![Screenshot of selecting Manage DNS from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-aws/aws-domains-2.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-aws/aws-domains-2.png?view=o365-worldwide#lightbox)
+   [![Screenshot of selecting Manage DNS from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-aws/aws-domains-2.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-aws/aws-domains-2.png?view=o365-worldwide#lightbox)
 5. Under **Domain name**, select the domain name for the hosted zone version of the domain you want to set up in Microsoft 365.
 
-   [![Screenshot of Hosted zones.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-aws/aws-domains-3.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-aws/aws-domains-3.png?view=o365-worldwide#lightbox)
+   [![Screenshot of Hosted zones.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-aws/aws-domains-3.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-aws/aws-domains-3.png?view=o365-worldwide#lightbox)
 
 ## Add Microsoft 365 DNS records at AWS
 
@@ -54,19 +54,19 @@ To add the required DNS records at AWS for Microsoft 365 services, select the ta
 
 - 
 
-  [![](https://learn.microsoft.com/en-us/microsoft-365/media/icons/domain-18.svg?view=o365-worldwide)](#tabpanel_1_domain-verify)
+  [![](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-aws/domain-18.svg?view=o365-worldwide)](#tabpanel_1_domain-verify)
 
 - 
 
-  [![](https://learn.microsoft.com/en-us/microsoft-365/media/icons/email-18.svg?view=o365-worldwide)](#tabpanel_1_email)
+  [![](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-aws/email-18.svg?view=o365-worldwide)](#tabpanel_1_email)
 
 - 
 
-  [![](https://learn.microsoft.com/en-us/microsoft-365/media/icons/teams-18.svg?view=o365-worldwide)](#tabpanel_1_teams)
+  [![](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-aws/teams-18.svg?view=o365-worldwide)](#tabpanel_1_teams)
 
 - 
 
-  [![](https://learn.microsoft.com/en-us/microsoft-365/media/icons/intune-18.svg?view=o365-worldwide)](#tabpanel_1_intune-mdm)
+  [![](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-aws/intune-18.svg?view=o365-worldwide)](#tabpanel_1_intune-mdm)
 
 #### Add a TXT record for domain ownership verification
 
@@ -78,11 +78,11 @@ The procedures in this section assume that you started the process of [adding a 
 
 To add the TXT record for domain verification at AWS, follow these steps:
 
-1. Get the **TXT** value specific for your domain from the [Microsoft 365 admin center](https://go.microsoft.com/fwlink/p/?linkid=2024339). For help on finding the value of your TXT record in the Microsoft 365 admin center, see [Gather the information you need to create DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/information-for-dns-records?view=o365-worldwide#step-1-find-the-txt-record-value-and-verify).
+1. Get the **TXT** value specific for your domain from the [Microsoft 365 admin center](https://go.microsoft.com/fwlink/p/?linkid=2024339). For help on finding the value of your TXT record in the Microsoft 365 admin center, see [Gather the information you need to create DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/information-for-dns-records?view=o365-worldwide#step-1-find-the-txt-record-value-and-verify).
 2. If you're not already signed in to the AWS **Hosted Zones** page and selected the domain you want to add the TXT record for, follow the steps in [Sign in to AWS to manage your domain's DNS records](#sign-in-to-aws-to-manage-your-domains-dns-records) to get there.
 3. Select **Create record**.
 
-   [![Screenshot of where you select Create record.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-aws/aws-domains-create-record.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-aws/aws-domains-create-record.png?view=o365-worldwide#lightbox)
+   [![Screenshot of where you select Create record.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-aws/aws-domains-create-record.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-aws/aws-domains-create-record.png?view=o365-worldwide#lightbox)
 4. In the boxes for the new record, enter the values from the following table:
    | **Record name** | **Record type** | **Value** | **TTL \(seconds\)** | **Routing policy** |
    | --- | --- | --- | --- | --- |
@@ -94,7 +94,7 @@ To add the TXT record for domain verification at AWS, follow these steps:
 
 5. Select **Create records**.
 
-   [![Screenshot of where you select Create records to add a domain verification TXT record.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-aws/aws-domains-txt-create-records.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-aws/aws-domains-txt-create-records.png?view=o365-worldwide#lightbox)
+   [![Screenshot of where you select Create records to add a domain verification TXT record.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-aws/aws-domains-txt-create-records.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-aws/aws-domains-txt-create-records.png?view=o365-worldwide#lightbox)
 
 Once you add the record at your domain registrar's site, go back to Microsoft and request a search for the record. When Microsoft finds the correct TXT record, your domain is **verified**.
 
@@ -105,7 +105,7 @@ To verify the record in Microsoft 365:
 3. Under **Settings**, select [**Domains**](https://admin.cloud.microsoft/?#/Domains).
 4. In the **Domains** page, select the domain that you're verifying, and select **Start setup**.
 
-   [![Screenshot of selecting Start setup.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-aws/aws-domains-start-setup.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-aws/aws-domains-start-setup.png?view=o365-worldwide#lightbox)
+   [![Screenshot of selecting Start setup.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-aws/aws-domains-start-setup.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-aws/aws-domains-start-setup.png?view=o365-worldwide#lightbox)
 5. Select **Continue**.
 6. On the **Verify domain** page, select **Verify**.
 
@@ -123,11 +123,11 @@ To add each of these types of records at AWS, follow the steps in the following 
 
 To add the MX record for email at AWS, follow these steps:
 
-1. Get the **MX** value specific for your domain from the [Microsoft 365 admin center](https://go.microsoft.com/fwlink/p/?linkid=2024339). For help on finding the value of your MX record in the Microsoft 365 admin center, see [Gather the information you need to create DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/information-for-dns-records?view=o365-worldwide#step-2-find-the-mx-record-value-for-email-and-more).
+1. Get the **MX** value specific for your domain from the [Microsoft 365 admin center](https://go.microsoft.com/fwlink/p/?linkid=2024339). For help on finding the value of your MX record in the Microsoft 365 admin center, see [Gather the information you need to create DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/information-for-dns-records?view=o365-worldwide#step-2-find-the-mx-record-value-for-email-and-more).
 2. If you're not already signed in to the AWS **Hosted Zones** page and selected the domain you want to add an MX record for, follow the steps in [Sign in to AWS to manage your domain's DNS records](#sign-in-to-aws-to-manage-your-domains-dns-records) to get there.
 3. Select **Create record**.
 
-   [![Screenshot of where you select Create record.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-aws/aws-domains-create-record.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-aws/aws-domains-create-record.png?view=o365-worldwide#lightbox)
+   [![Screenshot of where you select Create record.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-aws/aws-domains-create-record.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-aws/aws-domains-create-record.png?view=o365-worldwide#lightbox)
 4. In the boxes for the new record, enter the values from the following table:
    | **Record name** | **Record type** | **Value** | **TTL \(seconds\)** | **Routing policy** |
    | --- | --- | --- | --- | --- |
@@ -136,13 +136,13 @@ To add the MX record for email at AWS, follow these steps:
 
    - In the **Value** field, replace *<mx-value>* with the MX value you gathered earlier from the Microsoft 365 admin center. Make sure this entry ends with a period \(**.**\). The value shown in the table is only an example.
 
-     - Make sure to include the *0* at the beginning of the entry in the **Value** field. This value is the MX priority. Add it before the MX value separated from the remainder of the value by a space. For more information about priority, see [What is MX priority?](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/domains-faq?view=o365-worldwide#what-is-mx-priority)
+     - Make sure to include the *0* at the beginning of the entry in the **Value** field. This value is the MX priority. Add it before the MX value separated from the remainder of the value by a space. For more information about priority, see [What is MX priority?](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/domains-faq?view=o365-worldwide#what-is-mx-priority)
 
    - Select the **Record type** and **Routing policy** values from the drop-down menus.
 
 5. Select **Create records**.
 
-   [![Screenshot of where you select Create records.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-aws/aws-domains-mx-create-records.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-aws/aws-domains-mx-create-records.png?view=o365-worldwide#lightbox)
+   [![Screenshot of where you select Create records.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-aws/aws-domains-mx-create-records.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-aws/aws-domains-mx-create-records.png?view=o365-worldwide#lightbox)
 6. Remove all previous MX records except for the one that you just added by selecting the record, and then selecting **Delete**.
 
 ##### Add a CNAME record so email accounts are automatically set up in Outlook and other email clients
@@ -152,7 +152,7 @@ To add a CNAME record for email account discovery at AWS, follow these steps:
 1. If you're not already signed in to the AWS **Hosted Zones** page and selected the domain you want to add a CNAME record for, follow the steps in [Sign in to AWS to manage your domain's DNS records](#sign-in-to-aws-to-manage-your-domains-dns-records) to get there.
 2. Select **Create record**.
 
-   [![Screenshot of where you select Create record.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-aws/aws-domains-create-record.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-aws/aws-domains-create-record.png?view=o365-worldwide#lightbox)
+   [![Screenshot of where you select Create record.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-aws/aws-domains-create-record.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-aws/aws-domains-create-record.png?view=o365-worldwide#lightbox)
 3. In the boxes for the new record, enter the values from the following table:
    | **Record name** | **Record type** | **Value** | **TTL \(seconds\)** | **Routing policy** |
    | --- | --- | --- | --- | --- |
@@ -164,7 +164,7 @@ To add a CNAME record for email account discovery at AWS, follow these steps:
 
 4. Select **Create records**.
 
-   [![Screenshot of where you select Create records to add a CNAME record.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-aws/aws-domains-cname-create-records.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-aws/aws-domains-cname-create-records.png?view=o365-worldwide#lightbox)
+   [![Screenshot of where you select Create records to add a CNAME record.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-aws/aws-domains-cname-create-records.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-aws/aws-domains-cname-create-records.png?view=o365-worldwide#lightbox)
 
 ##### Add an SPF TXT record to help prevent email spam
 
@@ -177,7 +177,7 @@ To add an SPF TXT record for email spam protection at AWS, follow these steps:
 1. If you're not already signed in to the AWS **Hosted Zones** page and selected the domain you want to add an SPF TXT record for, follow the steps in [Sign in to AWS to manage your domain's DNS records](#sign-in-to-aws-to-manage-your-domains-dns-records) to get there.
 2. Select **Create record**.
 
-   [![Screenshot of where you select Create record.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-aws/aws-domains-create-record.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-aws/aws-domains-create-record.png?view=o365-worldwide#lightbox)
+   [![Screenshot of where you select Create record.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-aws/aws-domains-create-record.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-aws/aws-domains-create-record.png?view=o365-worldwide#lightbox)
 3. In the boxes for the new record, enter the values from the following table:
    | **Record name** | **Record type** | **Value** | **TTL \(seconds\)** | **Routing policy** |
    | --- | --- | --- | --- | --- |
@@ -188,7 +188,7 @@ To add an SPF TXT record for email spam protection at AWS, follow these steps:
 
 4. Select **Create records**.
 
-   [![Screenshot of where you select Create records to add an SPF TXT record.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-aws/aws-domains-txt-create-records.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-aws/aws-domains-txt-create-records.png?view=o365-worldwide#lightbox)
+   [![Screenshot of where you select Create records to add an SPF TXT record.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-aws/aws-domains-txt-create-records.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-aws/aws-domains-txt-create-records.png?view=o365-worldwide#lightbox)
 
 #### DNS records for Microsoft Teams
 
@@ -206,7 +206,7 @@ To add SRV records for Microsoft Teams at AWS, follow these steps:
 1. If you're not already signed in to the AWS **Hosted Zones** page and selected the domain you want to add an SRV record for, follow the steps in [Sign in to AWS to manage your domain's DNS records](#sign-in-to-aws-to-manage-your-domains-dns-records) to get there.
 2. Select **Create record**.
 
-   [![Screenshot of where you select Create record.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-aws/aws-domains-create-record.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-aws/aws-domains-create-record.png?view=o365-worldwide#lightbox)
+   [![Screenshot of where you select Create record.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-aws/aws-domains-create-record.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-aws/aws-domains-create-record.png?view=o365-worldwide#lightbox)
 3. In the boxes for the new record, enter the values from the following table:
    | **Record name** | **Record type** | **Value** | **TTL \(seconds\)** | **Routing policy** |
    | --- | --- | --- | --- | --- |
@@ -221,7 +221,7 @@ To add SRV records for Microsoft Teams at AWS, follow these steps:
 4. To add the second SRV record, select **Add another record** and then create a record using the values from the second row in the table.
 5. After you add both records, select **Create records**.
 
-   [![Screenshot of where you select Create records to add an SRV record.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-aws/aws-domians-srv-create-records.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-aws/aws-domians-srv-create-records.png?view=o365-worldwide#lightbox)
+   [![Screenshot of where you select Create records to add an SRV record.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-aws/aws-domians-srv-create-records.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-aws/aws-domians-srv-create-records.png?view=o365-worldwide#lightbox)
 
 ##### Add the two required CNAME records for Microsoft Teams
 
@@ -230,7 +230,7 @@ To add CNAME records for Microsoft Teams at AWS, follow these steps:
 1. If you're not already signed in to the AWS **Hosted Zones** page and selected the domain you want to add a CNAME record for, follow the steps in [Sign in to AWS to manage your domain's DNS records](#sign-in-to-aws-to-manage-your-domains-dns-records) to get there.
 2. Select **Create record**.
 
-   [![Screenshot of where you select Create record.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-aws/aws-domains-create-record.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-aws/aws-domains-create-record.png?view=o365-worldwide#lightbox)
+   [![Screenshot of where you select Create record.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-aws/aws-domains-create-record.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-aws/aws-domains-create-record.png?view=o365-worldwide#lightbox)
 3. In the boxes for the new record, enter the values from the following table:
    | **Record name** | **Record type** | **Value** | **TTL \(seconds\)** | **Routing policy** |
    | --- | --- | --- | --- | --- |
@@ -244,7 +244,7 @@ To add CNAME records for Microsoft Teams at AWS, follow these steps:
 4. To add the second CNAME record, select **Add another record** and then create a record using the values from the second row in the table.
 5. After you add both records, select **Create records**.
 
-   [![Screenshot of where you select Create records to add CNAME records for Microsoft Teams.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-aws/aws-domains-cname-create-records.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-aws/aws-domains-cname-create-records.png?view=o365-worldwide#lightbox)
+   [![Screenshot of where you select Create records to add CNAME records for Microsoft Teams.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-aws/aws-domains-cname-create-records.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-aws/aws-domains-cname-create-records.png?view=o365-worldwide#lightbox)
 
 #### DNS records for Microsoft Intune and Mobile Device Management for Microsoft 365
 
@@ -257,7 +257,7 @@ To add CNAME records for Microsoft Intune and Mobile Device Management for Micro
 1. If you're not already signed in to the AWS **Hosted Zones** page and selected the domain you want to add a CNAME record for, follow the steps in [Sign in to AWS to manage your domain's DNS records](#sign-in-to-aws-to-manage-your-domains-dns-records) to get there.
 2. Select **Create record**.
 
-   [![Screenshot of where you select Create record.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-aws/aws-domains-create-record.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-aws/aws-domains-create-record.png?view=o365-worldwide#lightbox)
+   [![Screenshot of where you select Create record.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-aws/aws-domains-create-record.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-aws/aws-domains-create-record.png?view=o365-worldwide#lightbox)
 3. In the boxes for the new record, enter the values from the following table:
    | **Record name** | **Record type** | **Value** | **TTL \(seconds\)** | **Routing policy** |
    | --- | --- | --- | --- | --- |
@@ -271,11 +271,11 @@ To add CNAME records for Microsoft Intune and Mobile Device Management for Micro
 4. To add the second CNAME record, select **Add another record** and then create a record using the values from the second row in the table.
 5. After you add both records, select **Create records**.
 
-   [![Screenshot of where you select Create records to add CNAME records for Mobile Device Management.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-aws/aws-domains-cname-create-records.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-aws/aws-domains-cname-create-records.png?view=o365-worldwide#lightbox)
+   [![Screenshot of where you select Create records to add CNAME records for Mobile Device Management.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-aws/aws-domains-cname-create-records.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-aws/aws-domains-cname-create-records.png?view=o365-worldwide#lightbox)
 
 ## Support
 
-If you don't find what you're looking for, check the [**Domains FAQ**](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/domains-faq?view=o365-worldwide).
+If you don't find what you're looking for, check the [**Domains FAQ**](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/domains-faq?view=o365-worldwide).
 
 Tip
 

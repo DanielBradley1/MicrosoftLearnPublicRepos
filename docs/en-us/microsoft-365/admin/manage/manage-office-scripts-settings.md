@@ -11,7 +11,7 @@ We're moving the management of Office Scripts admin controls from the Microsoft 
 
 Note
 
-To manage Office Scripts settings, you must be at least an Office Apps admin. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide).
+To manage Office Scripts settings, you must be at least an Office Apps admin. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles).
 
 ## Manage availability of Office Scripts and sharing of scripts
 
@@ -29,7 +29,7 @@ To manage Office Scripts settings, you must be at least an Office Apps admin. Fo
      - Mail-enabled security group
 
 
-     To learn more about the different types of groups, see [Compare groups](https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/compare-groups?view=o365-worldwide).
+     To learn more about the different types of groups, see [Compare groups](https://learn.microsoft.com/en-us/microsoft-365/identity/compare-groups).
 
 5. To allow users with access to Office Scripts to share their scripts with others in your organization, select **Let users with access to Office Scripts share their scripts with others in the organization**. Sharing scripts outside of an organization isn't allowed.
 
@@ -47,7 +47,7 @@ To manage Office Scripts settings, you must be at least an Office Apps admin. Fo
      - Mail-enabled security group
 
 
-     To learn more about the different types of groups, see [Compare groups](https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/compare-groups?view=o365-worldwide).
+     To learn more about the different types of groups, see [Compare groups](https://learn.microsoft.com/en-us/microsoft-365/identity/compare-groups).
 
 7. To allow users to run their Office Scripts inside Power Automate flows, select **Let users with access to Office Scripts run their scripts with Power Automate**. This allows users to add flow steps with the [Excel Online \(Business\) connector](https://learn.microsoft.com/en-us/connectors/excelonlinebusiness) **Run script** option.
 
@@ -60,7 +60,7 @@ To manage Office Scripts settings, you must be at least an Office Apps admin. Fo
      - Mail-enabled security group
 
 
-     To learn more about the different types of groups, see [Compare groups](https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/compare-groups?view=o365-worldwide).
+     To learn more about the different types of groups, see [Compare groups](https://learn.microsoft.com/en-us/microsoft-365/identity/compare-groups).
 
    - To learn more about using Office Scripts with Power Automate, see [Run Office Scripts with Power Automate](https://learn.microsoft.com/en-us/office/dev/scripts/develop/power-automate-integration).
 

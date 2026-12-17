@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/microsoft-365/enterprise/modern-image-optimization?view=o365-worldwide -->
-<!-- Sitemap-Last-Modified: 2024-05-17 -->
+<!-- Sitemap-Last-Modified: 2026-11-27 -->
 
 # Optimize images in SharePoint in Microsoft 365 modern site pages
 
@@ -48,6 +48,6 @@ Page load time can vary based on a variety of factors such as network load, time
 
 [Performance in the modern SharePoint experience](https://learn.microsoft.com/en-us/sharepoint/modern-experience-performance)
 
-[Content delivery networks](https://learn.microsoft.com/en-us/microsoft-365/enterprise/content-delivery-networks?view=o365-worldwide)
+[Content delivery networks](https://learn.microsoft.com/en-us/microsoft-365/networking/content-delivery-networks)
 
-[Use the Office 365 Content Delivery Network \(CDN\) with SharePoint](https://learn.microsoft.com/en-us/microsoft-365/enterprise/use-microsoft-365-cdn-with-spo?view=o365-worldwide)
+[Use the Office 365 Content Delivery Network \(CDN\) with SharePoint](https://learn.microsoft.com/en-us/microsoft-365/networking/use-microsoft-365-cdn-with-spo)

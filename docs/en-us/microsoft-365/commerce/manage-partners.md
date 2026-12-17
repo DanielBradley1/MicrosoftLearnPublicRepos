@@ -11,7 +11,7 @@ You can work with Microsoft-certified solution providers \(partners\) to buy and
 
 ## Before you begin
 
-You must be at least a Billing Administrator to do these steps. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide).
+You must be at least a Billing Administrator to do these steps. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles?view=o365-worldwide).
 
 ## What can a partner do for my organization or school?
 

@@ -30,7 +30,7 @@ Organizations can have multiple subscriptions for Microsoft's cloud offerings. F
 
 **Figure 1: Example of multiple subscriptions for an organization**
 
-![An example organization with multiple subscriptions for Microsoft's cloud offerings.](https://learn.microsoft.com/en-us/microsoft-365/media/subscriptions/subscriptions-fig1.png?view=o365-worldwide)
+![An example organization with multiple subscriptions for Microsoft's cloud offerings.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/subscriptions-licenses-accounts-and-tenants-for-microsoft-cloud-offerings/subscriptions-fig1.png?view=o365-worldwide)
 
 ### Licenses
 
@@ -38,7 +38,7 @@ For Microsoft's SaaS cloud offerings, a license allows a specific user account t
 
 **Figure 2: Licenses within the SaaS-based subscriptions for an organization**
 
-![An example of multiple licenses within subscriptions for Microsoft's SaaS-based cloud offerings.](https://learn.microsoft.com/en-us/microsoft-365/media/subscriptions/subscriptions-fig2.png?view=o365-worldwide)
+![An example of multiple licenses within subscriptions for Microsoft's SaaS-based cloud offerings.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/subscriptions-licenses-accounts-and-tenants-for-microsoft-cloud-offerings/subscriptions-fig2.png?view=o365-worldwide)
 
 Note
 
@@ -58,7 +58,7 @@ Figure 3 shows an example of multiple subscriptions of an organization using a c
 
 **Figure 3: Multiple subscriptions of an organization that use the same Microsoft Entra tenant**
 
-![An example organization with multiple subscriptions all using the same Microsoft Entra tenant.](https://learn.microsoft.com/en-us/microsoft-365/media/subscriptions/subscriptions-fig3.png?view=o365-worldwide)
+![An example organization with multiple subscriptions all using the same Microsoft Entra tenant.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/subscriptions-licenses-accounts-and-tenants-for-microsoft-cloud-offerings/subscriptions-fig3.png?view=o365-worldwide)
 
 ### Tenants
 
@@ -95,7 +95,7 @@ Multiple Microsoft cloud offering subscriptions can use the same Microsoft Entra
 
 **Figure 4: Synchronized on-premises accounts and IDaaS for an organization**
 
-![Identity as a Service \(IaaS\) IDaaS for your organization.](https://learn.microsoft.com/en-us/microsoft-365/media/subscriptions/subscriptions-fig4.png?view=o365-worldwide)
+![Identity as a Service \(IaaS\) IDaaS for your organization.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/subscriptions-licenses-accounts-and-tenants-for-microsoft-cloud-offerings/subscriptions-fig4.png?view=o365-worldwide)
 
 Figure 4 shows how a common Microsoft Entra tenant is used by Microsoft's SaaS cloud offerings, Azure PaaS apps, and virtual machines in Azure IaaS that use Microsoft Entra Domain Services. Microsoft Entra Connect synchronizes the on-premises AD DS forest with the Microsoft Entra tenant.
 
@@ -135,4 +135,4 @@ If you purchased Azure and Microsoft 365 subscriptions separately and want to ac
 
 ## Next step
 
-[Assessing Microsoft 365 network connectivity](https://learn.microsoft.com/en-us/microsoft-365/enterprise/assessing-network-connectivity?view=o365-worldwide)
+[Assessing Microsoft 365 network connectivity](https://learn.microsoft.com/en-us/microsoft-365/networking/assessing-network-connectivity?view=o365-worldwide)

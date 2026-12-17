@@ -27,7 +27,7 @@ The *Data Location Card* shows:
 - Migration status \(in progress, completed\)
 - [*Committed Geography*](https://learn.microsoft.com/en-us/microsoft-365/enterprise/m365-dr-key-terms-definitions?view=o365-worldwide#table-12-key-terms-and-definitions) based on your *ADR* subscription
 
-![Screenshot of Data Location Card showing migration in progress.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/data-residency/m365-dlc-move-in-progress-0725.png?view=o365-worldwide)
+![Screenshot of Data Location Card showing migration in progress.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/m365-dr-adr-migration-status/m365-dlc-move-in-progress-0725.png?view=o365-worldwide)
 
 ### Message center
 
@@ -53,7 +53,7 @@ Microsoft doesn't provide granular status to indicate progress toward migration 
 
 When migration completes, the *Data Location Card* updates to show all services stored in your *Local Region Geography*.
 
-![Screenshot of Data Location Card showing migration completed.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/data-residency/m365-dlc-move-complete-0725.png?view=o365-worldwide)
+![Screenshot of Data Location Card showing migration completed.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/m365-dr-adr-migration-status/m365-dlc-move-complete-0725.png?view=o365-worldwide)
 
 After migration completes:
 

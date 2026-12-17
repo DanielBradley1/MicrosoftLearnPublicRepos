@@ -137,15 +137,15 @@ To find details about changes to the ownerless group policy, search for the **Up
 2. Under **Activities - friendly names**, type **ownerless group**, and select the **Updated the ownerless group policy** activity.
 3. Specify the start and end dates for the audit log search.
 
-   [![Screenshot of audit log.](https://learn.microsoft.com/en-us/microsoft-365/media/audit-ownerless-group1.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/audit-ownerless-group1.png?view=o365-worldwide#lightbox)
+   [![Screenshot of audit log.](https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/media/ownerless-groups-teams/audit-ownerless-group1.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/media/ownerless-groups-teams/audit-ownerless-group1.png?view=o365-worldwide#lightbox)
 
    When the search finishes, you see the following result.
 
-   [![Screenshot of result of audit log search.](https://learn.microsoft.com/en-us/microsoft-365/media/result-audit-ownerless-group1.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/result-audit-ownerless-group1.png?view=o365-worldwide#lightbox)
+   [![Screenshot of result of audit log search.](https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/media/ownerless-groups-teams/result-audit-ownerless-group1.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/media/ownerless-groups-teams/result-audit-ownerless-group1.png?view=o365-worldwide#lightbox)
 
    The following example shows an audit log entry for changes made:
 
-   [![Screenshot of an audit log.](https://learn.microsoft.com/en-us/microsoft-365/media/audit-log1.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/audit-log1.png?view=o365-worldwide#lightbox)
+   [![Screenshot of an audit log.](https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/media/ownerless-groups-teams/audit-log1.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/media/ownerless-groups-teams/audit-log1.png?view=o365-worldwide#lightbox)
 
 ## Common issues with the ownerless group policy
 
@@ -160,7 +160,7 @@ To find details about changes to the ownerless group policy, search for the **Up
 - **Member can't see *Yes* and *No* in the notification email.**
 
   - Members should open notification emails in a separate window, not a preview pane. If the member views the notification in an email preview pane, they can't see the **Yes** and **No** options.
-  - Make sure that the user principal name \(UPN\) and primary email address of the sender are the same. For information about how to update the UPN or primary email address of a user, see [Change a user name and email address](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/change-a-user-name-and-email-address). If they don't match, the recipient can't see the **Yes** and **No** options.
+  - Make sure that the user principal name \(UPN\) and primary email address of the sender are the same. For information about how to update the UPN or primary email address of a user, see [Change a user name and email address](https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/change-a-user-name-and-email-address?view=o365-worldwide). If they don't match, the recipient can't see the **Yes** and **No** options.
 
 - **The policy for ownerless groups is configured, but group members don't receive notifications.**
 

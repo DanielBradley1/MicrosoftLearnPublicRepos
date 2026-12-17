@@ -13,7 +13,7 @@ When you're already using Microsoft 365 Business with a Gmail, Outlook, Yahoo \(
 
 ![Screenshot: Accept email invite for new business email account.](https://learn.microsoft.com/en-us/microsoft-365/media/ssu-accept-invite-upgrade.png?view=o365-worldwide)
 
-If you're an admin of an organization where users are still using Gmail, Outlook, Yahoo, or similar email addresses, and you're looking how to set up branded email, see the article [Add a domain to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/add-domain?view=o365-worldwide).
+If you're an admin of an organization where users are still using Gmail, Outlook, Yahoo, or similar email addresses, and you're looking how to set up branded email, see the article [Add a domain to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/domains/add-domain).
 
 Important
 

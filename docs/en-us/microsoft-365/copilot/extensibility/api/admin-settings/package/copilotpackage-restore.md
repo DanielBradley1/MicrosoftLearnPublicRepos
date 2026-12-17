@@ -7,9 +7,9 @@ Important
 
 APIs under the `/beta` version are subject to change. Use of these APIs in production applications is not supported.
 
-Restore an eligible previously soft-deleted package using its retained package/title identifier.
+Restore an eligible, soft-deleted Copilot package by using the package title ID you retained before deletion.
 
-This reference describes the reviewed beta contract. Availability depends on the matching schema and backend release; API-review approval isn't evidence of deployed availability.
+This reference describes the reviewed beta and v1.0 contracts. Availability depends on rollout of the corresponding endpoint.
 
 Restore is not [Unblock](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/copilotpackage-unblock). Changing a block setting doesn't reverse soft deletion. This action doesn't introduce a deleted-package discovery endpoint, retention period, recovery window, or permanent-deletion capability.
 
@@ -27,9 +27,13 @@ Choose the permission or permissions marked as least privileged for this API. Us
 | Delegated \(personal Microsoft account\) | Not supported. | Not supported. |
 | Application | CopilotPackages.ReadWrite.All | Not available. |
 
-Application permission coverage is subject to the matching application adapter and receiving-service release; it isn't universal caller-mode certification.
+The delegated and application forms of `CopilotPackages.ReadWrite.All` require admin consent. App-only access also depends on service support for the API version you call.
 
 ## HTTP request
+
+```http
+POST https://graph.microsoft.com/v1.0/copilot/admin/catalog/packages/{packageId}/restore
+```
 
 ```http
 POST https://graph.microsoft.com/beta/copilot/admin/catalog/packages/{packageId}/restore
@@ -53,7 +57,7 @@ There are no additional body parameters or action-specific query options. Target
 
 If successful, this method returns `204 No Content` with no response body.
 
-Success reports the restore facade's outcome. It isn't an all-surfaces transaction or a guarantee that every optional linked-title, directory, or cache effect has completed.
+A successful response doesn't guarantee that the restored package is already visible everywhere it appears.
 
 Failures use a neutral Microsoft Graph error envelope with an HTTP status appropriate to the outcome. A missing target can return 404; a lifecycle conflict can return 409; an unavailable recovery target can return 410; a dependency failure can return 424 or 503. These are outcome mappings, not a universal retention-window or already-active contract. Earlier authentication and authorization failures have their own platform handling.
 
@@ -63,7 +67,11 @@ An interrupted or partial restore doesn't establish that retry is safe. Reconcil
 
 ### Request
 
-The following illustrative request uses the retained identifier of an eligible soft-deleted package. Replace the sample identifier with the intended package's retained identifier.
+The following example uses a fictitious package title ID.
+
+```http
+POST https://graph.microsoft.com/v1.0/copilot/admin/catalog/packages/T_87654321-4321-4321-4321-210987654321/restore
+```
 
 ```http
 POST https://graph.microsoft.com/beta/copilot/admin/catalog/packages/T_87654321-4321-4321-4321-210987654321/restore

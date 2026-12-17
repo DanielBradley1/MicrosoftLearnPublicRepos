@@ -7,7 +7,7 @@
 
 Users can't use any Microsoft 365 services until their account has been assigned a license from a licensing plan. You can use PowerShell to quickly assign licenses to unlicensed accounts.
 
-User accounts must first be assigned a location. Specifying a location is a required part of creating a new user account in the [Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/add-users?view=o365-worldwide).
+User accounts must first be assigned a location. Specifying a location is a required part of creating a new user account in the [Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/enterprise/add-users?view=o365-worldwide).
 
 Accounts synchronized from your on-premises Active Directory Domain Services don't by default have a location specified. You can configure a location for these accounts from:
 
@@ -17,7 +17,7 @@ Accounts synchronized from your on-premises Active Directory Domain Services don
 
 Note
 
-[Learn how to assign licenses to user accounts](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users?view=o365-worldwide) with the Microsoft 365 admin center. For a list of additional resources, see [Manage users and groups](https://learn.microsoft.com/en-us/admin).
+[Learn how to assign licenses to user accounts](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users) with the Microsoft 365 admin center. For a list of additional resources, see [Manage users and groups](https://learn.microsoft.com/en-us/admin).
 
 ## Assign Microsoft 365 licenses to user accounts with the Microsoft Graph PowerShell SDK
 

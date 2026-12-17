@@ -7,7 +7,7 @@ An independent software vendor \(ISV\) app is an app that you buy from a softwar
 
 ## Before you begin
 
-You must be a Global, License, or User admin to assign licenses. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide).
+You must be a Global, License, or User admin to assign licenses. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/commerce/admin-center/about-admin-roles?view=o365-worldwide).
 
 ## Assign ISV app licenses to users or groups
 
@@ -40,4 +40,4 @@ Depending on the ISV app that you bought, your next step might be to install the
 
 ## Related content
 
-[Assign or unassign licenses for users in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users?view=o365-worldwide) \(article\)
+[Assign or unassign licenses for users in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users) \(article\)

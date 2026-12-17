@@ -13,7 +13,7 @@ Microsoft 365 Archive allows you to retain inactive data by moving it into a col
 
 Note
 
-Microsoft 365 Archive for SharePoint sites is now available for Government Community Cloud \(GCC\) organizations. To get started, configure a pay-as-you-go billing policy by following the guidance on [Setup and manage pay-as-you-go billing in the Billing node of the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/services/pay-as-you-go-setup-billing-node) guide. After the billing policy is connected, enable SharePoint Site Archive from the Settings page.
+Microsoft 365 Archive for SharePoint sites is now available for Government Community Cloud \(GCC\) organizations. To get started, configure a pay-as-you-go billing policy by following the guidance on [Setup and manage pay-as-you-go billing in the Billing node of the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/pay-as-you-go-setup-billing-node) guide. After the billing policy is connected, enable SharePoint Site Archive from the Settings page.
 
 Other advantages of using Microsoft 365 Archive include:
 
@@ -27,7 +27,7 @@ Microsoft 365 Archive works with the Microsoft 365 search index and the [Microso
 
 Important
 
-Microsoft recommends that you use roles with the fewest permissions. Using roles with the fewest permissions helps improve security for your organization. Global Administrator is a highly privileged role that should be limited to emergency scenarios when you can't use an existing role. For more information, see [About administrator roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles).
+Microsoft recommends that you use roles with the fewest permissions. Using roles with the fewest permissions helps improve security for your organization. Global Administrator is a highly privileged role that should be limited to emergency scenarios when you can't use an existing role. For more information, see [About administrator roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles).
 
 When a file or site is archived, it moves into an explicitly colder tier and no longer consumes the tenant's active storage quota. Instead, it contributes to Microsoft 365 Archive storage consumption. Content in this tier is no longer directly accessible to anyone. Full content search works for Purview Content Search, end-user search, and eDiscovery search experiences. Purview Content Search and eDiscovery can still directly export content but may take longer to export archived content.
 

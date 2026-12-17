@@ -21,6 +21,6 @@ When we detect significant issues within Microsoft's global network or with inte
 
 Use these resources to improve your network utilization for Microsoft services.
 
-- [Optimize Microsoft 365 connectivity for remote users using VPN split tunneling](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-vpn-split-tunnel?view=o365-worldwide)
-- [Microsoft 365 principles of network connectivity](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-network-connectivity-principles?view=o365-worldwide)
+- [Optimize Microsoft 365 connectivity for remote users using VPN split tunneling](https://learn.microsoft.com/en-us/microsoft-365/networking/microsoft-365-vpn-split-tunnel)
+- [Microsoft 365 principles of network connectivity](https://learn.microsoft.com/en-us/microsoft-365/networking/microsoft-365-network-connectivity-principles)
 - [Working remotely using Azure Networking services](https://learn.microsoft.com/en-us/azure/networking/working-remotely-support)

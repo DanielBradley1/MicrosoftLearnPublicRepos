@@ -13,7 +13,7 @@ If you're unable to sign in to the admin center, you can use the [service status
 
    Note
 
-   People who are assigned the Service Support admin and Helpdesk admin role can view service health. For more information about roles that can view service health, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide&preserve-view=true&view=o365-worldwide#commonly-used-microsoft-365-admin-center-roles).
+   People who are assigned the Service Support admin and Helpdesk admin role can view service health. For more information about roles that can view service health, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles?preserve-view=true&view=o365-worldwide#commonly-used-microsoft-365-admin-center-roles).
 2. To view service health, in the left-hand navigation of the admin center, go to **Health** > **Service health**, or select the **Service health** card on the **Home dashboard**. The dashboard card indicates whether there's an active service issue and links to the detailed **Service health** page.
 3. On the **Service health** page, the health state of each cloud service is shown in a table format.
 
@@ -137,5 +137,5 @@ You also can toggle between seeing details for a specific issue in English and y
 
 ## Related articles
 
-- [Message center Preferences](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/message-center?view=o365-worldwide&preserve-view=true&view=o365-worldwide#preferences)
+- [Message center Preferences](https://learn.microsoft.com/en-us/microsoft-365/change-management/message-center?preserve-view=true&view=o365-worldwide#preferences)
 - [How to check Windows release health on admin center](https://learn.microsoft.com/en-us/windows/deployment/update/check-release-health)

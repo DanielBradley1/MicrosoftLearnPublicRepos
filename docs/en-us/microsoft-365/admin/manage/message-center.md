@@ -90,7 +90,7 @@ For more information about roles and permissions for Message center, see [Admin 
 
 ### Display messages in your preferred language
 
-We use machine translation to automatically display messages in your preferred language. Read [Language translation for Message center posts](https://learn.microsoft.com/en-us/microsoft-365/enterprise/view-service-health?view=o365-worldwide) for more information on how to set your language.
+We use machine translation to automatically display messages in your preferred language. Read [Language translation for Message center posts](https://learn.microsoft.com/en-us/microsoft-365/enterprise/view-service-health) for more information on how to set your language.
 
 Note
 
@@ -100,7 +100,7 @@ The weekly digest and any posts that are emailed are sent in English-only. Recip
 
 When you open a message center post, we tell you the number of users who have been using that Microsoft 365 app or service in the **Service & monthly active users** section. The numbers are for the last 28 days. This info can help you prioritize which changes you should work on.
 
-![Screenshot: Showing the Microsoft Teams Chat density page in the message center post with monthly active user data.](https://learn.microsoft.com/en-us/microsoft-365/media/msgctr-mau-teams.png?view=o365-worldwide)
+![Screenshot: Showing the Microsoft Teams Chat density page in the message center post with monthly active user data.](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/media/message-center/msgctr-mau-teams.png?view=o365-worldwide)
 
 The number of monthly users applies to all users who have been using that Microsoft 365 app or service on any device.
 
@@ -156,9 +156,9 @@ The following admin roles don't have access to the Message center:
 
 Important
 
-Microsoft recommends that you use roles with the fewest permissions. Using roles with the fewest permissions helps improve security for your organization. Global Administrator is a highly privileged role that should be limited to emergency scenarios when you can't use an existing role. For more information, see [About administrator roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles).
+Microsoft recommends that you use roles with the fewest permissions. Using roles with the fewest permissions helps improve security for your organization. Global Administrator is a highly privileged role that should be limited to emergency scenarios when you can't use an existing role. For more information, see [About administrator roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/admin-center/about-admin-roles?view=o365-worldwide).
 
-For more information about admin roles, see [About administrator roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles).
+For more information about admin roles, see [About administrator roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/admin-center/about-admin-roles?view=o365-worldwide).
 
 ## Give feedback on a post
 
@@ -214,7 +214,7 @@ A lot of actionable information about changes to Microsoft 365 services arrives 
 
 ## Set language translation for Message center posts
 
-To learn how to set your language preferences to enable machine translation for Message center posts, see [Language translation for Message center posts](https://learn.microsoft.com/en-us/microsoft-365/enterprise/view-service-health?view=o365-worldwide).
+To learn how to set your language preferences to enable machine translation for Message center posts, see [Language translation for Message center posts](https://learn.microsoft.com/en-us/microsoft-365/enterprise/view-service-health).
 
 ## Work with service communications API in Microsoft Graph
 
@@ -234,7 +234,7 @@ For AI-powered workflows, you can also use Microsoft MCP Server for Enterprise. 
 
 ## Scroll messages in the message pane
 
-When you open a message in a reading pane, you can use the **Up** and **Down** ![](https://learn.microsoft.com/en-us/microsoft-365/media/updownarrows.png?view=o365-worldwide) arrows on the top of the pane to move to the next, or the previous message in the list.
+When you open a message in a reading pane, you can use the **Up** and **Down** ![](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/media/message-center/updownarrows.png?view=o365-worldwide) arrows on the top of the pane to move to the next, or the previous message in the list.
 
 ## Related articles
 

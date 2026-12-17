@@ -11,7 +11,7 @@ When users are assigned the Exchange Administrator role, they can perform these 
 - [Set up an archive and deletion policy for mailboxes in your organization](https://learn.microsoft.com/en-us/purview/set-up-an-archive-and-deletion-policy-for-mailboxes).
 - Set up mailbox features such as the mailbox sharing policy: how users can share calendar and contacts information with others outside of your organization.
 - Set up "[Send as](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/give-mailbox-permissions-to-another-user?view=o365-worldwide#send-email-from-another-users-mailbox)" and "[Send on behalf](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/give-mailbox-permissions-to-another-user?view=o365-worldwide#send-email-on-behalf-of-another-user)" delegates for someone's mailbox. For example, an executive might want their assistant to have the ability to send mail on their behalf.
-- [Create a shared mailbox](https://learn.microsoft.com/en-us/microsoft-365/admin/email/create-a-shared-mailbox?view=o365-worldwide) so a group of people can monitor and send email from a common email address.
+- [Create a shared mailbox](https://learn.microsoft.com/en-us/microsoft-365/admin/email/create-a-shared-mailbox) so a group of people can monitor and send email from a common email address.
 - [Email anti-spam protection](https://learn.microsoft.com/en-us/defender-office-365/anti-spam-protection-about) and malware filters for the organization.
 - Manage Microsoft 365 groups
 
@@ -23,7 +23,7 @@ For example, the Exchange admin might assign someone to the Discovery Management
 
 ## Learn about other admin roles
 
-- [About Microsoft 365 admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide)
+- [About Microsoft 365 admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/admin-center/about-admin-roles?view=o365-worldwide)
 - [About the SharePoint admin role](https://learn.microsoft.com/en-us/sharepoint/sharepoint-admin-role)
 - [About the Skype for Business admin role](https://learn.microsoft.com/en-us/skypeforbusiness/skype-for-business-online)
 - [Use Microsoft Teams admin role](https://learn.microsoft.com/en-us/MicrosoftTeams/using-admin-roles)

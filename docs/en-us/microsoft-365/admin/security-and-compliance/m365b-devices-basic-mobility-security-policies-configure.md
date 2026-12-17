@@ -92,7 +92,7 @@ To create a policy, do the following steps.
 
      The following security group types are supported:
 
-     - **User groups**: To create user security groups in the Microsoft 365 admin center, see [Create, edit, or delete a security group](https://learn.microsoft.com/en-us/microsoft-365/admin/email/create-edit-or-delete-a-security-group?view=o365-worldwide).
+     - **User groups**: To create user security groups in the Microsoft 365 admin center, see [Create, edit, or delete a security group](https://learn.microsoft.com/en-us/microsoft-365/identity/create-edit-or-delete-a-security-group).
 
        Business Basic and Business Standard include Microsoft Entra Free, which supports creating **assigned user groups** \(not dynamic user groups\), although the built-in **All Users** dynamic user group is available. To create assigned user groups in the Microsoft Entra admin center, see [Create a basic group and add members](https://learn.microsoft.com/en-us/entra/fundamentals/how-to-manage-groups#create-a-basic-group-and-add-members). Use the following settings:
 

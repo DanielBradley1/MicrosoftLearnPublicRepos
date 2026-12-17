@@ -11,12 +11,12 @@ When you buy or upgrade a subscription, or add more licenses to a subscription, 
 
 ## Before you begin
 
-- [Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts).
+- [Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts).
 - If you have a Microsoft Customer Agreement \(MCA\) billing account type, you must be a Billing account owner or contributor, or a Billing profile owner or contributor to do the tasks in this article.
-- If you have a Microsoft Online Subscription Agreement \(MOSA\) billing account type, you must be at least a Billing Administrator to complete the tasks in this article. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide).
-- You can [add users and assign licenses at the same time](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/add-users?view=o365-worldwide).
+- If you have a Microsoft Online Subscription Agreement \(MOSA\) billing account type, you must be at least a Billing Administrator to complete the tasks in this article. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/commerce/admin-center/about-admin-roles?view=o365-worldwide).
+- You can [add users and assign licenses at the same time](https://learn.microsoft.com/en-us/microsoft-365/commerce/identity/add-users?view=o365-worldwide).
 - If you bought your subscription through a Microsoft representative, contact them directly to increase or reduce your license count.
-- You can't reduce the number of licenses for your subscription if all licenses are currently assigned to users. To reduce the number of licenses, first [unassign one or more licenses from users](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users?view=o365-worldwide), then remove the licenses from the subscription.
+- You can't reduce the number of licenses for your subscription if all licenses are currently assigned to users. To reduce the number of licenses, first [unassign one or more licenses from users](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users), then remove the licenses from the subscription.
 
 Note
 
@@ -24,7 +24,7 @@ If you're the person who signed up for the subscription, you're automatically a 
 
 ## Buy or remove licenses if you have an MCA billing account type
 
-[Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts).
+[Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts).
 
 If you have an MCA billing account type, you can buy more licenses for your subscription at any time. However, you can only remove licenses from your subscription if it's within seven days of buying or renewing your subscription. For more information, see [Remove licenses from your subscription](#remove-licenses-from-your-subscription).
 
@@ -95,11 +95,11 @@ You can only remove licenses when recurring billing is turned on.
 
 ## Add or reduce licenses for a prepaid subscription
 
-Prepaid product licenses are issued to you as a 25-character alphanumeric code, called a product key. After you buy the licenses you need, you can add them to your subscription by using the following steps. You can also use a product key to [extend the expiration date of your subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/enter-your-product-key?view=o365-worldwide#extend-the-expiration-date-for-an-existing-subscription).
+Prepaid product licenses are issued to you as a 25-character alphanumeric code, called a product key. After you buy the licenses you need, you can add them to your subscription by using the following steps. You can also use a product key to [extend the expiration date of your subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/enter-your-product-key?view=o365-worldwide#extend-the-expiration-date-for-an-existing-subscription).
 
 Note
 
-If you don't want to buy a new product key, you can always choose to add a credit card or debit card to your subscription to pay for more licenses. For more information, see [What if I have a prepaid subscription?](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/renew-your-subscription?view=o365-worldwide#what-if-i-have-a-prepaid-subscription).
+If you don't want to buy a new product key, you can always choose to add a credit card or debit card to your subscription to pay for more licenses. For more information, see [What if I have a prepaid subscription?](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/renew-your-subscription?view=o365-worldwide#what-if-i-have-a-prepaid-subscription).
 
 ### Add licenses to a prepaid subscription by using a product key
 
@@ -136,7 +136,7 @@ This table describes the reasons why the **Buy licenses** or **Remove licenses**
 | You activated the subscription by using a product key. | If the subscription was bought and activated by using a 25-character product key, you see the word "Prepaid" in the **Purchase channel** column of the **Your products** page. | See [Add licenses to a prepaid subscription by using a product key](#add-licenses-to-a-prepaid-subscription-by-using-a-product-key). |
 | You bought your subscription through a reseller. | You see the word "Reseller" in the **Purchase information** section under **Purchase channel** on the subscription details page, and in the **Purchase channel** column of the **Your products** page. | If you bought the subscription through a Cloud Solution Provider \(CSP\) partner, contact your CSP partner to buy more licenses. |
 | You have a trial subscription. | To view your trial subscriptions, select the filter button, then choose **Trial**. | First buy your trial subscription, then you can buy more licenses. |
-| The product has reached end of sale | On the subscription details page, you see the following message: "This product is no longer available to buy, so some actions below are turned off." | You can [buy a different subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/try-or-buy-microsoft-365?view=o365-worldwide#buy-a-different-subscription). In some cases, you might be able to convert your subscription.  <br>  <br>For more information, see [Understand end-of-sale products in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/understand-eos-products?view=o365-worldwide) |
+| The product has reached end of sale | On the subscription details page, you see the following message: "This product is no longer available to buy, so some actions below are turned off." | You can [buy a different subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/try-or-buy-microsoft-365?view=o365-worldwide#buy-a-different-subscription). In some cases, you might be able to convert your subscription.  <br>  <br>For more information, see [Understand end-of-sale products in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/understand-eos-products?view=o365-worldwide) |
 
 ## When are the new licenses available to assign?
 
@@ -154,12 +154,12 @@ If you have an MOSA billing account type, the previous charge for the original n
 
 ## Next steps
 
-If you bought more licenses for your subscription, the next thing you should do is [assign those licenses to users in your organization](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users?view=o365-worldwide).
+If you bought more licenses for your subscription, the next thing you should do is [assign those licenses to users in your organization](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users).
 
-If you reduced the number of licenses for your subscription because someone left your organization, you might want to remove that user's account. To learn more, see [Remove a former employee](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/remove-former-employee?view=o365-worldwide).
+If you reduced the number of licenses for your subscription because someone left your organization, you might want to remove that user's account. To learn more, see [Remove a former employee](https://learn.microsoft.com/en-us/microsoft-365/commerce/identity/remove-former-employee?view=o365-worldwide).
 
 ## Related content
 
-[Assign Microsoft 365 licenses to users](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users?view=o365-worldwide) \(article\)  
+[Assign Microsoft 365 licenses to users](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users) \(article\)  
 [Understand subscriptions and licenses in Microsoft 365 for business](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/subscriptions-and-licenses?view=o365-worldwide) \(article\)  
-[Try or buy a Microsoft 365 subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/try-or-buy-microsoft-365?view=o365-worldwide) \(article\)
+[Try or buy a Microsoft 365 subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/try-or-buy-microsoft-365?view=o365-worldwide) \(article\)

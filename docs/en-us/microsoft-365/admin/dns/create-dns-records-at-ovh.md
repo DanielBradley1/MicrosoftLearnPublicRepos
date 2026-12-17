@@ -25,7 +25,7 @@ OVH is a non-Microsoft site. Microsoft doesn't control the OVH site. Additionall
 
 Note
 
-When creating or updating DNS records, it typically takes about 15 minutes for DNS changes to take effect. However, it can occasionally take longer for a DNS record change to update across the Internet's DNS system. If you're having trouble with mail flow or other issues after adding DNS records, see [Find and fix issues after adding your domain or DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/find-and-fix-issues?view=o365-worldwide).
+When creating or updating DNS records, it typically takes about 15 minutes for DNS changes to take effect. However, it can occasionally take longer for a DNS record change to update across the Internet's DNS system. If you're having trouble with mail flow or other issues after adding DNS records, see [Find and fix issues after adding your domain or DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/find-and-fix-issues?view=o365-worldwide).
 
 ## Sign in to OVH to manage your domain's DNS records
 
@@ -33,11 +33,11 @@ To add DNS records at OVH, sign in to your OVH account and then go to the page w
 
 1. Sign in to your OVH domains page by going to the OVH [Log in to OVH](https://www.ovh.com/manager/) page.
 
-   [![Screenshot of the OVH login page.](https://learn.microsoft.com/en-us/microsoft-365/media/1424cc15-720d-49d1-b99b-8ba63b216238.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/1424cc15-720d-49d1-b99b-8ba63b216238.png?view=o365-worldwide#lightbox)
+   [![Screenshot of the OVH login page.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/1424cc15-720d-49d1-b99b-8ba63b216238.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/1424cc15-720d-49d1-b99b-8ba63b216238.png?view=o365-worldwide#lightbox)
 2. On the dashboard landing page, under **View all my activity**, select the name of the domain that you want edit.
 3. Select the **DNS zone** tab.
 
-   [![Screenshot of the OVH DNS zone tab selected for a domain.](https://learn.microsoft.com/en-us/microsoft-365/media/45218cbe-f3f8-4804-87f9-cfcef89ea113.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/45218cbe-f3f8-4804-87f9-cfcef89ea113.png?view=o365-worldwide#lightbox)
+   [![Screenshot of the OVH DNS zone tab selected for a domain.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/45218cbe-f3f8-4804-87f9-cfcef89ea113.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/45218cbe-f3f8-4804-87f9-cfcef89ea113.png?view=o365-worldwide#lightbox)
 
 ## Add Microsoft 365 DNS records at OVH
 
@@ -50,19 +50,19 @@ To add required DNS records at OVH for Microsoft 365 services, select the tab ba
 
 - 
 
-  [![](https://learn.microsoft.com/en-us/microsoft-365/media/icons/domain-18.svg?view=o365-worldwide)](#tabpanel_1_domain-verify)
+  [![](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/domain-18.svg?view=o365-worldwide)](#tabpanel_1_domain-verify)
 
 - 
 
-  [![](https://learn.microsoft.com/en-us/microsoft-365/media/icons/email-18.svg?view=o365-worldwide)](#tabpanel_1_email)
+  [![](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/email-18.svg?view=o365-worldwide)](#tabpanel_1_email)
 
 - 
 
-  [![](https://learn.microsoft.com/en-us/microsoft-365/media/icons/teams-18.svg?view=o365-worldwide)](#tabpanel_1_teams)
+  [![](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/teams-18.svg?view=o365-worldwide)](#tabpanel_1_teams)
 
 - 
 
-  [![](https://learn.microsoft.com/en-us/microsoft-365/media/icons/intune-18.svg?view=o365-worldwide)](#tabpanel_1_intune-mdm)
+  [![](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/intune-18.svg?view=o365-worldwide)](#tabpanel_1_intune-mdm)
 
 #### Add a TXT record for domain ownership verification
 
@@ -74,14 +74,14 @@ The procedures in this section assume that you started the process of [adding a 
 
 To add the TXT record for domain verification at OVH, follow these steps:
 
-1. Get the **TXT** value specific for your domain from the [Microsoft 365 admin center](https://go.microsoft.com/fwlink/p/?linkid=2024339). For help on finding the value of your TXT record in the Microsoft 365 admin center, see [Gather the information you need to create DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/information-for-dns-records?view=o365-worldwide#step-1-find-the-txt-record-value-and-verify).
+1. Get the **TXT** value specific for your domain from the [Microsoft 365 admin center](https://go.microsoft.com/fwlink/p/?linkid=2024339). For help on finding the value of your TXT record in the Microsoft 365 admin center, see [Gather the information you need to create DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/information-for-dns-records?view=o365-worldwide#step-1-find-the-txt-record-value-and-verify).
 2. If you're not already signed in to the OVH **DNS Zone** page for your domain, follow the steps in [Sign in to OVH to manage your domain's DNS records](#sign-in-to-ovh-to-manage-your-domains-dns-records) to get there.
 3. In the **DNS Zone** page, select the **Add an entry** tile.
 
-   [![Screenshot of the OVH DNS Zone page with the Add an entry tile.](https://learn.microsoft.com/en-us/microsoft-365/media/13ded54b-9e48-4c98-8e1b-8c4a99633bc0.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/13ded54b-9e48-4c98-8e1b-8c4a99633bc0.png?view=o365-worldwide#lightbox)
+   [![Screenshot of the OVH DNS Zone page with the Add an entry tile.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/13ded54b-9e48-4c98-8e1b-8c4a99633bc0.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/13ded54b-9e48-4c98-8e1b-8c4a99633bc0.png?view=o365-worldwide#lightbox)
 4. In the **Extended records** section of the **Step 1 of 3 - Add an entry to the DNS zone** pane, select **TXT**.
 
-   [![Screenshot of the OVH TXT entry selected in the Extended records section.](https://learn.microsoft.com/en-us/microsoft-365/media/3aaa9dae-0b1d-436b-a980-b67a970f31a9.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/3aaa9dae-0b1d-436b-a980-b67a970f31a9.png?view=o365-worldwide#lightbox)
+   [![Screenshot of the OVH TXT entry selected in the Extended records section.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/3aaa9dae-0b1d-436b-a980-b67a970f31a9.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/3aaa9dae-0b1d-436b-a980-b67a970f31a9.png?view=o365-worldwide#lightbox)
 5. In the **Step 2 of 3 - Add an entry to the DNS zone** pane, enter the values from the following table:
    | **Record Type** | **Subdomain** | **TTL** | **Value** |
    | --- | --- | --- | --- |
@@ -93,7 +93,7 @@ To add the TXT record for domain verification at OVH, follow these steps:
 6. Select **Next**.
 7. In the **Step 3 of 3 - Add an entry to the DNS zone** pane, select **Confirm**.
 
-   [![Screenshot of the OVH confirmation pane for the TXT record used for verification.](https://learn.microsoft.com/en-us/microsoft-365/media/bde45596-9a55-4634-b5e7-16d7cde6e1b8.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/bde45596-9a55-4634-b5e7-16d7cde6e1b8.png?view=o365-worldwide#lightbox)
+   [![Screenshot of the OVH confirmation pane for the TXT record used for verification.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/bde45596-9a55-4634-b5e7-16d7cde6e1b8.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/bde45596-9a55-4634-b5e7-16d7cde6e1b8.png?view=o365-worldwide#lightbox)
 8. Wait a few minutes before you continue, so that the record you created can update across the Internet.
 
 Now that you added the TXT record at your domain registrar's site, go back to the Microsoft 365 admin center and complete the domain ownership verification process. When Microsoft 365 finds the correct TXT record, your domain is verified.
@@ -105,12 +105,12 @@ To verify the record in the Microsoft 365 admin center, follow these steps:
 3. Under **Settings**, select [**Domains**](https://go.microsoft.com/fwlink/p/?linkid=834818).
 4. In the **Domains** page, select the ellipsis **⋮** next to the domain that you're verifying, and then select **Start setup**.
 
-   [![Screenshot of the Microsoft 365 admin center Domains page with the Start setup option selected to begin domain verification.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-ionos/ionos-domainconnects-2.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-ionos/ionos-domainconnects-2.png?view=o365-worldwide#lightbox)
+   [![Screenshot of the Microsoft 365 admin center Domains page with the Start setup option selected to begin domain verification.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/ionos-domainconnects-2.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/ionos-domainconnects-2.png?view=o365-worldwide#lightbox)
 5. In the **Verify you own your domain** page, make sure **Add a TXT record to the domain's DNS records** is selected, and then select **Continue**.
 6. On the **Add a record to verify domain ownership** page, select **Verify**.
 7. After you verify domain ownership, the **How do you want to connect your domain?** page appears. The rest of the wizard walks you through adding additional DNS records to connect your domain to Microsoft 365 services. For more information, see the following article or the following sections in this article:
 
-   - [Connect to Microsoft services by adding DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/create-dns-records-at-any-dns-hosting-provider?view=o365-worldwide&&tabs=manual#step-2-connect-to-microsoft-services-by-adding-dns-records).
+   - [Connect to Microsoft services by adding DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/create-dns-records-at-any-dns-hosting-provider?view=o365-worldwide&&tabs=manual#step-2-connect-to-microsoft-services-by-adding-dns-records).
    - [Add an MX record to enable email delivery to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/create-dns-records-at-ovh?view=o365-worldwide&&tabs=email#add-an-mx-record-to-enable-email-delivery-to-microsoft-365).
    - [Add a CNAME record so email accounts are automatically set up in Outlook and other email clients](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/create-dns-records-at-ovh?view=o365-worldwide&&tabs=email#add-a-cname-record-so-email-accounts-are-automatically-set-up-in-outlook-and-other-email-clients).
    - [Add an SPF TXT record to help prevent email spam](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/create-dns-records-at-ovh?view=o365-worldwide&&tabs=email#add-an-spf-txt-record-to-help-prevent-email-spam).
@@ -131,14 +131,14 @@ To add each of these types of records at OVH, follow the steps in the following 
 
 To add the MX record for email at OVH, follow these steps:
 
-1. Get the **MX** value specific for your domain from the [Microsoft 365 admin center](https://go.microsoft.com/fwlink/p/?linkid=2024339). For help on finding the value of your MX record in the Microsoft 365 admin center, see [Gather the information you need to create DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/information-for-dns-records?view=o365-worldwide#step-2-find-the-mx-record-value-for-email-and-more).
+1. Get the **MX** value specific for your domain from the [Microsoft 365 admin center](https://go.microsoft.com/fwlink/p/?linkid=2024339). For help on finding the value of your MX record in the Microsoft 365 admin center, see [Gather the information you need to create DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/information-for-dns-records?view=o365-worldwide#step-2-find-the-mx-record-value-for-email-and-more).
 2. If you're not already signed in to the OVH **DNS Zone** page for your domain, follow the steps in [Sign in to OVH to manage your domain's DNS records](#sign-in-to-ovh-to-manage-your-domains-dns-records) to get there.
 3. In the **DNS Zone** page, select the **Add an entry** tile.
 
-   [![Screenshot of the OVH DNS Zone page with the Add an entry tile.](https://learn.microsoft.com/en-us/microsoft-365/media/13ded54b-9e48-4c98-8e1b-8c4a99633bc0.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/13ded54b-9e48-4c98-8e1b-8c4a99633bc0.png?view=o365-worldwide#lightbox)
+   [![Screenshot of the OVH DNS Zone page with the Add an entry tile.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/13ded54b-9e48-4c98-8e1b-8c4a99633bc0.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/13ded54b-9e48-4c98-8e1b-8c4a99633bc0.png?view=o365-worldwide#lightbox)
 4. In the **Mail records** section of the **Step 1 of 3 - Add an entry to the DNS zone** pane, select **MX**.
 
-   [![Screenshot of the OVH MX record type selected in the Mail records section.](https://learn.microsoft.com/en-us/microsoft-365/media/29b5e54e-440a-41f2-9eb9-3de573922ddf.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/29b5e54e-440a-41f2-9eb9-3de573922ddf.png?view=o365-worldwide#lightbox)
+   [![Screenshot of the OVH MX record type selected in the Mail records section.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/29b5e54e-440a-41f2-9eb9-3de573922ddf.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/29b5e54e-440a-41f2-9eb9-3de573922ddf.png?view=o365-worldwide#lightbox)
 5. In the **Step 2 of 3 - Add an entry to the DNS zone** pane, enter the values from the following table:
    | **Subdomain** | **TTL** | **Priority** | **Target** |
    | --- | --- | --- | --- |
@@ -146,7 +146,7 @@ To add the MX record for email at OVH, follow these steps:
 
 
    - In the **Target** field, replace *<mx-value>* with the MX value you gathered earlier from the Microsoft 365 admin center. Make sure this entry ends with a period \(**.**\). The value shown in the table is only an example.
-   - For more information about priority, see [What is MX priority?](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/domains-faq?view=o365-worldwide#what-is-mx-priority)
+   - For more information about priority, see [What is MX priority?](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/domains-faq?view=o365-worldwide#what-is-mx-priority)
 
 
    Note
@@ -154,13 +154,13 @@ To add the MX record for email at OVH, follow these steps:
 
    By default OVH uses relative notation for the target. Relative notation adds the domain name to the end of the target record. To use absolute notation instead, add a dot to the target record as shown in the table.
 
-6. Select **Next**.  [![Screenshot of the OVH MX record pane with the Next button.](https://learn.microsoft.com/en-us/microsoft-365/media/4db62d07-0dc4-49f6-bd19-2b4a07fd764a.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/4db62d07-0dc4-49f6-bd19-2b4a07fd764a.png?view=o365-worldwide#lightbox)
+6. Select **Next**.  [![Screenshot of the OVH MX record pane with the Next button.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/4db62d07-0dc4-49f6-bd19-2b4a07fd764a.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/4db62d07-0dc4-49f6-bd19-2b4a07fd764a.png?view=o365-worldwide#lightbox)
 7. In the **Add an entry to the DNS zone** pane, select **Confirm**.
 
-   [![Screenshot of the OVH MX record pane with the Confirm button.](https://learn.microsoft.com/en-us/microsoft-365/media/090bfb11-a753-4af0-8982-582a4069a169.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/090bfb11-a753-4af0-8982-582a4069a169.png?view=o365-worldwide#lightbox)
+   [![Screenshot of the OVH MX record pane with the Confirm button.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/090bfb11-a753-4af0-8982-582a4069a169.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/090bfb11-a753-4af0-8982-582a4069a169.png?view=o365-worldwide#lightbox)
 8. Remove all previous MX records except for the one that you just added. In the **DNS zone** page, select each record that needs to be deleted and then in the **Actions** column, select the trash-can **Delete** icon.
 
-   [![Screenshot of the OVH DNS zone page with the Delete icon for an MX record.](https://learn.microsoft.com/en-us/microsoft-365/media/892b328b-7057-4828-b8c5-fe26284dc8c2.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/892b328b-7057-4828-b8c5-fe26284dc8c2.png?view=o365-worldwide#lightbox)
+   [![Screenshot of the OVH DNS zone page with the Delete icon for an MX record.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/892b328b-7057-4828-b8c5-fe26284dc8c2.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/892b328b-7057-4828-b8c5-fe26284dc8c2.png?view=o365-worldwide#lightbox)
 9. Once all previous MX records are deleted, in the **Step 3 of 3 - Add an entry to the DNS zone** pane, select **Confirm**.
 
 ##### Add a CNAME record so email accounts are automatically set up in Outlook and other email clients
@@ -170,10 +170,10 @@ To add a CNAME record for email account discovery at OVH, follow these steps:
 1. If you're not already signed in to the OVH **DNS Zone** page for your domain, follow the steps in [Sign in to OVH to manage your domain's DNS records](#sign-in-to-ovh-to-manage-your-domains-dns-records) to get there.
 2. In the **DNS Zone** page, select the **Add an entry** tile.
 
-   [![Screenshot of the OVH DNS Zone page with the Add an entry tile.](https://learn.microsoft.com/en-us/microsoft-365/media/13ded54b-9e48-4c98-8e1b-8c4a99633bc0.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/13ded54b-9e48-4c98-8e1b-8c4a99633bc0.png?view=o365-worldwide#lightbox)
+   [![Screenshot of the OVH DNS Zone page with the Add an entry tile.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/13ded54b-9e48-4c98-8e1b-8c4a99633bc0.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/13ded54b-9e48-4c98-8e1b-8c4a99633bc0.png?view=o365-worldwide#lightbox)
 3. In the **Pointer records** section of the **Step 1 of 3 - Add an entry to the DNS zone** pane, select **CNAME**.
 
-   [![Screenshot of the OVH CNAME record type selected in the Pointer records section.](https://learn.microsoft.com/en-us/microsoft-365/media/33c7ac74-18d7-4ae1-9e27-1c0f9773a3c3.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/33c7ac74-18d7-4ae1-9e27-1c0f9773a3c3.png?view=o365-worldwide#lightbox)
+   [![Screenshot of the OVH CNAME record type selected in the Pointer records section.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/33c7ac74-18d7-4ae1-9e27-1c0f9773a3c3.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/33c7ac74-18d7-4ae1-9e27-1c0f9773a3c3.png?view=o365-worldwide#lightbox)
 4. In the **Step 2 of 3 - Add an entry to the DNS zone** pane, enter the values from the following table:
    | **Subdomain** | **TTL** | **Target** |
    | --- | --- | --- |
@@ -186,11 +186,11 @@ To add a CNAME record for email account discovery at OVH, follow these steps:
    Make sure the **Value** *autodiscover.outlook.com.* ends with a period \(**.**\).
 
 
-   [![Screenshot of the OVH CNAME record values for autodiscover.](https://learn.microsoft.com/en-us/microsoft-365/media/516938b3-0b12-4736-a631-099e12e189f5.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/516938b3-0b12-4736-a631-099e12e189f5.png?view=o365-worldwide#lightbox)
+   [![Screenshot of the OVH CNAME record values for autodiscover.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/516938b3-0b12-4736-a631-099e12e189f5.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/516938b3-0b12-4736-a631-099e12e189f5.png?view=o365-worldwide#lightbox)
 
 5. Select **Next**.
 
-   [![Screenshot of the OVH CNAME values entered with the Next button.](https://learn.microsoft.com/en-us/microsoft-365/media/f9481cb1-559d-4da1-9643-9cacb0d80d29.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/f9481cb1-559d-4da1-9643-9cacb0d80d29.png?view=o365-worldwide#lightbox)
+   [![Screenshot of the OVH CNAME values entered with the Next button.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/f9481cb1-559d-4da1-9643-9cacb0d80d29.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/f9481cb1-559d-4da1-9643-9cacb0d80d29.png?view=o365-worldwide#lightbox)
 6. In the **Step 3 of 3 - Add an entry to the DNS zone** pane, select **Confirm**.
 
 ##### Add an SPF TXT record to help prevent email spam
@@ -204,7 +204,7 @@ To add an SPF TXT record for email spam protection at OVH, follow these steps:
 1. If you're not already signed in to the OVH **DNS Zone** page for your domain, follow the steps in [Sign in to OVH to manage your domain's DNS records](#sign-in-to-ovh-to-manage-your-domains-dns-records) to get there.
 2. In the **DNS Zone** page, select the **Add an entry** tile.
 
-   [![Screenshot of the OVH DNS Zone page with the Add an entry tile.](https://learn.microsoft.com/en-us/microsoft-365/media/13ded54b-9e48-4c98-8e1b-8c4a99633bc0.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/13ded54b-9e48-4c98-8e1b-8c4a99633bc0.png?view=o365-worldwide#lightbox)
+   [![Screenshot of the OVH DNS Zone page with the Add an entry tile.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/13ded54b-9e48-4c98-8e1b-8c4a99633bc0.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/13ded54b-9e48-4c98-8e1b-8c4a99633bc0.png?view=o365-worldwide#lightbox)
 3. In the **Pointer records** section of the **Step 1 of 3 - Add an entry to the DNS zone** pane, select **TXT**.
 4. In the **Step 2 of 3 - Add an entry to the DNS zone** pane, enter the values from the following table:
    | **Subdomain** | **TTL** | **Value** |
@@ -212,14 +212,14 @@ To add an SPF TXT record for email spam protection at OVH, follow these steps:
    | *leave blank* | 3600 \(seconds\) | v=spf1 include:spf.protection.outlook.com -all |
 
 
-   [![Screenshot of the OVH TXT record values for SPF.](https://learn.microsoft.com/en-us/microsoft-365/media/f50466e9-1557-4548-8a39-e98978a5ee2e.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/f50466e9-1557-4548-8a39-e98978a5ee2e.png?view=o365-worldwide#lightbox)
+   [![Screenshot of the OVH TXT record values for SPF.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/f50466e9-1557-4548-8a39-e98978a5ee2e.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/f50466e9-1557-4548-8a39-e98978a5ee2e.png?view=o365-worldwide#lightbox)
 
 5. Select **Next**.
 
-   [![Screenshot of the OVH TXT record for SPF entered with the Next button.](https://learn.microsoft.com/en-us/microsoft-365/media/7937eb7c-114f-479f-a916-bcbe476d6108.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/7937eb7c-114f-479f-a916-bcbe476d6108.png?view=o365-worldwide#lightbox)
+   [![Screenshot of the OVH TXT record for SPF entered with the Next button.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/7937eb7c-114f-479f-a916-bcbe476d6108.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/7937eb7c-114f-479f-a916-bcbe476d6108.png?view=o365-worldwide#lightbox)
 6. In the **Step 3 of 3 - Add an entry to the DNS zone** pane, select **Confirm**.
 
-   [![Screenshot of the OVH TXT record for SPF with the Confirm button.](https://learn.microsoft.com/en-us/microsoft-365/media/649eefeb-3227-49e3-98a0-1ce19c42fa54.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/649eefeb-3227-49e3-98a0-1ce19c42fa54.png?view=o365-worldwide#lightbox)
+   [![Screenshot of the OVH TXT record for SPF with the Confirm button.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/649eefeb-3227-49e3-98a0-1ce19c42fa54.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/649eefeb-3227-49e3-98a0-1ce19c42fa54.png?view=o365-worldwide#lightbox)
 
 #### DNS records for Microsoft Teams
 
@@ -237,7 +237,7 @@ To add SRV records for Microsoft Teams at OVH, follow these steps:
 1. If you're not already signed in to the OVH **DNS Zone** page for your domain, follow the steps in [Sign in to OVH to manage your domain's DNS records](#sign-in-to-ovh-to-manage-your-domains-dns-records) to get there.
 2. In the **DNS Zone** page, select the **Add an entry** tile.
 
-   [![Screenshot of the OVH DNS Zone page with the Add an entry tile.](https://learn.microsoft.com/en-us/microsoft-365/media/13ded54b-9e48-4c98-8e1b-8c4a99633bc0.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/13ded54b-9e48-4c98-8e1b-8c4a99633bc0.png?view=o365-worldwide#lightbox)
+   [![Screenshot of the OVH DNS Zone page with the Add an entry tile.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/13ded54b-9e48-4c98-8e1b-8c4a99633bc0.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/13ded54b-9e48-4c98-8e1b-8c4a99633bc0.png?view=o365-worldwide#lightbox)
 3. In the **Extended records** section of the **Step 1 of 3 - Add an entry to the DNS zone** pane, select **SRV**.
 4. In the **Step 2 of 3 - Add an entry to the DNS zone** pane, enter the values from the following table:
    | **Subdomain** | **TTL** | **Value** |
@@ -266,10 +266,10 @@ To add CNAME records for Microsoft Teams at OVH, follow these steps:
 1. If you're not already signed in to the OVH **DNS Zone** page for your domain, follow the steps in [Sign in to OVH to manage your domain's DNS records](#sign-in-to-ovh-to-manage-your-domains-dns-records) to get there.
 2. In the **DNS Zone** page, select the **Add an entry** tile.
 
-   [![Screenshot of the OVH DNS Zone page with the Add an entry tile.](https://learn.microsoft.com/en-us/microsoft-365/media/13ded54b-9e48-4c98-8e1b-8c4a99633bc0.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/13ded54b-9e48-4c98-8e1b-8c4a99633bc0.png?view=o365-worldwide#lightbox)
+   [![Screenshot of the OVH DNS Zone page with the Add an entry tile.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/13ded54b-9e48-4c98-8e1b-8c4a99633bc0.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/13ded54b-9e48-4c98-8e1b-8c4a99633bc0.png?view=o365-worldwide#lightbox)
 3. In the **Pointer records** section of the **Step 1 of 3 - Add an entry to the DNS zone** pane, select **CNAME**.
 
-   [![Screenshot of the OVH CNAME record type selected in the Pointer records section.](https://learn.microsoft.com/en-us/microsoft-365/media/33c7ac74-18d7-4ae1-9e27-1c0f9773a3c3.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/33c7ac74-18d7-4ae1-9e27-1c0f9773a3c3.png?view=o365-worldwide#lightbox)
+   [![Screenshot of the OVH CNAME record type selected in the Pointer records section.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/33c7ac74-18d7-4ae1-9e27-1c0f9773a3c3.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/33c7ac74-18d7-4ae1-9e27-1c0f9773a3c3.png?view=o365-worldwide#lightbox)
 4. In the **Step 2 of 3 - Add an entry to the DNS zone** pane, enter the values from the following table:
    | **Subdomain** | **TTL** | **Target** |
    | --- | --- | --- |
@@ -284,7 +284,7 @@ To add CNAME records for Microsoft Teams at OVH, follow these steps:
 
 5. Select **Next**.
 
-   [![Screenshot of the OVH CNAME values entered with the Next button.](https://learn.microsoft.com/en-us/microsoft-365/media/f9481cb1-559d-4da1-9643-9cacb0d80d29.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/f9481cb1-559d-4da1-9643-9cacb0d80d29.png?view=o365-worldwide#lightbox)
+   [![Screenshot of the OVH CNAME values entered with the Next button.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/f9481cb1-559d-4da1-9643-9cacb0d80d29.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/f9481cb1-559d-4da1-9643-9cacb0d80d29.png?view=o365-worldwide#lightbox)
 6. In the **Step 3 of 3 - Add an entry to the DNS zone** pane, select **Confirm**.
 7. Repeat the steps to add the second CNAME record using the values from the second row in the table.
 
@@ -299,10 +299,10 @@ To add CNAME records for Microsoft Intune and Mobile Device Management for Micro
 1. If you're not already signed in to the OVH **DNS Zone** page for your domain, follow the steps in [Sign in to OVH to manage your domain's DNS records](#sign-in-to-ovh-to-manage-your-domains-dns-records) to get there.
 2. In the **DNS Zone** page, select the **Add an entry** tile.
 
-   [![Screenshot of the OVH DNS Zone page with the Add an entry tile.](https://learn.microsoft.com/en-us/microsoft-365/media/13ded54b-9e48-4c98-8e1b-8c4a99633bc0.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/13ded54b-9e48-4c98-8e1b-8c4a99633bc0.png?view=o365-worldwide#lightbox)
+   [![Screenshot of the OVH DNS Zone page with the Add an entry tile.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/13ded54b-9e48-4c98-8e1b-8c4a99633bc0.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/13ded54b-9e48-4c98-8e1b-8c4a99633bc0.png?view=o365-worldwide#lightbox)
 3. In the **Pointer records** section of the **Step 1 of 3 - Add an entry to the DNS zone** pane, select **CNAME**.
 
-   [![Screenshot of the OVH CNAME record type selected in the Pointer records section.](https://learn.microsoft.com/en-us/microsoft-365/media/33c7ac74-18d7-4ae1-9e27-1c0f9773a3c3.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/33c7ac74-18d7-4ae1-9e27-1c0f9773a3c3.png?view=o365-worldwide#lightbox)
+   [![Screenshot of the OVH CNAME record type selected in the Pointer records section.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/33c7ac74-18d7-4ae1-9e27-1c0f9773a3c3.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/33c7ac74-18d7-4ae1-9e27-1c0f9773a3c3.png?view=o365-worldwide#lightbox)
 4. In the **Step 2 of 3 - Add an entry to the DNS zone** pane, enter the values from the following table:
    | **Subdomain** | **TTL** | **Target** |
    | --- | --- | --- |
@@ -317,7 +317,7 @@ To add CNAME records for Microsoft Intune and Mobile Device Management for Micro
 
 5. Select **Next**.
 
-   [![Screenshot of the OVH CNAME values entered with the Next button.](https://learn.microsoft.com/en-us/microsoft-365/media/f9481cb1-559d-4da1-9643-9cacb0d80d29.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/f9481cb1-559d-4da1-9643-9cacb0d80d29.png?view=o365-worldwide#lightbox)
+   [![Screenshot of the OVH CNAME values entered with the Next button.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/f9481cb1-559d-4da1-9643-9cacb0d80d29.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-ovh/f9481cb1-559d-4da1-9643-9cacb0d80d29.png?view=o365-worldwide#lightbox)
 6. In the **Step 3 of 3 - Add an entry to the DNS zone** pane, select **Confirm**.
 7. Repeat the steps to add the second CNAME record using the values from the second row in the table.
 
@@ -327,7 +327,7 @@ This service helps you secure and remotely manage mobile devices that connect to
 
 ## Support
 
-If you don't find what you're looking for, check the [**Domains FAQ**](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/domains-faq?view=o365-worldwide).
+If you don't find what you're looking for, check the [**Domains FAQ**](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/domains-faq?view=o365-worldwide).
 
 Tip
 

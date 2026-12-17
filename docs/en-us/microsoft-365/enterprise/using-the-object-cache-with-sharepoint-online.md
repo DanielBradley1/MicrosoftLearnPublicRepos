@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/microsoft-365/enterprise/using-the-object-cache-with-sharepoint-online?view=o365-worldwide -->
-<!-- Sitemap-Last-Modified: 2024-07-30 -->
+<!-- Sitemap-Last-Modified: 2026-11-30 -->
 
 # Using the object cache with SharePoint
 
@@ -31,5 +31,5 @@ Since you shouldn't rely on caching in SharePoint, you should evaluate alternati
 
 - [Navigation options for SharePoint](https://learn.microsoft.com/en-us/microsoft-365/enterprise/navigation-options-for-sharepoint-online?view=o365-worldwide)
 - [Minification and bundling in SharePoint](https://learn.microsoft.com/en-us/microsoft-365/enterprise/minification-and-bundling-in-sharepoint-online?view=o365-worldwide)
-- [Use the Office 365 Content Delivery Network \(CDN\) with SharePoint](https://learn.microsoft.com/en-us/microsoft-365/enterprise/use-microsoft-365-cdn-with-spo?view=o365-worldwide)
+- [Use the Office 365 Content Delivery Network \(CDN\) with SharePoint](https://learn.microsoft.com/en-us/microsoft-365/networking/use-microsoft-365-cdn-with-spo)
 - [Delay loading images and JavaScript in SharePoint](https://learn.microsoft.com/en-us/microsoft-365/enterprise/delay-loading-images-and-javascript-in-sharepoint-online?view=o365-worldwide)

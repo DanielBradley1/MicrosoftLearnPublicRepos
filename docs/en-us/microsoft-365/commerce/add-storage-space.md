@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/microsoft-365/commerce/add-storage-space?view=o365-worldwide -->
-<!-- Sitemap-Last-Modified: 2026-06-01 -->
+<!-- Sitemap-Last-Modified: 2026-12-04 -->
 
 # Add more SharePoint and OneDrive storage to your Microsoft 365 subscription
 
@@ -29,17 +29,17 @@ Note
 
 As of June 2026, Microsoft 365 SharePoint storage is in public preview for all commercial tenants. This product isn't currently available to education, GCC, or Microsoft 365 operated by 21Vianet in China customers.
 
-Microsoft 365 SharePoint Storage is a pay-as-you-go service that provides flexible billing to add storage to your SharePoint sites. Use and pay for more storage above the storage quota as needed. To learn more about pay-as-you-go services, see [Pay-as-you-go services overview](https://learn.microsoft.com/en-us/microsoft-365/commerce/services/pay-as-you-go-overview?view=o365-worldwide). To monitor usage and receive alerts as costs approach defined thresholds, see [Create a budget for pay-as-you-go billing in Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/commerce/services/pay-as-you-go-budget?view=o365-worldwide).
+Microsoft 365 SharePoint Storage is a pay-as-you-go service that provides flexible billing to add storage to your SharePoint sites. Use and pay for more storage above the storage quota as needed. To learn more about pay-as-you-go services, see [Pay-as-you-go services overview](https://learn.microsoft.com/en-us/microsoft-365/commerce/pay-as-you-go-overview?view=o365-worldwide). To monitor usage and receive alerts as costs approach defined thresholds, see [Create a budget for pay-as-you-go billing in Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/commerce/pay-as-you-go-budget?view=o365-worldwide).
 
 While your tenant is enrolled in Microsoft 365 SharePoint Storage, you don't receive quota-related email notifications and banner notifications in the SharePoint admin center because the tenant is considered within quota.
 
 ### Prerequisites for adding Microsoft 365 SharePoint Storage
 
-Review the [prerequisites for pay-as-you-go billing in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/services/pay-as-you-go-setup-billing-node?view=o365-worldwide#before-you-begin).
+Review the [prerequisites for pay-as-you-go billing in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/pay-as-you-go-setup-billing-node?view=o365-worldwide#before-you-begin).
 
 ### Set up pay-as-you-go billing for Microsoft 365 SharePoint Storage
 
-To set up pay-as-you-go billing for Microsoft 365 SharePoint Storage, follow the steps in [Set up or disconnect pay-as-you-go in the Billing node of the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/services/pay-as-you-go-setup-billing-node?view=o365-worldwide). When you reach "Step 4. Review and create the billing policy," select the **Microsoft 365 SharePoint Storage** service.
+To set up pay-as-you-go billing for Microsoft 365 SharePoint Storage, follow the steps in [Set up or disconnect pay-as-you-go in the Billing node of the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/pay-as-you-go-setup-billing-node?view=o365-worldwide). When you reach "Step 4. Review and create the billing policy," select the **Microsoft 365 SharePoint Storage** service.
 
 Note
 
@@ -53,7 +53,7 @@ In the [Microsoft 365 admin center](https://go.microsoft.com/fwlink/p/?linkid=20
 
 ### Disconnect Microsoft 365 SharePoint Storage
 
-To stop using Microsoft 365 SharePoint storage, follow the steps in [Disconnect pay-as-you-go billing](https://learn.microsoft.com/en-us/microsoft-365/commerce/services/pay-as-you-go-setup?view=o365-worldwide#disconnect-pay-as-you-go-billing). If you disconnect while your tenant is over its storage quota, enforcement of the quota resumes immediately.
+To stop using Microsoft 365 SharePoint storage, follow the steps in [Disconnect pay-as-you-go billing](https://learn.microsoft.com/en-us/microsoft-365/commerce/pay-as-you-go-setup?view=o365-worldwide#disconnect-pay-as-you-go-billing). If you disconnect while your tenant is over its storage quota, enforcement of the quota resumes immediately.
 
 ## Add Office 365 Extra File Storage
 
@@ -106,7 +106,7 @@ Office 365 Extra File Storage and OneDrive Extra Storage require the same billin
 
 ### Increase or decrease your extra file storage
 
-If you already bought extra file storage through the Office 365 Extra File Storage add-on, use the following steps to increase or decrease the extra storage space for your subscription. You can reduce the storage to as low as 1 GB. To remove all of the extra storage space, [contact support](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support?view=o365-worldwide).
+If you already bought extra file storage through the Office 365 Extra File Storage add-on, use the following steps to increase or decrease the extra storage space for your subscription. You can reduce the storage to as low as 1 GB. To remove all of the extra storage space, [contact support](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support).
 
 **If you have an MCA billing account type:**
 
@@ -166,15 +166,15 @@ Note
 
 Microsoft 365 OneDrive Storage enters public preview in July 2026 and will be available to all commercial customers. This product isn't currently available to education, GCC, or Microsoft 365 operated by 21Vianet in China customers.
 
-Microsoft 365 OneDrive Storage is a pay-as-you-go service that provides flexible billing to add storage to your OneDrive accounts. Use and pay for more storage above the account's licensed quota. To learn more about pay-as-you-go services, see [Pay-as-you-go services overview](https://learn.microsoft.com/en-us/microsoft-365/commerce/services/pay-as-you-go-services?view=o365-worldwide). To monitor usage and receive alerts as costs approach defined thresholds, see [Create a budget for pay-as-you-go billing in Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/commerce/services/pay-as-you-go-budget?view=o365-worldwide).
+Microsoft 365 OneDrive Storage is a pay-as-you-go service that provides flexible billing to add storage to your OneDrive accounts. Use and pay for more storage above the account's licensed quota. To learn more about pay-as-you-go services, see [Pay-as-you-go services overview](https://learn.microsoft.com/en-us/microsoft-365/commerce/pay-as-you-go-services?view=o365-worldwide). To monitor usage and receive alerts as costs approach defined thresholds, see [Create a budget for pay-as-you-go billing in Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/commerce/pay-as-you-go-budget?view=o365-worldwide).
 
 ### Prerequisites for adding Microsoft 365 OneDrive Storage
 
-Review the [prerequisites for pay-as-you-go billing in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/services/pay-as-you-go-setup-billing-node?view=o365-worldwide#before-you-begin).
+Review the [prerequisites for pay-as-you-go billing in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/pay-as-you-go-setup-billing-node?view=o365-worldwide#before-you-begin).
 
 ### Set up pay-as-you-go billing for Microsoft 365 OneDrive Storage
 
-To set up pay-as-you-go billing for Microsoft 365 OneDrive Storage, follow the steps in [Set up or disconnect pay-as-you-go in the Billing node of the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/services/pay-as-you-go-setup-billing-node?view=o365-worldwide). When you reach "Step 4. Review and create the billing policy," select the **Microsoft 365 OneDrive Storage** service.
+To set up pay-as-you-go billing for Microsoft 365 OneDrive Storage, follow the steps in [Set up or disconnect pay-as-you-go in the Billing node of the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/pay-as-you-go-setup-billing-node?view=o365-worldwide). When you reach "Step 4. Review and create the billing policy," select the **Microsoft 365 OneDrive Storage** service.
 
 ### Update storage limits for select users
 
@@ -182,7 +182,7 @@ To check how much storage a user's license includes, see [OneDrive storage limit
 
 ### Disconnect Microsoft 365 OneDrive Storage
 
-To stop using Microsoft 365 OneDrive storage, follow the steps in [Disconnect pay-as-you-go billing](https://learn.microsoft.com/en-us/microsoft-365/commerce/services/pay-as-you-go-setup?view=o365-worldwide#disconnect-pay-as-you-go-billing). If you disconnect while OneDrive accounts are over their licensed quota, enforcement of the quota resumes.
+To stop using Microsoft 365 OneDrive storage, follow the steps in [Disconnect pay-as-you-go billing](https://learn.microsoft.com/en-us/microsoft-365/commerce/pay-as-you-go-setup?view=o365-worldwide#disconnect-pay-as-you-go-billing). If you disconnect while OneDrive accounts are over their licensed quota, enforcement of the quota resumes.
 
 ## Add OneDrive Extra Storage
 
@@ -193,8 +193,8 @@ OneDrive Extra Storage is sold as capacity packs in 100-GB, 500-GB, and 1-TB thr
 ### Prerequisites for adding OneDrive Extra Storage
 
 - [Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts).
-- If you have a Microsoft Customer Agreement \(MCA\) billing account type, you must be a Billing account owner or contributor, or a Billing profile owner or contributor to complete the tasks described in this article. For information about billing account and billing profile roles, see [Understand your Microsoft business billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide) and [Manage your Microsoft business billing profiles](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-billing-profiles?view=o365-worldwide).
-- If you have a Microsoft Online Subscription Agreement \(MOSA\), you must be at least a Billing Administrator to complete the tasks described in this article. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide).
+- If you have a Microsoft Customer Agreement \(MCA\) billing account type, you must be a Billing account owner or contributor, or a Billing profile owner or contributor to complete the tasks described in this article. For information about billing account and billing profile roles, see [Understand your Microsoft business billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide) and [Manage your Microsoft business billing profiles](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-profiles?view=o365-worldwide).
+- If you have a Microsoft Online Subscription Agreement \(MOSA\), you must be at least a Billing Administrator to complete the tasks described in this article. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles?view=o365-worldwide).
 
 Note
 
@@ -230,7 +230,7 @@ If you're the person who signed up for the subscription, you're automatically a 
 
 ## Next steps
 
-After you buy more storage, remember to [assign the new licenses to users](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users?view=o365-worldwide).
+After you buy more storage, remember to [assign the new licenses to users](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users).
 
 ## FAQ
 

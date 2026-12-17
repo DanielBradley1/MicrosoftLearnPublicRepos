@@ -16,7 +16,7 @@ Save this trial user guide to your browser favorites. When links in the trial us
 1. [Set up your trial](https://learn.microsoft.com/en-us/microsoft-365/business-premium/m365-business-premium-setup?view=o365-worldwide)!
 
    After you start your trial and complete the setup process, it can take up to two hours for changes to take effect.
-2. [Verify or configure multifactor authentication](https://learn.microsoft.com/en-us/microsoft-365/admin/security-and-compliance/set-up-multi-factor-authentication) \(MFA\). Security defaults are turned on by default, or use Conditional Access policies to meet more stringent requirements.
+2. [Verify or configure multifactor authentication](https://learn.microsoft.com/en-us/microsoft-365/security/set-up-multi-factor-authentication) \(MFA\). Security defaults are turned on by default, or use Conditional Access policies to meet more stringent requirements.
 3. Use your [preset security policies](https://learn.microsoft.com/en-us/defender-office-365/preset-security-policies). These policies represent a baseline protection profile that's suitable for most users. Standard protection includes:
 
    - [Safe Links](https://learn.microsoft.com/en-us/defender-office-365/safe-links-about), [Safe Attachments](https://learn.microsoft.com/en-us/defender-office-365/safe-attachments-about) and [Anti-Phishing](https://learn.microsoft.com/en-us/defender-office-365/anti-phishing-protection-about) policies that are scoped to the entire tenant or the subset of users you choose during the trial setup process. \(Your trial subscription is for up to 25 users.\)
@@ -37,7 +37,7 @@ If you purchased a new domain when you signed up, your domain is all set up and 
    Important
 
    If you purchased a domain during the sign-up, you will not see the **Add a domain** step here. Go to **Add users** instead.
-4. Follow the steps in the wizard to [create DNS records at any DNS hosting provider for Office 365](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/create-dns-records-at-any-dns-hosting-provider) that verifies you own the domain. If you know your domain host, see [Add a domain to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/add-domain).
+4. Follow the steps in the wizard to [create DNS records at any DNS hosting provider for Office 365](https://learn.microsoft.com/en-us/microsoft-365/domains/create-dns-records-at-any-dns-hosting-provider) that verifies you own the domain. If you know your domain host, see [Add a domain to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/domains/add-domain).
 5. If your hosting provider is GoDaddy or another host enabled with domain connect, you're asked to sign in and let Microsoft authenticate on your behalf automatically.
 
 ## Onboard and protect devices

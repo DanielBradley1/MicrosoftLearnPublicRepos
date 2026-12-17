@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/microsoft-365/archive/archive-setup?view=o365-worldwide -->
-<!-- Sitemap-Last-Modified: 2026-10-21 -->
+<!-- Sitemap-Last-Modified: 2026-11-13 -->
 
 # Set up Microsoft 365 Archive
 
@@ -28,7 +28,7 @@ You must be a [SharePoint Administrator](https://learn.microsoft.com/en-us/entra
 
 Important
 
-Microsoft recommends that you use roles with the fewest permissions. Using roles with the fewest permissions helps improve security for your organization. Global Administrator is a highly privileged role that should be limited to emergency scenarios when you can't use an existing role. For more information, see [About administrator roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles).
+Microsoft recommends that you use roles with the fewest permissions. Using roles with the fewest permissions helps improve security for your organization. Global Administrator is a highly privileged role that should be limited to emergency scenarios when you can't use an existing role. For more information, see [About administrator roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles).
 
 ## Set up Microsoft 365 Archive
 
@@ -38,7 +38,7 @@ Microsoft 365 Archive for SharePoint sites is also available for Government Comm
 
 ### Turn on Microsoft 365 Archive in the Billing > Pay-as-you-go node \(after October 2026\)
 
-For new configurations after October 2026, connect Microsoft 365 Archive to a pay-as-you-go billing policy in **Billing > Pay-as-you-go**. Connecting the policy turns on Archive in this flow. If your tenant uses the earlier **Setup > Billing and licenses > Activate pay-as-you-go services** flow, follow the [Setup-node billing instructions](https://learn.microsoft.com/en-us/microsoft-365/commerce/services/pay-as-you-go-setup) and the [enablement steps below](#turn-on-microsoft-365-archive-using-the-earlier-setup-flow) instead.
+For new configurations after October 2026, connect Microsoft 365 Archive to a pay-as-you-go billing policy in **Billing > Pay-as-you-go**. Connecting the policy turns on Archive in this flow. If your tenant uses the earlier **Setup > Billing and licenses > Activate pay-as-you-go services** flow, follow the [Setup-node billing instructions](https://learn.microsoft.com/en-us/microsoft-365/commerce/pay-as-you-go-setup) and the [enablement steps below](#turn-on-microsoft-365-archive-using-the-earlier-setup-flow) instead.
 
 1. In the [Microsoft 365 admin center](https://admin.microsoft.com), go to **Billing > Pay-as-you-go**.
 2. On the **Billing policies** tab, select **Add a billing policy**.
@@ -60,7 +60,7 @@ Unlicensed OneDrive storage is a separate service in **Billing > Pay-as-you-go**
 
 To keep unlicensed OneDrive accounts in standard storage, open the **Settings** tab for **Unlicensed OneDrive storage** and turn on **Standard storage**. To manage these accounts, [learn more about setting standard-storage period](https://learn.microsoft.com/en-us/sharepoint/standard-storage-unlicensed-onedrive-accounts#1-set-the-tenant-wide-standard-storage-period).
 
-For more information about billing policies and budgets, see [Set up pay-as-you-go billing in the Billing node](https://learn.microsoft.com/en-us/microsoft-365/commerce/services/pay-as-you-go-setup-billing-node).
+For more information about billing policies and budgets, see [Set up pay-as-you-go billing in the Billing node](https://learn.microsoft.com/en-us/microsoft-365/commerce/pay-as-you-go-setup-billing-node).
 
 ### Turn on Microsoft 365 Archive using the earlier setup flow
 
@@ -102,7 +102,7 @@ If you connected a billing policy in **Billing > Pay-as-you-go**, disconnect the
 4. For the connected billing policy, turn off the **Connected** toggle in the **Connection status** column.
 5. Select **Save**, and then close the side panel.
 
-To turn off both services, repeat these steps for the other service. If both services use the same billing policy, disconnect each service separately. Disconnecting a service does not delete the policy or disconnect other services that use it. For more information, see [Disconnect a pay-as-you-go service](https://learn.microsoft.com/en-us/microsoft-365/commerce/services/pay-as-you-go-setup-billing-node#disconnect-a-pay-as-you-go-service).
+To turn off both services, repeat these steps for the other service. If both services use the same billing policy, disconnect each service separately. Disconnecting a service does not delete the policy or disconnect other services that use it. For more information, see [Disconnect a pay-as-you-go service](https://learn.microsoft.com/en-us/microsoft-365/commerce/pay-as-you-go-setup-billing-node#disconnect-a-pay-as-you-go-service).
 
 If you also enabled **Standard storage** for unlicensed OneDrive accounts, turn off **Standard storage** on the service **Settings** tab separately. Disabling Standard storage billing causes a custom tenant-wide active-storage period to revert functionally to 93 days. [Learn more about Standard storage for unlicensed OneDrive accounts](https://learn.microsoft.com/en-us/sharepoint/standard-storage-unlicensed-onedrive-accounts).
 

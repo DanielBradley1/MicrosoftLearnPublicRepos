@@ -30,7 +30,7 @@ To find your domain registrar and DNS hosting provider at the ICANN site, follow
 
 ## Get support
 
-**[Check the Domains FAQ](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/domains-faq?view=o365-worldwide)** if you don't find what you're looking for.
+**[Check the Domains FAQ](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/domains-faq?view=o365-worldwide)** if you don't find what you're looking for.
 
 Tip
 

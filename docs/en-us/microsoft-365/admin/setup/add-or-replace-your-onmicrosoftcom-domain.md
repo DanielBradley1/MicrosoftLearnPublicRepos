@@ -48,20 +48,20 @@ To add a new onmicrosoft.com domain, follow these steps:
 3. Under **Settings**, select [**Domains**](https://go.microsoft.com/fwlink/p/?linkid=834818).
 4. In the **Domains** page, select your onmicrosoft.com default domain.
 
-   [![Screenshot of the Domains page showing the onmicrosoft.com default domain.](https://learn.microsoft.com/en-us/microsoft-365/media/onmicrosoft-domains.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/onmicrosoft-domains.png?view=o365-worldwide#lightbox)
+   [![Screenshot of the Domains page showing the onmicrosoft.com default domain.](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/media/add-or-replace-your-onmicrosoftcom-domain/onmicrosoft-domains.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/media/add-or-replace-your-onmicrosoftcom-domain/onmicrosoft-domains.png?view=o365-worldwide#lightbox)
 5. On the domain properties page, in the **About this domain** section, select **Add onmicrosoft domain**.
 
-   [![Screenshot of the About this domain section with the Add onmicrosoft domain link.](https://learn.microsoft.com/en-us/microsoft-365/media/add-onmicrosoft-domain-link.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/add-onmicrosoft-domain-link.png?view=o365-worldwide#lightbox)
+   [![Screenshot of the About this domain section with the Add onmicrosoft domain link.](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/media/add-or-replace-your-onmicrosoftcom-domain/add-onmicrosoft-domain-link.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/media/add-or-replace-your-onmicrosoftcom-domain/add-onmicrosoft-domain-link.png?view=o365-worldwide#lightbox)
 6. In the **Add onmicrosoft domain** page, in the **Domain name** box, type the name for your new onmicrosoft.com domain.
 
-   [![Screenshot of the Add onmicrosoft domain page with the Domain name box.](https://learn.microsoft.com/en-us/microsoft-365/media/add-an-onmicrosoftcom-domain-page.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/add-an-onmicrosoftcom-domain-page.png?view=o365-worldwide#lightbox)
+   [![Screenshot of the Add onmicrosoft domain page with the Domain name box.](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/media/add-or-replace-your-onmicrosoftcom-domain/add-an-onmicrosoftcom-domain-page.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/media/add-or-replace-your-onmicrosoftcom-domain/add-an-onmicrosoftcom-domain-page.png?view=o365-worldwide#lightbox)
 
    Important
 
    Make sure to verify the spelling and accuracy of the domain name you entered. You're limited to five onmicrosoft.com domains, and currently you can't delete them once you create them.
 7. Select **Add domain**. When you add the domain successfully, you see a message stating that it was successfully added.
 
-   [![Screenshot of the confirmation message indicating the domain was added successfully.](https://learn.microsoft.com/en-us/microsoft-365/media/domain-added.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/domain-added.png?view=o365-worldwide#lightbox)
+   [![Screenshot of the confirmation message indicating the domain was added successfully.](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/media/add-or-replace-your-onmicrosoftcom-domain/domain-added.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/media/add-or-replace-your-onmicrosoftcom-domain/domain-added.png?view=o365-worldwide#lightbox)
 
 ## Make your new onmicrosoft.com domain your fallback domain
 
@@ -78,13 +78,13 @@ After you create your new onmicrosoft.com domain, change your fallback domain:
 3. Under **Settings**, select [**Domains**](https://go.microsoft.com/fwlink/p/?linkid=834818).
 4. In the **Domains** page, select the new onmicrosoft.com domain that you created.
 
-   [![Screenshot of the Domains page showing the newly added onmicrosoft.com domain.](https://learn.microsoft.com/en-us/microsoft-365/media/onmicrosoft-domains-added.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/onmicrosoft-domains-added.png?view=o365-worldwide#lightbox)
+   [![Screenshot of the Domains page showing the newly added onmicrosoft.com domain.](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/media/add-or-replace-your-onmicrosoftcom-domain/onmicrosoft-domains-added.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/media/add-or-replace-your-onmicrosoftcom-domain/onmicrosoft-domains-added.png?view=o365-worldwide#lightbox)
 5. On the domain's property page, select **Make fallback domain**.
 
-   [![Screenshot of the domain property page with the Make fallback domain option.](https://learn.microsoft.com/en-us/microsoft-365/media/new-fallback.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/new-fallback.png?view=o365-worldwide#lightbox)
+   [![Screenshot of the domain property page with the Make fallback domain option.](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/media/add-or-replace-your-onmicrosoftcom-domain/new-fallback.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/media/add-or-replace-your-onmicrosoftcom-domain/new-fallback.png?view=o365-worldwide#lightbox)
 6. A message displays on the page stating that your fallback domain changed to the new domain.
 
-   [![Screenshot of the confirmation message indicating the fallback domain was successfully changed.](https://learn.microsoft.com/en-us/microsoft-365/media/fallback-success.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/fallback-success.png?view=o365-worldwide#lightbox)
+   [![Screenshot of the confirmation message indicating the fallback domain was successfully changed.](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/media/add-or-replace-your-onmicrosoftcom-domain/fallback-success.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/media/add-or-replace-your-onmicrosoftcom-domain/fallback-success.png?view=o365-worldwide#lightbox)
 
 ## Support
 
@@ -102,8 +102,8 @@ To learn about your options for contacting support, see [Get support for Microso
 ## Related content
 
 - [Domains FAQ](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/domains-faq?view=o365-worldwide).
-- [What is a domain?](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/what-is-a-domain?view=o365-worldwide).
-- [Buy a domain name in Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/buy-a-domain-name?view=o365-worldwide).
-- [Connect your domain by adding DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/create-dns-records-at-any-dns-hosting-provider?view=o365-worldwide).
-- [Change nameservers to set up Microsoft 365 with any domain registrar](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/create-dns-records-at-any-dns-hosting-provider?view=o365-worldwide).
+- [What is a domain?](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/what-is-a-domain?view=o365-worldwide).
+- [Buy a domain name in Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/buy-a-domain-name?view=o365-worldwide).
+- [Connect your domain by adding DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/create-dns-records-at-any-dns-hosting-provider?view=o365-worldwide).
+- [Change nameservers to set up Microsoft 365 with any domain registrar](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/create-dns-records-at-any-dns-hosting-provider?view=o365-worldwide).
 - [Small business help & learning](https://go.microsoft.com/fwlink/?linkid=2224585).

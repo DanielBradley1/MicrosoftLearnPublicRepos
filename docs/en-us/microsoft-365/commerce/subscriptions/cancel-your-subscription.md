@@ -15,10 +15,10 @@ Before you cancel a subscription, make sure your users [save their data](#save-y
 
 ## Before you begin
 
-- [Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts).
-- If you have a Microsoft Customer Agreement \(MCA\) billing account type, you must be a Billing account owner or contributor, or a Billing profile owner or contributor to do the tasks in this article. For information about Billing account roles and Billing profile roles, see [Understand your Microsoft business billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide) and [Manage your Microsoft business billing profiles](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-billing-profiles?view=o365-worldwide).
-- If you have a Microsoft Online Subscription Agreement \(MOSA\), you must be at least a Billing Administrator to do the tasks in this article. For more information, see [About admin roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide).
-- If you added your own domain name to use with your subscription, you must [remove the domain](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/remove-a-domain?view=o365-worldwide) before you cancel your subscription.
+- [Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts).
+- If you have a Microsoft Customer Agreement \(MCA\) billing account type, you must be a Billing account owner or contributor, or a Billing profile owner or contributor to do the tasks in this article. For information about Billing account roles and Billing profile roles, see [Understand your Microsoft business billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/manage-billing-accounts?view=o365-worldwide) and [Manage your Microsoft business billing profiles](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/manage-billing-profiles?view=o365-worldwide).
+- If you have a Microsoft Online Subscription Agreement \(MOSA\), you must be at least a Billing Administrator to do the tasks in this article. For more information, see [About admin roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/admin-center/about-admin-roles?view=o365-worldwide).
+- If you added your own domain name to use with your subscription, you must [remove the domain](https://learn.microsoft.com/en-us/microsoft-365/commerce/domains/remove-a-domain?view=o365-worldwide) before you cancel your subscription.
 - If you have a domain subscription and do not want it to renew, [turn off recurring billing](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/renew-your-subscription?view=o365-worldwide).
 
 Note
@@ -35,13 +35,13 @@ You can cancel your free trial at any time to stop future charges. To cancel a f
 
 ## What if I bought my subscription through a partner?
 
-If you have an MCA billing account type and bought your subscription through a Microsoft representative or a reseller partner, you have seven days to cancel and receive a pro-rated refund. Contact your seller or partner to help you cancel your subscription. [Learn more about partners](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-partners?view=o365-worldwide#what-can-a-partner-do-for-my-organization-or-school).
+If you have an MCA billing account type and bought your subscription through a Microsoft representative or a reseller partner, you have seven days to cancel and receive a pro-rated refund. Contact your seller or partner to help you cancel your subscription. [Learn more about partners](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/manage-partners?view=o365-worldwide#what-can-a-partner-do-for-my-organization-or-school).
 
 If your organization is in Chile, and you bought your subscription through a partner in Chile, you have 10 days to cancel for a prorated refund.
 
 ## Determine your cancellation option
 
-Your cancellation option depends on the type of billing account that you have and how you purchased your subscription. [Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts).
+Your cancellation option depends on the type of billing account that you have and how you purchased your subscription. [Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts).
 
 ### If you have an MCA billing account type
 
@@ -66,13 +66,13 @@ The steps to cancel your trial or paid subscription depend on the number of lice
 | If your subscription has | You can |
 | --- | --- |
 | 25 or fewer licenses | [Use the steps later in this article to cancel your trial or paid subscription](#steps-to-cancel-your-subscription) online in the [Microsoft 365 admin center](https://go.microsoft.com/fwlink/p/?linkid=2024339). |
-| More than 25 licenses | [Reduce the number of licenses](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/buy-licenses?view=o365-worldwide) to 25 or fewer and then [use the steps later in this article to cancel](#steps-to-cancel-your-subscription). |
+| More than 25 licenses | [Reduce the number of licenses](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/buy-licenses?view=o365-worldwide) to 25 or fewer and then [use the steps later in this article to cancel](#steps-to-cancel-your-subscription). |
 
-If you're unable to cancel your subscription, [contact support](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support?view=o365-worldwide) for help.
+If you're unable to cancel your subscription, [contact support](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support) for help.
 
 ## Steps to cancel your subscription
 
-You can cancel your subscription in the Microsoft 365 admin center. However, the steps to cancel your subscription depend on the type of billing account that you have. [Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts).
+You can cancel your subscription in the Microsoft 365 admin center. However, the steps to cancel your subscription depend on the type of billing account that you have. [Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts).
 
 Note
 
@@ -132,7 +132,7 @@ If you canceled your subscription, you can offboard devices, such as computers, 
 
 ### Close your account \(optional\)
 
-If you want to completely close your account with Microsoft, see [Close your account](https://learn.microsoft.com/en-us/microsoft-365/commerce/close-your-account?view=o365-worldwide).
+If you want to completely close your account with Microsoft, see [Close your account](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/close-your-account?view=o365-worldwide).
 
 ## Related content
 

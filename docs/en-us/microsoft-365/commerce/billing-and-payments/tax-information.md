@@ -11,9 +11,9 @@ If you need to contact support, have your FEIN, VAT number, or local equivalent 
 
 ## Before you begin
 
-- [Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts).
-- If you have a Microsoft Customer Agreement \(MCA\) billing account type, you must be a Billing account owner or Billing account contributor to do the tasks in this article. For more information about billing account roles, see [Understand your Microsoft business billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide).
-- If you have a Microsoft Online Services Agreement \(MOSA\) billing account type, you must be at least a Billing Administrator to do the tasks in this article. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide).
+- [Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts).
+- If you have a Microsoft Customer Agreement \(MCA\) billing account type, you must be a Billing account owner or Billing account contributor to do the tasks in this article. For more information about billing account roles, see [Understand your Microsoft business billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-billing-accounts?view=o365-worldwide).
+- If you have a Microsoft Online Services Agreement \(MOSA\) billing account type, you must be at least a Billing Administrator to do the tasks in this article. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/commerce/admin-center/about-admin-roles?view=o365-worldwide).
 
 Note
 
@@ -85,7 +85,7 @@ If your billing is done by Microsoft Corporation \(see your invoice\), and you s
 
 ## Add your VAT ID and other tax ID
 
-You can add your VAT ID or other tax ID in the Microsoft 365 admin center. However, the steps to add a tax ID depend on the type of billing account that you have. [Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts).
+You can add your VAT ID or other tax ID in the Microsoft 365 admin center. However, the steps to add a tax ID depend on the type of billing account that you have. [Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts).
 
 ### Add your tax ID for your MCA billing account
 
@@ -127,7 +127,7 @@ For example:
 
 ## Apply for tax-exempt status
 
-If you qualify for tax-exempt status in your market, [start a service request](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support?view=o365-worldwide) to establish tax exempt status for your organization. The following table lists the documentation required to apply for tax-exempt status, based on your country/region.
+If you qualify for tax-exempt status in your market, [start a service request](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support) to establish tax exempt status for your organization. The following table lists the documentation required to apply for tax-exempt status, based on your country/region.
 
 | Country/region | Documentation |
 | --- | --- |
@@ -142,5 +142,5 @@ If you qualify for tax-exempt status in your market, [start a service request](h
 ## Related content
 
 [View your invoice in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/view-your-bill-or-invoice?view=o365-worldwide) \(article\)  
-[Understand your invoice for your Microsoft MCA billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/understand-your-invoice?view=o365-worldwide) \(article\)  
-[Understand your invoice for your Microsoft MOSA billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/understand-your-invoice2?view=o365-worldwide) \(article\)
+[Understand your invoice for your Microsoft MCA billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/understand-your-mca-invoice?view=o365-worldwide) \(article\)  
+[Understand your invoice for your Microsoft MOSA billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/understand-your-mosa-invoice?view=o365-worldwide) \(article\)

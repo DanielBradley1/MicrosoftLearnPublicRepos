@@ -24,7 +24,7 @@ The [Microsoft 365 admin center](https://go.microsoft.com/fwlink/?linkid=2024339
 - For the full list of detailed Microsoft Entra role descriptions you can manage in the Microsoft 365 admin center, see Administrator role permissions in [Microsoft Entra built-in roles](https://learn.microsoft.com/en-us/azure/active-directory/roles/permissions-reference).
 - For the full list of detailed Microsoft Intune role descriptions you can manage in the Microsoft 365 admin center, see [Role-based access control \(RBAC\) with Microsoft Intune](https://learn.microsoft.com/en-us/mem/intune/fundamentals/role-based-access-control).
 
-For more information on assigning roles in the Microsoft 365 admin center, see [Assign admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/assign-admin-roles?view=o365-worldwide).
+For more information on assigning roles in the Microsoft 365 admin center, see [Assign admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/identity/assign-admin-roles?view=o365-worldwide).
 
 Important
 
@@ -38,13 +38,13 @@ Because administrators have access to sensitive data and files, follow these gui
 | :--- | :--- |
 | Have as few global administrators as possible | Global Administrators have almost unlimited access to your organization's settings and most of its data. Limit the number of Global Administrators as much as possible. A Global Administrator could inadvertently lock their account and require a password reset. Either another Global Administrator or a Privileged Authentication Administrator can reset a Global Administrator's password. Therefore, have at least a Privileged Authentication administrator in case a Global Administrator is locked out of their account. |
 | Assign the *least permissive* role | Assigning the *least permissive* role means giving administrators only the access they need to get the job done. For example, if you want someone to reset user passwords, don't assign the unlimited global administrator role. Instead, assign a limited administrator role, like Password Administrator or Helpdesk Administrator. See [Least privileged roles by task in Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/delegate-by-task). |
-| Require multifactor authentication \(MFA\) for administrators | Require MFA for all of your users, especially administrators. MFA makes users use a second method of identification to verify their identity. Administrators can access user data, such as their name, email address, location, and so on. If you require MFA, even if the administrator's password gets compromised, the password alone isn't sufficient to sign in without another method of identification.  <br>  <br>When you turn on MFA, the next time the user signs in, they need to provide an alternate email address and phone number for account recovery.  <br>[Set up multifactor authentication](https://learn.microsoft.com/en-us/microsoft-365/admin/security-and-compliance/set-up-multi-factor-authentication?view=o365-worldwide) |
+| Require multifactor authentication \(MFA\) for administrators | Require MFA for all of your users, especially administrators. MFA makes users use a second method of identification to verify their identity. Administrators can access user data, such as their name, email address, location, and so on. If you require MFA, even if the administrator's password gets compromised, the password alone isn't sufficient to sign in without another method of identification.  <br>  <br>When you turn on MFA, the next time the user signs in, they need to provide an alternate email address and phone number for account recovery.  <br>[Set up multifactor authentication](https://learn.microsoft.com/en-us/microsoft-365/admin/security/set-up-multi-factor-authentication?view=o365-worldwide) |
 
 If you get a message in the Microsoft 365 admin center that indicates you don't have permission to edit a setting or page, it's because you're assigned to a role that doesn't have that permission. In this case, take one or more of the following actions:
 
 - Talk to another administrator to assign you the correct role.
-- Learn more about how administrator roles are assigned. See [Assign administrator roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/assign-admin-roles?view=o365-worldwide).
-- [Contact support for Microsoft 365 for business](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support?view=o365-worldwide).
+- Learn more about how administrator roles are assigned. See [Assign administrator roles](https://learn.microsoft.com/en-us/microsoft-365/admin/identity/assign-admin-roles?view=o365-worldwide).
+- [Contact support for Microsoft 365 for business](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support).
 
 ## Commonly used Microsoft 365 admin center roles
 
@@ -97,7 +97,7 @@ The following table lists administrator roles and information about who should b
 | [User Experience Success Manager](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference#user-experience-success-manager) | Assign the User Experience Success Manager role to users who need to perform the following tasks:<br><br>- Access Experience Insights, Adoption Score, and the Message Center in the Microsoft 365 admin center.<br>- View a summary of agents across your tenant to gain visibility into overall usage and adoption trends<br>- This role includes the permissions of the Usage Summary Reports Reader role. |
 | [Viva Glint Tenant Administrator](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference#viva-glint-tenant-administrator) | Assign the Viva Glint Tenant Administrator role to users who manage the Viva Glint app. See [Assign Viva Glint Tenant and Service Administrators](https://learn.microsoft.com/en-us/viva/glint/setup/post-provisioning-next-steps). |
 
-Also see [Check admin roles in your organization](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/assign-admin-roles#check-admin-roles-in-your-organization).
+Also see [Check admin roles in your organization](https://learn.microsoft.com/en-us/microsoft-365/admin/identity/assign-admin-roles?view=o365-worldwide).
 
 ## Permissions based on administrator roles and group type in the Microsoft 365 administrator center
 
@@ -123,7 +123,7 @@ A partner can assign these roles:
 - **Admin Agent** Privileges equivalent to a global administrator, except for managing multifactor authentication through the Partner Center.
 - **Helpdesk Agent** Privileges equivalent to a helpdesk admin.
 
-Before the partner can assign these roles to users, you must add the partner as a delegated administrator to your account. The partner has to be an authorized partner. The partner sends you an email to ask if you want to give them permission to act as a delegated admin. For instructions, see [Authorize or remove partner relationships](https://learn.microsoft.com/en-us/microsoft-365/admin/misc/add-partner?view=o365-worldwide).
+Before the partner can assign these roles to users, you must add the partner as a delegated administrator to your account. The partner has to be an authorized partner. The partner sends you an email to ask if you want to give them permission to act as a delegated admin. For instructions, see [Authorize or remove partner relationships](https://learn.microsoft.com/en-us/microsoft-365/admin/misc/add-partner).
 
 ## Volume licensing roles
 
@@ -133,15 +133,15 @@ Volume licensing \(VL\) agreement administrators access their volume licenses in
 - Global administrators don't assign any VL roles and don't need to assign any administrator role to a VL Administrator for them to access the VL agreement.
 - Global administrators don't have access to VL information or functionality in the admin center, unless a VL Administrator assigns them to a VL role.
 
-For more information, see [Manage volume licensing user roles](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/manage-user-roles-vl?view=o365-worldwide) or [contact the Volume Licensing Support team](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/contact-vl-support?view=o365-worldwide).
+For more information, see [Manage volume licensing user roles](https://learn.microsoft.com/en-us/microsoft-365/admin/commerce/manage-user-roles-vl?view=o365-worldwide) or [contact the Volume Licensing Support team](https://learn.microsoft.com/en-us/microsoft-365/admin/commerce/contact-vl-support?view=o365-worldwide).
 
 ## Related content
 
-- [Get support for Microsoft 365 for business](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support?view=o365-worldwide)
-- [Reset passwords in Microsoft 365 for business](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/reset-passwords?view=o365-worldwide)
-- [Assign administrator roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/assign-admin-roles?view=o365-worldwide)
-- [Check administrator roles in your organization](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/assign-admin-roles#check-admin-roles-in-your-organization)
+- [Get support for Microsoft 365 for business](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support)
+- [Reset passwords in Microsoft 365 for business](https://learn.microsoft.com/en-us/microsoft-365/admin/identity/reset-passwords?view=o365-worldwide)
+- [Assign administrator roles](https://learn.microsoft.com/en-us/microsoft-365/admin/identity/assign-admin-roles?view=o365-worldwide)
+- [Check administrator roles in your organization](https://learn.microsoft.com/en-us/microsoft-365/admin/identity/assign-admin-roles?view=o365-worldwide)
 - [Manage user authentication methods for Microsoft Entra multifactor authentication](https://learn.microsoft.com/en-us/entra/identity/authentication/howto-mfa-userdevicesettings)
 - [Microsoft Entra roles in the Microsoft 365 administrator center](https://learn.microsoft.com/en-us/azure/active-directory/roles/permissions-reference#available-roles)
-- [Activity reports in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/activity-reports?view=o365-worldwide)
-- [Exchange Online administrator role](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-exchange-online-admin-role?view=o365-worldwide)
+- [Activity reports in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/activity-reports)
+- [Exchange Online administrator role](https://learn.microsoft.com/en-us/microsoft-365/admin/identity/about-exchange-online-admin-role?view=o365-worldwide)

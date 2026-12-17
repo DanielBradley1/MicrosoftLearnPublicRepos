@@ -34,13 +34,13 @@ If the MX record and other DNS records are set up correctly for your domain but 
 
 When you add your domain to Microsoft 365, typically your domain's MX record is updated to point to Microsoft 365. All email sent to that domain starts coming to Microsoft 365 shortly after the MX record is set up. Make sure mailboxes are created in Microsoft 365 for everyone who has email on your domain before you change the MX record.
 
-What if you don't want to move email for everyone on your domain to Microsoft 365? You can take steps to [pilot Microsoft 365 with just a few email addresses instead](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/domains-faq?view=o365-worldwide).
+What if you don't want to move email for everyone on your domain to Microsoft 365? You can take steps to [pilot Microsoft 365 with just a few email addresses instead](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/domains-faq?view=o365-worldwide).
 
 ## Can't confirm non-profit or school account status?
 
 There are a couple of scenarios when you just need to verify your organization's domain and not set up any services. For example, to prove to Microsoft 365 that your organization qualifies for a school subscription.
 
-Check out the guidance in [Verify your Microsoft 365 domain to prove ownership, nonprofit, or education status, or to activate Viva Engage](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/domains-faq?view=o365-worldwide) to make sure all the required steps are completed.
+Check out the guidance in [Verify your Microsoft 365 domain to prove ownership, nonprofit, or education status, or to activate Viva Engage](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/domains-faq?view=o365-worldwide) to make sure all the required steps are completed.
 
 ## Services not working with your domain?
 
@@ -59,12 +59,12 @@ Got your DNS set up correctly, but mail doesn't work in Outlook on your desktop?
 
 If DNS issues are fixed but you're still having trouble, try one of the following solutions:
 
-- People can't get to your website at *contoso.com*: [Track down website issues](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/add-domain?view=o365-worldwide)
-- You can't update your A record or CNAME record to point to your website: [Update custom DNS records in Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/add-domain?view=o365-worldwide)
+- People can't get to your website at *contoso.com*: [Track down website issues](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/add-domain?view=o365-worldwide)
+- You can't update your A record or CNAME record to point to your website: [Update custom DNS records in Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/add-domain?view=o365-worldwide)
 
 ## Support
 
-**[Check the Domains FAQ](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/domains-faq?view=o365-worldwide)** if you don't find what you're looking for.
+**[Check the Domains FAQ](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/domains-faq?view=o365-worldwide)** if you don't find what you're looking for.
 
 Tip
 
@@ -81,4 +81,4 @@ To learn about your options for contacting support, see [Get support for Microso
 
 - [Small business help & learning](https://go.microsoft.com/fwlink/?linkid=2224585).
 - [Troubleshoot: Audit data on verified domain change](https://learn.microsoft.com/en-us/azure/active-directory/reports-monitoring/troubleshoot-audit-data-verified-domain).
-- [Domains FAQ](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/domains-faq?view=o365-worldwide).
+- [Domains FAQ](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/domains-faq?view=o365-worldwide).

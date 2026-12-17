@@ -84,7 +84,7 @@ After you register your domain \(at a domain registrar\), sign in to Microsoft 3
 
 ## Support
 
-If you don't find what you're looking for, check the [**Domains FAQ**](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/domains-faq?view=o365-worldwide).
+If you don't find what you're looking for, check the [**Domains FAQ**](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/domains-faq?view=o365-worldwide).
 
 Tip
 
@@ -99,7 +99,7 @@ To learn about your options for contacting support, see [Get support for Microso
 
 ## Related content
 
-- [Add a domain to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/add-domain?view=o365-worldwide).
-- [Domains FAQ](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/domains-faq?view=o365-worldwide).
-- [Update DNS records to keep your website with your current hosting provider](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/update-dns-records-to-retain-current-hosting-provider?view=o365-worldwide).
+- [Add a domain to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/add-domain?view=o365-worldwide).
+- [Domains FAQ](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/domains-faq?view=o365-worldwide).
+- [Update DNS records to keep your website with your current hosting provider](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/update-dns-records-to-retain-current-hosting-provider?view=o365-worldwide).
 - [Small business help & learning](https://go.microsoft.com/fwlink/?linkid=2224585).

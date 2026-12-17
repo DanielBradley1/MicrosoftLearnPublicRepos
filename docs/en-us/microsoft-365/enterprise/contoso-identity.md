@@ -11,7 +11,7 @@ Contoso uses a single Active Directory Domain Services \(AD DS\) forest for cont
 
 Here's the Contoso forest with regional domains for the different parts of the world that contain regional hubs.
 
-[![Contoso's forest and domains worldwide.](https://learn.microsoft.com/en-us/microsoft-365/media/contoso-identity/contoso-identity-fig1.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/contoso-identity/contoso-identity-fig1.png?view=o365-worldwide#lightbox)
+[![Contoso's forest and domains worldwide.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/contoso-identity/contoso-identity-fig1.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/contoso-identity/contoso-identity-fig1.png?view=o365-worldwide#lightbox)
 
 Contoso decided to use the accounts and groups in the contoso.com forest for authentication and authorization for its Microsoft 365 workloads and services.
 
@@ -24,7 +24,7 @@ Contoso allows:
 
 Here's the Contoso DMZ containing a public web site, a partner extranet, and a set of Active Directory Federation Services \(AD FS\) servers. The DMZ is connected to the internet that contains customers, partners, and internet services.
 
-![Contoso support for federated authentication for customers and partners.](https://learn.microsoft.com/en-us/microsoft-365/media/contoso-identity/contoso-identity-fig2.png?view=o365-worldwide)
+![Contoso support for federated authentication for customers and partners.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/contoso-identity/contoso-identity-fig2.png?view=o365-worldwide)
 
 AD FS servers in the DMZ facilitate authentication of customer credentials by their identity providers for access to the public web site and partner credentials for access to the partner extranet.
 
@@ -40,7 +40,7 @@ To do directory synchronization, Contoso deployed the Microsoft Entra Connect to
 
 Here's the server running Microsoft Entra Connect polling the Contoso AD DS forest for changes and then synchronizing those changes with the Microsoft Entra tenant.
 
-![The Contoso PHS directory synchronization infrastructure.](https://learn.microsoft.com/en-us/microsoft-365/media/contoso-identity/contoso-identity-fig4.png?view=o365-worldwide)
+![The Contoso PHS directory synchronization infrastructure.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/contoso-identity/contoso-identity-fig4.png?view=o365-worldwide)
 
 ## Conditional Access policies for Zero Trust identity and device access
 
@@ -52,14 +52,14 @@ Contoso created a set of Microsoft Entra ID and Intune [Conditional Access polic
 
 Here's the resulting set of Contoso identity and device Conditional Access policies.
 
-[![Contoso's identity and device Conditional Access policies.](https://learn.microsoft.com/en-us/microsoft-365/media/contoso-identity/contoso-identity-fig5.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/contoso-identity/contoso-identity-fig5.png?view=o365-worldwide#lightbox)
+[![Contoso's identity and device Conditional Access policies.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/contoso-identity/contoso-identity-fig5.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/contoso-identity/contoso-identity-fig5.png?view=o365-worldwide#lightbox)
 
 ## Next step
 
-Learn how Contoso uses its Microsoft Endpoint Configuration Manager infrastructure to [deploy and keep current Windows 11 Enterprise](https://learn.microsoft.com/en-us/microsoft-365/enterprise/contoso-win11?view=o365-worldwide) across its organization.
+Learn how Contoso uses its Microsoft Endpoint Configuration Manager infrastructure to [deploy and keep current Windows 11 Enterprise](https://learn.microsoft.com/en-us/microsoft-365/devices/contoso-win11?view=o365-worldwide) across its organization.
 
 ## See also
 
 [Deploy identity for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/enterprise/deploy-identity-solution-overview?view=o365-worldwide)
 
-[Microsoft 365 for enterprise overview](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-overview?view=o365-worldwide)
+[Microsoft 365 for enterprise overview](https://learn.microsoft.com/en-us/microsoft-365/tenant/microsoft-365-overview?view=o365-worldwide)

@@ -144,7 +144,7 @@ You can't move inactive mailboxes that are preserved for compliance purposes \(f
    Set-Mailbox <MailboxIdentity> -ElcProcessingDisabled $false
    ```
 
-7. Make the mailbox inactive again by removing the user account that's associated with the mailbox. For instructions, see [Delete a user from your organization](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/delete-a-user?view=o365-worldwide). This step also releases the Exchange Online Plan 2 license for other uses.
+7. Make the mailbox inactive again by removing the user account that's associated with the mailbox. For instructions, see [Delete a user from your organization](https://learn.microsoft.com/en-us/microsoft-365/identity/delete-a-user). This step also releases the Exchange Online Plan 2 license for other uses.
 
 ## Create new cloud mailboxes in a specific geo location
 
@@ -218,4 +218,4 @@ The multi-geo reporting feature is currently in Preview, is not available in all
 
 ## See also
 
-[Manage Microsoft 365 with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/manage-microsoft-365-with-microsoft-365-powershell?view=o365-worldwide)
+[Manage Microsoft 365 with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/identity/manage-microsoft-365-with-microsoft-365-powershell)

@@ -49,7 +49,7 @@ Flows created for the satellite location will use the end point located in the d
 
 ## SharePoint storage quota
 
-By default, all geo locations of a multi-geo environment share the available *Tenant* storage quota. You can also manage the storage quota by allocating a specific quota for a particular geo location. For more information, see [SharePoint storage quotas in multi-geo environments](https://learn.microsoft.com/en-us/microsoft-365/enterprise/sharepoint-multi-geo-storage-quota?view=o365-worldwide).
+By default, all geo locations of a multi-geo environment share the available *Tenant* storage quota. You can also manage the storage quota by allocating a specific quota for a particular geo location. For more information, see [SharePoint storage quotas in multi-geo environments](https://learn.microsoft.com/en-us/microsoft-365/tenant/sharepoint-multi-geo-storage-quota?view=o365-worldwide).
 
 ## Sharing
 
@@ -75,4 +75,4 @@ See [Work with user profiles in a Multi-Geo tenant](https://learn.microsoft.com/
 
 ## Viva Engage
 
-Viva Engage isn't a Multi-Geo workload. Viva Engage threads stored in Viva Engage will be placed in the *Tenant's* central location. Viva Engage is rolling out a file storage change which will store Viva Engage files within SharePoint. Viva Engage files stored in SharePoint will be placed the SharePoint site associated with the Viva Engage group. SharePoint group sites are based on PDL logic as outlined in [SharePoint Sites and Groups](https://learn.microsoft.com/en-us/microsoft-365/enterprise/multi-geo-capabilities-in-onedrive-and-sharepoint-online-in-microsoft-365?view=o365-worldwide#sharepoint-sites-and-groups).
+Viva Engage isn't a Multi-Geo workload. Viva Engage threads stored in Viva Engage will be placed in the *Tenant's* central location. Viva Engage is rolling out a file storage change which will store Viva Engage files within SharePoint. Viva Engage files stored in SharePoint will be placed the SharePoint site associated with the Viva Engage group. SharePoint group sites are based on PDL logic as outlined in [SharePoint Sites and Groups](https://learn.microsoft.com/en-us/microsoft-365/tenant/multi-geo-capabilities-in-onedrive-and-sharepoint-online-in-microsoft-365?view=o365-worldwide#sharepoint-sites-and-groups).

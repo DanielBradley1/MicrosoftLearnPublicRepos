@@ -5,7 +5,7 @@
 
 As an administrator, you might have company requirements to allow some users to have access to another user's mailbox. For example, you might want to enable an assistant to send or read email from their manager's mailbox. Or you might want to give one of your users the ability to send email on behalf of another user. This article describes how to set up mailbox permissions, access another user's mailbox, and send email on behalf of another user.
 
-If you're looking for information about creating and managing shared mailboxes, check out [Create a shared mailbox](https://learn.microsoft.com/en-us/microsoft-365/admin/email/create-a-shared-mailbox?view=o365-worldwide).
+If you're looking for information about creating and managing shared mailboxes, check out [Create a shared mailbox](https://learn.microsoft.com/en-us/microsoft-365/admin/email/create-a-shared-mailbox).
 
 And if you're an end user who wants to grant email and calendar access to someone else, see [About delegates: Allow someone to manage your mail and calendar in Outlook](https://support.microsoft.com/en-gb/office/about-delegates-allow-someone-to-manage-your-mail-and-calendar-in-outlook-41c40c04-3bd1-4d22-963a-28eafec25926).
 

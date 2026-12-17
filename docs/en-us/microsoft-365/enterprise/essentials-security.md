@@ -60,7 +60,7 @@ The growth of Microsoft cloud services led to the expansion of the domain space 
 
 The `*.microsoft*` top-level domain is exclusive to Microsoft. The new domain doesn't have traditional suffixes such as .com or .net in the end. This is by design. `cloud.microsoft` resides under the `.microsoft` top-level domain, for which Microsoft is a registry operator and the sole registrant. This domain allows for extra security, privacy, and protection against spoofing when you interact with apps within that domain. You can trust that any website or app that ends with `cloud.microsoft` is an official Microsoft product or service.
 
-For more information, see [Unified cloud.microsoft domain for Microsoft 365 apps](https://learn.microsoft.com/en-us/microsoft-365/enterprise/cloud-microsoft-domain?view=o365-worldwide).
+For more information, see [Unified cloud.microsoft domain for Microsoft 365 apps](https://learn.microsoft.com/en-us/microsoft-365/networking/cloud-microsoft-domain).
 
 ## Related articles
 

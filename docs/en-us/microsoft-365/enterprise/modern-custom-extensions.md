@@ -66,7 +66,7 @@ Page authors can also use the audit result to see whether a page has too many ex
 
 - **Extension size and dependencies**
 
-  - Use of the Office 365 CDN is required for optimal static resource download. Public CDN origins are preferable for *js/css* files. For more information about using the Office 365 CDN, see [Use the Office 365 Content Delivery Network \(CDN\) with SharePoint](https://learn.microsoft.com/en-us/microsoft-365/enterprise/use-microsoft-365-cdn-with-spo?view=o365-worldwide).
+  - Use of the Office 365 CDN is required for optimal static resource download. Public CDN origins are preferable for *js/css* files. For more information about using the Office 365 CDN, see [Use the Office 365 Content Delivery Network \(CDN\) with SharePoint](https://learn.microsoft.com/en-us/microsoft-365/networking/use-microsoft-365-cdn-with-spo).
   - Reuse frameworks like *React* and *Fabric imports* that come as part of the SharePoint Framework \(SPFx\). For more information, see [Overview of the SharePoint Framework](https://learn.microsoft.com/en-us/sharepoint/dev/spfx/sharepoint-framework-overview).
   - Ensure that you're using the latest version of the SharePoint Framework, and upgrade to new versions as they become available.
 
@@ -79,7 +79,7 @@ Page authors can also use the audit result to see whether a page has too many ex
 
 - **Rendering time**
 
-  - Any media sources like images and videos should be sized to the limits of the container, device and/or network to avoid downloading unnecessary large assets. For more information about content dependencies, see [Use the Office 365 Content Delivery Network \(CDN\) with SharePoint](https://learn.microsoft.com/en-us/microsoft-365/enterprise/use-microsoft-365-cdn-with-spo?view=o365-worldwide).
+  - Any media sources like images and videos should be sized to the limits of the container, device and/or network to avoid downloading unnecessary large assets. For more information about content dependencies, see [Use the Office 365 Content Delivery Network \(CDN\) with SharePoint](https://learn.microsoft.com/en-us/microsoft-365/networking/use-microsoft-365-cdn-with-spo).
   - Avoid API calls that cause reflow, complex CSS rules or complicated animations. For more information, see [Minimizing browser reflow](https://developers.google.com/speed/docs/insights/browser-reflow).
   - Avoid use of chained long running tasks. Instead, break long running tasks apart into separate queues. For more information, see [Optimize JavaScript Execution](https://developers.google.com/web/fundamentals/performance/rendering/optimize-javascript-execution).
   - Reserve corresponding space for asynchronously rendering media or visual elements to avoid skipped frames and stuttering \(also known as *jank*\).
@@ -99,6 +99,6 @@ Page load time can vary based on a variety of factors such as network load, time
 
 [Performance in the modern SharePoint experience](https://learn.microsoft.com/en-us/sharepoint/modern-experience-performance)
 
-[Content delivery networks](https://learn.microsoft.com/en-us/microsoft-365/enterprise/content-delivery-networks?view=o365-worldwide)
+[Content delivery networks](https://learn.microsoft.com/en-us/microsoft-365/networking/content-delivery-networks)
 
-[Use the Office 365 Content Delivery Network \(CDN\) with SharePoint](https://learn.microsoft.com/en-us/microsoft-365/enterprise/use-microsoft-365-cdn-with-spo?view=o365-worldwide)
+[Use the Office 365 Content Delivery Network \(CDN\) with SharePoint](https://learn.microsoft.com/en-us/microsoft-365/networking/use-microsoft-365-cdn-with-spo)

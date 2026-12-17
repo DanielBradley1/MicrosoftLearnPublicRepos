@@ -50,6 +50,6 @@ If you need to set up call forwarding for the terminated employee's phone number
 ## Related content
 
 - [Add users and assign licenses in Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/add-users?view=o365-worldwide)
-- [Assign or unassign licenses for users in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users?view=o365-worldwide)
+- [Assign or unassign licenses for users in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users)
 - [Teams calling overview](https://learn.microsoft.com/en-us/microsoftteams/cloud-voice-landing-page)
 - [Enterprise user management \(Microsoft Entra ID\)](https://learn.microsoft.com/en-us/entra/identity/users/directory-overview-user-model)

@@ -62,7 +62,7 @@ Make sure that you meet the following requirements before you begin your setup p
 | Requirement | Description |
 | --- | --- |
 | Subscription | Microsoft 365 Business Premium or Microsoft 365 for Campaigns  <br>  <br>To start a trial or purchase your subscription, see the following resources:<br><br>- [Get Microsoft 365 Business Premium](https://learn.microsoft.com/en-us/microsoft-365/business-premium/m365-business-premium-setup?view=o365-worldwide#sign-up-for-microsoft-365-business-premium)<br>- [Get Microsoft 365 for Campaigns](#get-microsoft-365-for-campaigns) |
-| Permissions | To complete the initial setup process, you must have an appropriate role assigned. [Learn more about admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide). |
+| Permissions | To complete the initial setup process, you must have an appropriate role assigned. [Learn more about admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles). |
 | Browser requirements | Microsoft Edge, Safari, Chrome or Firefox. [Learn more about browser requirements](https://www.microsoft.com/microsoft-365/microsoft-365-and-office-resources#coreui-heading-uyetipy). |
 | Operating systems \(client\) | **Windows**: Windows 10 or 11 Pro  <br>**macOS**: One of the three most recent versions of macOS |
 | Operating systems \(servers\) | Windows Server or Linux Server  <br>\(Requires an additional license, such as [Microsoft Defender for Business servers](https://learn.microsoft.com/en-us/defender-business/get-defender-business#how-to-get-microsoft-defender-for-business-servers).\) |

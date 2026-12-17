@@ -13,7 +13,7 @@ Microsoft 365 Backup billing can now also be managed through the new **Billing >
 
 ### Microsoft 365 Archive for SharePoint sites is now available for Government Community Cloud \(GCC\) organizations
 
-To get started, configure a pay-as-you-go billing policy in the **Billing** node of the Microsoft 365 admin center. After the billing policy is connected, enable SharePoint Site Archive from the Settings page. See, [Setup and manage pay-as-you-go billing](https://learn.microsoft.com/en-us/microsoft-365/commerce/services/pay-as-you-go-setup-billing-node)
+To get started, configure a pay-as-you-go billing policy in the **Billing** node of the Microsoft 365 admin center. After the billing policy is connected, enable SharePoint Site Archive from the Settings page. See, [Setup and manage pay-as-you-go billing](https://learn.microsoft.com/en-us/microsoft-365/commerce/services/pay-as-you-go-setup-billing-node?view=o365-worldwide)
 
 ## April 2026
 

@@ -11,7 +11,7 @@ All user data in the *Satellite Geography* location will be permanently deleted.
 
 Only SharePoint Administrators can delete *Satellite Geography* locations.
 
-![Screenshot of multi-geo admin center showing delete geo location UI.](https://learn.microsoft.com/en-us/microsoft-365/media/multi-geo-delete-satellite-location.png?view=o365-worldwide)
+![Screenshot of multi-geo admin center showing delete geo location UI.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/delete-a-geo-location/multi-geo-delete-satellite-location.png?view=o365-worldwide)
 
 To delete a *Satellite Geography* location
 

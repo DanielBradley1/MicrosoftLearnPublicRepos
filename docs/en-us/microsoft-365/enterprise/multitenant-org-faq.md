@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/microsoft-365/enterprise/multitenant-org-faq?view=o365-worldwide -->
-<!-- Sitemap-Last-Modified: 2026-10-07 -->
+<!-- Sitemap-Last-Modified: 2026-11-16 -->
 
 # Multitenant org FAQ
 
@@ -9,7 +9,7 @@ Read about frequently asked questions for Microsoft multitenant organizations. T
 
 ### How is a multitenant organization \(MTO\) set-up?
 
-Administrators create an [MTO](https://techcommunity.microsoft.com/blog/microsoft_365blog/multi-tenant-organization-capabilities-now-available-in-microsoft-365/4122812) in the Microsoft 365 admin center and configure collaboration capabilities for users across the tenants. [MTO configuration](https://learn.microsoft.com/en-us/microsoft-365/enterprise/plan-multi-tenant-org-overview) includes the creation of cross-tenant sync jobs.
+Administrators create an [MTO](https://techcommunity.microsoft.com/blog/microsoft_365blog/multi-tenant-organization-capabilities-now-available-in-microsoft-365/4122812) in the Microsoft 365 admin center and configure collaboration capabilities for users across the tenants. [MTO configuration](https://learn.microsoft.com/en-us/microsoft-365/enterprise/plan-multi-tenant-org-overview?view=o365-worldwide) includes the creation of cross-tenant sync jobs.
 
 ### Are cross-tenant sync jobs auto generated when an MTO is created?
 
@@ -75,7 +75,7 @@ The guiding principle is that one human only needs one license. So, if you're li
 
 ### Is cross-tenant sync setup sufficient to leverage MTO functionality on Teams?
 
-MTO-specific Teams functionality requires an MTO to be set up. [External access](https://learn.microsoft.com/en-us/microsoft-365/enterprise/plan-multi-tenant-org-overview#trusted-organizations-in-external-access) policy setup and [B2B direct connect](https://learn.microsoft.com/en-us/microsoft-365/enterprise/plan-multi-tenant-org-overview#shared-channels-in-multitenant-organizations) policy setup that is part of the MTO setup is essential to leverage MTO functionality on Teams. Learn more about Teams multitenant capabilities [here](https://techcommunity.microsoft.com/t5/microsoft-teams-blog/announcing-more-seamless-collaboration-in-microsoft-teams-for/ba-p/3901092). It's important to keep in mind that these capabilities are now supported on VDI, Teams desktop, and mobile \(iOS and Android\) clients. However, the experience on web clients remains limited compared to these other clients, meaning customers using the web client will not see the same optimized experience.
+MTO-specific Teams functionality requires an MTO to be set up. [External access](https://learn.microsoft.com/en-us/microsoft-365/enterprise/plan-multi-tenant-org-overview?view=o365-worldwide#trusted-organizations-in-external-access) policy setup and [B2B direct connect](https://learn.microsoft.com/en-us/microsoft-365/enterprise/plan-multi-tenant-org-overview?view=o365-worldwide#shared-channels-in-multitenant-organizations) policy setup that is part of the MTO setup is essential to leverage MTO functionality on Teams. Learn more about Teams multitenant capabilities [here](https://techcommunity.microsoft.com/t5/microsoft-teams-blog/announcing-more-seamless-collaboration-in-microsoft-teams-for/ba-p/3901092). It's important to keep in mind that these capabilities are now supported on VDI, Teams desktop, and mobile \(iOS and Android\) clients. However, the experience on web clients remains limited compared to these other clients, meaning customers using the web client will not see the same optimized experience.
 
 ### Do old chats get merged when a user is converted from a B2B guest to a member?
 
@@ -138,8 +138,8 @@ Teams relies on upstream services, including Microsoft Entra cross-tenant synchr
 For timing expectations that can affect availability in Teams, see:
 
 - **[Cross-tenant synchronization](https://learn.microsoft.com/en-us/entra/identity/multi-tenant-organizations/cross-tenant-synchronization-overview)** — synchronization frequency and factors affecting its duration.
-- **[Availability of synchronized users in Teams](https://learn.microsoft.com/en-us/microsoft-365/enterprise/sync-users-multi-tenant-orgs)** — propagation time before synchronized users become available in services such as Teams.
-- **[Search availability](https://learn.microsoft.com/en-us/microsoft-365/enterprise/plan-multi-tenant-org-overview)** — when synchronized users become searchable and when to contact Microsoft support.
+- **[Availability of synchronized users in Teams](https://learn.microsoft.com/en-us/microsoft-365/enterprise/sync-users-multi-tenant-orgs?view=o365-worldwide)** — propagation time before synchronized users become available in services such as Teams.
+- **[Search availability](https://learn.microsoft.com/en-us/microsoft-365/enterprise/plan-multi-tenant-org-overview?view=o365-worldwide)** — when synchronized users become searchable and when to contact Microsoft support.
 
 ## SharePoint Online \(SPO\)
 

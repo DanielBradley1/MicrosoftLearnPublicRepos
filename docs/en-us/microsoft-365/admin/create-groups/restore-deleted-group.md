@@ -58,7 +58,7 @@ Visit the [Microsoft Tech Community](https://techcommunity.microsoft.com/t5/micr
 ## Related content
 
 - [Restore deleted email conversations](https://learn.microsoft.com/en-us/Exchange/recipients-in-exchange-online/restore-deleted-items-group)
-- [Manage Microsoft 365 Groups with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/manage-microsoft-365-groups-with-powershell?view=o365-worldwide)
+- [Manage Microsoft 365 Groups with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/manage-microsoft-365-groups-with-powershell)
 - [Delete groups using the Remove-UnifiedGroup cmdlet](https://learn.microsoft.com/en-us/powershell/module/exchangepowershell/remove-unifiedgroup)
 - [Manage your group-connected team site settings](https://support.microsoft.com/office/8376034d-d0c7-446e-9178-6ab51c58df42)
 - [Delete a group in Outlook](https://support.microsoft.com/office/ca7f5a9e-ae4f-4cbe-a4bc-89c469d1726f)

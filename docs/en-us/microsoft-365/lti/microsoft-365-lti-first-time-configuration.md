@@ -9,7 +9,7 @@ Once the Microsoft 365 tool is installed, an LMS Administrator must complete the
 
 Note
 
-You need help from your Microsoft 365 Administrator for the second step to consent for required app privileges in your Microsoft 365 / Microsoft Entra tenant. [Learn more about administrator roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles).
+You need help from your Microsoft 365 Administrator for the second step to consent for required app privileges in your Microsoft 365 / Microsoft Entra tenant. [Learn more about administrator roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles).
 
 1. Review and agree to the Microsoft Online Terms of service \(including Preview terms of service\) for the Microsoft 365 LTI application.
 

@@ -9,7 +9,7 @@ To get the creativity, teamwork, and productivity benefits of Microsoft 365 for 
 
 To deploy your cloud services:
 
-- [Get your services ready](https://learn.microsoft.com/en-us/microsoft-365/enterprise/configure-services-and-applications?view=o365-worldwide)
+- [Get your services ready](https://learn.microsoft.com/en-us/microsoft-365/tenant/configure-services-and-applications)
 - [Migrate your on-premises data to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/enterprise/migrate-data-to-office-365?view=o365-worldwide)
 - Get your cloud services set up for your users
 
@@ -44,4 +44,4 @@ For information about how Microsoft IT has deployed or is managing Microsoft 365
 
 ## Next step
 
-Start your cloud services implementation. For guidance, see [Configure Microsoft 365 Enterprise services and applications](https://learn.microsoft.com/en-us/microsoft-365/enterprise/configure-services-and-applications?view=o365-worldwide).
+Start your cloud services implementation. For guidance, see [Configure Microsoft 365 Enterprise services and applications](https://learn.microsoft.com/en-us/microsoft-365/tenant/configure-services-and-applications).

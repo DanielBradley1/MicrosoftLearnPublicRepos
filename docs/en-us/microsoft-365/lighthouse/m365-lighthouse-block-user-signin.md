@@ -24,5 +24,5 @@ You can block a user account if you think it's compromised. When you block a use
 
 ## Related content
 
-[Manage Microsoft 365 user accounts](https://learn.microsoft.com/en-us/microsoft-365/enterprise/manage-microsoft-365-accounts?view=o365-worldwide) \(article\)  
+[Manage Microsoft 365 user accounts](https://learn.microsoft.com/en-us/microsoft-365/identity/manage-microsoft-365-accounts) \(article\)  
 [Reset user password](https://learn.microsoft.com/en-us/microsoft-365/lighthouse/m365-lighthouse-reset-user-password?view=o365-worldwide) \(article\)

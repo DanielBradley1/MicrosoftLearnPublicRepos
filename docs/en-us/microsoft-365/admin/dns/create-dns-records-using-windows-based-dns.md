@@ -7,11 +7,11 @@ If you host your own DNS records using Windows-based DNS, follow the steps in th
 
 To get started, you need to find your DNS records in Windows-based DNS so you can update them. Also, if you're planning to synchronize your on-premises Active Directory with Microsoft, see [Non-routable email address used as a UPN in your on-premises Active Directory](#non-routable-email-address-used-as-a-upn-in-your-on-premises-active-directory).
 
-Trouble with mail flow or other issues after adding DNS records, see [Troubleshoot issues after changing your domain name or DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/find-and-fix-issues?view=o365-worldwide).
+Trouble with mail flow or other issues after adding DNS records, see [Troubleshoot issues after changing your domain name or DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/find-and-fix-issues?view=o365-worldwide).
 
 Note
 
-When creating or updating DNS records, it typically takes about 15 minutes for DNS changes to take effect. However, it can occasionally take longer for a DNS record change to update across the Internet's DNS system. If you're having trouble with mail flow or other issues after adding DNS records, see [Find and fix issues after adding your domain or DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/find-and-fix-issues?view=o365-worldwide).
+When creating or updating DNS records, it typically takes about 15 minutes for DNS changes to take effect. However, it can occasionally take longer for a DNS record change to update across the Internet's DNS system. If you're having trouble with mail flow or other issues after adding DNS records, see [Find and fix issues after adding your domain or DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/find-and-fix-issues?view=o365-worldwide).
 
 ## Find your DNS records in Windows-based DNS
 
@@ -33,7 +33,7 @@ The procedures in this section assume that you started the process of [adding a 
 
 To add the TXT record for domain verification on your Windows Server DNS server, follow these steps:
 
-1. Get the **TXT** value specific for your domain from the [Microsoft 365 admin center](https://go.microsoft.com/fwlink/p/?linkid=2024339). For help on finding the value of your TXT record in the Microsoft 365 admin center, see [Gather the information you need to create DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/information-for-dns-records?view=o365-worldwide#step-1-find-the-txt-record-value-and-verify).
+1. Get the **TXT** value specific for your domain from the [Microsoft 365 admin center](https://go.microsoft.com/fwlink/p/?linkid=2024339). For help on finding the value of your TXT record in the Microsoft 365 admin center, see [Gather the information you need to create DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/information-for-dns-records?view=o365-worldwide#step-1-find-the-txt-record-value-and-verify).
 2. If not already open, open **DNS Manager** as described in [Find your DNS records in Windows-based DNS](#find-your-dns-records-in-windows-based-dns).
 3. In **DNS Manager**, go to the **Action** menu and then select **Other New Records...**
 4. Under **Select a resource record type:** in the **Resource Record Type** window, select **Text \(TXT\)**, and then select **Create Record...**
@@ -55,12 +55,12 @@ To verify the record in the Microsoft 365 admin center, follow these steps:
 3. Under **Settings**, select [**Domains**](https://go.microsoft.com/fwlink/p/?linkid=834818).
 4. In the **Domains** page, select the ellipsis **⋮** next to the domain that you're verifying, and then select **Start setup**.
 
-   [![Screenshot of the Microsoft 365 admin center Domains page with the Start setup option selected to begin domain verification.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-ionos/ionos-domainconnects-2.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/media/dns-ionos/ionos-domainconnects-2.png?view=o365-worldwide#lightbox)
+   [![Screenshot of the Microsoft 365 admin center Domains page with the Start setup option selected to begin domain verification.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-using-windows-based-dns/ionos-domainconnects-2.png?view=o365-worldwide)](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-using-windows-based-dns/ionos-domainconnects-2.png?view=o365-worldwide#lightbox)
 5. In the **Verify you own your domain** page, make sure **Add a TXT record to the domain's DNS records** is selected, and then select **Continue**.
 6. On the **Add a record to verify domain ownership** page, select **Verify**.
 7. After you verify domain ownership, the **How do you want to connect your domain?** page appears. The rest of the wizard walks you through adding additional DNS records to connect your domain to Microsoft 365 services. For more information, see the following article or the following sections in this article:
 
-   - [Connect to Microsoft services by adding DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/create-dns-records-at-any-dns-hosting-provider?view=o365-worldwide&&tabs=manual#step-2-connect-to-microsoft-services-by-adding-dns-records).
+   - [Connect to Microsoft services by adding DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/create-dns-records-at-any-dns-hosting-provider?view=o365-worldwide&&tabs=manual#step-2-connect-to-microsoft-services-by-adding-dns-records).
    - [Add an MX record to enable email delivery to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/create-dns-records-at-namecheap?view=o365-worldwide&&tabs=email#add-an-mx-record-to-enable-email-delivery-to-microsoft-365).
    - [Add a CNAME record so email accounts are automatically set up in Outlook and other email clients](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/create-dns-records-at-namecheap?view=o365-worldwide&&tabs=email#add-a-cname-record-so-email-accounts-are-automatically-set-up-in-outlook-and-other-email-clients).
    - [Add an SPF TXT record to help prevent email spam](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/create-dns-records-at-namecheap?view=o365-worldwide&&tabs=email#add-an-spf-txt-record-to-help-prevent-email-spam).
@@ -69,13 +69,13 @@ To verify the record in the Microsoft 365 admin center, follow these steps:
 
 ## Non-routable email address used as a UPN in your on-premises Active Directory
 
-If you're planning to synchronize your on-premises Active Directory with Microsoft, make sure that the Active Directory user principal name \(UPN\) suffix is a valid domain suffix. Domain suffixes such as **@contoso.local** aren't supported. If you need to change your UPN suffix, see [How to prepare a non-routable domain for directory synchronization](https://learn.microsoft.com/en-us/microsoft-365/enterprise/prepare-a-non-routable-domain-for-directory-synchronization?view=o365-worldwide).
+If you're planning to synchronize your on-premises Active Directory with Microsoft, make sure that the Active Directory user principal name \(UPN\) suffix is a valid domain suffix. Domain suffixes such as **@contoso.local** aren't supported. If you need to change your UPN suffix, see [How to prepare a non-routable domain for directory synchronization](https://learn.microsoft.com/en-us/microsoft-365/admin/identity/prepare-a-non-routable-domain-for-directory-synchronization?view=o365-worldwide).
 
 ## Add MX record
 
 To add an MX record so email for your domain comes to Microsoft, follow these steps:
 
-1. Get the **MX** value specific for your domain from the [Microsoft 365 admin center](https://go.microsoft.com/fwlink/p/?linkid=2024339). For help on finding the value of your MX record in the Microsoft 365 admin center, see [Gather the information you need to create DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/information-for-dns-records?view=o365-worldwide#step-2-find-the-mx-record-value-for-email-and-more).
+1. Get the **MX** value specific for your domain from the [Microsoft 365 admin center](https://go.microsoft.com/fwlink/p/?linkid=2024339). For help on finding the value of your MX record in the Microsoft 365 admin center, see [Gather the information you need to create DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/information-for-dns-records?view=o365-worldwide#step-2-find-the-mx-record-value-for-email-and-more).
 
    The MX record looks like the following example:
 
@@ -166,7 +166,7 @@ To add the two SRV records that are required for Teams, follow these steps:
 
 ## Support
 
-If you don't find what you're looking for, check the [**Domains FAQ**](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/domains-faq?view=o365-worldwide).
+If you don't find what you're looking for, check the [**Domains FAQ**](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/domains-faq?view=o365-worldwide).
 
 Tip
 
@@ -181,6 +181,6 @@ To learn about your options for contacting support, see [Get support for Microso
 
 ## Related content
 
-- [Transfer a domain from Microsoft 365 to another host](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/transfer-a-domain-from-microsoft-to-another-host?view=o365-worldwide).
-- [Pilot Microsoft 365 from my custom domain](https://learn.microsoft.com/en-us/microsoft-365/admin/misc/pilot-microsoft-365-from-my-custom-domain?view=o365-worldwide).
-- [Domains FAQ](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/domains-faq?view=o365-worldwide).
+- [Transfer a domain from Microsoft 365 to another host](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/transfer-a-domain-from-microsoft-to-another-host?view=o365-worldwide).
+- [Pilot Microsoft 365 from my custom domain](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/pilot-microsoft-365-from-my-custom-domain?view=o365-worldwide).
+- [Domains FAQ](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/domains-faq?view=o365-worldwide).

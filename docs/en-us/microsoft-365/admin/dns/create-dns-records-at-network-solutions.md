@@ -3,7 +3,7 @@
 
 # Connect your DNS records at Network Solutions to Microsoft 365
 
-**[Check the Domains FAQ](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/domains-faq?view=o365-worldwide)** if you don't find what you're looking for.
+**[Check the Domains FAQ](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/domains-faq?view=o365-worldwide)** if you don't find what you're looking for.
 
 If Network Solutions is your DNS hosting provider, follow the steps in this article to verify your domain and set up DNS records for email, Microsoft Teams Online, and so on.
 
@@ -11,7 +11,7 @@ After you add these records at Network Solutions, your domain will be set up to 
 
 Note
 
-When creating or updating DNS records, it typically takes about 15 minutes for DNS changes to take effect. However, it can occasionally take longer for a DNS record change to update across the Internet's DNS system. If you're having trouble with mail flow or other issues after adding DNS records, see [Find and fix issues after adding your domain or DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/find-and-fix-issues?view=o365-worldwide).
+When creating or updating DNS records, it typically takes about 15 minutes for DNS changes to take effect. However, it can occasionally take longer for a DNS record change to update across the Internet's DNS system. If you're having trouble with mail flow or other issues after adding DNS records, see [Find and fix issues after adding your domain or DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/find-and-fix-issues?view=o365-worldwide).
 
 Tip
 
@@ -37,23 +37,23 @@ This record is used only to verify that you own your domain; it doesn't affect a
 3. Select the check box next to the domain that you want to modify.
 4. Under **Actions**, select the three dots, and then select **Manage** from the drop-down list.
 
-   ![Select Manage from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-networksolutions/networksolutions-domains-1.png?view=o365-worldwide)
+   ![Select Manage from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-network-solutions/networksolutions-domains-1.png?view=o365-worldwide)
 5. Scroll down to select **Advanced Tools**, and next to **Advanced DNS Records**, select **MANAGE**.
 
-   ![Next to Advanced DNS records, select MANAGE.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-networksolutions/networksolutions-domains-2.png?view=o365-worldwide)
+   ![Next to Advanced DNS records, select MANAGE.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-network-solutions/networksolutions-domains-2.png?view=o365-worldwide)
 
    You might have to select **Continue** to get to the Manage Advanced DNS Records page.
 6. On the Manage Advanced DNS Records page, select **+ADD RECORD**.
 
-   ![Select +ADD RECORD.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-networksolutions/networksolutions-domains-add-record.png?view=o365-worldwide)
+   ![Select +ADD RECORD.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-network-solutions/networksolutions-domains-add-record.png?view=o365-worldwide)
 7. Under **Type**, select **TXT** from the drop-down list.
 8. In the boxes for the new record, type or copy and paste the values in the following table.
    | Refers to | TXT Value | TTL |
    | --- | --- | --- |
-   | @  <br>\(The system will change this value to **@ \(None\)** when you save the record.\) | MS=ms *XXXXXXXX*  <br>**Note:** This is an example. Use your specific **Destination or Points to Address** value here, from the table. [How do I find this?](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/information-for-dns-records?view=o365-worldwide) | 3600 |
+   | @  <br>\(The system will change this value to **@ \(None\)** when you save the record.\) | MS=ms *XXXXXXXX*  <br>**Note:** This is an example. Use your specific **Destination or Points to Address** value here, from the table. [How do I find this?](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/information-for-dns-records?view=o365-worldwide) | 3600 |
 9. Select **ADD**.
 
-   ![Screenshot of where you select Add to add a domain verification TXT record.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-networksolutions/networksolutions-domains-add.png?view=o365-worldwide)
+   ![Screenshot of where you select Add to add a domain verification TXT record.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-network-solutions/networksolutions-domains-add.png?view=o365-worldwide)
 
    Note
 
@@ -68,13 +68,13 @@ To verify the record in Microsoft 365:
 1. In the admin center, go to the **Settings** > [**Domains**](https://go.microsoft.com/fwlink/p/?linkid=834818).
 2. On the Domains page, select the domain that you're verifying, and select **Start setup**.
 
-   ![Select Start setup.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-ionos/ionos-domainconnects-2.png?view=o365-worldwide)
+   ![Select Start setup.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-network-solutions/ionos-domainconnects-2.png?view=o365-worldwide)
 3. Select **Continue**.
 4. On the **Verify domain** page, select **Verify**.
 
 Note
 
-When creating or updating DNS records, it typically takes about 15 minutes for DNS changes to take effect. However, it can occasionally take longer for a DNS record change to update across the Internet's DNS system. If you're having trouble with mail flow or other issues after adding DNS records, see [Find and fix issues after adding your domain or DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/find-and-fix-issues?view=o365-worldwide).
+When creating or updating DNS records, it typically takes about 15 minutes for DNS changes to take effect. However, it can occasionally take longer for a DNS record change to update across the Internet's DNS system. If you're having trouble with mail flow or other issues after adding DNS records, see [Find and fix issues after adding your domain or DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/find-and-fix-issues?view=o365-worldwide).
 
 ## Add an MX record so email for your domain will come to Microsoft
 
@@ -83,30 +83,30 @@ When creating or updating DNS records, it typically takes about 15 minutes for D
 3. Select the check box next to the domain that you want to modify.
 4. Under **Actions**, select the three dots, and then select **Manage** in the drop-down list.
 
-   ![Select Manage from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-networksolutions/networksolutions-domains-1.png?view=o365-worldwide)
+   ![Select Manage from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-network-solutions/networksolutions-domains-1.png?view=o365-worldwide)
 5. Scroll down to select **Advanced Tools**, and next to **Advanced DNS Records**, select **MANAGE**.
 
-   ![Next to Advanced DNS records, select MANAGE.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-networksolutions/networksolutions-domains-2.png?view=o365-worldwide)
+   ![Next to Advanced DNS records, select MANAGE.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-network-solutions/networksolutions-domains-2.png?view=o365-worldwide)
 
    You might have to select **Continue** to get to the Manage Advanced DNS Records page.
 6. On the Manage Advanced DNS Records page, select **+ADD RECORD**.
 
-   ![Select +ADD RECORD.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-networksolutions/networksolutions-domains-add-record.png?view=o365-worldwide)
+   ![Select +ADD RECORD.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-network-solutions/networksolutions-domains-add-record.png?view=o365-worldwide)
 7. Under **Type**, select **MX** from the drop-down list.
 8. In the boxes for the new record, type or copy and paste the values from the following table.
    | Refers to | Mail server | Priority | TTL |
    | --- | --- | --- | --- |
-   | @ | *<domain-key>*.mail.protection.outlook.com  <br>**This value CANNOT end with a period \(.\)**  <br>**Note:** Get your *<domain-key>* from your Microsoft account. [How do I find this?](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/information-for-dns-records?view=o365-worldwide) | 0  <br>For more information about priority, see [What is MX priority?](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/domains-faq?view=o365-worldwide) | 1 Hour |
+   | @ | *<domain-key>*.mail.protection.outlook.com  <br>**This value CANNOT end with a period \(.\)**  <br>**Note:** Get your *<domain-key>* from your Microsoft account. [How do I find this?](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/information-for-dns-records?view=o365-worldwide) | 0  <br>For more information about priority, see [What is MX priority?](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/domains-faq?view=o365-worldwide) | 1 Hour |
 9. Select **ADD**.
 
-   ![Screenshot of where you select Add to add an MX record.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-networksolutions/networksolutions-domains-mx-add.png?view=o365-worldwide)
+   ![Screenshot of where you select Add to add an MX record.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-network-solutions/networksolutions-domains-mx-add.png?view=o365-worldwide)
 
    Note
 
    Select **Classic View** in the upper right to view the TXT record you created.
 10. If there are any other MX records, delete all of them by selecting the edit tool, and then **Delete** for each record.
 
-    ![Select the Edit tool.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-networksolutions/networksolutions-domains-edit.png?view=o365-worldwide)
+    ![Select the Edit tool.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-network-solutions/networksolutions-domains-edit.png?view=o365-worldwide)
 
 ## Add the CNAME record required for Microsoft
 
@@ -115,25 +115,25 @@ When creating or updating DNS records, it typically takes about 15 minutes for D
 3. Select the check box next to the domain that you want to modify.
 4. Under **Actions**, select the three dots, and then select **Manage** in the drop-down list.
 
-   ![Select Manage from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-networksolutions/networksolutions-domains-1.png?view=o365-worldwide)
+   ![Select Manage from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-network-solutions/networksolutions-domains-1.png?view=o365-worldwide)
 5. Select **Advanced Tools**, and next to **Advanced DNS Records**, select **MANAGE**.
 
-   ![Next to Advanced DNS records, select MANAGE.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-networksolutions/networksolutions-domains-2.png?view=o365-worldwide)
+   ![Next to Advanced DNS records, select MANAGE.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-network-solutions/networksolutions-domains-2.png?view=o365-worldwide)
 
    You might have to select **Continue** to get to the Manage Advanced DNS Records page.
 6. On the Manage Advanced DNS Records page, select **+ADD RECORD**.
 
-   ![Select +ADD RECORD.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-networksolutions/networksolutions-domains-add-record.png?view=o365-worldwide)
+   ![Select +ADD RECORD.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-network-solutions/networksolutions-domains-add-record.png?view=o365-worldwide)
 7. Under **Type**, select **CNAME** from the drop-down list.
 
-   ![Select CNAME type from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-networksolutions/networksolutions-domains-cname.png?view=o365-worldwide)
+   ![Select CNAME type from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-network-solutions/networksolutions-domains-cname.png?view=o365-worldwide)
 8. In the boxes for the CNAME record, type or copy and paste the values from the following table.
    | Refers to | Host Name | Alias to | TTL |
    | --- | --- | --- | --- |
    | Other Host | autodiscover | autodiscover.outlook.com **This value CANNOT end with a period \(.\)**  <br>1 Hour |  |
 
 
-   ![Type or copy and paste the CNAME values from the table into the window.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-networksolutions/networksolutions-domains-cname-values.png?view=o365-worldwide)
+   ![Type or copy and paste the CNAME values from the table into the window.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-network-solutions/networksolutions-domains-cname-values.png?view=o365-worldwide)
 
 9. Select **ADD**.
 
@@ -152,25 +152,25 @@ You cannot have more than one TXT record for SPF for a domain. If your domain ha
 3. Select the check box next to the domain that you want to modify.
 4. Under **Actions**, select the three dots, and then select **Manage** in the drop-down list.
 
-   ![Select Manage from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-networksolutions/networksolutions-domains-1.png?view=o365-worldwide)
+   ![Select Manage from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-network-solutions/networksolutions-domains-1.png?view=o365-worldwide)
 5. Select **Advanced Tools**, and next to **Advanced DNS Records**, select **MANAGE**.
 
-   ![Next to Advanced DNS records, select MANAGE.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-networksolutions/networksolutions-domains-2.png?view=o365-worldwide)
+   ![Next to Advanced DNS records, select MANAGE.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-network-solutions/networksolutions-domains-2.png?view=o365-worldwide)
 
    You might have to select **Continue** to get to the Manage Advanced DNS Records page.
 6. On the Manage Advanced DNS Records page, select **+ADD RECORD**.
 
-   ![Select +ADD RECORD.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-networksolutions/networksolutions-domains-add-record.png?view=o365-worldwide)
+   ![Select +ADD RECORD.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-network-solutions/networksolutions-domains-add-record.png?view=o365-worldwide)
 7. Under **Type**, select **TXT** from the drop-down list.
 
-   ![Select TXT from the Type drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-networksolutions/networksolutions-domains-txt.png?view=o365-worldwide)
+   ![Select TXT from the Type drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-network-solutions/networksolutions-domains-txt.png?view=o365-worldwide)
 8. In the boxes for the new record, type or copy and paste the following values.
    | Refers to | TXT Value | TTL |
    | --- | --- | --- |
    | @  <br>\(The system will change this value to **@ \(None\)** when you save the record.\) | v=spf1 include:spf.protection.outlook.com -all  <br>**Note:** We recommend copying and pasting this entry, so that all of the spacing stays correct. | 1 Hour |
 9. Select **ADD**.
 
-   ![Screenshot of where you select Add to add an SPF TXT record.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-networksolutions/networksolutions-domains-add.png?view=o365-worldwide)
+   ![Screenshot of where you select Add to add an SPF TXT record.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-network-solutions/networksolutions-domains-add.png?view=o365-worldwide)
 
    Note
 
@@ -187,18 +187,18 @@ Only select this option if your organization uses Microsoft Teams for online com
 3. Select the check box next to the domain that you want to modify.
 4. Under **Actions**, select the three dots, and then select **Manage** in the drop-down list.
 
-   ![Select Manage from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-networksolutions/networksolutions-domains-1.png?view=o365-worldwide)
+   ![Select Manage from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-network-solutions/networksolutions-domains-1.png?view=o365-worldwide)
 5. Select **Advanced Tools**, and next to **Advanced DNS Records**, select **MANAGE**.
 
-   ![Next to Advanced DNS records, select MANAGE.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-networksolutions/networksolutions-domains-2.png?view=o365-worldwide)
+   ![Next to Advanced DNS records, select MANAGE.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-network-solutions/networksolutions-domains-2.png?view=o365-worldwide)
 
    You might have to select **Continue** to get to the Manage Advanced DNS Records page.
 6. On the Manage Advanced DNS Records page, select **+ADD RECORD**.
 
-   ![Select +ADD RECORD.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-networksolutions/networksolutions-domains-add-record.png?view=o365-worldwide)
+   ![Select +ADD RECORD.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-network-solutions/networksolutions-domains-add-record.png?view=o365-worldwide)
 7. Under **Type**, select **SRV** from the drop-down list.
 
-   ![Select SRV from the Type drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-networksolutions/networksolutions-domains-srv.png?view=o365-worldwide)
+   ![Select SRV from the Type drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-network-solutions/networksolutions-domains-srv.png?view=o365-worldwide)
 8. In the boxes for the two new records, type or copy and paste the values from the following table.
 
    \(Choose the **Service** and **Protocol** values from the drop-down lists.\)
@@ -210,7 +210,7 @@ Only select this option if your organization uses Microsoft Teams for online com
 
 9. Select **ADD**.
 
-   ![Screenshot of where you select Add to add an SRV record.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-networksolutions/networksolutions-domains-srv-add.png?view=o365-worldwide)
+   ![Screenshot of where you select Add to add an SRV record.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-network-solutions/networksolutions-domains-srv-add.png?view=o365-worldwide)
 
    Note
 
@@ -219,7 +219,7 @@ Only select this option if your organization uses Microsoft Teams for online com
 
 Note
 
-When creating or updating DNS records, it typically takes about 15 minutes for DNS changes to take effect. However, it can occasionally take longer for a DNS record change to update across the Internet's DNS system. If you're having trouble with mail flow or other issues after adding DNS records, see [Find and fix issues after adding your domain or DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/find-and-fix-issues?view=o365-worldwide).
+When creating or updating DNS records, it typically takes about 15 minutes for DNS changes to take effect. However, it can occasionally take longer for a DNS record change to update across the Internet's DNS system. If you're having trouble with mail flow or other issues after adding DNS records, see [Find and fix issues after adding your domain or DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/find-and-fix-issues?view=o365-worldwide).
 
 ### Add the two required CNAME records for Microsoft Teams
 
@@ -228,18 +228,18 @@ When creating or updating DNS records, it typically takes about 15 minutes for D
 3. Select the check box next to the domain that you want to modify.
 4. Under **Actions**, select the three dots, and then select **Manage** in the drop-down list.
 
-   ![Select Manage from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-networksolutions/networksolutions-domains-1.png?view=o365-worldwide)
+   ![Select Manage from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-network-solutions/networksolutions-domains-1.png?view=o365-worldwide)
 5. Select **Advanced Tools**, and next to **Advanced DNS Records**, select **MANAGE**.
 
-   ![Next to Advanced DNS records, select MANAGE.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-networksolutions/networksolutions-domains-2.png?view=o365-worldwide)
+   ![Next to Advanced DNS records, select MANAGE.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-network-solutions/networksolutions-domains-2.png?view=o365-worldwide)
 
    You might have to select **Continue** to get to the Manage Advanced DNS Records page.
 6. On the Manage Advanced DNS Records page, select **+ ADD RECORD**.
 
-   ![Select +ADD RECORD.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-networksolutions/networksolutions-domains-add-record.png?view=o365-worldwide)
+   ![Select +ADD RECORD.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-network-solutions/networksolutions-domains-add-record.png?view=o365-worldwide)
 7. Under **Type**, select **CNAME** from the drop-down list.
 
-   ![Select CNAME type from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-networksolutions/networksolutions-domains-cname.png?view=o365-worldwide)
+   ![Select CNAME type from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-network-solutions/networksolutions-domains-cname.png?view=o365-worldwide)
 8. In the boxes for the CNAME record, type or copy and paste the values from the following table.
    | Type | Refers to | Host Name | Alias to | TTL |
    | --- | --- | --- | --- | --- |
@@ -247,7 +247,7 @@ When creating or updating DNS records, it typically takes about 15 minutes for D
    | CNAME | Other Host | lyncdiscover | webdir.online.lync.com  <br>**This value CANNOT end with a period \(.\)** | 1 Hour |
 
 
-   ![Type or copy and paste the CNAME values from the table into the window.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-networksolutions/networksolutions-domains-cname-values.png?view=o365-worldwide)
+   ![Type or copy and paste the CNAME values from the table into the window.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-network-solutions/networksolutions-domains-cname-values.png?view=o365-worldwide)
 
 9. Select **ADD**.
 
@@ -258,7 +258,7 @@ When creating or updating DNS records, it typically takes about 15 minutes for D
 
 Note
 
-When creating or updating DNS records, it typically takes about 15 minutes for DNS changes to take effect. However, it can occasionally take longer for a DNS record change to update across the Internet's DNS system. If you're having trouble with mail flow or other issues after adding DNS records, see [Find and fix issues after adding your domain or DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/find-and-fix-issues?view=o365-worldwide).
+When creating or updating DNS records, it typically takes about 15 minutes for DNS changes to take effect. However, it can occasionally take longer for a DNS record change to update across the Internet's DNS system. If you're having trouble with mail flow or other issues after adding DNS records, see [Find and fix issues after adding your domain or DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/find-and-fix-issues?view=o365-worldwide).
 
 ## Advanced option: Intune and Mobile Device Management for Microsoft 365
 
@@ -271,18 +271,18 @@ This service helps you secure and remotely manage mobile devices that connect to
 3. Select the check box next to the domain that you want to modify.
 4. Under **Actions**, select the three dots, and then select **Manage** in the drop-down list.
 
-   ![Select Manage from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-networksolutions/networksolutions-domains-1.png?view=o365-worldwide)
+   ![Select Manage from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-network-solutions/networksolutions-domains-1.png?view=o365-worldwide)
 5. Select **Advanced Tools**, and next to **Advanced DNS Records**, select **MANAGE**.
 
-   ![Next to Advanced DNS records, select MANAGE.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-networksolutions/networksolutions-domains-2.png?view=o365-worldwide)
+   ![Next to Advanced DNS records, select MANAGE.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-network-solutions/networksolutions-domains-2.png?view=o365-worldwide)
 
    You might have to select **Continue** to get to the Manage Advanced DNS Records page.
 6. On the Manage Advanced DNS Records page, select **+ADD RECORD**.
 
-   ![Select +ADD RECORD.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-networksolutions/networksolutions-domains-add-record.png?view=o365-worldwide)
+   ![Select +ADD RECORD.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-network-solutions/networksolutions-domains-add-record.png?view=o365-worldwide)
 7. Under **Type**, select **CNAME** from the drop-down list.
 
-   ![Select CNAME type from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-networksolutions/networksolutions-domains-cname.png?view=o365-worldwide)
+   ![Select CNAME type from the drop-down list.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-network-solutions/networksolutions-domains-cname.png?view=o365-worldwide)
 8. In the boxes for the CNAME record, type or copy and paste the values from the following table.
    | Type | Refers to | Host Name | Alias to | TTL |
    | --- | --- | --- | --- | --- |
@@ -290,7 +290,7 @@ This service helps you secure and remotely manage mobile devices that connect to
    | CNAME | Other Host | enterpriseenrollment | enterpriseenrollment-s.manage.microsoft.com  <br>**This value CANNOT end with a period \(.\)** | 1 Hour |
 
 
-   ![Type or copy and paste the CNAME values from the table into the window.](https://learn.microsoft.com/en-us/microsoft-365/media/dns-networksolutions/networksolutions-domains-cname-values.png?view=o365-worldwide)
+   ![Type or copy and paste the CNAME values from the table into the window.](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/media/create-dns-records-at-network-solutions/networksolutions-domains-cname-values.png?view=o365-worldwide)
 
 9. Select **ADD**.
 
@@ -301,4 +301,4 @@ This service helps you secure and remotely manage mobile devices that connect to
 
 Note
 
-When creating or updating DNS records, it typically takes about 15 minutes for DNS changes to take effect. However, it can occasionally take longer for a DNS record change to update across the Internet's DNS system. If you're having trouble with mail flow or other issues after adding DNS records, see [Find and fix issues after adding your domain or DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/find-and-fix-issues?view=o365-worldwide).
+When creating or updating DNS records, it typically takes about 15 minutes for DNS changes to take effect. However, it can occasionally take longer for a DNS record change to update across the Internet's DNS system. If you're having trouble with mail flow or other issues after adding DNS records, see [Find and fix issues after adding your domain or DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/dns/find-and-fix-issues?view=o365-worldwide).

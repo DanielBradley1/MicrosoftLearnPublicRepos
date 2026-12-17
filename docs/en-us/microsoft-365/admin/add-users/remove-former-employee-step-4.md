@@ -17,7 +17,7 @@ When you convert a user's mailbox to a shared mailbox, all of the existing email
 - If you convert the mailbox to a shared mailbox, all the old email is available, too. This configuration can take up a lot of space.
 - If you set up email forwarding, only *new* emails sent to the former employee's email address are sent to the current employee.
 
-Follow these steps to [convert the user's mailbox to a shared mailbox](https://learn.microsoft.com/en-us/microsoft-365/admin/email/convert-user-mailbox-to-shared-mailbox?view=o365-worldwide).
+Follow these steps to [convert the user's mailbox to a shared mailbox](https://learn.microsoft.com/en-us/microsoft-365/admin/email/convert-user-mailbox-to-shared-mailbox).
 
 ## Forward a former employee's email to another employee
 

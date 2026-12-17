@@ -155,7 +155,7 @@ The following cmdlets can be used with Microsoft 365 Groups.
 
 Tip
 
-User photos for Microsoft 365 Groups are stored in Microsoft Entra ID. To manage user photos for Microsoft 365 Groups, see [Manage user photos in Microsoft Graph PowerShell](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/change-user-profile-photos?view=o365-worldwide#manage-user-photos-in-microsoft-graph-powershell).
+User photos for Microsoft 365 Groups are stored in Microsoft Entra ID. To manage user photos for Microsoft 365 Groups, see [Manage user photos in Microsoft Graph PowerShell](https://learn.microsoft.com/en-us/microsoft-365/identity/change-user-profile-photos#manage-user-photos-in-microsoft-graph-powershell).
 
 | Cmdlet name | Description |
 | --- | --- |

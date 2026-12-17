@@ -155,7 +155,7 @@ Note
 License assignment permissions are separate from VL permissions and are managed on different pages in the admin center.
 
 - VL users can view VL orders or license reservations in the **Billing** > **Your products** > **Volume licensing** area.
-- Licenses are assigned to individual users by Global Administrators or Billing Administrators on the **Billing** > [Licenses](https://go.microsoft.com/fwlink/p/?linkid=842264) page. For more information, see [Assign or unassign licenses for users in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users?view=o365-worldwide).
+- Licenses are assigned to individual users by Global Administrators or Billing Administrators on the **Billing** > [Licenses](https://go.microsoft.com/fwlink/p/?linkid=842264) page. For more information, see [Assign or unassign licenses for users in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users).
 
 ### Subscription licenses aren't available to Global Administrators to assign
 
@@ -196,7 +196,7 @@ The renewal process can cause temporary discrepancies between the number of lice
 
 When online subscriptions ordered under one License ID are renewed on another License ID, subscriptions ordered on the original License ID display with a status of **In Grace**, while the subscriptions ordered under the new License ID display with a status of **Active**. Only licenses with the **Active** status are relevant to your licensed quantity.
 
-After a certain period, subscriptions with the **In Grace** status are automatically removed from the account and the data is deleted. For detailed information about status durations, see [Lifecycle status durations for Enterprise, Volume Licensing and Open Value customers](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/what-if-my-subscription-expires?view=o365-worldwide#lifecycle-status-durations-for-enterprise-volume-licensing-and-open-value-customers).
+After a certain period, subscriptions with the **In Grace** status are automatically removed from the account and the data is deleted. For detailed information about status durations, see [Lifecycle status durations for Enterprise, Volume Licensing and Open Value customers](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/what-if-my-subscription-expires?view=o365-worldwide#lifecycle-status-durations-for-enterprise-volume-licensing-and-open-value-customers).
 
 ## Map License IDs to tenants
 
@@ -233,4 +233,4 @@ Submit a case in the admin center > [Help & Support](https://go.microsoft.com/fw
 
 For activation of Azure purchased in Enterprise volume licensing, see [EA Billing administration on the Azure portal - Microsoft Cost Management \| Microsoft Learn](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/direct-ea-administration).
 
-For more information about assigning licenses to end users, see [Microsoft 365 admin center - Overview - Microsoft 365 admin \| Microsoft Learn](https://learn.microsoft.com/en-us/microsoft-365/admin/admin-overview/admin-center-overview).
+For more information about assigning licenses to end users, see [Microsoft 365 admin center - Overview - Microsoft 365 admin \| Microsoft Learn](https://learn.microsoft.com/en-us/microsoft-365/commerce/admin-center/admin-center-overview?view=o365-worldwide).

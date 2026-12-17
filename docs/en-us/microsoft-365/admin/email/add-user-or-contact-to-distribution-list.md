@@ -3,7 +3,7 @@
 
 # Add users or contacts to Microsoft 365 distribution list groups
 
-As an admin, you can add users or contacts to a Microsoft 365 distribution list group so they receive group email. Use these steps to quickly manage members in the admin center. See [Create distribution list groups in Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/create-distribution-lists?view=o365-worldwide).
+As an admin, you can add users or contacts to a Microsoft 365 distribution list group so they receive group email. Use these steps to quickly manage members in the admin center. See [Create distribution list groups in Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/identity/create-distribution-lists).
 
 ## Watch: Add users or contacts to a distribution list group
 

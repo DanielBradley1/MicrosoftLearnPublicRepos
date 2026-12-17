@@ -55,7 +55,7 @@ Certain common performance issues are created when Microsoft 365 traffic is subj
 
 Shortening the network path to Microsoft 365 entry points by allowing client traffic to egress as close as possible to their geographic location can improve connectivity performance and the end user experience in Microsoft 365. It can also help to reduce the impact of future changes to the network architecture on Microsoft 365 performance and reliability. The optimum connectivity model is to always provide network egress at the user's location, regardless of whether this is on the corporate network or remote locations such as home, hotels, coffee shops, and airports. Generic Internet traffic and WAN based corporate network traffic would be separately routed and not use the local direct egress model. This local direct egress model is represented in the diagram below.
 
-![Screenshot that shows Local egress network architecture.](https://learn.microsoft.com/en-us/microsoft-365/media/6bc636b0-1234-4ceb-a45a-aadd1044b39c.png?view=o365-worldwide)
+![Screenshot that shows Local egress network architecture.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/microsoft-365-networking-overview/6bc636b0-1234-4ceb-a45a-aadd1044b39c.png?view=o365-worldwide)
 
 The local egress architecture has the following benefits for Microsoft 365 network traffic over the traditional model:
 
@@ -81,8 +81,8 @@ Optimizing Microsoft 365 network performance really comes down to removing unnec
 - [Office 365 IP Address and URL Web service](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-ip-web-service?view=o365-worldwide)
 - [Assessing Microsoft 365 network connectivity](https://learn.microsoft.com/en-us/microsoft-365/enterprise/assessing-network-connectivity?view=o365-worldwide)
 - [Network planning and performance tuning for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/enterprise/network-planning-and-performance?view=o365-worldwide)
-- [Office 365 performance tuning using baselines and performance history](https://learn.microsoft.com/en-us/microsoft-365/enterprise/performance-tuning-using-baselines-and-history?view=o365-worldwide)
-- [Performance troubleshooting plan for Office 365](https://learn.microsoft.com/en-us/microsoft-365/enterprise/performance-troubleshooting-plan?view=o365-worldwide)
+- [Office 365 performance tuning using baselines and performance history](https://learn.microsoft.com/en-us/microsoft-365/enterprise/performance-tuning-using-baselines-and-history)
+- [Performance troubleshooting plan for Office 365](https://learn.microsoft.com/en-us/microsoft-365/enterprise/performance-troubleshooting-plan)
 - [Content Delivery Networks](https://learn.microsoft.com/en-us/microsoft-365/enterprise/content-delivery-networks?view=o365-worldwide)
 - [Microsoft 365 connectivity test](https://aka.ms/netonboard)
 - [How Microsoft builds its fast and reliable global network](https://azure.microsoft.com/blog/how-microsoft-builds-its-fast-and-reliable-global-network/)

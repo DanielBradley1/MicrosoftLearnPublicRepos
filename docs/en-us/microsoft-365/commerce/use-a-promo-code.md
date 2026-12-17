@@ -7,7 +7,7 @@ When you buy a Microsoft 365 for business subscription, you can use a promotiona
 
 ## Before you begin
 
-You must be at least a Billing Administrator to do the task described in this article. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles).
+You must be at least a Billing Administrator to do the task described in this article. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles?view=o365-worldwide).
 
 ## Apply a promo code to a new subscription
 
@@ -26,7 +26,7 @@ You must be at least a Billing Administrator to do the task described in this ar
 5. Select **Apply promo code**. You should see a confirmation that the promo code was successfully applied. If you see a different message, see [Troubleshooting promo codes](#troubleshooting-promo-codes).
 6. Continue checking out. The order confirmation page displays your discount code included with the order amount.
 
-At any time after you complete your purchase, the discount created by your promo code appears on your invoice. To learn more, see [View your invoice in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/view-your-bill-or-invoice?view=o365-worldwide).
+At any time after you complete your purchase, the discount created by your promo code appears on your invoice. To learn more, see [View your invoice in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/view-your-bill-or-invoice?view=o365-worldwide).
 
 **If you have an MCA billing account type:**
 

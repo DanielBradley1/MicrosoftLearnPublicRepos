@@ -15,11 +15,11 @@ The Office 365 CDN is only available to tenants in the production \(worldwide\) 
 
 You can use the **Page Diagnostics for SharePoint tool** browser extension to easily list assets in your SharePoint in Microsoft 365 pages that can be added to a CDN origin.
 
-The **Page Diagnostics for SharePoint tool** is a browser extension for the new Microsoft Edge \([https://www.microsoft.com/edge](https://www.microsoft.com/edge)\) and Chrome browsers that analyzes both SharePoint in Microsoft 365 modern portal and classic publishing site pages. The tool provides a report for each analyzed page showing how the page performs against a defined set of performance criteria. To install and learn about the Page Diagnostics for SharePoint tool, visit [Use the Page Diagnostics tool for SharePoint](https://learn.microsoft.com/en-us/microsoft-365/enterprise/page-diagnostics-for-spo?view=o365-worldwide).
+The **Page Diagnostics for SharePoint tool** is a browser extension for the new Microsoft Edge \([https://www.microsoft.com/edge](https://www.microsoft.com/edge)\) and Chrome browsers that analyzes both SharePoint in Microsoft 365 modern portal and classic publishing site pages. The tool provides a report for each analyzed page showing how the page performs against a defined set of performance criteria. To install and learn about the Page Diagnostics for SharePoint tool, visit [Use the Page Diagnostics tool for SharePoint](https://learn.microsoft.com/en-us/microsoft-365/enterprise/page-diagnostics-for-spo).
 
 When you run the Page Diagnostics for SharePoint tool on a SharePoint in Microsoft 365 page, you can select the **Diagnostic Tests** tab to see a list of assets not being hosted by the CDN. These assets are listed under the heading **Content Delivery Network \(CDN\) check** as shown in the screenshot following.
 
-![Screenshot that shows the page diagnostics for SharePoint.](https://learn.microsoft.com/en-us/microsoft-365/media/page-diagnostics-for-spo/pagediag-results-general.png?view=o365-worldwide)
+![Screenshot that shows the page diagnostics for SharePoint.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/office-365-cdn-quickstart/pagediag-results-general.png?view=o365-worldwide)
 
 Note
 
@@ -55,7 +55,7 @@ Set-SPOTenantCdnEnabled -CdnType Public -Enable $true
 
 ## Related content
 
-- [Use the Page Diagnostics tool for SharePoint](https://learn.microsoft.com/en-us/microsoft-365/enterprise/page-diagnostics-for-spo?view=o365-worldwide)
+- [Use the Page Diagnostics tool for SharePoint](https://learn.microsoft.com/en-us/microsoft-365/enterprise/page-diagnostics-for-spo)
 - [Use the Office 365 Content Delivery Network \(CDN\) with SharePoint](https://learn.microsoft.com/en-us/microsoft-365/enterprise/use-microsoft-365-cdn-with-spo?view=o365-worldwide)
 - [Content Delivery Networks](https://learn.microsoft.com/en-us/microsoft-365/enterprise/content-delivery-networks?view=o365-worldwide)
 - [Network planning and performance tuning for Office 365](https://learn.microsoft.com/en-us/microsoft-365/enterprise/network-planning-and-performance?view=o365-worldwide)

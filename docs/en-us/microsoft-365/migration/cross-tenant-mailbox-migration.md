@@ -126,7 +126,7 @@ Now that the migration application and secret is successfully created, the next 
 
    Note
 
-   You need the application ID of the mailbox migration app you just created and the password \(secret\) you configured in [Prepare the target \(destination\) tenant by creating the migration application and secret](#prepare-the-target-destination-tenant-by-creating-the-migration-application-and-secret). Depending on the Microsoft 365 cloud instance you use, your endpoint may be different. See the [Microsoft 365 endpoints](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-endpoints?view=o365-worldwide) page; select the correct instance for your tenant; then review the Exchange Online *Optimize/Required* address, and replace as appropriate.
+   You need the application ID of the mailbox migration app you just created and the password \(secret\) you configured in [Prepare the target \(destination\) tenant by creating the migration application and secret](#prepare-the-target-destination-tenant-by-creating-the-migration-application-and-secret). Depending on the Microsoft 365 cloud instance you use, your endpoint may be different. See the [Microsoft 365 endpoints](https://learn.microsoft.com/en-us/microsoft-365/networking/microsoft-365-endpoints) page; select the correct instance for your tenant; then review the Exchange Online *Optimize/Required* address, and replace as appropriate.
 
    Your trusted partner \(source tenant administrator\) should accept the application using the URL mentioned in the previous section before you proceed with the next steps. Otherwise, the last command in the following commands fails with an authentication error and you aren't able to complete the migration endpoint creation.
 
@@ -1011,6 +1011,6 @@ Here's the full set of current service plans that include Exchange Online:
 
 ## See also
 
-- [Manage Microsoft 365 with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/manage-microsoft-365-with-microsoft-365-powershell?view=o365-worldwide)
+- [Manage Microsoft 365 with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/identity/manage-microsoft-365-with-microsoft-365-powershell)
 - [Get started with the Microsoft Graph PowerShell SDK](https://learn.microsoft.com/en-us/powershell/microsoftgraph/get-started)
 - [Troubleshooting Cross-Tenant Mailbox Migrations](https://techcommunity.microsoft.com/t5/exchange-team-blog/troubleshooting-cross-tenant-mailbox-migrations/ba-p/4178404)

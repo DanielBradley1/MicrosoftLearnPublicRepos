@@ -15,7 +15,7 @@ This article is for Microsoft 365 administrators who have business subscriptions
 
 ## Before you begin
 
-Managing email aliases for a user requires an Exchange-based administrative role, such as Exchange Administrator. For more info, see [About admin roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide).
+Managing email aliases for a user requires an Exchange-based administrative role, such as Exchange Administrator. For more info, see [About admin roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles).
 
 ## Add email aliases to a user
 
@@ -26,7 +26,7 @@ Managing email aliases for a user requires an Exchange-based administrative role
 
    Tip
 
-   The email alias must end with a domain from the drop-down list. To add another domain name to the list, see [Add a domain to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/add-domain?view=o365-worldwide).
+   The email alias must end with a domain from the drop-down list. To add another domain name to the list, see [Add a domain to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/domains/add-domain).
 5. When you're done, choose **Save changes**. It can take up 24 hours for the new aliases to update.
 6. The user will now have a primary address and an alias. For example, all mail sent to jenna@contoso.com, and her alias, jen@contoso.com, will go to Jenna's inbox. **When the user replies, the *From* address will depend on her Outlook client. Outlook on the web will use the alias at which the email was received. Outlook desktop will use her primary email alias.**
 
@@ -52,6 +52,6 @@ If you purchased your subscription from GoDaddy or another Partner, to set the n
 
 [Send email from a different address](https://support.microsoft.com/office/ccba89cb-141c-4a36-8c56-6d16a8556d2e) \(article\)
 
-[Change a user name and email address](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/change-a-user-name-and-email-address?view=o365-worldwide) \(article\)
+[Change a user name and email address](https://learn.microsoft.com/en-us/microsoft-365/identity/change-a-user-name-and-email-address) \(article\)
 
 [Configure email forwarding in Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/email/configure-email-forwarding?view=o365-worldwide) \(article\)

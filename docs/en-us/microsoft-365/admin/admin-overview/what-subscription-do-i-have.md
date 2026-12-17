@@ -11,7 +11,7 @@ Not sure what Microsoft business subscriptions your organization has? If you're 
 
 ## Before you begin
 
-You must be a global or billing admin to view the subscriptions for your organization. For more information, see [About admin roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide).
+You must be a global or billing admin to view the subscriptions for your organization. For more information, see [About admin roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles).
 
 ## Find out what subscriptions you have
 
@@ -27,5 +27,4 @@ You must be a global or billing admin to view the subscriptions for your organiz
 
 ## Related content
 
-[Business subscriptions and billing documentation](https://learn.microsoft.com/en-us/microsoft-365/commerce/?view=o365-worldwide)  
-[View your invoice in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/view-your-bill-or-invoice?view=o365-worldwide)
+[View your invoice in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/view-your-bill-or-invoice)

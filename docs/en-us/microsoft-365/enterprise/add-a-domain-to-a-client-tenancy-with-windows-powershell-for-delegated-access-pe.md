@@ -11,7 +11,7 @@ Delegated Access Permission \(DAP\) partners are Syndication and Cloud Solution 
 
 ## What do you need to know before you begin?
 
-The procedures in this article require you to connect to [Connect to Microsoft 365 with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/connect-to-microsoft-365-powershell?view=o365-worldwide).
+The procedures in this article require you to connect to [Connect to Microsoft 365 with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/powershell/connect-to-microsoft-365-powershell?view=o365-worldwide).
 
 You also need your partner tenant administrator credentials.
 
@@ -19,8 +19,8 @@ You also need the following information:
 
 - You need the fully qualified domain name \(FQDN\) that your customer wants.
 - You need the customer's **TenantId**.
-- The FQDN must be registered with an Internet domain name service \(DNS\) registrar, such as GoDaddy. For more information on how to publicly register a domain name, see [How to buy a domain name](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/buy-a-domain-name?view=o365-worldwide).
-- You need to know how to add a TXT record to the registered DNS zone for your DNS registrar. For more information on how to add a TXT record, see [Add DNS records to connect your domain](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/create-dns-records-at-any-dns-hosting-provider?view=o365-worldwide). If those procedures don't work for you, you'll need to find the procedures for your DNS registrar.
+- The FQDN must be registered with an Internet domain name service \(DNS\) registrar, such as GoDaddy. For more information on how to publicly register a domain name, see [How to buy a domain name](https://learn.microsoft.com/en-us/microsoft-365/domains/buy-a-domain-name?view=o365-worldwide).
+- You need to know how to add a TXT record to the registered DNS zone for your DNS registrar. For more information on how to add a TXT record, see [Add DNS records to connect your domain](https://learn.microsoft.com/en-us/microsoft-365/domains/create-dns-records-at-any-dns-hosting-provider?view=o365-worldwide). If those procedures don't work for you, you'll need to find the procedures for your DNS registrar.
 
 ## Create domains
 
@@ -38,7 +38,7 @@ Note
 
 The Azure Active Directory module is being replaced by the Microsoft Graph PowerShell SDK. You can use the Microsoft Graph PowerShell SDK to access all Microsoft Graph APIs. For more information, see [Get started with the Microsoft Graph PowerShell SDK](https://learn.microsoft.com/en-us/powershell/microsoftgraph/get-started).
 
-First, use a **Microsoft Entra DC admin** or **Cloud Application Admin** account to [connect to your Microsoft 365 tenant](https://learn.microsoft.com/en-us/microsoft-365/enterprise/connect-to-microsoft-365-powershell?view=o365-worldwide).
+First, use a **Microsoft Entra DC admin** or **Cloud Application Admin** account to [connect to your Microsoft 365 tenant](https://learn.microsoft.com/en-us/microsoft-365/powershell/connect-to-microsoft-365-powershell?view=o365-worldwide).
 
 Assigning and removing licenses for a user requires the **Domain.ReadWrite.All** permission scope or one of the other permissions listed in the ['Assign license' Graph API reference page](https://learn.microsoft.com/en-us/graph/api/user-assignlicense).
 
@@ -77,7 +77,7 @@ You will need this text to create the TXT record in the publicly registered DNS 
 
 ### Add a TXT record to the publicly registered DNS zone
 
-Before Microsoft 365 will start accepting traffic that is directed to the publicly registered domain name, you must prove that you own and have administrator permissions to the domain. You prove you own the domain by creating a TXT record in the domain. A TXT record doesn't do anything in your domain, and it can be deleted after your ownership of the domain is established. To create the TXT records, follow the procedures at [Add DNS records to connect your domain](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/create-dns-records-at-any-dns-hosting-provider?view=o365-worldwide). If those procedures don't work for you, you need to find the procedures for your DNS registrar.
+Before Microsoft 365 will start accepting traffic that is directed to the publicly registered domain name, you must prove that you own and have administrator permissions to the domain. You prove you own the domain by creating a TXT record in the domain. A TXT record doesn't do anything in your domain, and it can be deleted after your ownership of the domain is established. To create the TXT records, follow the procedures at [Add DNS records to connect your domain](https://learn.microsoft.com/en-us/microsoft-365/domains/create-dns-records-at-any-dns-hosting-provider?view=o365-worldwide). If those procedures don't work for you, you need to find the procedures for your DNS registrar.
 
 Confirm the successful creation of the TXT record via nslookup. Follow this syntax.
 

@@ -9,7 +9,7 @@ The Contoso Corporation is a multinational business with its headquarters in Par
 
 Figure 1 shows the headquarters office in Paris and regional hub and satellite offices on various continents.
 
-![Contoso offices around the world.](https://learn.microsoft.com/en-us/microsoft-365/media/contoso-overview/contoso-overview-fig1.png?view=o365-worldwide)
+![Contoso offices around the world.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/contoso-overview/contoso-overview-fig1.png?view=o365-worldwide)
 
 **Figure 1: Contoso offices around the world**
 

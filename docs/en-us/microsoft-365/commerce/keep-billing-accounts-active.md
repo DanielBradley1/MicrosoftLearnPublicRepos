@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/microsoft-365/commerce/keep-billing-accounts-active?view=o365-worldwide -->
-<!-- Sitemap-Last-Modified: 2026-09-11 -->
+<!-- Sitemap-Last-Modified: 2026-09-15 -->
 
 # Keep your Microsoft business billing account active
 
@@ -38,7 +38,7 @@ If you use your billing account within 30 days of receiving the notification, yo
 
 When your billing account is blocked, you can no longer perform certain actions, like adding new subscriptions and transferring existing subscriptions. To unblock your billing account and return it to its active state, use the following criteria to contact support for help:
 
-- If you bought your subscription directly from Microsoft, [contact Microsoft Support](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support?view=o365-worldwide).
+- If you bought your subscription directly from Microsoft, [contact Microsoft Support](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support).
 - If you're a Partner or Enterprise customer, contact your partner or account manager.
 
 **If you have a billing account with a prepaid subscription set to auto-renew:** After your billing account is blocked, if no action is taken, you receive a notification of tenant deauthorization. This step can be avoided or reversed within the allowed timeframe specified in the notification. Subscription usage isn't affected until a lifecycle management event occurs, like when a payment method expires. At that time, Microsoft might expire and delete subscriptions, and then expire and delete the billing account.
@@ -118,7 +118,7 @@ Billing account owners receive an email notification when the account is locked.
 
 Note
 
-Locking your billing account doesn't cancel your existing subscriptions. They remain active and continue to accrue charges until you cancel them individually. For more information, see [Cancel your subscription in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/cancel-your-subscription?view=o365-worldwide).
+Locking your billing account doesn't cancel your existing subscriptions. They remain active and continue to accrue charges until you cancel them individually. For more information, see [Cancel your subscription in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/cancel-your-subscription?view=o365-worldwide).
 
 ### Re-enable your billing account
 
@@ -163,5 +163,5 @@ After you confirm deletion, you can't access the billing account or any associat
 ## Related content
 
 [Understand your Microsoft business billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide) \(article\)  
-[Manage your Microsoft business billing profiles](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-billing-profiles?view=o365-worldwide) \(article\)  
-[Get support for Microsoft 365 for business](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support?view=o365-worldwide) \(article\)
+[Manage your Microsoft business billing profiles](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-profiles?view=o365-worldwide) \(article\)  
+[Get support for Microsoft 365 for business](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support) \(article\)

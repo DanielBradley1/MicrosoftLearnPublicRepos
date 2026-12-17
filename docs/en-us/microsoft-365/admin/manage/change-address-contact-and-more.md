@@ -5,11 +5,11 @@
 
 As an admin, you can use the Microsoft 365 admin center to make changes to your organization profile, like your billing account information, address, phone number, and technical contact.
 
-To change the address associated with your invoice or subscription, see [Change your billing addresses for Microsoft 365 for business](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/change-your-billing-addresses?view=o365-worldwide).
+To change the address associated with your invoice or subscription, see [Change your billing addresses for Microsoft 365 for business](https://learn.microsoft.com/en-us/microsoft-365/commerce/change-your-billing-addresses).
 
 ## Before you begin
 
-You must be a Billing account owner or Billing account contributor to do the tasks in this article. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide).
+You must be a Billing account owner or Billing account contributor to do the tasks in this article. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles).
 
 ## Edit your organization's information
 
@@ -35,7 +35,7 @@ You can't change the country/region for your organization. The country/region wh
 
 You can choose the Microsoft 365 product-related communications that you want to receive.
 
-For information about how to change your admin cell phone number and email address, see [Update your admin phone number and email address in Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/update-phone-number-and-email-address?view=o365-worldwide).
+For information about how to change your admin cell phone number and email address, see [Update your admin phone number and email address in Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/identity/update-phone-number-and-email-address).
 
 1. In the admin center, select the **Settings** icon in the header.
 2. Select **Update contact preferences**.
@@ -56,7 +56,7 @@ Organization settings only apply to newly created Cloud PCs. When these settings
 
 ## Related content
 
-[Update your Microsoft 365 admin phone number and email address](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/update-phone-number-and-email-address?view=o365-worldwide) \(article\)  
+[Update your Microsoft 365 admin phone number and email address](https://learn.microsoft.com/en-us/microsoft-365/identity/update-phone-number-and-email-address) \(article\)  
 [Send email from a different address in Outlook.com](https://support.microsoft.com/office/ccba89cb-141c-4a36-8c56-6d16a8556d2e) \(article\)  
-[Change a user name and email address](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/change-a-user-name-and-email-address?view=o365-worldwide) \(article\)  
+[Change a user name and email address](https://learn.microsoft.com/en-us/microsoft-365/identity/change-a-user-name-and-email-address) \(article\)  
 [Configure email forwarding in Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/email/configure-email-forwarding?view=o365-worldwide) \(article\)

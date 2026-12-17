@@ -53,7 +53,7 @@ If you choose to use a domain you already own, you can use it for your email add
 
 ### How does recurring billing work?
 
-When recurring billing is on, your subscription continues to be billed each month \(or year, depending on your billing plan\) on the day you subscribed. You can turn it off or back on again in the admin center if your subscription is active. For more information, see [Manage recurring billing in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/renew-your-subscription?view=o365-worldwide).
+When recurring billing is on, your subscription continues to be billed each month \(or year, depending on your billing plan\) on the day you subscribed. You can turn it off or back on again in the admin center if your subscription is active. For more information, see [Manage recurring billing in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/renew-your-subscription).
 
 ### What do I do if I want to change my business name?
 

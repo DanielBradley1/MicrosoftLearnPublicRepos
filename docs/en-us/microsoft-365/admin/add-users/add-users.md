@@ -5,17 +5,17 @@
 
 Each person in your organization needs a user account before they can sign in and access [Microsoft 365 for business](https://www.microsoft.com/microsoft-365/business). This article describes how to add users one at a time, or adds multiple users at once.
 
-If you need help with adding users, [Get support for Microsoft 365 for business](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support?view=o365-worldwide).
+If you need help with adding users, [Get support for Microsoft 365 for business](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support).
 
 ## Before you begin
 
-Make sure that licenses are purchased for users. For more information, see [Buy or remove licenses for a Microsoft business subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/buy-licenses).
+Make sure that licenses are purchased for users. For more information, see [Buy or remove licenses for a Microsoft business subscription](https://learn.microsoft.com/en-us/microsoft-365/admin/commerce/buy-licenses?view=o365-worldwide).
 
-You must be a license or user administrator to add users and assign licenses. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide).
+You must be a license or user administrator to add users and assign licenses. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/admin-center/about-admin-roles?view=o365-worldwide).
 
 Important
 
-Use roles with the fewest permissions. Lower permissioned accounts help improve security for your organization. Global Administrator is a highly privileged role. Limit its use to emergency scenarios when you can't use an existing role. For more information, see [About admin roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles).
+Use roles with the fewest permissions. Lower permissioned accounts help improve security for your organization. Global Administrator is a highly privileged role. Limit its use to emergency scenarios when you can't use an existing role. For more information, see [About admin roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/admin-center/about-admin-roles?view=o365-worldwide).
 
 ## Add a user in Microsoft 365
 
@@ -35,10 +35,10 @@ Sign in to the [Microsoft 365 admin center](https://admin.cloud.microsoft).
 
    - If the top of the Microsoft 365 admin center shows **Dashboard view**, go to **Users** > **Active users**, and select **Add a user**.
 
-     ![A screenshot of the Dashboard view in the Microsoft 365 admin center.](https://learn.microsoft.com/en-us/microsoft-365/media/classic-admin-center.png?view=o365-worldwide)
+     ![A screenshot of the Dashboard view in the Microsoft 365 admin center.](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/media/add-users/classic-admin-center.png?view=o365-worldwide)
    - If the top of the Microsoft 365 admin center shows **Simplified view**, select **Add user**. You can select either the **Add user** button at the top of the page or in the **Users** tab under **Your organization**.
 
-     ![A screenshot of the Simplified view in the Microsoft 365 admin center.](https://learn.microsoft.com/en-us/microsoft-365/media/vsb-add-user-view.png?view=o365-worldwide)
+     ![A screenshot of the Simplified view in the Microsoft 365 admin center.](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/media/add-users/vsb-add-user-view.png?view=o365-worldwide)
 
 2. **Set up the basics**: fill in the basic user information, and then select **Next**.
 
@@ -78,7 +78,7 @@ The following video shows how to add multiple users in Microsoft 365. It's one m
 1. In the [Microsoft 365 admin center](https://admin.microsoft.com), go to **Users** > **Active users**, and then select **Add multiple users**.
 2. **Add list of users**: choose whether to add users via rows on this page or upload a CSV with user information.
 
-   ![A screenshot from the Microsoft 365 admin center to add a list of users.](https://learn.microsoft.com/en-us/microsoft-365/media/upload-csv-file.png?view=o365-worldwide)
+   ![A screenshot from the Microsoft 365 admin center to add a list of users.](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/media/add-users/upload-csv-file.png?view=o365-worldwide)
 
    If you select **I'd like to upload a CSV with user information**, follow these steps:
 
@@ -94,9 +94,9 @@ The following video shows how to add multiple users in Microsoft 365. It's one m
 
 You can also use any of the following methods to add multiple users at the same time:
 
-- **Automate adding accounts and assigning licenses.** Choose this method if you're already familiar with using Windows PowerShell cmdlets. For more information, see [Create user accounts with Microsoft 365 PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/create-user-accounts-with-microsoft-365-powershell?view=o365-worldwide).
-- **Synchronize with Active Directory.** Use the Microsoft Entra Connect tool to replicate Active Directory user accounts in Microsoft 365. The sync only adds the user accounts. You must assign licenses to the synced users before they can use email and other apps for Microsoft 365. For more information, see [Set up directory synchronization for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/enterprise/set-up-directory-synchronization?view=o365-worldwide).
-- **Migrate email accounts from Exchange.** When you migrate multiple mailboxes to Microsoft 365 by using either cutover, staged, or a hybrid Exchange method, you automatically add users as part of the migration. The migration only adds the user accounts. You must assign licenses to the users before they can use email and other apps for Microsoft 365. If you don't assign a license to a user, their mailbox is disabled after a grace period of 30 days. Learn how to [assign licenses to users](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users?view=o365-worldwide) in the Microsoft 365 admin center. For more information, see [Ways to migrate multiple email accounts to Microsoft 365](https://learn.microsoft.com/en-us/Exchange/mailbox-migration/mailbox-migration).
+- **Automate adding accounts and assigning licenses.** Choose this method if you're already familiar with using Windows PowerShell cmdlets. For more information, see [Create user accounts with Microsoft 365 PowerShell](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/create-user-accounts-with-microsoft-365-powershell?view=o365-worldwide).
+- **Synchronize with Active Directory.** Use the Microsoft Entra Connect tool to replicate Active Directory user accounts in Microsoft 365. The sync only adds the user accounts. You must assign licenses to the synced users before they can use email and other apps for Microsoft 365. For more information, see [Set up directory synchronization for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/set-up-directory-synchronization?view=o365-worldwide).
+- **Migrate email accounts from Exchange.** When you migrate multiple mailboxes to Microsoft 365 by using either cutover, staged, or a hybrid Exchange method, you automatically add users as part of the migration. The migration only adds the user accounts. You must assign licenses to the users before they can use email and other apps for Microsoft 365. If you don't assign a license to a user, their mailbox is disabled after a grace period of 30 days. Learn how to [assign licenses to users](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users) in the Microsoft 365 admin center. For more information, see [Ways to migrate multiple email accounts to Microsoft 365](https://learn.microsoft.com/en-us/Exchange/mailbox-migration/mailbox-migration).
 
 ## Create, edit, or delete custom user views
 
@@ -180,13 +180,13 @@ In the [Microsoft 365 admin center](https://admin.microsoft.com), go to **Users*
 
 1. When you add a user, make sure to print their information and send it to them in a secure manner.
 2. Share the [Employee quick setup in Microsoft 365 for business](https://support.microsoft.com/office/7f34c318-e772-46a5-8c0a-ab86661542d1) to help your new users get started.
-3. If you need help with adding users, [Contact support for Microsoft 365 for business](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support?view=o365-worldwide)
+3. If you need help with adding users, [Contact support for Microsoft 365 for business](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support)
 
 ## Related content
 
-- [Add several users at the same time to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/enterprise/add-several-users-at-the-same-time?view=o365-worldwide)
+- [Add several users at the same time to Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/add-several-users-at-the-same-time?view=o365-worldwide)
 - [Restore a user in Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/restore-user?view=o365-worldwide)
-- [Assign licenses to users](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users?view=o365-worldwide)
+- [Assign licenses to users](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users)
 - [Delete a user from your organization](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/delete-a-user?view=o365-worldwide)
 - [Small business help & learning](https://support.microsoft.com/smallbusiness?ocid=SMCNavtoSMBHub)
 - [Microsoft 365 small business help](https://www.youtube.com/channel/UCBcPPMQmVe5O3on4v5VKrYA) \(YouTube\)

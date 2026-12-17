@@ -14,11 +14,11 @@ Are you an admin who's usually on the go? Even if you aren't, there might be tim
 
 You can also get a link from the [Microsoft 365 admin center](https://go.microsoft.com/fwlink/p/?linkid=2024339).
 
-![Screenshot: Admin mobile app's home page, displaying search, Message center, health, and quick links.](https://learn.microsoft.com/en-us/microsoft-365/media/docsmicrosoftfinalimage.png?view=o365-worldwide)
+![Screenshot: Admin mobile app's home page, displaying search, Message center, health, and quick links.](https://learn.microsoft.com/en-us/microsoft-365/admin/admin-overview/media/admin-mobile-app/docsmicrosoftfinalimage.png?view=o365-worldwide)
 
 ## Before you begin
 
-You must be an [administrator](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide) in a Microsoft 365 organization to use the admin mobile app.
+You must be an [administrator](https://learn.microsoft.com/en-us/microsoft-365/admin/admin-overview/about-admin-roles?view=o365-worldwide) in a Microsoft 365 organization to use the admin mobile app.
 
 ## Watch: Install and use the admin mobile app
 
@@ -29,7 +29,7 @@ Check out this video and others on our [YouTube channel](https://go.microsoft.co
 ## Steps: Install and use the admin mobile app
 
 1. To get the Microsoft 365 Admin mobile app, search for **Microsoft 365 Admin** in the app store for your device and install it.
-2. Sign in with your administrator email address, and view the dashboard to see service health, monitor user licenses, and see messages and service requests. For more information on administrator roles, see [About administrator roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide).
+2. Sign in with your administrator email address, and view the dashboard to see service health, monitor user licenses, and see messages and service requests. For more information on administrator roles, see [About administrator roles](https://learn.microsoft.com/en-us/microsoft-365/admin/admin-overview/about-admin-roles?view=o365-worldwide).
 
 ### Admin mobile app capabilities
 

@@ -11,7 +11,7 @@ You might have access to multiple billing accounts. For example, you can have on
 
 - [Determine what type of billing account you have](#view-my-billing-accounts).
 - If you have a Microsoft Customer Agreement \(MCA\) or Microsoft Partner Agreement \(MPA\) billing account type, you must be a Billing account reader to do the tasks in this article. For more information, see [What are billing account roles?](#what-are-billing-account-roles)
-- If you have a Microsoft Online Subscription Agreement \(MOSA\) billing account type, you must be at least a Billing Administrator to do the tasks in this article. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide).
+- If you have a Microsoft Online Subscription Agreement \(MOSA\) billing account type, you must be at least a Billing Administrator to do the tasks in this article. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles?view=o365-worldwide).
 
 ## What are the types of billing accounts?
 
@@ -55,15 +55,15 @@ The following table lists the terms shown on the billing account details page.
 | Name | The name of your billing account. To change the name, select **Update name**. |
 | Status | A read-only field that specifies the status of your commercial account with Microsoft. |
 | My current role | The role you have on this billing account. See the [What are billing account roles?](#what-are-billing-account-roles) section later in this article. |
-| Sold-to address | The details of the legal entity responsible for payment and identified on the invoice. This section contains the name and address of the individual or organization responsible for the account, together with a contact email address and phone number. The address provided here is used to determine your tax rate unless you opt to provide an alternative shipping address during your purchase. For more information, see [Tax information](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/tax-information?view=o365-worldwide). |
-| Tax ID | This field only applies if you're in a country/region that requires you to provide a VAT or local equivalent. For more information, see [Tax information](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/tax-information?view=o365-worldwide). |
+| Sold-to address | The details of the legal entity responsible for payment and identified on the invoice. This section contains the name and address of the individual or organization responsible for the account, together with a contact email address and phone number. The address provided here is used to determine your tax rate unless you opt to provide an alternative shipping address during your purchase. For more information, see [Tax information](https://learn.microsoft.com/en-us/microsoft-365/commerce/tax-information?view=o365-worldwide). |
+| Tax ID | This field only applies if you're in a country/region that requires you to provide a VAT or local equivalent. For more information, see [Tax information](https://learn.microsoft.com/en-us/microsoft-365/commerce/tax-information?view=o365-worldwide). |
 | Registration number \(Optional\) | A legal registration number that you provide to us so we can review the details of your account. For more information, see [About registration numbers and under-review notifications](https://learn.microsoft.com/en-us/microsoft-365/commerce/about-registration-numbers?view=o365-worldwide). To add a registration number, select **Edit**. |
 | Type | The type of billing account. |
 | Agreements | Links to the agreements signed by your organization with Microsoft. This includes a link to view the agreement along with details like invoice effective date and who signed it. Not all agreements are available to view online. |
 
 Note
 
-If you need to change the **Sold-to** name, you must [contact support](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support?view=o365-worldwide) to change it. Requests to change the **Sold-to** name require a credit check. Complete [this form](https://www.microsoft.com/download/details.aspx?id=102732), and be ready to share one of the following documents with Microsoft when you contact support:
+If you need to change the **Sold-to** name, you must [contact support](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support) to change it. Requests to change the **Sold-to** name require a credit check. Complete [this form](https://www.microsoft.com/download/details.aspx?id=102732), and be ready to share one of the following documents with Microsoft when you contact support:
 
 - Government-issued document or registration letter
 - Print out of the local company's registry
@@ -82,7 +82,7 @@ If you're a Global Administrator, you can assign yourself a Billing account role
 
 Important
 
-Microsoft recommends that you use roles with the fewest permissions. Using roles with the fewest permissions helps improve security for your organization. Global Administrator is a highly privileged role that should be limited to emergency scenarios when you can't use an existing role. For more information, see [About administrator roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles).
+Microsoft recommends that you use roles with the fewest permissions. Using roles with the fewest permissions helps improve security for your organization. Global Administrator is a highly privileged role that should be limited to emergency scenarios when you can't use an existing role. For more information, see [About administrator roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles?view=o365-worldwide).
 
 You can provide others with access to the billing account in the Microsoft 365 admin center through the billing account roles and permissions. For instructions about how to grant billing account access to other users, see [Assign billing account roles](#assign-billing-account-roles).
 
@@ -115,10 +115,10 @@ To export the information shown in the **Related billing role assignments** pane
 
 ## What are associated billing tenants?
 
-If you have an MCA billing account type, you can give users from other tenants access to collaborate on a single set of resources across all products. For more information about associated billing tenants and how to add and assign roles to them, see [Manage billing across multiple tenants in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-multi-tenant-billing?view=o365-worldwide).
+If you have an MCA billing account type, you can give users from other tenants access to collaborate on a single set of resources across all products. For more information about associated billing tenants and how to add and assign roles to them, see [Manage billing across multiple tenants in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-multi-tenant-billing?view=o365-worldwide).
 
 ## Related content
 
-[Tax information](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/tax-information?view=o365-worldwide) \(article\)  
+[Tax information](https://learn.microsoft.com/en-us/microsoft-365/commerce/tax-information?view=o365-worldwide) \(article\)  
 [Keep your Microsoft business billing account active](https://learn.microsoft.com/en-us/microsoft-365/commerce/keep-billing-accounts-active?view=o365-worldwide) \(article\)  
-[Manage your Microsoft business billing profiles](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-billing-profiles?view=o365-worldwide) \(article\)
+[Manage your Microsoft business billing profiles](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-profiles?view=o365-worldwide) \(article\)

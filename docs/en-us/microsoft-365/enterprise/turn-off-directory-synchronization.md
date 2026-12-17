@@ -15,7 +15,7 @@ If your goal is to permanently disable synchronization in the tenant, you should
 
 To turn off directory synchronization:
 
-1. First, install the required software and connect to your Microsoft 365 subscription. For instructions, see [Connect with the Microsoft Graph PowerShell module for Windows PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/connect-to-microsoft-365-powershell#connect-with-microsoft-graph-powershell).
+1. First, install the required software and connect to your Microsoft 365 subscription. For instructions, see [Connect with the Microsoft Graph PowerShell module for Windows PowerShell](https://learn.microsoft.com/en-us/microsoft-365/powershell/connect-to-microsoft-365-powershell?view=o365-worldwide#connect-with-microsoft-graph-powershell).
 2. Use **Update-MgOrganization** to disable directory synchronization:
 
 ```powershell

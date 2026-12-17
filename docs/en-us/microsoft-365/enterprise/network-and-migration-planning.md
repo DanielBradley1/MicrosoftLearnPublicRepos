@@ -30,7 +30,7 @@ To estimate the bandwidth, use the following steps:
 
 - [Microsoft Remote Connectivity Analyzer](https://go.microsoft.com/fwlink/p/?LinkId=517243): Tests connectivity in your Exchange Online environment.
 - Use the [Microsoft Support and Recovery Assistant for Microsoft 365](https://diagnostics.office.com/#/Download?env=SOC) to fix Outlook and Microsoft 365 problems.
-- [Microsoft 365 network connectivity test tool](https://learn.microsoft.com/en-us/microsoft-365/enterprise/office-365-network-mac-perf-onboarding-tool): Tests Microsoft 365 network connectivity.
+- [Microsoft 365 network connectivity test tool](https://learn.microsoft.com/en-us/microsoft-365/enterprise/office-365-network-mac-perf-onboarding-tool?view=o365-worldwide): Tests Microsoft 365 network connectivity.
 
 ## Best practices for network planning and improving migration performance for Microsoft 365
 
@@ -57,8 +57,8 @@ These articles contain detailed Microsoft 365 network reference information.
 - [IPv6 support in Microsoft 365 services](https://learn.microsoft.com/en-us/microsoft-365/enterprise/ipv6-support?view=o365-worldwide)
 - [Microsoft 365 Network Connectivity Principles](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-network-connectivity-principles?view=o365-worldwide)
 - [Plan for network devices that connect to Microsoft 365 services](https://learn.microsoft.com/en-us/microsoft-365/enterprise/plan-for-network-devices?view=o365-worldwide)
-- [Setup guides for Microsoft 365 services](https://learn.microsoft.com/en-us/microsoft-365/enterprise/setup-guides-for-microsoft-365?view=o365-worldwide)
+- [Setup guides for Microsoft 365 services](https://learn.microsoft.com/en-us/microsoft-365/tenant/setup-guides-for-microsoft-365?view=o365-worldwide)
 
 ## Related content
 
-[Microsoft 365 Enterprise overview](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-overview?view=o365-worldwide)
+[Microsoft 365 Enterprise overview](https://learn.microsoft.com/en-us/microsoft-365/tenant/microsoft-365-overview?view=o365-worldwide)

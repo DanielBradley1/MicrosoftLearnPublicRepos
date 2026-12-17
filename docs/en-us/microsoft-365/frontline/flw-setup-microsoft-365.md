@@ -35,7 +35,7 @@ Some services are only included with F3 licenses, such as email and the Power Pl
 
 ## Step 2: Set up your environment and core Microsoft 365
 
-The Microsoft 365 admin center has a set of [deployment guides](https://learn.microsoft.com/en-us/microsoft-365/enterprise/setup-guides-for-microsoft-365) that walk you through the steps to set up the products, services, security features, and collaboration tools in Microsoft 365. You can access these guides from the [Advanced deployment guides & assistance](https://aka.ms/advanceddeploymentguides) page in the Microsoft 365 admin center.
+The Microsoft 365 admin center has a set of [deployment guides](https://learn.microsoft.com/en-us/microsoft-365/tenant/setup-guides-for-microsoft-365) that walk you through the steps to set up the products, services, security features, and collaboration tools in Microsoft 365. You can access these guides from the [Advanced deployment guides & assistance](https://aka.ms/advanceddeploymentguides) page in the Microsoft 365 admin center.
 
 1. Use the [Prepare your environment guide](https://aka.ms/prepareyourenvironment) to prepare your organization's environment for Microsoft 365 and Office 365 services.
 2. Use the [Microsoft 365 setup guide](https://aka.ms/microsoft365setupguide) to set up productivity tools, security policies, and device management capabilities. You can also use this advisor to set up and configure your organization's devices.
@@ -48,7 +48,7 @@ Much of this information is also in the [downloadable technical planning guide f
 
 ### Provision users
 
-Before you provision frontline users, consider creating new administrator accounts or review and update your existing [administrator accounts in Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference). [Learn more about what Microsoft Entra admin roles you might need for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles).
+Before you provision frontline users, consider creating new administrator accounts or review and update your existing [administrator accounts in Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference). [Learn more about what Microsoft Entra admin roles you might need for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles).
 
 Microsoft 365 for frontline workers uses Microsoft Entra ID as the underlying identity service for delivering and securing all apps and resources. Users must have an identity that exists in Microsoft Entra ID to access Microsoft 365 apps.
 
@@ -94,7 +94,7 @@ The following table includes recommendations for applying groups in frontline im
 | Create an email alias or team in Microsoft Teams and manage membership automatically. | Microsoft 365 groups, dynamic user |
 | Use [My Staff](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/my-staff-configure) to delegate permissions to frontline managers to view employee profiles, change phone numbers, and reset passwords. | [Administrative unit](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/administrative-units) |
 
-[Learn more about the different types of groups you can create in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/compare-groups).
+[Learn more about the different types of groups you can create in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/identity/compare-groups).
 
 ### Assign frontline licenses
 

@@ -11,7 +11,7 @@ Contoso uses a mostly centralized on-premises IT infrastructure, with applicatio
 
 Here's the headquarters office with application datacenters, a DMZ, and the internet.
 
-![Existing Contoso IT infrastructure.](https://learn.microsoft.com/en-us/microsoft-365/media/contoso-infra-needs/contoso-infra-needs-fig1.png?view=o365-worldwide)
+![Existing Contoso IT infrastructure.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/contoso-infra-needs/contoso-infra-needs-fig1.png?view=o365-worldwide)
 
 The on-premises application datacenters host:
 
@@ -96,7 +96,7 @@ Microsoft recommends that you use roles with the fewest permissions. This helps 
 
 ## Next step
 
-Learn about the Contoso Corporation [on-premises network](https://learn.microsoft.com/en-us/microsoft-365/enterprise/contoso-networking?view=o365-worldwide) and how it was optimized for access and latency to Microsoft 365 cloud-based resources.
+Learn about the Contoso Corporation [on-premises network](https://learn.microsoft.com/en-us/microsoft-365/networking/contoso-networking?view=o365-worldwide) and how it was optimized for access and latency to Microsoft 365 cloud-based resources.
 
 ## See also
 

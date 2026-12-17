@@ -105,4 +105,4 @@ Both roles can sign up or opt for a tenant for organizational messages. Other ro
 
 [Microsoft Adoption Score](https://learn.microsoft.com/en-us/microsoft-365/admin/adoption/adoption-score?view=o365-worldwide) \(article\)  
 [Enable Microsoft 365 usage analytics](https://learn.microsoft.com/en-us/microsoft-365/admin/usage-analytics/enable-usage-analytics?view=o365-worldwide) \(article\)  
-[Overview of the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/admin-overview/admin-center-overview?view=o365-worldwide) \(video\)
+[Overview of the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin-center/admin-center-overview) \(video\)

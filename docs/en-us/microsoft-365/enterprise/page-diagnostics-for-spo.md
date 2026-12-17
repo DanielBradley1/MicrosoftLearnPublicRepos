@@ -158,6 +158,6 @@ No change is visible except that you'll be notified that you have enabled it and
 
 [Performance in the modern SharePoint experience](https://learn.microsoft.com/en-us/sharepoint/modern-experience-performance)
 
-[Content delivery networks](https://learn.microsoft.com/en-us/microsoft-365/enterprise/content-delivery-networks?view=o365-worldwide)
+[Content delivery networks](https://learn.microsoft.com/en-us/microsoft-365/networking/content-delivery-networks)
 
-[Use the Office 365 Content Delivery Network \(CDN\) with SharePoint](https://learn.microsoft.com/en-us/microsoft-365/enterprise/use-microsoft-365-cdn-with-spo?view=o365-worldwide)
+[Use the Office 365 Content Delivery Network \(CDN\) with SharePoint](https://learn.microsoft.com/en-us/microsoft-365/networking/use-microsoft-365-cdn-with-spo)

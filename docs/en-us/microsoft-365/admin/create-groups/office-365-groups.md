@@ -73,7 +73,7 @@ You can automate group cleanup by using expiration policies. When a group reache
 
 For more information, see [Microsoft 365 group Expiration Policy](https://learn.microsoft.com/en-us/previous-versions/microsoft-365/solutions/microsoft-365-groups-expiration-policy).
 
-You can administer your groups from the Microsoft 365 admin center or by using PowerShell. For more information, see [Manage Microsoft 365 Groups with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/manage-microsoft-365-groups-with-powershell?view=o365-worldwide).
+You can administer your groups from the Microsoft 365 admin center or by using PowerShell. For more information, see [Manage Microsoft 365 Groups with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/manage-microsoft-365-groups-with-powershell).
 
 If you have many users, such as in a large corporation or enterprise, you might have many users who create groups for various purposes. Review [Plan for governance in Microsoft 365 groups](https://learn.microsoft.com/en-us/previous-versions/microsoft-365/solutions/collaboration-governance-overview) for best practices.
 
@@ -92,7 +92,7 @@ The following limits apply to Microsoft 365 Groups:
 | **File storage** | 1 TB + 10 GB per subscribed user, plus any additional storage purchased. You can purchase an unlimited amount of extra storage. |
 | **Group Mailbox size** | 50 GB |
 
-Managing your Microsoft 365 groups is more effective when you have actionable information about group usage. The Microsoft 365 admin center has a reporting tool that lets you see storage use, how many active groups you have, and how users are using the groups. For more information, see [Microsoft 365 Reports in the admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/office-365-groups-ww?view=o365-worldwide).
+Managing your Microsoft 365 groups is more effective when you have actionable information about group usage. The Microsoft 365 admin center has a reporting tool that lets you see storage use, how many active groups you have, and how users are using the groups. For more information, see [Microsoft 365 Reports in the admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/office-365-groups-ww).
 
 ## Sensitivity labels for Microsoft 365 Groups
 
@@ -129,6 +129,6 @@ Periodically, Microsoft generates usage reports that tell you which users are mi
 ## Related articles
 
 - [Learn about Groups in Outlook](https://support.microsoft.com/office/b565caa1-5c40-40ef-9915-60fdb2d97fa2).
-- [Manage Microsoft 365 Groups with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/manage-microsoft-365-groups-with-powershell?view=o365-worldwide).
+- [Manage Microsoft 365 Groups with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/manage-microsoft-365-groups-with-powershell).
 - [SharePoint limits](https://learn.microsoft.com/en-us/office365/servicedescriptions/sharepoint-online-service-description/sharepoint-online-limits).
 - [Plan for governance in Microsoft 365 groups](https://learn.microsoft.com/en-us/previous-versions/microsoft-365/solutions/collaboration-governance-overview).

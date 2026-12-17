@@ -59,7 +59,7 @@ All VLSC roles are enabled in the Microsoft 365 admin center with the same permi
 
 ## Other Microsoft licensing programs
 
-The Microsoft licensing offers listed in this section are managed separately from classic VL offers on the VL pages of the Microsoft 365 admin center and aren't covered by articles in the **Manage volume licensing** section of the [Microsoft business subscriptions and billing documentation](https://learn.microsoft.com/en-us/microsoft-365/commerce/?view=o365-worldwide) site.
+The Microsoft licensing offers listed in this section are managed separately from classic VL offers on the VL pages of the Microsoft 365 admin center and aren't covered by articles in the **Manage volume licensing** section of the [Microsoft business subscriptions and billing documentation](https://learn.microsoft.com/en-us/microsoft-365/commerce/index) site.
 
 ### Microsoft Products and Services Agreement
 

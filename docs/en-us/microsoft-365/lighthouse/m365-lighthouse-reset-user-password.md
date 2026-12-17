@@ -24,5 +24,5 @@ Microsoft 365 Lighthouse lets you change or reset user passwords. You can reset 
 
 ## Related content
 
-[Manage Microsoft 365 user accounts](https://learn.microsoft.com/en-us/microsoft-365/enterprise/manage-microsoft-365-accounts?view=o365-worldwide) \(article\)  
+[Manage Microsoft 365 user accounts](https://learn.microsoft.com/en-us/microsoft-365/identity/manage-microsoft-365-accounts) \(article\)  
 [Block user sign-in in Microsoft 365 Lighthouse](https://learn.microsoft.com/en-us/microsoft-365/lighthouse/m365-lighthouse-block-user-signin?view=o365-worldwide) \(article\)

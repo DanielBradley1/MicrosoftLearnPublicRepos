@@ -104,7 +104,7 @@ Some of the search features you might be familiar with, aren't supported in a mu
 
 All the search clients use the existing SharePoint Search REST APIs to interact with the search indexes.
 
-![Diagram showing how SharePoint Search REST APIs interact with the search indexes.](https://learn.microsoft.com/en-us/microsoft-365/media/configure-search-for-multi-geo-image1-1.png?view=o365-worldwide)
+![Diagram showing how SharePoint Search REST APIs interact with the search indexes.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/configure-search-for-multi-geo/configure-search-for-multi-geo-image1-1.png?view=o365-worldwide)
 
 1. A search client calls the Search REST endpoint with the query property EnableMultiGeoSearch= true.
 2. The query is sent to all *Geography* locations in the *Tenant*.
@@ -121,10 +121,10 @@ Each Search Center has several verticals and you have to set up each vertical in
 2. Navigate to the search results page \(see the [list](https://support.office.com/article/174d36e0-2f85-461a-ad9a-8b3f434a4213) of search results pages\)
 3. Select the vertical to set up, click **Settings** gear icon in the upper, right corner, and then click **Edit Page**. The search results page opens in Edit mode.
 
-   ![Edit page selection in Settings.](https://learn.microsoft.com/en-us/microsoft-365/media/configure-search-for-multi-geo-image2.png?view=o365-worldwide)
+   ![Edit page selection in Settings.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/configure-search-for-multi-geo/configure-search-for-multi-geo-image2.png?view=o365-worldwide)
 4. In the Search Results Web Part, move the pointer to the upper, right corner of the web part, click the arrow, and then click **Edit Web Part** on the menu. The Search Results Web Part tool pane opens under the ribbon in the top right of the page.
 
-   ![Edit Web Part selection.](https://learn.microsoft.com/en-us/microsoft-365/media/configure-search-for-multi-geo-image3.png?view=o365-worldwide)
+   ![Edit Web Part selection.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/configure-search-for-multi-geo/configure-search-for-multi-geo-image3.png?view=o365-worldwide)
 5. In the Web Part tool pane, in the **Settings** section, under **Results control settings**, select **Show Multi-Geo results** to get the Search Results Web Part to show results from all geo locations.
 6. Click **OK** to save your change and close the Web Part tool pane.
 7. Check your changes to the Search Results Web Part by clicking **Check-In** on the Page tab of the main menu.

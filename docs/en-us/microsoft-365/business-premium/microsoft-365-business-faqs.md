@@ -81,7 +81,7 @@ Microsoft has productivity and security management offerings that bring increasi
 For more information, see:
 
 - [Microsoft 365 User Subscription Suites for Small and Medium-sized Businesses](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/microsoft-brand/documents/modern-work-plan-comparison-smb5.pdf)
-- [Microsoft 365 for enterprise overview](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-overview)
+- [Microsoft 365 for enterprise overview](https://learn.microsoft.com/en-us/microsoft-365/tenant/microsoft-365-overview)
 
 ### Can I switch my Microsoft 365 plan to Microsoft 365 Business Premium?
 

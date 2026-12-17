@@ -7,7 +7,7 @@ You can use PowerShell for Microsoft 365 to delete and restore user accounts.
 
 Note
 
-Learn how to [restore a user account](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/restore-user?view=o365-worldwide) by using the Microsoft 365 admin center.
+Learn how to [restore a user account](https://learn.microsoft.com/en-us/microsoft-365/enterprise/restore-user?view=o365-worldwide) by using the Microsoft 365 admin center.
 
 For a list of additional resources, see [Manage users and groups](https://learn.microsoft.com/en-us/admin).
 
@@ -25,7 +25,7 @@ Deleting a user account requires the User.ReadWrite.All permission scope, which 
 
 The User.Read.All permission scope is required to read the user account details in the tenant.
 
-First, [connect to your Microsoft 365 tenant](https://learn.microsoft.com/en-us/microsoft-365/enterprise/connect-to-microsoft-365-powershell?view=o365-worldwide).
+First, [connect to your Microsoft 365 tenant](https://learn.microsoft.com/en-us/microsoft-365/powershell/connect-to-microsoft-365-powershell?view=o365-worldwide).
 
 ```powershell
 # Connect to your tenant
@@ -52,7 +52,7 @@ Remove-MgUser -UserId $userId -Confirm:$false
 
 ## Restore a user account
 
-To a restore a user account using Microsoft Graph PowerShell, first [connect to your Microsoft 365 tenant](https://learn.microsoft.com/en-us/microsoft-365/enterprise/connect-to-microsoft-365-powershell?view=o365-worldwide).
+To a restore a user account using Microsoft Graph PowerShell, first [connect to your Microsoft 365 tenant](https://learn.microsoft.com/en-us/microsoft-365/powershell/connect-to-microsoft-365-powershell?view=o365-worldwide).
 
 To restore a deleted user account, the permission scope *Directory.ReadWrite.All* is required. Connect to the tenant with this permission scope:
 
@@ -116,4 +116,4 @@ cdea706c-3fdc-4bbd-9592-5d92d9f71eb8
 
 [Manage Microsoft 365 with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/manage-microsoft-365-with-microsoft-365-powershell?view=o365-worldwide)
 
-[Get started with PowerShell for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/enterprise/getting-started-with-microsoft-365-powershell?view=o365-worldwide)
+[Get started with PowerShell for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/powershell/getting-started-with-microsoft-365-powershell?view=o365-worldwide)

@@ -11,7 +11,7 @@ The [*Microsoft 365 Multi-Geo Capabilities add-on*](https://learn.microsoft.com/
 
 Customers that utilize Microsoft Purview eDiscovery Standard or Premium should refer to [Microsoft 365 Multi-Geo eDiscovery configuration](https://learn.microsoft.com/en-us/microsoft-365/enterprise/multi-geo-ediscovery-configuration?view=o365-worldwide) and [Set up compliance boundaries for eDiscovery investigations](https://learn.microsoft.com/en-us/purview/ediscovery-set-up-compliance-boundaries#searching-and-exporting-content-in-multi-geo-environments) for additional information on region usage and data storage as it relates to Microsoft Purview eDiscovery.
 
-Customers that require performance optimization for Microsoft 365 should refer to [Network planning and performance tuning for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/enterprise/network-planning-and-performance?view=o365-worldwide) or contact their Support group.
+Customers that require performance optimization for Microsoft 365 should refer to [Network planning and performance tuning for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/networking/network-planning-and-performance?view=o365-worldwide) or contact their Support group.
 
 Note
 
@@ -108,8 +108,8 @@ For information about the Microsoft 365 services that support *Multi-Geo*, see t
 
 [Multi-Geo in Exchange Online and OneDrive](https://Aka.ms/GoMultiGeo)
 
-[Multi-Geo Capabilities in OneDrive and SharePoint](https://learn.microsoft.com/en-us/microsoft-365/enterprise/multi-geo-capabilities-in-onedrive-and-sharepoint-online-in-microsoft-365?view=o365-worldwide)
+[Multi-Geo Capabilities in OneDrive and SharePoint](https://learn.microsoft.com/en-us/microsoft-365/tenant/multi-geo-capabilities-in-onedrive-and-sharepoint-online-in-microsoft-365?view=o365-worldwide)
 
-[Multi-Geo Capabilities in Exchange Online](https://learn.microsoft.com/en-us/microsoft-365/enterprise/multi-geo-capabilities-in-exchange-online?view=o365-worldwide)
+[Multi-Geo Capabilities in Exchange Online](https://learn.microsoft.com/en-us/microsoft-365/enterprise/multi-geo-capabilities-in-exchange-online)
 
 [Teams experience in a multi-geo environment](https://learn.microsoft.com/en-us/microsoftteams/teams-experience-o365odb-spo-multi-geo)

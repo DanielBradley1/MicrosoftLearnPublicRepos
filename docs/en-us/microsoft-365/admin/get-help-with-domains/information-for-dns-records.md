@@ -33,7 +33,7 @@ The procedures in this article assume that the process of [adding a domain](http
 
 ## Support
 
-**[Check the Domains FAQ](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/domains-faq?view=o365-worldwide)** if you don't find what you're looking for.
+**[Check the Domains FAQ](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/domains-faq?view=o365-worldwide)** if you don't find what you're looking for.
 
 Tip
 
@@ -49,6 +49,6 @@ To learn about your options for contacting support, see [Get support for Microso
 ## Related content
 
 - [Small business help & learning](https://go.microsoft.com/fwlink/?linkid=2224585).
-- [Domains FAQ](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/domains-faq?view=o365-worldwide).
+- [Domains FAQ](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/domains-faq?view=o365-worldwide).
 - [Find and fix issues after adding your domain or DNS records](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/find-and-fix-issues?view=o365-worldwide).
 - [Manage domains](https://learn.microsoft.com/en-us/admin).

@@ -5,13 +5,13 @@
 
 Although multifactor authentication \(MFA\) is [turned on by default for all accounts in Microsoft 365 for business organizations](https://learn.microsoft.com/en-us/microsoft-365/admin/security-and-compliance/multi-factor-authentication-microsoft-365?view=o365-worldwide#security-defaults), administrator or admin accounts require extra security considerations unrelated to MFA. Admin accounts have elevated privileges and are valuable targets for attackers. At the same time, admin accounts are fundamental to the operation and management of your organization.
 
-The account you used to enroll in Microsoft 365 for business is automatically a Global Administrator \(also known as a *global admin*\). Global admins have ultimate control over user accounts and all the other settings in the Microsoft admin center \([https://admin.microsoft.com](https://admin.microsoft.com)\). But there are many different kinds of admin capabilities with varying levels of access. For more information, see [About admin roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide).
+The account you used to enroll in Microsoft 365 for business is automatically a Global Administrator \(also known as a *global admin*\). Global admins have ultimate control over user accounts and all the other settings in the Microsoft admin center \([https://admin.microsoft.com](https://admin.microsoft.com)\). But there are many different kinds of admin capabilities with varying levels of access. For more information, see [About admin roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles).
 
 Use the following guidance to make the most of admin accounts while protecting your organization from attackers:
 
-- **Be sure to have more than one admin account**: We recommend at least two admin [emergency access accounts](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access) in every organization that aren't assigned to specific individuals and are only used in emergencies. These accounts also need to be [excluded from MFA requirements](https://learn.microsoft.com/en-us/microsoft-365/admin/security-and-compliance/set-up-multi-factor-authentication?view=o365-worldwide#step-3-adjust-mfa-exclusions) and therefore should have long, complex passwords \(16 or more characters\). These accounts are also known as "break glass accounts."
+- **Be sure to have more than one admin account**: We recommend at least two admin [emergency access accounts](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access) in every organization that aren't assigned to specific individuals and are only used in emergencies. These accounts also need to be [excluded from MFA requirements](https://learn.microsoft.com/en-us/microsoft-365/security/set-up-multi-factor-authentication#step-3-adjust-mfa-exclusions) and therefore should have long, complex passwords \(16 or more characters\). These accounts are also known as "break glass accounts."
 
-  For admin account creation instructions, see [Add an administrator](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/assign-admin-roles?view=o365-worldwide#add-an-administrator).
+  For admin account creation instructions, see [Add an administrator](https://learn.microsoft.com/en-us/microsoft-365/identity/assign-admin-roles#add-an-administrator).
 
   Important
 
@@ -20,7 +20,7 @@ Use the following guidance to make the most of admin accounts while protecting y
   Use the concept *least privilege*, which means you give users only the permissions required to do their jobs. For example, if a user needs to create user accounts, don't add them to the Global Administrator role; add them to the User Administrator role instead. For more information, see the following articles:
 
   - [Enhance security with the principle of least privilege](https://learn.microsoft.com/en-us/entra/identity-platform/secure-least-privileged-access)
-  - [About admin roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide)
+  - [About admin roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles)
 
 - **Use ordinary user accounts for regular work tasks**: Admins should use non-admin accounts as primary accounts to sign in to their computers and do regular tasks like checking email and using Microsoft 365 Apps. Use your admin account only as needed.
 
@@ -28,7 +28,7 @@ Use the following guidance to make the most of admin accounts while protecting y
   - After completing admin tasks, be sure to sign out of the browser session.
 
 
-  For account creation instructions, see [Add users and assign licenses at the same time](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/add-users?view=o365-worldwide).
+  For account creation instructions, see [Add users and assign licenses at the same time](https://learn.microsoft.com/en-us/microsoft-365/identity/add-users).
 
 
   Tip

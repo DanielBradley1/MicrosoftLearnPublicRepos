@@ -13,7 +13,7 @@ Important
 
 Before you start this process, make sure to back up any data that you want to preserve.
 
-- You must be a Global Administrator to do the tasks in this article. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide).
+- You must be a Global Administrator to do the tasks in this article. For more information, see [About admin roles](https://learn.microsoft.com/en-us/microsoft-365/admin-center/about-admin-roles?view=o365-worldwide).
 
   Caution
 
@@ -29,18 +29,18 @@ If you're the person who signed up for the subscription, you're automatically a 
 
 Delete all users except for your Global Administrator account. The Global Administrator must complete the steps to close the account. Before you can delete the directory at the end of this process, you must delete all other users.
 
-If users are synchronized from on-premises, first turn off sync, then delete the users in the cloud directory by using the Azure portal or Azure PowerShell cmdlets. For more information, see [Delete Microsoft 365 user accounts with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/enterprise/delete-and-restore-user-accounts-with-microsoft-365-powershell?view=o365-worldwide).
+If users are synchronized from on-premises, first turn off sync, then delete the users in the cloud directory by using the Azure portal or Azure PowerShell cmdlets. For more information, see [Delete Microsoft 365 user accounts with PowerShell](https://learn.microsoft.com/en-us/microsoft-365/identity/delete-and-restore-user-accounts-with-microsoft-365-powershell?view=o365-worldwide).
 
-- To delete users, see [User management admin: Delete one or more users](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/delete-a-user?view=o365-worldwide#user-management-admin-delete-one-or-more-users-from-microsoft-365).
+- To delete users, see [User management admin: Delete one or more users](https://learn.microsoft.com/en-us/microsoft-365/identity/delete-a-user?view=o365-worldwide#user-management-admin-delete-one-or-more-users-from-microsoft-365).
 - To delete users in bulk, use the [Remove-MgUser](https://learn.microsoft.com/en-us/powershell/module/microsoft.graph.users/remove-mguser) Microsoft Graph PowerShell cmdlet.
 
 If your organization uses Active Directory that synchronizes with Microsoft Entra ID, delete the user account from Active Directory, instead. For instructions, see [Bulk delete users in Microsoft Entra ID](https://learn.microsoft.com/en-us/azure/active-directory/users-groups-roles/users-bulk-delete).
 
 ## Step 2: Cancel all active subscriptions
 
-You can cancel your subscriptions in the Microsoft 365 admin center. [Learn how to cancel your subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/cancel-your-subscription?view=o365-worldwide#steps-to-cancel-your-subscription).
+You can cancel your subscriptions in the Microsoft 365 admin center. [Learn how to cancel your subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/cancel-your-subscription?view=o365-worldwide#steps-to-cancel-your-subscription).
 
-If you have an MCA billing account type, unless your subscription is still within the cancellation window, you can't cancel your subscription immediately. Instead, you must [turn off recurring billing](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/renew-your-subscription?view=o365-worldwide), and then wait for the subscription to expire at the end of its term. You must be a billing account owner or contributor to turn off recurring billing.
+If you have an MCA billing account type, unless your subscription is still within the cancellation window, you can't cancel your subscription immediately. Instead, you must [turn off recurring billing](https://learn.microsoft.com/en-us/microsoft-365/commerce/renew-your-subscription?view=o365-worldwide), and then wait for the subscription to expire at the end of its term. You must be a billing account owner or contributor to turn off recurring billing.
 
 ## Step 3: Delete all disabled subscriptions
 
@@ -67,7 +67,7 @@ If you have an MCA billing account type, you automatically receive a product cal
 
 Note
 
-If you're unable to immediately delete a disabled subscription, [contact support](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support?view=o365-worldwide).
+If you're unable to immediately delete a disabled subscription, [contact support](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support).
 
 ## Step 4: Disable multi-factor authentication
 
@@ -86,6 +86,6 @@ After you complete this final step, your account with Microsoft is closed and de
 
 ## Related content
 
-[Understand your invoice for your Microsoft MCA billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/understand-your-invoice?view=o365-worldwide) \(article\)  
-[Understand your invoice for your Microsoft MOSA billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/understand-your-invoice2?view=o365-worldwide) \(article\)  
-[Cancel your Microsoft business subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/cancel-your-subscription?view=o365-worldwide) \(article\)
+[Understand your invoice for your Microsoft MCA billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/understand-your-mca-invoice?view=o365-worldwide) \(article\)  
+[Understand your invoice for your Microsoft MOSA billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/understand-your-mosa-invoice?view=o365-worldwide) \(article\)  
+[Cancel your Microsoft business subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/cancel-your-subscription?view=o365-worldwide) \(article\)

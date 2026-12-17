@@ -22,7 +22,7 @@ Microsoft 365 admin center customers can use the [Billing Role Assignments API](
 
 Note
 
-Global Administrators in the admin center don't have access to VL features. It's up to the VL agreement administrator to add any users, including Global Administrators, who might want access to specific Agreements \(License IDs\). For more information, see [Commonly used Microsoft 365 admin center roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide#commonly-used-microsoft-365-admin-center-roles), and [Volume licensing roles](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide#volume-licensing-roles).
+Global Administrators in the admin center don't have access to VL features. It's up to the VL agreement administrator to add any users, including Global Administrators, who might want access to specific Agreements \(License IDs\). For more information, see [Commonly used Microsoft 365 admin center roles](https://learn.microsoft.com/en-us/microsoft-365/commerce/admin-center/about-admin-roles?view=o365-worldwide#commonly-used-microsoft-365-admin-center-roles), and [Volume licensing roles](https://learn.microsoft.com/en-us/microsoft-365/commerce/admin-center/about-admin-roles?view=o365-worldwide#volume-licensing-roles).
 
 ## Understand volume licensing roles
 

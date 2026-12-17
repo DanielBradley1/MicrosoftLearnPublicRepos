@@ -13,9 +13,9 @@ You can manage payment methods whenever you need to. To learn how to add, change
 
 ## Before you begin
 
-- [Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts).
-- If you have a Microsoft Customer Agreement \(MCA\) billing account type, you must be a Billing account owner or contributor, a Billing profile owner or contributor, or an Invoice manager to do the tasks in this article. For information about billing account and billing profile roles, see [Understand your Microsoft business billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-billing-accounts?view=o365-worldwide) and [Manage your Microsoft business billing profiles](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-billing-profiles?view=o365-worldwide).
-- If you have a Microsoft Online Subscription Agreement \(MOSA\), you must be at least a Billing Administrator to do the tasks in this article. For more information, see [About admin roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide).
+- [Find out what type of billing account you have](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-billing-accounts?view=o365-worldwide#view-my-billing-accounts).
+- If you have a Microsoft Customer Agreement \(MCA\) billing account type, you must be a Billing account owner or contributor, a Billing profile owner or contributor, or an Invoice manager to do the tasks in this article. For information about billing account and billing profile roles, see [Understand your Microsoft business billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-billing-accounts?view=o365-worldwide) and [Manage your Microsoft business billing profiles](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-billing-profiles?view=o365-worldwide).
+- If you have a Microsoft Online Subscription Agreement \(MOSA\), you must be at least a Billing Administrator to do the tasks in this article. For more information, see [About admin roles in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/admin-center/about-admin-roles?view=o365-worldwide).
 
 Note
 
@@ -29,7 +29,7 @@ Note
 
 Prepaid cards like stored value cards, Visa gift cards, or MasterCard gift cards, aren't accepted as valid payment methods.
 
-By default, [recurring billing](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/renew-your-subscription?view=o365-worldwide) is automatically turned on for all paid subscriptions and billing profiles. Each billing period, we automatically charge the payment method on file to pay for your subscription. We continue to charge that payment method until the payment method expires or the subscription is disabled.
+By default, [recurring billing](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/renew-your-subscription?view=o365-worldwide) is automatically turned on for all paid subscriptions and billing profiles. Each billing period, we automatically charge the payment method on file to pay for your subscription. We continue to charge that payment method until the payment method expires or the subscription is disabled.
 
 If recurring billing is turned off for a subscription paid for directly by a credit or debit card, we continue to charge the payment method on file until the end of the subscription term. Microsoft might use information provided by the issuing bank or payment network for your payment method to ensure connected payment method information remains current.
 
@@ -91,7 +91,7 @@ When you set up SEPA Direct Debit, you provide your IBAN and accept a SEPA Direc
 Note
 
 - SEPA Direct Debit is connected to the specific billing account where it is set up. If you have multiple billing accounts and want to use SEPA Direct Debit, you need to add this payment method separately to each account.
-- If you have an MCA billing account type, you must have the Billing Administrator role to add or manage SEPA Direct Debit payment method. You can learn more about administrative roles in Microsoft 365 Admin Center [here](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/about-admin-roles?view=o365-worldwide).
+- If you have an MCA billing account type, you must have the Billing Administrator role to add or manage SEPA Direct Debit payment method. You can learn more about administrative roles in Microsoft 365 Admin Center [here](https://learn.microsoft.com/en-us/microsoft-365/commerce/admin-center/about-admin-roles?view=o365-worldwide).
 
 ## What if I have an outstanding balance?
 
@@ -158,7 +158,7 @@ Refunds are treated as a regular charge and are refunded to your bank account.
 
 [Pay your invoice by using a wire transfer](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/pay-by-wire-transfer?view=o365-worldwide) \(article\)  
 [Manage payment methods for Microsoft business accounts](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/manage-payment-methods?view=o365-worldwide) \(article\)  
-[Manage recurring billing in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/renew-your-subscription?view=o365-worldwide) \(article\)  
+[Manage recurring billing in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/renew-your-subscription?view=o365-worldwide) \(article\)  
 [View your invoice in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/view-your-bill-or-invoice?view=o365-worldwide) \(article\)  
-[Understand your invoice for your Microsoft MCA billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/understand-your-invoice?view=o365-worldwide) \(article\)  
-[Understand your invoice for your Microsoft MOSA billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/understand-your-invoice2?view=o365-worldwide) \(article\)
+[Understand your invoice for your Microsoft MCA billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/understand-your-mca-invoice?view=o365-worldwide) \(article\)  
+[Understand your invoice for your Microsoft MOSA billing account](https://learn.microsoft.com/en-us/microsoft-365/commerce/billing-and-payments/understand-your-mosa-invoice?view=o365-worldwide) \(article\)

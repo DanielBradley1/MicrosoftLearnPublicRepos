@@ -1,9 +1,9 @@
 <!-- Source: https://learn.microsoft.com/en-us/microsoft-365/enterprise/tune-exchange-online-performance?view=o365-worldwide -->
-<!-- Sitemap-Last-Modified: 2022-09-29 -->
+<!-- Sitemap-Last-Modified: 2026-11-30 -->
 
 # Tune Exchange Online performance
 
-This article contains general tips and links to other resources that tell you how to improve performance of Exchange Online, particularly in front of a migration. This article is part of the [Network planning and performance tuning for Office 365](https://learn.microsoft.com/en-us/microsoft-365/enterprise/network-planning-and-performance?view=o365-worldwide) project.
+This article contains general tips and links to other resources that tell you how to improve performance of Exchange Online, particularly in front of a migration. This article is part of the [Network planning and performance tuning for Office 365](https://learn.microsoft.com/en-us/microsoft-365/networking/network-planning-and-performance) project.
 
 ## Things to consider in order to improve Exchange Online performance
 

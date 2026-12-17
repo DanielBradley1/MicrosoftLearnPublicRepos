@@ -80,7 +80,7 @@ Verify and check these items off your list before you continue:
     - **Exception** - Survivability Branch Appliance \(SBA\) can be on the current version \(based on Lync 2013\)
 
   - Your SIP domain is added as a Federated domain in Office 365
-  - All SFB Front Ends must have connections outbound to the internet, to Office 365 Authentication URLs \(TCP 443\) and well-known certificate root CRLs \(TCP 80\) listed in Rows 56 and 125 of the 'Microsoft 365 Common and Office' section of [Office 365 URLs and IP address ranges](https://learn.microsoft.com/en-us/microsoft-365/enterprise/urls-and-ip-address-ranges?view=o365-worldwide).
+  - All SFB Front Ends must have connections outbound to the internet, to Office 365 Authentication URLs \(TCP 443\) and well-known certificate root CRLs \(TCP 80\) listed in Rows 56 and 125 of the 'Microsoft 365 Common and Office' section of [Office 365 URLs and IP address ranges](https://learn.microsoft.com/en-us/microsoft-365/networking/urls-and-ip-address-ranges).
 
 - **Skype for Business on-premises in a hybrid Office 365 environment**
 
@@ -115,7 +115,7 @@ If your Skype for Business front-end servers use a proxy server for Internet acc
 
 Important
 
-Be sure to subscribe to the RSS feed for [Office 365 URLs and IP address ranges](https://learn.microsoft.com/en-us/microsoft-365/enterprise/urls-and-ip-address-ranges?view=o365-worldwide) to stay current with the latest listings of required URLs.
+Be sure to subscribe to the RSS feed for [Office 365 URLs and IP address ranges](https://learn.microsoft.com/en-us/microsoft-365/networking/urls-and-ip-address-ranges) to stay current with the latest listings of required URLs.
 
 - **Exchange Server specific**
 

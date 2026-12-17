@@ -29,7 +29,7 @@ Microsoft 365 groups can be used with Power Automate.
 
 Microsoft 365 Groups are used for collaboration between users, both inside and outside your company. With each Microsoft 365 group, members get a group email and shared workspace for conversations, files, and calendar events, Stream, and a Planner. Microsoft 365 Groups can also be connected to Teams or Viva Engage.
 
-You can add people from outside your organization to a group as long as this feature is [enabled by the administrator](https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/manage-guest-access-in-groups). You can also allow external senders to send email to the group email address.
+You can add people from outside your organization to a group as long as this feature is [enabled by the administrator](https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/manage-guest-access-in-groups?view=o365-worldwide). You can also allow external senders to send email to the group email address.
 
 Microsoft 365 Groups can be [configured for dynamic membership in Microsoft Entra ID](https://learn.microsoft.com/en-us/azure/active-directory/users-groups-roles/groups-change-type), allowing group members to be added or removed automatically based on user attributes such as department, location, title, etc.
 
@@ -37,7 +37,7 @@ Microsoft 365 Groups can be accessed through mobile apps such as Outlook for iOS
 
 Group members can send as or send on behalf of the group email address if this feature is [enabled by the administrator](https://learn.microsoft.com/en-us/previous-versions/microsoft-365/solutions/allow-members-to-send-as-or-send-on-behalf-of-group).
 
-If recipients subscribe to receive group conversations in their inbox, they can delete email messages from the group without removing those messages from the group's shared mailbox. And, if an email is deleted from the group's shared mailbox, it isn't deleted from group members' personal inbox. See [Who can delete email from the Group inbox](https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/create-groups#who-can-delete-email-from-the-group-inbox).
+If recipients subscribe to receive group conversations in their inbox, they can delete email messages from the group without removing those messages from the group's shared mailbox. And, if an email is deleted from the group's shared mailbox, it isn't deleted from group members' personal inbox. See [Who can delete email from the Group inbox](https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/create-groups?view=o365-worldwide#who-can-delete-email-from-the-group-inbox).
 
 Microsoft 365 Groups support nesting through [dynamic groups in Microsoft Entra ID](https://learn.microsoft.com/en-us/azure/active-directory/enterprise-users/groups-dynamic-rule-member-of).
 
@@ -61,7 +61,7 @@ Unlike regular distribution groups that contain a defined set of members, the me
 
 ## Security groups
 
-[Security groups](https://learn.microsoft.com/en-us/microsoft-365/admin/email/create-edit-or-delete-a-security-group) are used for granting access to Microsoft 365 resources, such as SharePoint sites. They can make administration easier because you need only administer the group rather than adding users to each resource individually.
+[Security groups](https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/create-edit-or-delete-a-security-group?view=o365-worldwide) are used for granting access to Microsoft 365 resources, such as SharePoint sites. They can make administration easier because you need only administer the group rather than adding users to each resource individually.
 
 Security groups can contain users or devices. Creating a security group for devices can be used with mobile device management services, such as Microsoft Intune.
 
@@ -94,4 +94,4 @@ It's not possible to migrate a shared mailbox to Microsoft 365 Groups.
 ## Related content
 
 - [Learn about Microsoft 365 Groups](https://support.microsoft.com/office/b565caa1-5c40-40ef-9915-60fdb2d97fa2)
-- [Create a group in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/create-groups)
+- [Create a group in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/create-groups/create-groups?view=o365-worldwide)

@@ -60,9 +60,9 @@ Information Barriers are **not supported** for content stored in SharePoint Embe
   Note
 
   The Loop My workspace follows the same [OneDrive deletion lifecycle](https://learn.microsoft.com/en-us/sharepoint/retention-and-deletion#the-onedrive-deletion-process), with one manual handoff step at departure \(access and notification aren't automatic\) and the option to permanently reassign the container to a new owner. For the full process, options, and comparison with OneDrive, see [Grant access to containers](https://learn.microsoft.com/en-us/microsoft-365/loop/grant-access?view=o365-worldwide#options-when-a-user-leaves-the-organization).
-- **[Multi-Geo](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-multi-geo)**: Supported for My workspace and shared Loop workspaces. Content is created in the geo matching the user's or group's [preferred data location](https://learn.microsoft.com/en-us/microsoft-365/enterprise/plan-for-multi-geo#best-practices). Loop content in OneDrive and SharePoint follows the multi-geo capabilities of those services.
+- **[Multi-Geo](https://learn.microsoft.com/en-us/microsoft-365/data-residency/microsoft-365-multi-geo)**: Supported for My workspace and shared Loop workspaces. Content is created in the geo matching the user's or group's [preferred data location](https://learn.microsoft.com/en-us/microsoft-365/data-residency/plan-for-multi-geo#best-practices). Loop content in OneDrive and SharePoint follows the multi-geo capabilities of those services.
 
-  - To move a workspace to a different geo, use the [same mechanism as SharePoint Communication sites](https://learn.microsoft.com/en-us/microsoft-365/enterprise/m365-dr-service-spo?view=o365-worldwide#move-a-sharepoint-site-or-sharepoint-embedded-container-site).
+  - To move a workspace to a different geo, use the [same mechanism as SharePoint Communication sites](https://learn.microsoft.com/en-us/microsoft-365/data-residency/m365-dr-service-spo#move-a-sharepoint-site-or-sharepoint-embedded-container-site).
 
 
   Important

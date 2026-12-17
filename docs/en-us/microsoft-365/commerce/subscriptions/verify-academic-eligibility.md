@@ -47,7 +47,7 @@ After you have a Microsoft 365 Education trial, you can check the status of your
 
 ## Buy subscriptions at academic prices
 
-After your school's eligibility is verified, you can buy subscriptions at academic prices. You can also [convert your free trial to a paid subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/try-or-buy-microsoft-365?view=o365-worldwide). If you want to convert your trial subscription, you must do so before the end of the trial period.
+After your school's eligibility is verified, you can buy subscriptions at academic prices. You can also [convert your free trial to a paid subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/try-or-buy-microsoft-365?view=o365-worldwide). If you want to convert your trial subscription, you must do so before the end of the trial period.
 
 1. Go to the Microsoft 365 admin center.
 
@@ -79,17 +79,17 @@ You can find the expiration date for your free trial subscription on the **Your 
 
 If your school doesn't qualify as a Microsoft Qualified Academic Institution, you can still buy commercial offers in the admin center on the [Marketplace](https://go.microsoft.com/fwlink/p/?linkid=868433) page. If your organization is a nonprofit group, your group might be eligible for subscriptions for nonprofits. To learn more, see [Discounts and donations for nonprofits](https://www.microsoft.com/nonprofits/eligibility).
 
-If you have questions about your school's academic eligibility decision, [contact support](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support?view=o365-worldwide).
+If you have questions about your school's academic eligibility decision, [contact support](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support).
 
 ## Next steps
 
-To learn how to deploy Microsoft 365 for your school, visit [Microsoft 365 Education documentation and resources](https://learn.microsoft.com/en-us/microsoft-365/education/deploy/). Next, you can [add users and assign licenses at the same time](https://learn.microsoft.com/en-us/microsoft-365/admin/add-users/add-users?view=o365-worldwide). If you need to, you can also [buy more licenses for your subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/buy-licenses?view=o365-worldwide).
+To learn how to deploy Microsoft 365 for your school, visit [Microsoft 365 Education documentation and resources](https://learn.microsoft.com/en-us/microsoft-365/education/deploy/). Next, you can [add users and assign licenses at the same time](https://learn.microsoft.com/en-us/microsoft-365/commerce/identity/add-users?view=o365-worldwide). If you need to, you can also [buy more licenses for your subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/buy-licenses?view=o365-worldwide).
 
 ## Related content
 
 [Microsoft 365 Education Documentation for IT Admins](https://learn.microsoft.com/en-us/education/itadmins) \(article links\)  
 [Microsoft Teams for Education](https://microsoft.com/education/products/teams/default.aspx) \(product page\)  
-[Understand subscriptions and licenses in Microsoft 365 for business](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/subscriptions-and-licenses?view=o365-worldwide) \(article\)  
-[Assign licenses to users](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users?view=o365-worldwide) \(article\)  
-[Buy or remove subscription licenses](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/buy-licenses?view=o365-worldwide) \(article\)  
+[Understand subscriptions and licenses in Microsoft 365 for business](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/subscriptions-and-licenses?view=o365-worldwide) \(article\)  
+[Assign licenses to users](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/assign-licenses-to-users) \(article\)  
+[Buy or remove subscription licenses](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/buy-licenses?view=o365-worldwide) \(article\)  
 [Move users to a different subscription](https://learn.microsoft.com/en-us/microsoft-365/commerce/subscriptions/move-users-different-subscription?view=o365-worldwide) \(article\)

@@ -21,7 +21,7 @@ In this article, you'll find the steps required to migrate your VPN client archi
 
 The following diagram illustrates how the recommended VPN split tunnel solution works:
 
-![Screenshot that shows Split tunnel VPN solution detail.](https://learn.microsoft.com/en-us/microsoft-365/media/vpn-split-tunneling/vpn-split-tunnel-example.png?view=o365-worldwide)
+![Screenshot that shows Split tunnel VPN solution detail.](https://learn.microsoft.com/en-us/microsoft-365/enterprise/media/microsoft-365-vpn-implement-split-tunnel/vpn-split-tunnel-example.png?view=o365-worldwide)
 
 ### 1. Identify the endpoints to optimize
 

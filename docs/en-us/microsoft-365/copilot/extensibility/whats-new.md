@@ -1,11 +1,23 @@
 <!-- Source: https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/whats-new -->
-<!-- Sitemap-Last-Modified: 2026-11-12 -->
+<!-- Sitemap-Last-Modified: 2026-11-13 -->
 
 # What's new in Microsoft 365 Copilot extensibility
 
 As a developer, you can extend, enrich, and customize [Microsoft 365 Copilot](https://learn.microsoft.com/en-us/microsoft-365-copilot/microsoft-365-copilot-overview) for the unique way your customers work. This article provides the latest information about what's new in Microsoft 365 Copilot extensibility.
 
 For the latest information, announcements, and news about preview and generally available \(GA\) features, follow the [Microsoft 365 Copilot developer blog](https://devblogs.microsoft.com/microsoft365dev/category/microsoft-365-copilot/).
+
+## December 2026
+
+### Copilot package agent usage reports \(preview\)
+
+Administrators can use the [agentUsage functions](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/copilotpackagedetail-agentusage) to get user activity for one Copilot package or agent activity for one reporting user. The reports include activity counts and reporting windows, distinguish unavailable counts from measured zero, and support optional user names in package reports.
+
+These functions are available in beta only.
+
+### Copilot package restore
+
+The [restore reference](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/package/copilotpackage-restore) now documents the v1.0 request alongside the beta request. The action restores an eligible soft-deleted package by its retained title ID. It takes no request body and returns `204 No Content` on success.
 
 ## November 2026
 
