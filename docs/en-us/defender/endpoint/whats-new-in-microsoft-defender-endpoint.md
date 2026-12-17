@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint -->
-<!-- Sitemap-Last-Modified: 2026-11-16 -->
+<!-- Sitemap-Last-Modified: 2026-12-04 -->
 
 # New features in Microsoft Defender for Endpoint
 
@@ -13,6 +13,7 @@ Learn more about [Preview features](https://learn.microsoft.com/en-us/defender-x
 
 | Type | Feature | Preview/GA | Description |
 | --- | --- | --- | --- |
+| Feature | [Local AI agent discovery on Linux and WSL](https://learn.microsoft.com/en-us/defender-endpoint/local-agent-discovery-overview) | Preview | Discover supported local AI agents and their configured MCP servers on onboarded Linux, and investigate them in the AI agent inventory and advanced hunting. Linux requires Microsoft Defender version 101.26102.0001 or later. MCP server configuration discovery on Linux requires devices to be in the Insiders-Slow update channel. MCP server configuration discovery isn't currently supported on WSL. See the [discovery prerequisites](https://learn.microsoft.com/en-us/defender-endpoint/discover-local-ai-agents#prerequisites) and [support matrix](https://learn.microsoft.com/en-us/defender-endpoint/ai-agent-support-matrix). |
 | Release - macOS | Build 101.26102.0009 | GA | Release version 20.126102.9.0 released: See [enhancements and features for this release](https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-endpoint-releases#macos--december-2026--101261020009). |
 | Feature | Microsoft Defender support for Linux Desktops | GA | **Microsoft Defender for Endpoint now extends support to Linux desktops .** All Linux distributions currently supported on servers are also supported on Linux desktops. Deployment methods and security capabilities remain consistent across both Linux servers and desktops. For details on licensing and supported distributions, see [prerequisites for Microsoft Defender on Linux](https://learn.microsoft.com/en-us/defender-endpoint/mde-linux-prerequisites#license-requirements)  <br>**Available in Microsoft Defender for Endpoint on Linux version 101.26102.0001 and above** |
 | Feature | [Tamper protection in audit mode for Linux](https://learn.microsoft.com/en-us/defender-endpoint/tamper-protection-linux-audit-mode) | GA | Detects and alerts on unauthorized modifications to Defender configurations, files, directories, processes, and services, including attempts by root users. Tampering activity is surfaced through alerts, the device timeline, and Advanced Hunting without blocking the activity.  <br>**Available in Microsoft Defender for Endpoint on Linux version 101.26102.0001 and later. Tamper protection in audit mode will be enabled by default, with a gradual rollout beginning in early December 2026.** |

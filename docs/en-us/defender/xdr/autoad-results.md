@@ -78,7 +78,7 @@ This view provides unique data on the activity and policy status in the selected
 
 ## Track the actions in advanced hunting
 
-Use specific queries in [advanced hunting](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-overview) to track device containment, user containment, and user account disable actions.
+Use [advanced hunting](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-overview) to track automatic attack disruption actions and their results. The `DisruptionAndResponseEvents` table records the outcome of each action request \(Preview\), such as device containment, user containment and user account disable. The queries in the following sections show the activity that was blocked as a result of these actions.
 
 ### Containment-related events in advanced hunting
 
@@ -126,26 +126,44 @@ The preceding query was adapted from a [Microsoft Defender for Identity - Attack
 
 ### Query the DisruptionAndResponseEvents table
 
-For a broader, organization-wide view of all attack disruption actions, use the **DisruptionAndResponseEvents** table in [Advanced Hunting](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-overview). This table provides a unified view of the same automatic actions visible in the Activities tab, but across your entire organization rather than a single incident.
+For an organization-wide view of automatic attack disruption actions, use the [DisruptionAndResponseEvents](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-disruptionandresponseevents-table) table in advanced hunting. Each action request records its outcome and the alert that triggered it \(Preview\).
 
-```Kusto
+The following query lists recent action requests and their outcomes:
+
+```kusto
 DisruptionAndResponseEvents
 | where Timestamp > ago(30d)
-| project Timestamp, ActionType, AttackDisruptionCategory, DeviceName, AccountUpn, RemoteIP
+| where ReportType in ("ActionRequestSucceeded", "ActionRequestFailed", "ActionRequestSkipped")
+| project Timestamp, ActionType, ReportType, DeviceName, AccountObjectId, ApplicationId, ServicePrincipalObjectId, IpAddress, FailureReason, AlertId
 | order by Timestamp desc
 ```
 
-To scope the query to a specific incident, add a filter for the incident ID:
+To see every action that a specific alert triggered, filter on the alert ID. You can find the alert ID on the alert page, or in the `AlertInfo` table:
 
-```Kusto
+```kusto
+let targetAlertId = "<alert-id>";
 DisruptionAndResponseEvents
 | where Timestamp > ago(30d)
-| where IncidentId == <incident-id>
-| project Timestamp, ActionType, AttackDisruptionCategory, DeviceName, AccountUpn
-| order by Timestamp desc
+| where AlertId == targetAlertId
+| join kind=leftouter (
+    AlertInfo
+    | where AlertId == targetAlertId
+    | summarize arg_max(Timestamp, Title, Severity) by AlertId
+    | project AlertId, AlertTitle = Title, AlertSeverity = Severity
+    ) on AlertId
+| project Timestamp, AlertTitle, AlertSeverity, ActionType, ReportType, DeviceName, AccountObjectId, FailureReason
+| order by Timestamp asc
 ```
 
-For more information about the DisruptionAndResponseEvents table schema, see [DisruptionAndResponseEvents table](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-disruptionandresponseevents-table).
+To find actions that didn't complete, and why:
+
+```kusto
+DisruptionAndResponseEvents
+| where Timestamp > ago(30d)
+| where ReportType in ("ActionRequestFailed", "ActionRequestSkipped")
+| summarize Count = count() by ActionType, FailureReason
+| order by Count desc
+```
 
 ## Related content
 

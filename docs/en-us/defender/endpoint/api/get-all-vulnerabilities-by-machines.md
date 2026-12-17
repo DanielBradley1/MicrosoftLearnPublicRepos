@@ -27,6 +27,10 @@ This API can be used for [Power BI integration](https://learn.microsoft.com/en-u
 
   See examples at [OData queries with Microsoft Defender for Endpoint](https://learn.microsoft.com/en-us/defender-endpoint/api/exposed-apis-odata-samples).
 
+## Limitations
+
+If the result set is too large, this API can return **413 Request Entity Too Large**. Use the software vulnerabilities assessment export APIs to retrieve the data instead. For more information, see [Export software vulnerabilities assessment per device](https://learn.microsoft.com/en-us/defender-endpoint/api/get-assessment-software-vulnerabilities).
+
 ## Permissions
 
 One of the following permissions is required to call this API. To learn more, including how to choose permissions, see [Use Microsoft Defender for Endpoint APIs](https://learn.microsoft.com/en-us/defender-endpoint/api/apis-intro) for details.

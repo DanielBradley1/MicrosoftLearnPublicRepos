@@ -17,6 +17,7 @@ This table includes supported releases for all supported platforms in the past s
 
 | OS | Build | Month released | Details | Learn more |
 | --- | --- | --- | --- | --- |
+| Windows Antivirus | Platform 4.18.26110.10 / Engine 1.1.26110.10 | November 2026 | - Platform: 4.18.26110.10  <br>- Engine: 1.1.26110.10  <br>- Security intelligence: 1.467.1.0 | [Release details and updates](#windows-antivirus--november-2026--platform-4182611010--engine-112611010) |
 | Android | 1.0.9603.0104 | Dec 2026 | - Build: 1.0.9603.0104  <br>- Release: Dec 9, 2026 | [Release details and updates](#android--dec-2026--platform-1096030104) |
 | macOS | 101.26102.0009 | December 2026 | - Release version: 20.126102.9.0  <br>- Engine version: 1.1.26100.9000  <br>- Signature version: 1.463.291.0 | [Release details and updates](#macos--december-2026--101261020009) |
 | Linux | 101.26102.0001 | December 2026 | - Release version: 30.126102.0001.0  <br>- Engine version: 1.1.26100.2000  <br>- Signature version: 1.461.37.0 | [Release details and updates](#linux--december-2026--101261020001) |
@@ -1684,6 +1685,36 @@ For the latest UX improvements, see [iOS UX improvements](https://learn.microsof
 ## Microsoft Defender Antivirus releases
 
 For more information about Microsoft Defender Antivirus updates, see [Microsoft Defender Antivirus security intelligence product updates and support](https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-antivirus-updates).
+
+### Windows Antivirus \| November 2026 \| Platform 4.18.26110.10 \| Engine 1.1.26110.10
+
+#### Release details
+
+| Component | Version | Date |
+| --- | --- | --- |
+| Platform | 4.18.26110.10 | December 14, 2026 |
+| Engine | 1.1.26110.10 | December 14, 2026 |
+| Security intelligence<sup>1</sup> | 1.467.1.0 | December 14, 2026 |
+| Support phase | Security and Critical Updates | - |
+
+<sup>1</sup>The security intelligence version listed here is relevant to the listed engine release. Newer versions of security intelligence are released regularly. For more information, see [Security intelligence updates for Microsoft Defender Antivirus and other Microsoft anti-malware](https://www.microsoft.com/wdsi/defenderupdates).
+
+#### Enhancements and features
+
+- Corrected catch-up scan logic when full catch-up scans are disabled but quick catch-up scans remain enabled.
+- Fixed valid certificate allow indicator failures after certificate-authority renewal.
+- Added an administrator-configurable approval requirement for unblocking attack surface reduction warnings.
+- Added a config \(`AttackSurfaceReductionRequireAdminToUnblock`\) so that standard users can unblock Attack Surface Reduction warn detections. The default remains administrator privilege.
+- Addressed excessive synchronous AMSI cloud queries amplified by engine network-resource plugin.
+- Fixed antivirus exclusions disappearing temporarily after security intelligence updates on managed devices.
+- Reduced incorrect blocking when controlled folder access evaluates applications during early startup.
+- Fixed Troubleshooting Mode daily limits failing to reset after the system clock moved backward.
+- Improved Device Control policy retention and recovery during Group Policy refreshes.
+- Fixed oversized network notifications causing repeated processing retries.
+- Corrected ASR Warn-mode unblock failures after over-the-shoulder UAC elevation using administrator credentials.
+- Fixed missing AI protection action details in the portal that prevented the ability to distinguish audit from block.
+- Fixed Defender Antivirus configuration-service fallback connecting outside the organization’s configured geography.
+- Device Control now enforces [documented XML policy](https://learn.microsoft.com/en-us/defender-endpoint/device-control-configure#define-device-control-groups-in-group-policy) root elements \(`PolicyGroups` and `PolicyRules`\); customers using incorrectly formatted policies should update their configurations.
 
 ### Windows Antivirus \| October 2026 \| Platform 4.18.26100.4 \| Engine 1.1.26100.4
 
