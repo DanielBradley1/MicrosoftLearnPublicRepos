@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/system-messages -->
-<!-- Sitemap-Last-Modified: 2024-11-07 -->
+<!-- Sitemap-Last-Modified: 2026-12-12 -->
 
 # Get system messages for Microsoft Teams
 
@@ -45,6 +45,7 @@ For details, see [Change notifications for messages](https://learn.microsoft.com
 | Channel shared | [channelSharingUpdatedEventMessageDetail](#channel-shared) | Channel |
 | Channel unset as favorite | [channelUnsetAsFavoriteByDefaultEventMessageDetail](#channel-unset-as-favorite-by-default) | Channel |
 | Chat renamed | [chatRenamedEventMessageDetail](#chat-renamed) | Chat |
+| Chat-to-channel migration | [chatToChannelMigrationEventMessageDetail](#chat-to-channel-migration) | Chat, Channel |
 | Conversation member role updated | [conversationMemberRoleUpdatedEventMessageDetail](#conversation-member-role-updated) | Channel, Team |
 | Meeting policy updated | [meetingPolicyUpdatedEventMessageDetail](#meeting-policy-updated) | Chat |
 | Members added | [membersAddedEventMessageDetail](#members-added) | Chat, Channel, Team |
@@ -669,6 +670,64 @@ The following JSON examples show the responses for each supported event type.
         "id": "1fb8890f-423e-4154-8fbf-db6809bc8756",
         "displayName": null,
         "userIdentityType": "aadUser"
+      }
+    }
+  }
+}
+```
+
+### Chat-to-channel migration
+
+The following example shows the system message in the source chat that records the migration. The system message in the destination channel that records its creation from the chat uses the same event detail type.
+
+Note
+
+This system message event is available only in the beta endpoint.
+
+```json
+{
+  "id": "1791483386482",
+  "replyToId": null,
+  "etag": "1791483386482",
+  "messageType": "systemEventMessage",
+  "createdDateTime": "2026-10-08T18:16:26.482Z",
+  "lastModifiedDateTime": "2026-10-08T18:16:26.482Z",
+  "lastEditedDateTime": null,
+  "deletedDateTime": null,
+  "subject": null,
+  "summary": null,
+  "chatId": "19:6f1a3c2b9d8e4f5a8b7c6d5e4f3a2b1c@thread.v2",
+  "importance": "normal",
+  "locale": "en-us",
+  "webUrl": null,
+  "channelIdentity": null,
+  "onBehalfOf": null,
+  "policyViolation": null,
+  "from": null,
+  "body": {
+    "contentType": "html",
+    "content": "<systemEventMessage/>"
+  },
+  "attachments": [],
+  "mentions": [],
+  "reactions": [],
+  "eventDetail": {
+    "@odata.type": "#microsoft.graph.chatToChannelMigrationEventMessageDetail",
+    "sourceChatId": "19:6f1a3c2b9d8e4f5a8b7c6d5e4f3a2b1c@thread.v2",
+    "migratedAtDateTime": "2026-10-08T18:16:26.456Z",
+    "targetChannel": {
+      "teamId": "b2c1d5e8-7a3f-4c9d-8e6b-1f2a3c4d5e6f",
+      "channelId": "19:4b2f7c9a1e3d4c5b8a6f2e1d0c9b8a7f@thread.tacv2"
+    },
+    "initiator": {
+      "application": null,
+      "device": null,
+      "user": {
+        "@odata.type": "#microsoft.graph.teamworkUserIdentity",
+        "id": "28c10244-4bad-4fda-993c-f332faef94f0",
+        "displayName": null,
+        "userIdentityType": "aadUser",
+        "tenantId": "dcd219dd-bc68-4b9b-bf0b-4a33a796be35"
       }
     }
   }

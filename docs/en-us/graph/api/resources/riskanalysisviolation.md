@@ -1,17 +1,13 @@
-<!-- Source: https://learn.microsoft.com/en-us/graph/api/resources/riskanalysisviolation?view=graph-rest-beta -->
-<!-- Sitemap-Last-Modified: 2026-11-24 -->
+<!-- Source: https://learn.microsoft.com/en-us/graph/api/resources/riskanalysisviolation?view=graph-rest-1.0 -->
+<!-- Sitemap-Last-Modified: 2026-12-12 -->
 
 # riskAnalysisViolation resource type
 
 Namespace: microsoft.graph
 
-Important
+Represents a provider-reported separation-of-duties \(SoD\) finding in the **violations** property of a [riskAnalysisResult](https://learn.microsoft.com/en-us/graph/api/resources/riskanalysisresult?view=graph-rest-1.0).
 
-APIs under the `/beta` version in Microsoft Graph are subject to change. Use of these APIs in production applications is not supported. To determine whether an API is available in v1.0, use the **Version** selector.
-
-Represents a violation reported by a risk analysis provider.
-
-The **violations** property of a [riskAnalysisResult](https://learn.microsoft.com/en-us/graph/api/resources/riskanalysisresult?view=graph-rest-beta) contains objects of this type. These read-only findings currently describe separation of duties \(SoD\) conflicts reported by SAP Access Control.
+This complex type contains read-only, service-generated values returned as part of an [accessPackageAssignmentRequest](https://learn.microsoft.com/en-us/graph/api/resources/accesspackageassignmentrequest?view=graph-rest-1.0). It has no independent identifier, endpoint, or mutation operations.
 
 ## Methods
 
@@ -21,8 +17,8 @@ None.
 
 | Property | Type | Description |
 | :--- | :--- | :--- |
-| description | String | The provider's description of the violation. Read-only. Nullable. |
-| level | String | The severity reported by the provider, for example, `Medium` or `High`. This property is a provider-defined string, not an enumeration with a fixed set of values. Read-only. Nullable. |
+| description | String | The human-readable description of the finding. Read-only. Nullable. |
+| level | String | The provider-defined level of the finding, for example, `Medium` or `High`. This string isn't an enumeration or a normalized severity scale. Read-only. Nullable. |
 
 ## Relationships
 

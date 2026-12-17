@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/message-reportmessage?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2026-11-10 -->
+<!-- Sitemap-Last-Modified: 2026-11-24 -->
 
 # message: reportMessage
 
@@ -13,7 +13,7 @@ This API is available in the following [national cloud deployments](https://lear
 
 | Global service | US Government L4 | US Government L5 \(DOD\) | China operated by 21Vianet |
 | --- | --- | --- | --- |
-| ✅ | ❌ | ❌ | ❌ |
+| ✅ | ❌ | ❌ | ✅ |
 
 ## Permissions
 

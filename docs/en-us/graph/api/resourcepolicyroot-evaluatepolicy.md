@@ -35,6 +35,10 @@ Important
 
 For delegated access using work or school accounts, the signed-in user must be assigned a supported [Microsoft Entra role](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference?toc=%2Fgraph%2Ftoc.json) or a custom role that grants the permissions required for this operation. *Resource Policy Evaluator* is the least privileged role supported for this operation.
 
+Note
+
+If the policy uses `fetchAsPolicy()` to read live Microsoft Graph data, the calling app also needs the `ResourcePolicyDefinition.ReadWrite.All` permission. For delegated access, the signed-in user also needs the [*Resource Policy Administrator*](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference#resource-policy-administrator) or [*Global Administrator*](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference#global-administrator) role. Live reads use the permissions of the configured [customer-owned application](https://learn.microsoft.com/en-us/graph/api/resources/privilegedreadsetting?view=graph-rest-beta), so a policy might expose data that the caller can't otherwise read. To use simulated responses instead, supply a **fetchResponses** collection.
+
 ## HTTP request
 
 ```http
