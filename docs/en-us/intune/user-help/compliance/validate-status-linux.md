@@ -11,13 +11,13 @@ You can use the Microsoft Intune app for Linux to resolve access and compliance 
 
 ## View device status
 
-The Intune app routinely checks in with your device to verify that it complies with setting requirements. Check-ins occur at the time of enrollment, and thereafter whenever you're using your device for work. The status reveals the result of the last check-in. To view the status of a device, sign in to the Intune app and select the device.
+The Intune app routinely checks in with your device to verify that it complies with setting requirements. Check-ins occur at the time of enrollment, and thereafter whenever you use your device for work. The status reveals the result of the last check-in. To view the status of a device, sign in to the Intune app and select the device.
 
 There are three statuses in the Intune app:
 
-- **Compliant** – Your device meets your organization's requirements. It should have access to work or school resources.
-- **Checking status** – Intune is checking the device settings.
-- **Not compliant** – Your device doesn't meet your organization's requirements. It may be restricted from accessing work or school resources. Additional action is needed from you to update your settings.
+- **Compliant**. Your device meets your organization's requirements. It should have access to work or school resources.
+- **Checking status**. Intune is checking the device settings.
+- **Not compliant**. Your device doesn't meet your organization's requirements. It might be restricted from accessing work or school resources. Action is needed from you to update your settings.
 
 ## View compliance issues
 
@@ -35,9 +35,9 @@ The app shows you the following information:
 
 ### Operating system and version
 
-When OS and version requirements are enforced, devices running Linux flavors or versions that aren't supported are marked as noncompliant. To resolve this issue, upgrade to or install a version that's supported by your organization.
+When operating system and version requirements are enforced, devices that run Linux flavors or versions that aren't supported are marked as noncompliant. To resolve this issue, upgrade to or install a version that's supported by your organization.
 
-Contact your support person for more information about your organization's OS requirements.
+Contact your support person for more information about your organization's requirements.
 
 ### Password complexity
 
@@ -50,7 +50,7 @@ When encryption requirements are enforced, devices that aren't encrypted are mar
 Not all filesystem partitions need to be encrypted:
 
 - Read-only partitions are ignored.
-- Pseudo-filesystems \(such as */proc* or *tmpfs*\) are ignored.
+- Pseudo-filesystems, such as */proc* or *tmpfs*, are ignored.
 - The */boot* or */boot/efi* partitions are ignored.
 
 Intune supports all encryption systems that use the [*dm-crypt* subsystem](https://gitlab.com/cryptsetup/cryptsetup/-/wikis/DMCrypt), the standard underlying infrastructure for Linux systems. We recommend setting up dm-crypt by using the *LUKS format* with the *cryptsetup tool*.

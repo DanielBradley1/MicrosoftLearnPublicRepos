@@ -7,11 +7,11 @@ With Intune, you can use Delivery Optimization settings for your Windows devices
 
 Important
 
-In April 2025, the settings format of the Delivery Optimization template was updated. Profiles for this new platform use the settings format as found in the Settings Catalog. With this change you can no longer create new versions of the old profile. Your existing instances of the old profile remain available to use.
+In April 2025, the settings format of the Delivery Optimization template was updated. Profiles for this new platform use the settings format as found in the Settings Catalog. With this change, you can no longer create new versions of the old profile. Your existing instances of the old profile remain available to use.
 
-For more information about this change, see the Intune Customer Success blog at [Support tip: Windows device configuration policies migrating to unified settings platform in Intune](https://techcommunity.microsoft.com/blog/intunecustomersuccess/support-tip-windows-device-configuration-policies-migrating-to-unified-settings-/4189665).
+For more information, see the Intune Customer Success blog at [Support tip: Windows device configuration policies migrating to unified settings platform in Intune](https://techcommunity.microsoft.com/blog/intunecustomersuccess/support-tip-windows-device-configuration-policies-migrating-to-unified-settings-/4189665).
 
-- Learn about [Delivery Optimization updates](https://learn.microsoft.com/en-us/windows/deployment/update/waas-delivery-optimization) in the Windows documentation.
+Learn about [Delivery Optimization updates](https://learn.microsoft.com/en-us/windows/deployment/update/waas-delivery-optimization).
 
 This feature applies to:
 
@@ -30,23 +30,23 @@ This feature applies to:
 5. On the **Basics** page, enter the following properties:
 
    - **Name**: Enter a descriptive name for the new profile.
-   - **Description**: Enter a description for the profile. This setting is optional, but recommended.
+   - **Description**: Enter a description for the profile.
 
 6. Select **Next**.
-7. On the **Configuration settings** page, define how you want updates and apps to download. For information about the settings that are available in the template, drill in to the information icon and then select the *Learn more* link to view that settings Configuration Service Provider \(CSP\) details directly from Windows.
+7. On the **Configuration settings** page, define how you want updates and apps to download. For information about the settings that are available in the template, select the information icon and then select **Learn more** to view that settings Configuration Service Provider \(CSP\) details directly from Windows.
 
-   When you're done configuring settings, select **Next**.
-8. On the **Scope tags** page \(optional\), assign scope tags to filter the profile to specific IT groups, such as `US-NC IT Team` or `JohnGlenn_ITDepartment`. For more information about scope tags, see [Use RBAC and scope tags for distributed IT](https://learn.microsoft.com/en-us/intune/fundamentals/role-based-access-control/scope-tags).
+   When you finish configuring settings, select **Next**.
+8. On the **Scope tags** page \(optional\), assign scope tags to filter the profile to specific IT groups, such as `US-NC IT Team` or `JohnGlenn_ITDepartment`. For more information, see [Use RBAC and scope tags for distributed IT](https://learn.microsoft.com/en-us/intune/fundamentals/role-based-access-control/scope-tags).
 
    Select **Next** to continue.
-9. On the **Assignments** page, select the groups that receive this profile. For more information on assigning profiles, see [Assign user and device profiles](https://learn.microsoft.com/en-us/intune/device-configuration/assign-device-profile).
+9. On the **Assignments** page, select the groups that receive this profile. For more information, see [Assign user and device profiles](https://learn.microsoft.com/en-us/intune/device-configuration/assign-device-profile).
 
    Select **Next**.
-10. On the **Review + create** page, when you're done, choose **Create**. The profile is created and is shown in the list.
+10. On the **Review + create** page, choose **Create**. The profile is created and is shown in the list.
 
 The next time each device checks in, the policy is applied.
 
-## Next steps
+## Related content
 
 - [Monitor the profiles status](https://learn.microsoft.com/en-us/intune/device-configuration/monitor-device-profile).
 - [Review available settings for the older profile format](https://learn.microsoft.com/en-us/intune/device-configuration/templates/ref-delivery-optimization-settings-windows). *Applies to profiles created before April 24, 2025*

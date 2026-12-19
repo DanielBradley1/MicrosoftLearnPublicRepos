@@ -14,6 +14,7 @@ To make it easier to find custom catalogs, we're providing a list of links as a 
 |   <br>  <br>Custom catalog provider |   <br>  <br>URL |
 | --- | --- |
 | Adobe | Multiple catalogs are available from Adobe.  <br>[https://www.adobe.com/devnet-docs/acrobatetk/tools/DesktopDeployment/sccm.html](https://www.adobe.com/devnet-docs/acrobatetk/tools/DesktopDeployment/sccm.html) |
+| ASUS | [https://dlcdnccls.asus.com/data/ASUSCatalog/ASUSCatalog.cab](https://dlcdnccls.asus.com/data/ASUSCatalog/ASUSCatalog.cab) |
 | Centero Software Manager | [https://docs.software-manager.com/docs/csm-for-sccm](https://docs.software-manager.com/docs/csm-for-sccm) |
 | Dell | *Partner catalog* available in the **Third-Party Software Update Catalogs** node  <br>[https://www.dell.com/support/article/sln311138/](https://www.dell.com/support/article/sln311138/)  <br>  <br>[https://downloads.dell.com/Catalog/DellSDPCatalogPC.cab](https://downloads.dell.com/Catalog/DellSDPCatalogPC.cab)  <br>  <br>https://downloads.dell.com/Catalog/DellSDPCatalog.cab |
 | Fujitsu | [https://support.ts.fujitsu.com/GFSMS/globalflash/FJSVUMCatalogForSCCM.cab](https://support.ts.fujitsu.com/GFSMS/globalflash/FJSVUMCatalogForSCCM.cab) |

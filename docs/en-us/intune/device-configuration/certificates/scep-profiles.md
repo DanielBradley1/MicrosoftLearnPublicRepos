@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/intune/device-configuration/certificates/scep-profiles -->
-<!-- Sitemap-Last-Modified: 2026-04-07 -->
+<!-- Sitemap-Last-Modified: 2026-11-10 -->
 
 # Create and assign SCEP certificate profiles in Intune
 
@@ -466,6 +466,14 @@ To avoid service disruption, complete the following steps in the Microsoft Intun
 12. In **Review + create**, review your settings. When you select **Create**, your changes are saved, and the profile is assigned. The policy is also shown in the profiles list.
 
 ### Avoid certificate signing requests with escaped special characters
+
+Important
+
+To prevent a resolved value from adding unintended relative distinguished name \(RDN\) components to the certificate subject, a value is rejected if it contains `=` together with `+`, `,`, or `;`.
+
+For example, `Alice+OU=Ops`, `Alice,OU=Ops`, and `Alice;OU=Ops` are rejected. Enclosing values in double quotes does not work around this restriction.
+
+This character-combination restriction does not apply to the distinguished-name value supplied by `{{OnPrem_Distinguished_Name}}`. Other subject values remain subject to the restriction, and normal distinguished-name validation still applies.
 
 There's a known issue for SCEP and PKCS certificate requests that include a Subject Name \(CN\) with one or more of the following special characters as an escaped character. Subject names that include one of the special characters as an escaped character result in a CSR with an incorrect subject name. An incorrect subject name results in the Intune SCEP challenge validation failing and no certificate issued.
 

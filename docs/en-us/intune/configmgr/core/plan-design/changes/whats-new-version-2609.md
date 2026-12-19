@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/intune/configmgr/core/plan-design/changes/whats-new-version-2609 -->
-<!-- Sitemap-Last-Modified: 2026-11-06 -->
+<!-- Sitemap-Last-Modified: 2026-12-11 -->
 
 # What's new in version 2609 of Configuration Manager current branch
 
@@ -8,6 +8,8 @@
 Update 2609 for Configuration Manager current branch is delivered as an in-console update. Apply this update on sites that run version 2503 or later.
 
 The original generally available version 2609 update was released on October 26, 2026, and unpublished on November 11, 2026. The replacement update was released on December 11, 2026.
+
+For sites that installed version 2609 from the early update ring package `EEB7BD91-031A-4B7E-A49A-885D9EC848AC` or the original generally available package `8B9745E4-B815-49D6-8FAA-5FDC8B3DF4FC`, see [KB39838027: Catch-up update for Microsoft Configuration Manager version 2609](https://learn.microsoft.com/en-us/intune/configmgr/hotfix/2609/39838027). This catch-up update brings those installations to the equivalent of the December 11, 2026 GA release for the fixes documented in that article.
 
 Always review the latest checklist for installing this update. For more information, see [Checklist for installing update 2609](https://learn.microsoft.com/en-us/intune/configmgr/core/servers/manage/checklist-for-installing-update-2609). After you update a site, also review the [Post-update checklist](https://learn.microsoft.com/en-us/intune/configmgr/core/servers/manage/checklist-for-installing-update-2609#post-update-checklist).
 
@@ -81,6 +83,8 @@ A new upgrade prerequisite check requires **CMG enhanced security** to be enable
 Before upgrading, in the Configuration Manager console, go to **Administration** > **Cloud Services** > **Cloud Management Gateway**, select the CMG, and select **CMG enhanced security**. Complete the workflow before retrying the prerequisite check.
 
 The workflow uses managed identities and the server app to access the CMG's Azure Storage account instead of storage account keys. For background, see [CMG enhanced security option](https://learn.microsoft.com/en-us/intune/configmgr/core/plan-design/changes/whats-new-in-version-2409#cmg-enhanced-security-option). For the workflow and required Azure permissions, see [CMG shared key access changes](https://learn.microsoft.com/en-us/intune/configmgr/core/servers/deploy/install/release-notes#cmg-shared-key-access-changes).
+
+If you already upgraded to an earlier version 2609 package, installing the catch-up hotfix doesn't enable **CMG enhanced security**. Complete the configuration process described in [KB39838027: Required action for CMG enhanced security](https://learn.microsoft.com/en-us/intune/configmgr/hotfix/2609/39838027#required-action-for-cmg-enhanced-security).
 
 ### Shared key access automatically disabled for CMG storage
 

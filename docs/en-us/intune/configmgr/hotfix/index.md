@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/intune/configmgr/hotfix/ -->
-<!-- Sitemap-Last-Modified: 2026-11-04 -->
+<!-- Sitemap-Last-Modified: 2026-12-17 -->
 
 # Configuration Manager hotfixes and update rollups
 
@@ -23,6 +23,7 @@ Knowledge Base articles for Microsoft Configuration Manager hotfixes, update rol
 - [KB 39398030 Security update for scripts, SMS Provider, MPE, and DDR](https://learn.microsoft.com/en-us/intune/configmgr/hotfix/2603/39398030)
 - [KB 39169655 Update rollup for Microsoft Configuration Manager version 2603](https://learn.microsoft.com/en-us/intune/configmgr/hotfix/2603/39169655)
 - [KB 40345593 Bulk registration token verification fails after 2603 update rollup](https://learn.microsoft.com/en-us/intune/configmgr/hotfix/2603/40345593)
+- [KB 40430090 Security update for Configuration Manager 2603 and 2509](https://learn.microsoft.com/en-us/intune/configmgr/hotfix/2603/40430090)
 
 ## Configuration Manager 2509
 
@@ -35,6 +36,7 @@ Knowledge Base articles for Microsoft Configuration Manager hotfixes, update rol
 - [KB 37864969 Second update rollup for Microsoft Configuration Manager version 2509](https://learn.microsoft.com/en-us/intune/configmgr/hotfix/2509/37864969)
 - [KB 38982839 Security update for the SMS Provider and administration service](https://learn.microsoft.com/en-us/intune/configmgr/hotfix/2603/38982839)
 - [KB 39398030 Security update for scripts, SMS Provider, MPE, and DDR](https://learn.microsoft.com/en-us/intune/configmgr/hotfix/2603/39398030)
+- [KB 40430090 Security update for Configuration Manager 2603 and 2509](https://learn.microsoft.com/en-us/intune/configmgr/hotfix/2603/40430090)
 
 ## Configuration Manager 2503
 

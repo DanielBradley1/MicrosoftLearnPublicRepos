@@ -3,20 +3,20 @@
 
 # Add email settings to devices using Intune
 
-Microsoft Intune includes different email settings you can deploy to devices in your organization. Email device configuration profiles include the connection settings used by your email app to access organization email.
+Intune includes different email settings you can deploy to devices in your organization. Email device configuration profiles include the connection settings your email app uses to access organization email.
 
-Configuring email settings in Intune is a two-step process. First, you deploy the email app, and then you create and deploy the email profile.
+Configuring email settings in Intune is a two-step process. First, deploy the email app. Then, create and deploy the email profile.
 
-Most platforms have a native or built-in email app on the device. Using Intune, you can configure the built-in email app or deploy other email apps that connect to your email system, like Microsoft Exchange. In another Intune profile, you add your email system settings, like an email server name and authentication method.
+Most platforms have a native or built-in email app on the device. By using Intune, you can configure the built-in email app or deploy other email apps that connect to your email system, like Exchange. In another Intune profile, add your email system settings, like an email server name and authentication method.
 
-When the policies are ready, you assign them to your users and groups. Once assigned, your users get access to your organization's email without configuring it themselves.
+When the policies are ready, assign them to your users and groups. When assigned, your users get access to your organization's email without configuring it themselves.
 
-When you configure the email settings using Intune, you:
+When you configure the email settings by using Intune, you:
 
 - Confirm settings are standard across many devices.
 - Reduce support calls from end users who don't know the correct email settings.
 
-You can use email profiles to configure email settings for the following devices:
+Use email profiles to configure email settings for the following devices:
 
 - Android device administrator on Samsung Knox Standard 5.0 and newer
 - Android Enterprise personally owned devices with a work profile
@@ -35,27 +35,27 @@ Support and help documentation remain available for some Android 15 and earlier 
 ## Before you begin
 
 - Sign in to the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431) with an account that has the **[Policy and Profile Manager](https://learn.microsoft.com/en-us/intune/fundamentals/role-based-access-control/ref-built-in-roles#policy-and-profile-manager)** built-in role. For more information on the built-in roles, go to [Role-based access control for Microsoft Intune](https://learn.microsoft.com/en-us/intune/fundamentals/role-based-access-control/overview).
-- Email profiles are deployed for the user who enrolled the device. To configure the email profile, Intune uses the Microsoft Entra properties in the email profile of the user during enrollment. The email app your organization uses must support Microsoft Entra identities.
-- Email is based on identity and user settings. Email profiles are typically assigned to user groups, not device groups. Some considerations:
+- Intune deploys email profiles for the user who enrolls the device. To configure the email profile, Intune uses the Microsoft Entra properties in the user's email profile during enrollment. The email app your organization uses must support Entra identities.
+- Email is based on identity and user settings. Typically, you assign email profiles to user groups, not device groups. Some considerations:
 
-  - If the email profile includes user certificates, then assign the email profile to user groups. You can assign multiple user certificate profiles. These multiple profiles create a chain of profile deployments. Deploy this profile chain to user groups.
+  - If the email profile includes user certificates, assign the email profile to user groups. You can assign multiple user certificate profiles. These multiple profiles create a chain of profile deployments. Deploy this profile chain to user groups.
 
-    If one profile in this chain is deployed to a device group, users can be continuously prompted to enter their password.
-  - Device groups are typically used when there's not a primary user, or if you don't know who the user will be. Email profiles targeted to device groups \(not user groups\) might not be delivered to the device.
+    If you deploy one profile in this chain to a device group, users might be continuously prompted to enter their password.
+  - Device groups are typically used when there's no primary user, or if you don't know who the user will be. However, email profiles targeted to device groups might not be delivered if the device has no associated user.
 
-    For example, your email profile targets an all iOS/iPadOS devices group. Be sure all these devices have a user.
+    For example, your email profile targets an all iOS and iPadOS devices group. Ensure all these devices have a user.
 
-    - If any device doesn't have a user, then the email profile might not deploy. You limit the profile, and could miss some devices.
-    - If the device has a primary user, then deploying to device groups should work.
+    - If any device doesn't have a user, the email profile might not deploy. You limit the profile, and could miss some devices.
+    - If the device has a primary user, deploying to device groups should work.
 
 
-    For more information on possible issues with using device groups, see [Common issues with email profiles](https://learn.microsoft.com/en-us/troubleshoot/mem/intune/troubleshoot-email-profiles-in-microsoft-intune).
+    For more information, see [Common issues with email profiles](https://learn.microsoft.com/en-us/troubleshoot/mem/intune/troubleshoot-email-profiles-in-microsoft-intune).
 
 ## Step 1 - Deploy your email app
 
-On user devices, you decide the email apps that can connect to and access organization email. You also need to determine the email apps your organization allows, and then deploy the email app to your users.
+On user devices, decide the email apps that can connect to and access organization email. You also need to determine the email apps your organization allows, and then deploy the email app to your users.
 
-After the email app is deployed, then you can create and deploy an email device configuration profile, if the email profile is needed. Depending on the platform and email app you choose, you can use an app configuration policy **or** an email device configuration profile to preconfigure the email app with your organization settings.
+After you deploy the email app, create and deploy an email device configuration profile if you need the email profile. Depending on the platform and email app you choose, use an app configuration policy or an email device configuration profile to preconfigure the email app with your organization settings.
 
 This section describes some of the common email apps you can use, and the policy or profile type you can use for each platform.
 
@@ -63,20 +63,20 @@ This section describes some of the common email apps you can use, and the policy
 
 In Intune, you can use organization owned devices and personally owned devices:
 
-- **Android Enterprise organization owned devices**: The organization owns these devices, they're enrolled in Intune, and are fully managed by you.
+- **Android Enterprise organization-owned devices**: The organization owns these devices, you enroll them in Intune, and you fully manage them.
 
-  These devices have a built-in email app that's typically hidden when the device enrolls in Intune. This behavior also depends on the OEM, so it can be different on your devices.
+  These devices have a built-in email app that's typically hidden when the device enrolls in Intune. This behavior also depends on the hardware manufacturer, so it can be different on your devices.
 
-  The built-in email app is also considered a system app. For more information on system apps and Intune, go to [Manage Android Enterprise system apps in Microsoft Intune](https://learn.microsoft.com/en-us/intune/app-management/configuration/manage-system-apps-android).
+  The built-in email app is also considered a system app. For more information on system apps and Intune, see [Manage Android Enterprise system apps in Microsoft Intune](https://learn.microsoft.com/en-us/intune/app-management/configuration/manage-system-apps-android).
 - **Android Enterprise personally owned devices with a work profile**: End users own these devices. Users enroll their devices and a work profile is automatically created. You manage the work profile, including apps and data in the work profile.
 
-  For more information on the enrollment options for personal devices, go to [Deployment guide: Enroll Android devices - BYOD: Android Enterprise personally owned devices with a work profile](https://learn.microsoft.com/en-us/intune/device-enrollment/android/guide#byod-android-enterprise-personally-owned-devices-with-a-work-profile).
+  For more information, see [Deployment guide: Enroll Android devices - BYOD: Android Enterprise personally owned devices with a work profile](https://learn.microsoft.com/en-us/intune/device-enrollment/android/guide#byod-android-enterprise-personally-owned-devices-with-a-work-profile).
 
   These personal devices have a built-in email app that isn't typically used for organization email. Organizations that use Conditional Access \(CA\) can create CA policies to block native mail apps, or only allow specific apps.
 
 #### Email app options for Android Enterprise
 
-On both types of Android Enterprise devices, you can add and deploy an email app. Your options:
+On both types of Android Enterprise devices, you can add and deploy an email app.
 
 - [Outlook](#tabpanel_1_outlook-android)
 - [Gmail](#tabpanel_1_gmail)
@@ -85,51 +85,51 @@ On both types of Android Enterprise devices, you can add and deploy an email app
 
 The **Microsoft Outlook** app is available in the managed Play Store. To use Outlook as the email app, add the Outlook app to Intune, and assign the app to your users or user groups. The app also installs.
 
-After the app is deployed and installed:
+After you deploy and install the app:
 
-- If you want to customize Outlook or preconfigure it with your organization settings, then you can [create an app configuration policy](https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-managed-android) \(opens another Microsoft article\). When the policy is ready, deploy this app configuration policy to your users or user groups. App configuration policies are optional.
+- If you want to customize Outlook or preconfigure it with your organization settings, [create an app configuration policy](https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-managed-android). When the policy is ready, deploy this app configuration policy to your users or user groups.
 - If you don't want to customize Outlook or preconfigure it for your users, you don't have to. After Outlook is installed, users need to enter the information that connects to their work or school account, like the email server link and more.
 
 The **Gmail** app is available in the managed Play Store. To use Gmail as the email app, add the Gmail app to Intune, and assign the app to your users or user groups. The app also installs.
 
 Tip
 
-If your profile uses Gmail and you want to use modern authentication, then you might have to deploy the Google Chrome app to the work profile.
+If your profile uses Gmail and you want to use modern authentication, you might have to deploy the Google Chrome app to the work profile.
 
-After the app is deployed and installed:
+After you deploy and install the app:
 
 - On **Android Enterprise organization-owned devices**:
 
-  - If you want to customize Gmail or preconfigure it with your organization settings, then you can [create an app configuration policy](https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-managed-android) \(opens another Microsoft article\). When the policy is ready, deploy this app configuration policy to your users or user groups. App configuration policies are optional.
-  - If you don't want to customize Gmail or preconfigure it for your users, you don't have to. After Gmail is installed, users need to enter the information that connects to their work or school account, like the email server link and more.
+  - If you want to customize Gmail or preconfigure it with your organization settings, [create an app configuration policy](https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-managed-android). When the policy is ready, deploy this app configuration policy to your users or user groups. App configuration policies are optional.
+  - If you don't want to customize Gmail or preconfigure it for your users, you don't have to. After Gmail is installed, users need to enter the information that connects to their work or school account, like the email server link.
 
 - On **Android Enterprise personally owned devices with a work profile**:
 
-  - If you want to customize Gmail or preconfigure it with your organization settings, then you can [create an email device configuration profile](#step-2---create-the-email-profile) \(in this article\). When the profile is ready, deploy this email device configuration profile to your users or user groups. The profile includes the settings that connect the Gmail app to your email system, such as Microsoft Exchange. Email device configuration profiles are optional.
-  - If you don't want to customize Gmail or preconfigure it for your users, you don't have to. After Gmail is installed, users need to enter the information that connects to their work or school account, like the email server link and more.
+  - If you want to customize Gmail or preconfigure it with your organization settings, [create an email device configuration profile](#step-2---create-the-email-profile). When the profile is ready, deploy this email device configuration profile to your users or user groups. The profile includes the settings that connect the Gmail app to your email system, such as Microsoft Exchange. Email device configuration profiles are optional.
+  - If you don't want to customize Gmail or preconfigure it for your users, you don't have to. After Gmail is installed, users need to enter the information that connects to their work or school account, like the email server link.
 
 The **Nine Work** app is available in the managed Play Store. To use Nine Work as the email app, add the Nine Work app to Intune, and assign the app to your users or user groups. The app also installs.
 
-After the app is deployed and installed:
+After you deploy and install the app:
 
 - On **Android Enterprise organization-owned devices**:
 
-  - If you want to customize Nine Work or preconfigure it with your organization settings, then you can [create an app configuration policy](https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-managed-android) \(opens another Microsoft article\). When the policy is ready, deploy this app configuration policy to your users or user groups. App configuration policies are optional.
-  - If you don't want to customize Nine Work or preconfigure it for your users, you don't have to. After Nine Work is installed, users need to enter the information that connects to their work or school account, like the email server link and more.
+  - If you want to customize Nine Work or preconfigure it with your organization settings, [create an app configuration policy](https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-managed-android). When the policy is ready, deploy this app configuration policy to your users or user groups.
+  - If you don't want to customize Nine Work or preconfigure it for your users, you don't have to. After Nine Work is installed, users need to enter the information that connects to their work or school account, like the email server link.
 
 - On **Android Enterprise personally owned devices with a work profile**:
 
-  - If you want to customize Nine Work or preconfigure it with your organization settings, then you can [create an email device configuration profile](#step-2---create-the-email-profile) \(in this article\). When the profile is ready, deploy this email device configuration profile to your users or user groups. The profile includes the settings that connect the Nine Work app to your email system, such as Microsoft Exchange. Email device configuration profiles are optional.
-  - If you don't want to customize Nine Work or preconfigure it for your users, you don't have to. After Nine Work is installed, users need to enter the information that connects to their work or school account, like the email server link and more.
+  - If you want to customize Nine Work or preconfigure it with your organization settings, [create an email device configuration profile](#step-2---create-the-email-profile). When the profile is ready, deploy this email device configuration profile to your users or user groups. The profile includes the settings that connect the Nine Work app to your email system, such as Microsoft Exchange.
+  - If you don't want to customize Nine Work or preconfigure it for your users, you don't have to. After Nine Work is installed, users need to enter the information that connects to their work or school account, like the email server link.
 
 **Other email apps** that support Microsoft Entra identities are available in the managed Play Store. To use these email apps, add the app to Intune, and assign the app to your users or user groups. The app also installs.
 
-After the app is deployed and installed:
+After you deploy and install the app:
 
-- If you want to customize the app or preconfigure it with your organization settings, then you can [create an app configuration policy](https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-managed-android) \(opens another Microsoft article\). When the policy is ready, deploy this app configuration policy to your users or user groups. App configuration policies are optional.
-- If you don't want to customize the app or preconfigure it for your users, you don't have to. After the app is installed, users need to enter the information that connects to their work or school account, like the email server link and more.
+- If you want to customize the app or preconfigure it with your organization settings, [create an app configuration policy](https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-managed-android). When the policy is ready, deploy this app configuration policy to your users or user groups.
+- If you don't want to customize the app or preconfigure it for your users, you don't have to. After the app is installed, users need to enter the information that connects to their work or school account, like the email server link.
 
-For more information on app configuration policies, go to:
+For more information about app configuration policies, see:
 
 - [Learn about app configuration policies in Microsoft Intune](https://learn.microsoft.com/en-us/intune/app-management/configuration/overview)
 - [Add app configuration policies for managed Android Enterprise devices](https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-managed-android)
@@ -138,24 +138,24 @@ For more information on app configuration policies, go to:
 
 Tip
 
-When you create an app configuration policy, you select the enrollment type – **Managed devices** or **Managed apps**. Be sure you know what to choose.
+When you create an app configuration policy, select the enrollment type: **Managed devices** or **Managed apps**. Be sure you know what to choose.
 
-For more information on these options, go to [App configuration policies for Microsoft Intune](https://learn.microsoft.com/en-us/intune/app-management/configuration/overview).
+For more information about these options, see [App configuration policies for Microsoft Intune](https://learn.microsoft.com/en-us/intune/app-management/configuration/overview).
 
 ### iOS/iPadOS
 
 In Intune, you can use organization owned devices and personally owned devices:
 
-- **Organization owned devices**: The organization owns these devices, they're enrolled in Intune, and are fully managed by you.
-- **Personally owned devices**: End users own these devices. Users can enroll their entire devices in Intune to be fully managed by you. Or, they can enroll only the apps that access organization data.
+- **Organization owned devices**: The organization owns these devices. They're enrolled in Intune and fully managed by you.
+- **Personally owned devices**: End users own these devices. Users can enroll their entire devices in Intune for full management by you, or they can enroll only the apps that access organization data.
 
-  For more information on the enrollment options for personal devices, go to [Deployment guide: Enroll iOS and iPadOS devices - BYOD User and Device enrollment](https://learn.microsoft.com/en-us/intune/device-enrollment/apple/guide-ios-ipados#byod-user-and-device-enrollment).
+  For more information about enrollment options for personal devices, see [Deployment guide: Enroll iOS and iPadOS devices - BYOD User and Device enrollment](https://learn.microsoft.com/en-us/intune/device-enrollment/apple/guide-ios-ipados#byod-user-and-device-enrollment).
 
-  Depending on the enrollment method for personal devices, it's also recommended to use [app protection policies](https://learn.microsoft.com/en-us/intune/app-management/protection/ref-settings-ios) on the email app.
+  Depending on the enrollment method for personal devices, we recommend [app protection policies](https://learn.microsoft.com/en-us/intune/app-management/protection/ref-settings-ios) on the email app.
 
 #### Email app options for iOS/iPadOS
 
-On all iOS/iPadOS devices, you can add and deploy an email app. Your options:
+On all iOS/iPadOS devices, you can add and deploy an email app.
 
 - [Outlook](#tabpanel_2_outlook-ios)
 - [Built-in Mail app](#tabpanel_2_built-in-mail-app-ios)
@@ -163,24 +163,24 @@ On all iOS/iPadOS devices, you can add and deploy an email app. Your options:
 
 The **Microsoft Outlook** app is available in the App Store. To use Outlook as the email app, add the Outlook app to Intune, and assign the app to your users or user groups. The app also installs.
 
-After the app is deployed and installed:
+After you deploy and install the app:
 
-- If you want to customize Outlook or preconfigure it with your organization settings, then you can [create an app configuration policy](https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-managed-ios) \(opens another Microsoft article\). When the policy is ready, deploy this app configuration policy to your users or user groups. App configuration policies are optional.
-- If you don't want to customize Outlook or preconfigure it for your users, you don't have to. After Outlook is installed, users need to enter the information that connects to their work or school account, like the email server link and more.
+- If you want to customize Outlook or preconfigure it with your organization settings, [create an app configuration policy](https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-managed-ios). When the policy is ready, deploy this app configuration policy to your users or user groups.
+- If you don't want to customize Outlook or preconfigure it for your users, you don't have to. After Outlook is installed, users need to enter the information that connects to their work or school account, like the email server link.
 
-The **Built-in Mail app** is preinstalled with the OS and can be used to access personal email and organization email. If you don't want to use the built-in Mail app, then organizations that use Conditional Access \(CA\) can create CA policies to block native mail apps. Or, use CA to only allow specific apps.
+The **Built-in Mail app** comes preinstalled with the operating system. Use it to access personal email and organization email. If you don't want to use the built-in Mail app, organizations that use Conditional Access \(CA\) can create CA policies to block native mail apps. Or, use CA to only allow specific apps.
 
-- If you want to customize the Mail app or preconfigure it with your organization settings, then you can [create an email device configuration profile](#step-2---create-the-email-profile) \(in this article\). When the profile is ready, deploy this email device configuration profile to your users or user groups. The profile includes the settings that connect the Mail app to your email system, such as Microsoft Exchange. Email device configuration profiles are optional.
-- If you don't want to customize the Mail app or preconfigure it for your users, you don't have to. To use the Mail app for organization email, users need to enter the information that connects to their work or school account, like the email server link and more.
+- If you want to customize the Mail app or preconfigure it with your organization settings, [create an email device configuration profile](#step-2---create-the-email-profile). When the profile is ready, deploy this email device configuration profile to your users or user groups. The profile includes the settings that connect the Mail app to your email system, such as Microsoft Exchange.
+- If you don't want to customize the Mail app or preconfigure it for your users, you don't have to. To use the Mail app for organization email, users need to enter the information that connects to their work or school account, like the email server link.
 
 **Other email apps** that support Microsoft Entra identities are available in the App Store. To use these email apps, add the app to Intune, and assign the app to your users or user groups. The app also installs.
 
-After the app is deployed and installed:
+After you deploy and install the app:
 
-- If you want to customize the app or preconfigure it with your organization settings, then you can [create an app configuration policy](https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-managed-ios) \(opens another Microsoft article\). When the policy is ready, deploy this app configuration policy to your users or user groups. App configuration policies are optional.
-- If you don't want to customize the app or preconfigure it for your users, you don't have to. After the app is installed, users need to enter the information that connects to their work or school account, like the email server link and more.
+- If you want to customize the app or preconfigure it with your organization settings, [create an app configuration policy](https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-managed-ios). When the policy is ready, deploy this app configuration policy to your users or user groups.
+- If you don't want to customize the app or preconfigure it for your users, you don't have to. After the app is installed, users need to enter the information that connects to their work or school account, like the email server link.
 
-For more information on app configuration policies, go to:
+For more information on app configuration policies, see:
 
 - [Learn about app configuration policies in Microsoft Intune](https://learn.microsoft.com/en-us/intune/app-management/configuration/overview)
 - [Add app configuration policies for managed iOS/iPadOS devices](https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-managed-ios)
@@ -188,22 +188,22 @@ For more information on app configuration policies, go to:
 
 Tip
 
-When you create an app configuration policy, you select the enrollment type – **Managed devices** or **Managed apps**. Be sure you know what to choose.
+When you create an app configuration policy, select the enrollment type: **Managed devices** or **Managed apps**. Be sure you know what to choose.
 
-For more information on these options, go to [App configuration policies for Microsoft Intune](https://learn.microsoft.com/en-us/intune/app-management/configuration/overview).
+For more information about these options, see [App configuration policies for Microsoft Intune](https://learn.microsoft.com/en-us/intune/app-management/configuration/overview).
 
 ### Windows client
 
 In Intune, you can use organization owned devices and personally owned devices:
 
-- **Organization owned devices**: The organization owns these devices, they're enrolled in Intune, and are fully managed by you.
-- **Personally owned devices**: End users own these devices. Users can enroll their entire devices in Intune to be fully managed by you.
+- **Organization owned devices**: The organization owns these devices. They're enrolled in Intune and fully managed by you.
+- **Personally owned devices**: End users own these devices. Users can enroll their entire devices in Intune for you to fully manage.
 
-  For more information on the enrollment options for personal devices, go to [Deployment guide: Enroll Windows devices - BYOD: User enrollment](https://learn.microsoft.com/en-us/intune/device-enrollment/windows/guide#byod-user-enrollment).
+  For more information about enrollment options for personal devices, see [Deployment guide: Enroll Windows devices - BYOD: User enrollment](https://learn.microsoft.com/en-us/intune/device-enrollment/windows/guide#byod-user-enrollment).
 
 #### Email app options for Windows client
 
-On all Windows devices, you can add and deploy an email app. Your options:
+On all Windows devices, you can add and deploy an email app.
 
 - [Outlook](#tabpanel_3_outlook-windows)
 - [Built-in Mail app](#tabpanel_3_built-in-mail-app-windows)
@@ -211,26 +211,26 @@ On all Windows devices, you can add and deploy an email app. Your options:
 
 The **Microsoft Outlook** app is available in the Microsoft 365 Apps suite. To use Outlook as the email app, add the Outlook app to Intune, and assign the app to your users or user groups. The app also installs.
 
-After the app is deployed and installed:
+After you deploy and install the app:
 
-- If you want to customize Outlook or preconfigure it with your organization settings, then you can [create an email device configuration profile](#step-2---create-the-email-profile) \(in this article\). When the profile is ready, deploy this email device configuration profile to your users or user groups. The profile includes the settings that connect the Outlook app to your email system, such as Microsoft Exchange. Email device configuration profiles are optional.
-- If you don't want to customize Outlook or preconfigure it for your users, you don't have to. After Outlook is installed, users need to enter the information that connects to their work or school account, like the email server link and more.
+- If you want to customize Outlook or preconfigure it with your organization settings, [create an email device configuration profile](#step-2---create-the-email-profile). When the profile is ready, deploy this email device configuration profile to your users or user groups. The profile includes the settings that connect the Outlook app to your email system, such as Microsoft Exchange.
+- If you don't want to customize Outlook or preconfigure it for your users, you don't have to. After Outlook is installed, users need to enter the information that connects to their work or school account, like the email server link.
 
-The **Built-in Mail app** is preinstalled with the OS and can be used to access personal email and organization email. If you don't want to use the built-in Mail app, then organizations that use Conditional Access \(CA\) can create CA policies to block native mail apps. Or, use CA to only allow specific apps.
+The **Built-in Mail app** comes preinstalled with the operating system. Use it to access personal email and organization email. If you don't want to use the built-in Mail app, organizations that use Conditional Access \(CA\) can create CA policies to block native mail apps. Or, use CA to only allow specific apps.
 
-- If you want to customize the Mail app or preconfigure it with your organization settings, then you can [create an email device configuration profile](#step-2---create-the-email-profile) \(in this article\). When the profile is ready, deploy this email device configuration profile to your users or user groups. The profile includes the settings that connect the Mail app to your email system, such as Microsoft Exchange. Email device configuration profiles are optional.
-- If you don't want to customize the Mail app or preconfigure it for your users, you don't have to. To use the Mail app for organization email, users need to enter the information that connects to their work or school account, like the email server link and more.
+- If you want to customize the Mail app or preconfigure it with your organization settings, [create an email device configuration profile](#step-2---create-the-email-profile). When the profile is ready, deploy this email device configuration profile to your users or user groups. The profile includes the settings that connect the Mail app to your email system, such as Microsoft Exchange.
+- If you don't want to customize the Mail app or preconfigure it for your users, you don't have to. To use the Mail app for organization email, users need to enter the information that connects to their work or school account, like the email server link.
 
-**Other email apps** that support Microsoft Entra identities are available in the Microsoft Store. To use these email apps, add the app to Intune, and assign the app to your users or user groups. The app also installs.
+**Other email apps** that support Entra identities are available in the Store. To use these email apps, add the app to Intune, and assign the app to your users or user groups. The app also installs.
 
-After the app is deployed and installed:
+After you deploy and install the app:
 
-- If you want to customize the email app or preconfigure it with your organization settings, then you can [create an email device configuration profile](#step-2---create-the-email-profile) \(in this article\). When the profile is ready, deploy this email device configuration profile to your users or user groups. The profile includes the settings that connect the email app to your email system, such as Microsoft Exchange. Email device configuration profiles are optional.
-- If you don't want to customize the app or preconfigure it for your users, you don't have to. After the app is installed, users need to enter the information that connects to their work or school account, like the email server link and more.
+- If you want to customize the email app or preconfigure it with your organization settings, [create an email device configuration profile](#step-2---create-the-email-profile). When the profile is ready, deploy this email device configuration profile to your users or user groups. The profile includes the settings that connect the email app to your email system, such as Microsoft Exchange.
+- If you don't want to customize the app or preconfigure it for your users, you don't have to. After the app is installed, users need to enter the information that connects to their work or school account, like the email server link.
 
 ## Step 2 - Create the email profile
 
-After the email app is assigned to the device, this next step creates the device configuration policy that configures the email connection. If your email app uses an app configuration policy to configure the app, then skip this step.
+After you assign the email app to the device, create the device configuration policy that sets up the email connection. If your email app uses an app configuration policy to set up the app, skip this step.
 
 1. Sign in to the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431).
 2. Select **Devices** > **Manage devices** > **Configuration** > **Create** > **New policy**.
@@ -249,7 +249,7 @@ After the email app is assigned to the device, this next step creates the device
 5. In **Basics**, enter the following properties:
 
    - **Name**: Enter a descriptive name for the policy. Name your policies so you can easily identify them later. For example, a good policy name is **Email settings for all Windows devices**.
-   - **Description**: Enter a description for the policy. This setting is optional, but recommended.
+   - **Description**: Enter a description for the policy.
 
 6. Select **Next**.
 7. In **Configuration settings**, depending on the platform you chose, the settings you can configure are different. Select your platform for detailed settings:
@@ -260,42 +260,42 @@ After the email app is assigned to the device, this next step creates the device
    - [Windows](https://learn.microsoft.com/en-us/intune/device-configuration/templates/ref-email-settings-windows)
 
 8. Select **Next**.
-9. In **Scope tags** \(optional\), assign a tag to filter the profile to specific IT groups, such as `US-NC IT Team` or `JohnGlenn_ITDepartment`. For more information about scope tags, see [Use role-based access control \(RBAC\) and scope tags for distributed IT](https://learn.microsoft.com/en-us/intune/fundamentals/role-based-access-control/scope-tags).
+9. In **Scope tags** \(optional\), assign a tag to filter the profile to specific IT groups, such as `US-NC IT Team` or `JohnGlenn_ITDepartment`. For more information, see [Use role-based access control \(RBAC\) and scope tags for distributed IT](https://learn.microsoft.com/en-us/intune/fundamentals/role-based-access-control/scope-tags).
 
    Select **Next**.
-10. In **Assignments**, select the users or device groups that will receive your profile. For more information on assigning profiles, see [Before you begin](#before-you-begin) \(in this article\). [Assign user and device profiles](https://learn.microsoft.com/en-us/intune/device-configuration/assign-device-profile) also some guidance.
+10. In **Assignments**, select the users or device groups to receive your profile. For more information about assigning profiles, see [Before you begin](#before-you-begin). For more guidance, see [Assign user and device profiles](https://learn.microsoft.com/en-us/intune/device-configuration/assign-device-profile).
 
     Select **Next**.
-11. In **Review + create**, review your settings. When you select **Create**, your changes are saved, and the profile is assigned. The policy is also shown in the profiles list.
+11. In **Review + create**, review your settings. When you select **Create**, you save your changes and assign the profile. The policy also appears in the profiles list.
 
 ## Remove an email profile
 
-There are different ways to remove an email profile from devices, even when there's only one email profile on the device:
+You can remove an email profile from devices in different ways, even when there's only one email profile on the device:
 
-- **Option 1**: Open the email profile \(**Devices** > **Manage devices** > **Configuration** > select your profile\), and select **Assignments**. The **Include** tab shows the groups that are assigned the profile. Right-click the group > **Remove**. Be sure to **Save** your changes.
-- **Option 2**: [Wipe or retire the device](https://learn.microsoft.com/en-us/intune/device-management/actions/wipe). You can use these actions to selectively or fully remove data and settings.
+- **Option 1**: Open the email profile \(**Devices** > **Manage devices** > **Configuration**, and then select your profile\), and select **Assignments**. The **Include** tab shows the groups that are assigned the profile. Right-click the group and select **Remove**. Be sure to **Save** your changes.
+- **Option 2**: [Wipe or retire the device](https://learn.microsoft.com/en-us/intune/device-management/actions/wipe). Use these actions to selectively or fully remove data and settings.
 
 ## Secure email access
 
-You can help secure email profiles using the following options:
+Use the following options to help secure email profiles:
 
 - **Certificates**: When you create the email profile, you select a certificate profile previously created in Intune. This certificate is known as the identity certificate. It authenticates against a trusted certificate profile or a root certificate to confirm a user's device is allowed to connect. The trusted certificate is assigned to the computer that authenticates the email connection. Typically, this computer is the native mail server.
 
-  If you use certificate-based authentication for your email profile, then deploy the email profile, certificate profile, and trusted root profile to the same groups. This deployment makes sure each device can recognize the legitimacy of your certificate authority.
+  If you use certificate-based authentication for your email profile, deploy the email profile, certificate profile, and trusted root profile to the same groups. This deployment ensures each device can recognize the legitimacy of your certificate authority.
 
   For more information about how to create and use certificate profiles in Intune, see [How to configure certificates with Intune](https://learn.microsoft.com/en-us/intune/fundamentals/certificates/overview).
-- **User name and password**: The end user authenticates to the native mail server by entering a user name and password. The password doesn't exist in the email profile. So, the end user enters the password when connecting to email.
+- **User name and password**: The end user authenticates to the native mail server by entering a user name and password. The password doesn't exist in the email profile. The end user enters the password when connecting to email.
 
 ## How Intune handles existing email accounts
 
-If the user already configured an email account, then the email profile is assigned differently, depending on the platform.
+If the user already configured an email account, Intune assigns the email profile differently depending on the platform.
 
-- **Android device administrator Samsung Knox Standard**: An existing, duplicate email profile is detected based on the email address, and overwrites it with the Intune profile. Android doesn't use the host name to identify the profile. Don't create multiple email profiles using the same email address on different hosts. The profiles overwrite each other.
+- **Android device administrator Samsung Knox Standard**: Intune detects an existing, duplicate email profile based on the email address, and overwrites it with the Intune profile. Android doesn't use the host name to identify the profile. Don't create multiple email profiles using the same email address on different hosts. The profiles overwrite each other.
 - **Android Enterprise personally owned work profiles**: Intune provides two Android work email apps that you can configure: Gmail and Nine Work. These apps are available in the Google Play Store, and install in the personally owned work profile. These apps don't create duplicate profiles. To use email connectivity, deploy one of these email apps to your user devices. Then, create and deploy the email profile.
 
   You can also use certificate profiles on Gmail and Nine Work. Any Gmail or Nine Work device configuration policies that you create continue to apply to the device. It's not necessary to move them to app configuration policies. Email apps, such as Nine Work, might not be free. Review the app's licensing details, or contact the app company with any questions.
-- **iOS/iPadOS**: An existing, duplicate email profile is detected based on host name and email address. The duplicate email profile blocks the assignment of an Intune profile. In this case, the Company Portal app notifies the user that they aren't compliant, and prompts the end user to manually remove the configured profile. To help prevent this scenario, tell your end users to enroll *before* installing an email profile, which allows Intune to set up the profile.
-- **Windows:** An existing, duplicate email profile is detected based on host name and email address. Intune overwrites the existing email profile created by the end user.
+- **iOS/iPadOS**: Intune detects an existing, duplicate email profile based on host name and email address. The duplicate email profile blocks the assignment of an Intune profile. In this case, the Microsoft Intune Company Portal app notifies the user that they aren't compliant, and prompts the end user to manually remove the configured profile. To help prevent this scenario, tell your end users to enroll *before* installing an email profile, which allows Intune to set up the profile.
+- **Windows:** Intune detects an existing, duplicate email profile based on host name and email address. Intune overwrites the existing email profile created by the end user.
 
 ## Changes to assigned email profiles
 
@@ -303,4 +303,4 @@ If you make changes to an email profile you previously assigned, end users might
 
 ## Related articles
 
-Once the profile is created, it might not be doing anything yet. Be sure to [assign the profile](https://learn.microsoft.com/en-us/intune/device-configuration/assign-device-profile) and [monitor its status](https://learn.microsoft.com/en-us/intune/device-configuration/monitor-device-profile).
+When you create the profile, it might not be doing anything yet. Be sure to [assign the profile](https://learn.microsoft.com/en-us/intune/device-configuration/assign-device-profile) and [monitor its status](https://learn.microsoft.com/en-us/intune/device-configuration/monitor-device-profile).

@@ -10,7 +10,7 @@
 - macOS
 - Windows
 
-Remotely check the status of a device from the Company Portal website. During a status check, Company Portal assesses the selected device to determine whether or not it has work access.
+Remotely check the status of a device from the Company Portal website. During a status check, the Company Portal assesses the selected device to determine whether it has work access.
 
 ## Check status
 
@@ -24,8 +24,12 @@ To check the status of a device:
 
 After the check, the status updates to show the most current state of your device.
 
-- **Can access**: Your device is allowed to access work or school resources.
-- **Out of compliance - can still access company resources**: Your device is allowed to access work or school resources, but one or more settings don't meet your organization's requirements. Update your device settings by the date shown to keep your access.
-- **Cannot access company resources**: Your device isn't allowed to access work or school resources. Make the required changes to gain access.
+- **Can access**: Your device can access work or school resources.
+- **Out of compliance - can still access company resources**: Your device can access work or school resources, but one or more settings don't meet your organization's requirements. Update your device settings by the date shown to keep your access.
+- **Cannot access company resources**: Your device can't access work or school resources. Make the required changes to gain access.
 
-The specific requirements and next steps are determined by your organization's policies. If you're required to make any changes to your device, Company Portal will include that information next to the device status.
+Your organization's policies determine the specific requirements and next steps. If you need to make any changes to your device, Company Portal includes that information next to the device status.
+
+## Next step
+
+[Manage apps from the Company Portal website](https://learn.microsoft.com/en-us/intune/user-help/apps/manage-apps-company-portal-website)
