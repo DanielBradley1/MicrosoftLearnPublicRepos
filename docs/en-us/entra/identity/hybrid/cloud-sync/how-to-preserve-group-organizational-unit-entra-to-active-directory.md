@@ -1,7 +1,7 @@
 <!-- Source: https://learn.microsoft.com/en-us/entra/identity/hybrid/cloud-sync/how-to-preserve-group-organizational-unit-entra-to-active-directory -->
-<!-- Sitemap-Last-Modified: 2026-08-28 -->
+<!-- Sitemap-Last-Modified: 2026-12-17 -->
 
-# Preserve a group's organizational unit and name when you convert Source of Authority \(preview\)
+# Preserve a group's organizational unit and name when you convert Source of Authority
 
 When you convert a group's Source of Authority \(SOA\) to Microsoft Entra ID, the group's original organizational unit \(OU\) isn't detected automatically. Use the `GroupDN` directory extension to capture the group's distinguished name \(DN\) before you convert its SOA, then reference that extension in the OU and common name \(CN\) mapping expressions.
 

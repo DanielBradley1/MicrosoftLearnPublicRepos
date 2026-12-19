@@ -1,11 +1,11 @@
 <!-- Source: https://learn.microsoft.com/en-us/entra/external-id/customers/how-to-customize-branding-customers -->
-<!-- Sitemap-Last-Modified: 2025-10-31 -->
+<!-- Sitemap-Last-Modified: 2026-11-17 -->
 
 # Customize Microsoft Entra External ID hosted page branding
 
 After creating an external tenant, configure **Company branding** to customize its Microsoft-hosted authentication pages. Add background images, colors, company logos, and text to create a consistent sign-in experience across your apps. You can also manage company branding programmatically with Microsoft Graph. Before you begin, ensure you have an external tenant, a registered application, and a user flow, as described in [Prerequisites](#prerequisites).
 
-**Applies to external tenants:** Feature support varies by authentication approach and API or SDK version. Compare Microsoft-hosted authentication, Embedded native authentication, and Bring Your Own UX \(BYO UX\) in the [authentication approach overview](https://learn.microsoft.com/en-us/entra/external-id/customers/concept-choose-authentication-approach). Check feature availability in the [authentication support matrix](https://learn.microsoft.com/en-us/entra/external-id/customers/concept-supported-features-customers#authentication-approach-supportability).
+**Applies to external tenants:** Compare Microsoft-hosted authentication, Embedded native authentication, and Bring Your Own UX \(BYO UX\) in the [authentication approach overview](https://learn.microsoft.com/en-us/entra/external-id/customers/concept-choose-authentication-approach). Check feature availability in the [authentication support matrix](https://learn.microsoft.com/en-us/entra/external-id/customers/concept-supported-features-customers#authentication-approach-supportability).
 
 ## Prerequisites
 

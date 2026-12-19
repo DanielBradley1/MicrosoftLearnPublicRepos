@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-dynamic-approval -->
-<!-- Sitemap-Last-Modified: 2025-11-04 -->
+<!-- Sitemap-Last-Modified: 2026-11-24 -->
 
 # Externally determine the approval requirements for an access package using custom extensions
 
 In entitlement management, approvers for access package requests can either be directly assigned, or determined dynamically. Entitlement management natively supports dynamically determining approvers such as the requestors manager, their second-level manager, or a sponsor from a connected organization:
 
 [![Screenshot of native support of approvers in Entitlement management.](https://learn.microsoft.com/en-us/entra/id-governance/media/entitlement-management-dynamic-approval/native-support-diagram.png)](https://learn.microsoft.com/en-us/entra/id-governance/media/entitlement-management-dynamic-approval/native-support-diagram.png#lightbox)
+
+You can also select **Catalog owner**, **Access package manager**, or **Access package assignment manager** as a native approver option \(preview\). These options use role assignments in the access package's catalog and don't require a custom extension. See [Change approval settings for an access package](https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-access-package-approval-policy#approval).
 
 With the introduction of [custom extensions](https://learn.microsoft.com/en-us/entra/id-governance/entitlement-management-logic-apps-integration) calling out to [Azure Logic Apps](https://learn.microsoft.com/en-us/azure/logic-apps/logic-apps-overview) you are now able to dynamically determine approval requirements for each access package assignment request based on your organizations specific business logic. The access package assignment request process will pause until your business logic hosted in Azure Logic Apps returns a [approval stage](https://learn.microsoft.com/en-us/graph/api/resources/accesspackageapprovalstage) which will then be leveraged in the subsequent approval process via the [My Access portal](https://myaccess.microsoft.com). For example, if access requests must be approved by the department head of the person requesting an access package this feature allows you to query an external system, such as your human resources \(HR\) system, to on-the-fly look up the current department head and assign them as the approver for the given access request.
 

@@ -1,11 +1,11 @@
 <!-- Source: https://learn.microsoft.com/en-us/entra/external-id/customers/samples-ciam-all -->
-<!-- Sitemap-Last-Modified: 2026-11-09 -->
+<!-- Sitemap-Last-Modified: 2026-11-17 -->
 
 # Microsoft Entra External ID app samples and guides
 
 Use these samples and guides to integrate authentication and authorization with Microsoft Entra External ID. Choose by app type, language, or platform. Each guide explains how to build and run a sample or develop your own app, with code comments that explain the integration.
 
-**Applies to external tenants:** Feature support varies by authentication approach and API or SDK version. Compare Microsoft-hosted authentication, Embedded native authentication, and Bring Your Own UX \(BYO UX\) in the [authentication approach overview](https://learn.microsoft.com/en-us/entra/external-id/customers/concept-choose-authentication-approach). Check feature availability in the [authentication support matrix](https://learn.microsoft.com/en-us/entra/external-id/customers/concept-supported-features-customers#authentication-approach-supportability).
+**Applies to external tenants:** Compare Microsoft-hosted authentication, Embedded native authentication, and Bring Your Own UX \(BYO UX\) in the [authentication approach overview](https://learn.microsoft.com/en-us/entra/external-id/customers/concept-choose-authentication-approach). Check feature availability in the [authentication support matrix](https://learn.microsoft.com/en-us/entra/external-id/customers/concept-supported-features-customers#authentication-approach-supportability).
 
 **Sample inventory:** This index lists Microsoft-hosted and Embedded native authentication examples. No Bring Your Own UX \(BYO UX\) sample is listed here.
 

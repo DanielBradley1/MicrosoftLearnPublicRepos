@@ -1,11 +1,11 @@
 <!-- Source: https://learn.microsoft.com/en-us/entra/external-id/customers/concept-planning-your-solution -->
-<!-- Sitemap-Last-Modified: 2026-06-17 -->
+<!-- Sitemap-Last-Modified: 2026-11-18 -->
 
 # Plan a Microsoft Entra External ID deployment
 
 Microsoft Entra External ID adds customer identity and access management \(CIAM\) to your app on the Microsoft Entra platform, so you get consistent app integration, tenant management, and operations across workforce and customer scenarios.
 
-**Applies to external tenants:** Feature support varies by authentication approach and API or SDK version. Compare Microsoft-hosted authentication, Embedded native authentication, and Bring Your Own UX \(BYO UX\) in the [authentication approach overview](https://learn.microsoft.com/en-us/entra/external-id/customers/concept-choose-authentication-approach). Check feature availability in the [authentication support matrix](https://learn.microsoft.com/en-us/entra/external-id/customers/concept-supported-features-customers#authentication-approach-supportability).
+**Applies to external tenants:** Compare Microsoft-hosted authentication, Embedded native authentication, and Bring Your Own UX \(BYO UX\) in the [authentication approach overview](https://learn.microsoft.com/en-us/entra/external-id/customers/concept-choose-authentication-approach). Check feature availability in the [authentication support matrix](https://learn.microsoft.com/en-us/entra/external-id/customers/concept-supported-features-customers#authentication-approach-supportability).
 
 Use this guide to plan your deployment in six steps. Each section summarizes the key choices and links to setup instructions and reference documentation.
 
@@ -116,7 +116,7 @@ Customize the sign-in look and feel and extend it with your own business logic. 
 
 - **Customize branding** *\(Microsoft-hosted pages\)*. Apply your logo, colors, and language strings to the sign-in pages. See [Customize the sign-in look and feel](https://learn.microsoft.com/en-us/entra/external-id/customers/concept-branding-customers).
 - **Use a custom URL domain where required.** The Native Authentication API V2 requires a tenant-verified custom domain for browser-based apps, such as SPAs, but not for non-browser clients, such as iOS and Android apps using native HTTP transports. BYO UX requires a tenant-verified custom domain. See [Custom URL domain](https://learn.microsoft.com/en-us/entra/external-id/customers/concept-custom-url-domain).
-- **Add custom authentication extensions.** Extend the flow with server-side logic. Event availability can differ by approach and API or SDK version. See [Custom authentication extensions](https://learn.microsoft.com/en-us/entra/external-id/customers/concept-custom-extensions).
+- **Add custom authentication extensions.** Extend the flow with server-side logic. See [Custom authentication extensions](https://learn.microsoft.com/en-us/entra/external-id/customers/concept-custom-extensions) for the events your authentication approach supports.
 
 ## Next steps
 

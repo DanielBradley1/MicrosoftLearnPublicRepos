@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/entra/identity-platform/how-to-native-authentication-configure-app -->
-<!-- Sitemap-Last-Modified: 2026-11-18 -->
+<!-- Sitemap-Last-Modified: 2026-12-17 -->
 
 # Configure an app for embedded native authentication
 
@@ -8,10 +8,6 @@
 **Authentication approach:** Embedded native authentication.
 
 Configure your application registration and user flow before calling the Native Authentication API. This guide prepares a public client application for Embedded native authentication through direct API calls or an SDK.
-
-Important
-
-The Native Authentication API V2 is in preview. The [Native Authentication API V1](https://learn.microsoft.com/en-us/entra/identity-platform/reference-native-authentication-api-v1) remains generally available. See the [Supplemental Terms of Use for Microsoft Azure Previews](https://azure.microsoft.com/support/legal/preview-supplemental-terms/) for legal terms that apply to preview features.
 
 ## Prerequisites
 
@@ -112,7 +108,7 @@ Inline method registration has a separate contract from profile attribute collec
 
 ## Verify the configuration
 
-Use the [API reference](https://learn.microsoft.com/en-us/entra/identity-platform/reference-native-authentication) for a direct integration, run the [React Next.js quickstart](https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-native-authentication), or [integrate MSAL into an iOS app](https://learn.microsoft.com/en-us/entra/identity-platform/how-to-native-authentication-ios). Validate the selected integration with your application and user flow.
+Use the [API reference](https://learn.microsoft.com/en-us/entra/identity-platform/reference-native-authentication) for a direct integration. For an SDK integration, run the [React Next.js quickstart](https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-native-authentication) or follow the guide for [Android](https://learn.microsoft.com/en-us/entra/identity-platform/how-to-native-authentication-android) or [iOS](https://learn.microsoft.com/en-us/entra/identity-platform/how-to-native-authentication-ios). Validate the selected integration with your application and user flow.
 
 1. Start authorization. An unauthenticated request normally returns `401 InsufficientAuthorization` with a continuation token and enabled journey links.
 2. Confirm that the intended journey link is present. If it isn't, check the app's user-flow association and policy configuration instead of constructing a missing URL.

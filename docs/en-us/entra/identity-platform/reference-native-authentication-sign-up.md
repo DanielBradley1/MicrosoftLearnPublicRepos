@@ -15,10 +15,6 @@ The examples use a [tenant-verified custom-domain authority](https://learn.micro
 
 ## Start sign-up
 
-Important
-
-The Native Authentication API V2 is in preview. The [Native Authentication API V1](https://learn.microsoft.com/en-us/entra/identity-platform/reference-native-authentication-api-v1) remains generally available. See the [Supplemental Terms of Use for Microsoft Azure Previews](https://azure.microsoft.com/support/legal/preview-supplemental-terms/) for legal terms that apply to preview features.
-
 The diagram shows a response-driven sign-up sequence. The user flow determines the sign-up method, and the current response determines which attributes and interactions are required.
 
 [![Sequence diagram of native sign-up with response-defined attribute collection, verification, and authorization-code exchange.](https://learn.microsoft.com/en-us/entra/identity-platform/media/native-authentication-v2/native-sign-up-sequence.svg)](https://learn.microsoft.com/en-us/entra/identity-platform/media/native-authentication-v2/native-sign-up-sequence.svg#lightbox)

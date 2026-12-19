@@ -27,7 +27,9 @@ The relying application and self-hosted page have separate endpoints and respons
 
 The self-hosted page URL isn't the relying application's OAuth reply URL. Your team owns the page's hosting, maintenance, monitoring, and integration code.
 
-The relying application uses the same OAuth or Microsoft Authentication Library \(MSAL\) integration as a Microsoft-hosted flow. Use the maintained [authorization-code flow](https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-auth-code-flow) and [MSAL guidance](https://learn.microsoft.com/en-us/entra/identity-platform/msal-overview) for that application. BYO UX implementation focuses on the authentication website's handoff, API calls, and browser completion.
+The relying application uses the same OAuth or Microsoft Authentication Library \(MSAL\) integration as a Microsoft-hosted flow. See the [authorization-code flow](https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-auth-code-flow) and [MSAL guidance](https://learn.microsoft.com/en-us/entra/identity-platform/msal-overview) for that application.
+
+MSAL isn't supported on the custom authentication page you host. Use the Native Authentication API directly to handle the handoff, authentication steps, and browser completion.
 
 ### BYO UX and the other authentication choices
 

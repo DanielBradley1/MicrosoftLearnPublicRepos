@@ -1,11 +1,11 @@
 <!-- Source: https://learn.microsoft.com/en-us/entra/external-id/customers/how-to-multifactor-authentication-customers -->
-<!-- Sitemap-Last-Modified: 2026-11-04 -->
+<!-- Sitemap-Last-Modified: 2026-11-17 -->
 
 # Add multifactor authentication \(MFA\) to an app
 
 Multifactor authentication \(MFA\) adds a layer of security to your applications by requiring users to provide a second method for verifying their identity during sign-up or sign-in.
 
-**Applies to external tenants:** Feature support varies by authentication approach and API or SDK version. Compare Microsoft-hosted authentication, Embedded native authentication, and Bring Your Own UX \(BYO UX\) in the [authentication approach overview](https://learn.microsoft.com/en-us/entra/external-id/customers/concept-choose-authentication-approach). Check feature availability in the [authentication support matrix](https://learn.microsoft.com/en-us/entra/external-id/customers/concept-supported-features-customers#authentication-approach-supportability).
+**Applies to external tenants:** Compare Microsoft-hosted authentication, Embedded native authentication, and Bring Your Own UX \(BYO UX\) in the [authentication approach overview](https://learn.microsoft.com/en-us/entra/external-id/customers/concept-choose-authentication-approach). Check feature availability in the [authentication support matrix](https://learn.microsoft.com/en-us/entra/external-id/customers/concept-supported-features-customers#authentication-approach-supportability).
 
 The following user experiences describe Microsoft-hosted authentication. Tenant policy configuration is shared, but runtime method and enrollment support varies by integration.
 

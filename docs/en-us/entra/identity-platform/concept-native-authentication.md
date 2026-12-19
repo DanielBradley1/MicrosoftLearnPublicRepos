@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/entra/identity-platform/concept-native-authentication -->
-<!-- Sitemap-Last-Modified: 2026-11-17 -->
+<!-- Sitemap-Last-Modified: 2026-12-17 -->
 
 # Native authentication overview
 
@@ -10,10 +10,6 @@
 Embedded native authentication is an authentication approach that lets your application present sign-up, sign-in, and password reset while Microsoft Entra External ID validates credentials and enforces authentication requirements. Your app controls the interface and handles the actions, available methods, and links returned by the Native Authentication API.
 
 ## API version boundaries
-
-Important
-
-The Native Authentication API V2 is in preview. The [Native Authentication API V1](https://learn.microsoft.com/en-us/entra/identity-platform/reference-native-authentication-api-v1) remains generally available. See the [Supplemental Terms of Use for Microsoft Azure Previews](https://azure.microsoft.com/support/legal/preview-supplemental-terms/) for legal terms that apply to preview features.
 
 The primary references describe the response-driven Native Authentication API, with native routes such as `/api/v2.0`. Follow service-returned links without rewriting their versions or paths. The `/oauth2/v2.0` OAuth endpoint path is also used by V1 integrations.
 
@@ -47,9 +43,9 @@ For supported custom authentication extension events, see the [approach comparis
 
 ## Integration responsibilities
 
-Use the configuration guide and API references for a direct integration, or use a documented JavaScript, Android, or Apple SDK. Follow the [SDK quickstart](https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-native-authentication) for a React Next.js sample or the [iOS guide](https://learn.microsoft.com/en-us/entra/identity-platform/how-to-native-authentication-ios) for Swift examples. SDK entry points and supported continuation interfaces are specific to the package and platform.
+Use the configuration guide and API references for a direct integration, or use a documented JavaScript, Android, or Apple SDK. Follow the [SDK quickstart](https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-native-authentication) for a React Next.js sample, the [Android guide](https://learn.microsoft.com/en-us/entra/identity-platform/how-to-native-authentication-android) for Kotlin examples, or the [iOS guide](https://learn.microsoft.com/en-us/entra/identity-platform/how-to-native-authentication-ios) for Swift examples.
 
-For JavaScript and TypeScript, use the generally available V2 SDK APIs in MSAL Browser. The [JavaScript SDK overview](https://learn.microsoft.com/en-us/entra/identity-platform/concept-native-authentication-javascript-sdk) describes the shared entry points, result states, and error handling. SDK availability doesn't change the service methods enabled for your tenant or the availability of other platform SDKs.
+For JavaScript and TypeScript, use the V2 SDK APIs in MSAL Browser. The [JavaScript SDK overview](https://learn.microsoft.com/en-us/entra/identity-platform/concept-native-authentication-javascript-sdk) describes the shared entry points, result states, and error handling. Installing the SDK doesn't enable authentication methods in your tenant.
 
 | Responsibility | What your application implements |
 | --- | --- |
@@ -89,6 +85,7 @@ For native authentication, when reauthentication is required by the policy, Micr
 ## Next steps
 
 - [Run the SDK sign-in quickstart](https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-native-authentication).
+- [Use embedded native authentication V2 in an Android app](https://learn.microsoft.com/en-us/entra/identity-platform/how-to-native-authentication-android).
 - [Use embedded native authentication V2 in an iOS app](https://learn.microsoft.com/en-us/entra/identity-platform/how-to-native-authentication-ios).
 - [Configure an application for native authentication](https://learn.microsoft.com/en-us/entra/identity-platform/how-to-native-authentication-configure-app).
 - [Implement the Native Authentication API](https://learn.microsoft.com/en-us/entra/identity-platform/reference-native-authentication).

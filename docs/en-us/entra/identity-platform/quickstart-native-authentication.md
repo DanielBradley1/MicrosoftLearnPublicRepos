@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-native-authentication -->
-<!-- Sitemap-Last-Modified: 2026-11-17 -->
+<!-- Sitemap-Last-Modified: 2026-12-16 -->
 
 # Quickstart: Sign in with embedded native authentication
 
@@ -8,10 +8,6 @@
 **Authentication approach:** Embedded native authentication.
 
 In this quickstart, you configure a React Next.js sample for Embedded native authentication with Microsoft Authentication Library \(MSAL\) for JavaScript 5.31.0 or later. The email-and-password journey uses a tenant-verified custom domain with Cross-Origin Resource Sharing \(CORS\) at the edge.
-
-Important
-
-The Native Authentication API V2 is in preview. The [Native Authentication API V1](https://learn.microsoft.com/en-us/entra/identity-platform/reference-native-authentication-api-v1) remains generally available. See the [Supplemental Terms of Use for Microsoft Azure Previews](https://azure.microsoft.com/support/legal/preview-supplemental-terms/) for legal terms that apply to preview features.
 
 ## Prerequisites
 

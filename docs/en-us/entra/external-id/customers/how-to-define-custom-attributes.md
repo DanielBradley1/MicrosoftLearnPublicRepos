@@ -1,11 +1,11 @@
 <!-- Source: https://learn.microsoft.com/en-us/entra/external-id/customers/how-to-define-custom-attributes -->
-<!-- Sitemap-Last-Modified: 2026-03-27 -->
+<!-- Sitemap-Last-Modified: 2026-11-17 -->
 
 # Collect custom user attributes during Microsoft Entra External ID sign-up
 
 Define custom user attributes in your external tenant, then add them to a sign-up user flow to collect the information your app needs.
 
-**Applies to external tenants:** Feature support varies by authentication approach and API or SDK version. Compare Microsoft-hosted authentication, Embedded native authentication, and Bring Your Own UX \(BYO UX\) in the [authentication approach overview](https://learn.microsoft.com/en-us/entra/external-id/customers/concept-choose-authentication-approach). Check feature availability in the [authentication support matrix](https://learn.microsoft.com/en-us/entra/external-id/customers/concept-supported-features-customers#authentication-approach-supportability).
+**Applies to external tenants:** Compare Microsoft-hosted authentication, Embedded native authentication, and Bring Your Own UX \(BYO UX\) in the [authentication approach overview](https://learn.microsoft.com/en-us/entra/external-id/customers/concept-choose-authentication-approach). Check feature availability in the [authentication support matrix](https://learn.microsoft.com/en-us/entra/external-id/customers/concept-supported-features-customers#authentication-approach-supportability).
 
 Tip
 

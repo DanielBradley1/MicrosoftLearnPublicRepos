@@ -21,8 +21,15 @@ The set of restrictions available to configure includes:
 | symmetricKeyAddition | Restrict symmetric keys on applications. | Prevents new symmetric keys, which are effectively passwords - the most easily compromised form of credential | Can be configured through [app management policy APIs](https://learn.microsoft.com/en-us/graph/api/resources/applicationauthenticationmethodpolicy?view=graph-rest-beta&preserve-view=true) and the [Microsoft Entra admin center](https://aka.ms/app-mgmt-policy-ux). In the Microsoft Entra admin center, combined with the `passwordAddition` restriction under the `Block password addition` setting. |
 | symmetricKeyLifetime | Enforce a max lifetime range for a symmetric key. | Reduces security risk from long-lived credentials | Can be configured through [app management policy APIs](https://learn.microsoft.com/en-us/graph/api/resources/applicationauthenticationmethodpolicy?view=graph-rest-beta&preserve-view=true) and the [Microsoft Entra admin center](https://aka.ms/app-mgmt-policy-ux). In the Microsoft Entra admin center, combined with the `passwordLifetime` restriction under the `Restrict max password lifetime` setting. |
 | trustedCertificateAuthority | Block new certificate credentials if the issuer isn't listed in the trusted certificate authority list. | Ensures only trusted CAs are used by apps in your tenant | Can be configured through [app management policy APIs](https://learn.microsoft.com/en-us/graph/api/resources/applicationauthenticationmethodpolicy?view=graph-rest-beta&preserve-view=true). |
+| uriWithBlockedScheme | Block specified schemes in redirect URIs, with optional URI-format exceptions. | Prevents new redirect URIs from using unwanted schemes | Configure through [Microsoft Graph](https://learn.microsoft.com/en-us/graph/api/resources/redirecturiblockedschemeconfiguration?view=graph-rest-beta&preserve-view=true) or **Block redirect URI schemes** in the Microsoft Entra admin center. |
+| uriWithoutAllowedScheme | Allow only specified schemes in redirect URIs. | Limits new redirect URIs to approved schemes | Configure through [Microsoft Graph](https://learn.microsoft.com/en-us/graph/api/resources/redirecturiallowedschemeconfiguration?view=graph-rest-beta&preserve-view=true) or **Require specific redirect URI schemes** in the Microsoft Entra admin center. |
+| uriWithBlockedDomain | Block specified domains and their subdomains in redirect URIs. | Prevents new redirect URIs from using unwanted destinations | Configure through [Microsoft Graph](https://learn.microsoft.com/en-us/graph/api/resources/redirecturiblockeddomainconfiguration?view=graph-rest-beta&preserve-view=true) or **Block redirect URI domains** in the Microsoft Entra admin center. |
+| uriWithoutAllowedDomain | Allow only specified domains and their subdomains in redirect URIs. | Limits new redirect URIs to approved destinations | Configure through [Microsoft Graph](https://learn.microsoft.com/en-us/graph/api/resources/redirecturialloweddomainconfiguration?view=graph-rest-beta&preserve-view=true) or **Require specific redirect URI domains** in the Microsoft Entra admin center. |
+| uriWithWildcard | Restrict wildcards in redirect URIs, with optional path exceptions. | Reduces the risk from overly broad redirect URI matching | Configure through [Microsoft Graph](https://learn.microsoft.com/en-us/graph/api/resources/redirecturiwildcardconfiguration?view=graph-rest-beta&preserve-view=true) or **Block redirect URIs with wildcards** in the Microsoft Entra admin center. |
 
 See [Service principal credential restrictions](https://learn.microsoft.com/en-us/entra/identity-platform/service-principal-credential-restrictions) for their Microsoft Graph representation, policy behavior, and the rollout that enables only the foreign-service-principal restriction by default.
+
+See [Restrict redirect URIs with app management policies](https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/configure-app-management-redirect-uri-restrictions) for scheme and domain input formats, platform-specific settings, and exceptions.
 
 To learn more about how the app management policy API works, visit the [API documentation](https://learn.microsoft.com/en-us/graph/api/resources/applicationauthenticationmethodpolicy?view=graph-rest-beta&preserve-view=true).
 
@@ -33,24 +40,163 @@ To configure app management policies, you need:
 - A user account. If you don't already have one, you can [create an account for free](https://azure.microsoft.com/pricing/purchase-options/azure-account?cid=msft_learn).
 - The [Security Administrator](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference#security-administrator) role, AND the [Cloud App Administrator](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference#cloud-application-administrator) or [Application Administrator](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference#application-administrator) role. OR, just the [Global Administrator](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference#global-administrator) role.
 
+For Microsoft Graph policy updates, the calling application also needs the `Policy.ReadWrite.ApplicationConfiguration` permission. To read audit logs through Microsoft Graph, use `AuditLog.Read.All`. For delegated audit-log access, the signed-in user also needs a supported role, such as [Reports Reader](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference#reports-reader). See [List app management audit logs](https://learn.microsoft.com/en-us/graph/api/appmanagementaudit-list?view=graph-rest-beta&preserve-view=true) for the supported permissions and roles.
+
+## Choose audit or enforce mode
+
+Use audit mode to evaluate a restriction before you enforce it. Microsoft Entra ID evaluates relevant app creation and update operations and records whether the restriction would have blocked them. The restriction doesn't block operations while it's in audit mode.
+
+The Microsoft Entra admin center calls audit mode **Report mode \(log but don't block\)**. In Microsoft Graph, set the restriction's `state` to `audit`.
+
+| Mode | Microsoft Graph `state` | Behavior |
+| --- | --- | --- |
+| **Enforce mode \(block operations\)** | `enabled` | Evaluate the restriction and block operations that violate it. |
+| **Report mode \(log but don't block\)** | `audit` | Evaluate the restriction and log what would happen, without blocking the operation because of this restriction. |
+| **Status** set to **Off** | `disabled` | Don't evaluate or enforce the restriction. |
+
+Mode is configured per restriction. You can audit one restriction while enforcing another. An operation can still fail because of another enforced restriction or an existing platform validation rule.
+
+Audit mode observes operations performed while the restriction is configured. It doesn't scan every existing app for noncompliant settings. Neither audit nor enforce mode blocks token issuance for existing applications.
+
+Important
+
+Changing an enforced restriction to audit mode stops that restriction from blocking operations. Use audit mode deliberately; it provides visibility, not enforcement.
+
 ## Configure a restriction
 
-You can configure app management policies in Microsoft Entra ID using either the Microsoft Entra admin center or Microsoft Graph API.
+You can configure app management policies in Microsoft Entra ID using either the Microsoft Entra admin center or Microsoft Graph API. Start with audit mode when you need to assess the effect of a new restriction.
+
+### Put a restriction in audit mode
+
+This example audits a maximum certificate lifetime of 180 days for applications and service principals.
+
+- [Microsoft Entra admin center](#tabpanel_1_portal)
+- [Microsoft Graph](#tabpanel_1_graph)
+
+1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com).
+2. Browse to **Entra ID** > **Enterprise apps** > **Application policies**.
+3. Select **Restrict max certificate lifetime**.
+4. Set **Status** to **On**, and under **Mode**, select **Report mode \(log but don't block\)**.
+5. Set **Applies to** to the scope you plan to enforce. For a tenant-wide assessment, select **All applications**. Keep any required application or caller exclusions.
+6. Configure the maximum certificate lifetime as 180 days. Review **Only apply to apps created after**, if configured, so the assessment covers the intended applications.
+7. Select **Save and close**.
+
+Use the same process for other restrictions, supplying the settings required by each restriction.
+
+1. Retrieve the current policy.
+
+   ```http
+   GET https://graph.microsoft.com/beta/policies/defaultAppManagementPolicy
+   ```
+
+2. Review the existing restrictions, creation-date scopes, and exclusions. The policy must have `isEnabled` set to `true` for audit evaluation. Enabling a previously disabled policy also activates its other configured restrictions.
+3. Set `state` to `audit` on the restriction. For example:
+
+   ```http
+   PATCH https://graph.microsoft.com/beta/policies/defaultAppManagementPolicy
+   Content-Type: application/json
+
+   {
+       "isEnabled": true,
+       "applicationRestrictions": {
+           "keyCredentials": [
+               {
+                   "restrictionType": "asymmetricKeyLifetime",
+                   "state": "audit",
+                   "maxLifetime": "P180D"
+               }
+           ]
+       },
+       "servicePrincipalRestrictions": {
+           "keyCredentials": [
+               {
+                   "restrictionType": "asymmetricKeyLifetime",
+                   "state": "audit",
+                   "maxLifetime": "P180D"
+               }
+           ]
+       }
+   }
+   ```
+
+
+   Preserve existing restriction settings and include any other entries already in each `keyCredentials` collection. Replacing a collection with only the example entry can remove other restrictions.
+
+4. Retrieve the policy again to confirm the restriction state and settings.
+
+For a custom policy, update `/beta/policies/appManagementPolicies/{id}` instead.
+
+### Evaluate the impact in audit mode
+
+Exercise representative app-management workflows during the assessment, including app creation, credential rotation, and deployment automation relevant to the restriction. Allow enough time to observe infrequent operations before deciding to enforce.
+
+- [Microsoft Entra admin center](#tabpanel_2_portal)
+- [Microsoft Graph](#tabpanel_2_graph)
+
+1. Browse to **Entra ID** > **Enterprise apps** > **Application policies**, and select the restriction you're evaluating.
+2. Select **Activity logs**.
+3. Select **Add filter**, choose **Status**, select **Would have been blocked**, and select **Apply**.
+4. Review the affected applications, initiating client or user, operation, and **Policy type applied**. Restriction-specific columns help explain the impact. For certificate lifetime, compare the requested lifetime with the configured policy lifetime.
+5. Work with app owners to fix the affected workflows or configure narrowly scoped [application exceptions](#grant-an-exception-to-an-application) or [caller exceptions](#grant-an-exception-to-a-user-or-service). Recheck the logs after the changes.
+
+Use **Would have been allowed** to review operations that passed evaluation in audit mode. You can export the logs matching your filters to CSV for further analysis.
+
+Retrieve [app management audit logs](https://learn.microsoft.com/en-us/graph/api/appmanagementaudit-list?view=graph-rest-beta&preserve-view=true):
+
+```http
+GET https://graph.microsoft.com/beta/auditLogs/directoryAudits/microsoft.graph.appManagementAudit?$top=100
+```
+
+Follow `@odata.nextLink`, when returned, to retrieve subsequent pages. Use `activityDateTime` to identify operations in your assessment period.
+
+For each event, inspect the entries in `appliedAppManagementPolicyRestrictions`. Find the restriction you're evaluating and check these fields:
+
+| Field | How to use it |
+| --- | --- |
+| `restrictionType` | Identify the restriction evaluated for this operation. |
+| `restrictionState` | Confirm it was `audit` at the time of the operation. |
+| `auditResult` | `wouldHaveBeenBlocked` identifies an operation that would violate the restriction in enforce mode. `wouldHaveBeenAllowed` identifies one that would pass. |
+| `restrictionResult` | An audit-mode restriction reports `allowed`, even when `auditResult` is `wouldHaveBeenBlocked`. |
+| `policyType` and `policyId` | Identify the source of the effective restriction, such as the tenant default \(`tenant`\) or an app-specific policy \(`app`\). |
+| `restrictionDetails` and `attemptedChanges` | Review the available policy settings and attempted configuration changes to understand the result. |
+
+Use the event's `targetResources` and `initiatedBy` to identify the affected application or service principal and the caller. Don't filter only for failed directory operations: an operation can succeed while its audit result indicates that enforcement would have blocked it.
+
+An absence of blocked results doesn't prove that all apps are compliant. Confirm that relevant operations occurred, that the policy was enabled, and that the intended apps were in scope. Check creation-date settings, caller exclusions, and app-specific policy overrides before concluding that enforcement is safe.
+
+### Move from audit to enforce mode
+
+After you resolve the observed impact, enforce the restriction with the same settings and scope you assessed.
+
+- [Microsoft Entra admin center](#tabpanel_3_portal)
+- [Microsoft Graph](#tabpanel_3_graph)
+
+1. Open the restriction's **Overview** page.
+2. Keep **Status** set to **On**, and select **Enforce mode \(block operations\)** under **Mode**.
+3. Confirm the scope, restriction settings, and exclusions, then select **Save and close**.
+4. Return to **Activity logs** and filter **Status** to **Blocked** to monitor operations rejected by the restriction.
+
+1. Retrieve the current tenant default or custom policy.
+2. Change the relevant restriction's `state` from `audit` to `enabled`, keeping the policy enabled and preserving its settings, scope, exclusions, and other collection entries.
+3. Send the updated restriction to the same policy endpoint used for audit mode, then retrieve the policy to verify the change.
+4. Review new app management audit events for the restriction. Enforced violations have `restrictionResult` set to `blocked`; `auditResult` is `notApplicable` outside audit mode.
+
+If enforcement causes unexpected failures, you can return the restriction to audit mode while you investigate. This allows operations that violate that restriction, so consider a narrowly scoped exception when possible.
 
 ### Enable a restriction for all applications
 
 This example blocks the addition of new passwords on all applications and service principals in your organization. A similar process can be used to enable other restrictions.
 
-- [Microsoft Entra admin center](#tabpanel_1_portal)
-- [Microsoft Graph](#tabpanel_1_graph)
+- [Microsoft Entra admin center](#tabpanel_4_portal)
+- [Microsoft Graph](#tabpanel_4_graph)
 
 To block new passwords using the Microsoft Entra admin center:
 
 1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com).
 2. Browse to **Entra ID** > **Enterprise apps** > **Application policies**.
 3. Select **Block password addition**.
-4. Set the status to **On**. Ensure the 'Applies to' field is set to **All applications**.
-5. Select **Save** to save your settings.
+4. Set **Status** to **On**, select **Enforce mode \(block operations\)**, and set **Applies to** to **All applications**.
+5. Select **Save and close** to save your settings.
 
 ![Screenshot of the 'password addition' restriction.](https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/media/configure-app-management-policies/enable-password-addition-restriction.png)
 
@@ -62,7 +208,7 @@ To block new password additions on applications and service principals using Mic
    GET https://graph.microsoft.com/beta/policies/defaultAppManagementPolicy
    ```
 
-2. Find the `passwordCredentials` collection under the `applicationRestrictions` and `servicePrincipalsRestrictions` property. In both collections, set the state of the `passwordAddition` restriction and the `symmetricKeyAddition` restriction to `enabled`. If other restrictions are already present in the collection, include them in the request to avoid accidentally disabling them.
+2. Find the `passwordCredentials` collection under the `applicationRestrictions` and `servicePrincipalRestrictions` properties. In both collections, set the state of the `passwordAddition` restriction and the `symmetricKeyAddition` restriction to `enabled`. If other restrictions are already present in the collection, include them in the request to avoid accidentally disabling them. Ensure the policy itself is enabled.
 
    ```http
    PATCH https://graph.microsoft.com/beta/policies/defaultAppManagementPolicy
@@ -101,8 +247,8 @@ Sometimes, exceptions are needed to your tenant-wide rules. This example grants 
 
 For service principal credential restrictions, the exception targets the service principal in your tenant. The admin center uses **All service principals with exclusions** and **Excluded service principals** for these restrictions. See [Grant an exception to a service principal](https://learn.microsoft.com/en-us/entra/identity-platform/service-principal-credential-restrictions#grant-an-exception-to-a-service-principal).
 
-- [Microsoft Entra admin center](#tabpanel_2_portal)
-- [Microsoft Graph](#tabpanel_2_graph)
+- [Microsoft Entra admin center](#tabpanel_5_portal)
+- [Microsoft Graph](#tabpanel_5_graph)
 
 To grant an app an exception to the restriction blocking custom identifier URIs using the Microsoft Entra admin center:
 
@@ -167,8 +313,8 @@ If you assign a caller-based exemption to a user, that user still may not be abl
 
 This example grants a service an exception to the restriction enforcing a max lifetime on new certificates it adds to other applications and service principals. The service will be represented by its service principal. Find the service principal for a service by searching for it in [Enterprise applications](https://entra.microsoft.com/#view/Microsoft_AAD_IAM/StartboardApplicationsMenuBlade/%7E/AppAppsPreview).
 
-- [Microsoft Entra admin center](#tabpanel_3_portal)
-- [Microsoft Graph](#tabpanel_3_graph)
+- [Microsoft Entra admin center](#tabpanel_6_portal)
+- [Microsoft Graph](#tabpanel_6_graph)
 
 1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com).
 2. Browse to **Entra ID** > **Enterprise apps** > **Application policies**.
@@ -298,8 +444,8 @@ Once this completes, the service principal with the custom security attribute as
 
 Sometimes, you aren't ready to apply a restriction to your entire tenant, but still want to apply the rule to a select set of security-sensitive applications. This example applies the restriction blocking custom passwords to a single application. A similar process can be followed for other restrictions.
 
-- [Microsoft Entra admin center](#tabpanel_4_portal)
-- [Microsoft Graph](#tabpanel_4_graph)
+- [Microsoft Entra admin center](#tabpanel_7_portal)
+- [Microsoft Graph](#tabpanel_7_graph)
 
 1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com).
 2. Browse to **Entra ID** > **Enterprise apps** > **Application policies**.
@@ -352,8 +498,8 @@ The Microsoft Entra admin center automatically configures custom policies for yo
 
 Because of this, the list of custom policies can't be viewed directly in the Microsoft Entra admin center. But they can be viewed through Microsoft Graph.
 
-- [Microsoft Entra admin center](#tabpanel_5_portal)
-- [Microsoft Graph](#tabpanel_5_graph)
+- [Microsoft Entra admin center](#tabpanel_8_portal)
+- [Microsoft Graph](#tabpanel_8_graph)
 
 The list of custom policies can't be viewed directly in the Microsoft Entra admin center. Switch to the Microsoft Graph tab.
 
@@ -369,8 +515,8 @@ If you have ever configured your app management policies outside of the Microsof
 
 In order to get your restrictions back into a state that the Microsoft Entra admin center expects, you'll need to update them using Microsoft Graph.
 
-- [Microsoft Entra admin center](#tabpanel_6_portal)
-- [Microsoft Graph](#tabpanel_6_graph)
+- [Microsoft Entra admin center](#tabpanel_9_portal)
+- [Microsoft Graph](#tabpanel_9_graph)
 
 This can't be done using the Microsoft Entra admin center. Switch to the Microsoft Graph tab.
 
@@ -416,3 +562,4 @@ This means the properties of both restrictions should match. Or, both restrictio
 ## Next steps
 
 - [App management policy API overview](https://learn.microsoft.com/en-us/graph/api/resources/applicationauthenticationmethodpolicy?view=graph-rest-beta&preserve-view=true)
+- [Restrict redirect URIs with app management policies](https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/configure-app-management-redirect-uri-restrictions)

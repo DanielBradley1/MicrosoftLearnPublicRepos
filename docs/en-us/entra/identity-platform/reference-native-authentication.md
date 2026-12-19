@@ -13,10 +13,6 @@ For an existing V1 integration, use the [V1 API reference](https://learn.microso
 
 ## Prerequisites
 
-Important
-
-The Native Authentication API V2 is in preview. The [Native Authentication API V1](https://learn.microsoft.com/en-us/entra/identity-platform/reference-native-authentication-api-v1) remains generally available. See the [Supplemental Terms of Use for Microsoft Azure Previews](https://azure.microsoft.com/support/legal/preview-supplemental-terms/) for legal terms that apply to preview features.
-
 - An external tenant and an application configured for public client and native authentication flows. See [Configure an application](https://learn.microsoft.com/en-us/entra/identity-platform/how-to-native-authentication-configure-app).
 - A user flow associated with the application.
 - For browser-based apps, such as SPAs, a tenant-verified custom URL domain configured for service API calls.
@@ -61,7 +57,7 @@ OAuth and native authentication operations use different body encodings.
 | **`Content-Type: application/x-www-form-urlencoded`** | Required for authorization challenge and token requests. |
 | **`Content-Type: application/json`** | Required for native authentication request bodies. |
 | **`Accept: application/hal+json`** | Recommended for native authentication requests. |
-| **`client-request-id: {guid}`** | Recommended. Generate a new value for each flow and retain it for diagnostics. |
+| **`client-request-id: {guid}`** | Recommended. Generate one GUID when you start a flow, reuse it for requests in that flow, and retain it for diagnostics. |
 
 ### Browser proxy requirements
 
@@ -203,7 +199,7 @@ response_type=code
 | **`client_id`** | Required application \(client\) ID. |
 | **`scope`** | Scopes your application requests. Include the OpenID Connect \(OIDC\) and resource scopes needed for the resulting tokens. |
 | **`response_type`** | `code` in this example. The endpoint returns an authorization code after authentication. |
-| **`claims`** | Optional JSON-encoded OpenID Connect claims request. |
+| **`claims`** | Optional OpenID Connect claims request. Serialize it as JSON, then form-encode that JSON string as the value of `claims`. Include it only on the initial authorization request. |
 
 When authentication is required, the response is `401 Unauthorized`, with `Content-Type: application/json`:
 
@@ -226,9 +222,25 @@ When authentication is required, the response is `401 Unauthorized`, with `Conte
 
 Sign-in and sign-up URLs are conditional. Journey links are top-level OAuth response properties, not `_links` entries. Select an advertised journey and send its token as `continuationToken` in the JSON request. Handle any policy or account-specific rejection.
 
+### Request a Conditional Access authentication context
+
+To request an authentication context in the access token during initial sign-in, include a delegated scope for the target resource in `scope` and use `claims` to request `acrs`. This example uses `c1`. Replace it with a context that's configured and published in your external tenant and targeted by a Conditional Access policy.
+
+```json
+{"access_token":{"acrs":{"essential":true,"values":["c1"]}}}
+```
+
+Add the corresponding form-encoded `claims` field to the initial `authorize-challenge` request:
+
+```text
+claims=%7B%22access_token%22%3A%7B%22acrs%22%3A%7B%22essential%22%3Atrue%2C%22values%22%3A%5B%22c1%22%5D%7D%7D%7D
+```
+
+If the policy conditions apply, the policy can require additional verification during sign-in. Follow the authentication steps returned by the service.
+
 ## Resume authorization
 
-When the current response returns `state: continue`, post the latest token to `_links.continue.href`. Don't resend the initial `client_id`, `scope`, or `claims` in this request.
+When the current response returns `state: continue`, post the latest token to `_links.continue.href`. Authorization resumes with the scopes and claims established by the initial request. Don't resend `client_id`, `scope`, or `claims`.
 
 ```http
 POST https://{custom_domain}/{tenant}/oauth2/v2.0/authorize-challenge
@@ -489,7 +501,7 @@ Reject unexpected authorities and redirects rather than forwarding secrets. Don'
 
 Display only masked hints supplied by the service. Use generic discovery failures so messages and method presentation don't unnecessarily disclose account existence.
 
-Retain safe diagnostics: HTTP status, operation category, `client-request-id`, service trace/correlation IDs, and timestamp. OAuth names use underscores; Native authentication error names use camel case. Extract these diagnostic fields without retaining full request or response bodies.
+Retain the HTTP status, operation category, timestamp, and the `client-request-id` your app sent. When an error includes service diagnostic IDs, record the returned correlation ID separately from the client request ID. Use the correlation ID to correlate diagnostics across components and the trace ID to identify the individual request. Read `correlation_id` and `trace_id` from the top-level OAuth error response, or `error.correlationId` and `error.traceId` from a native error envelope. Don't retain full request or response bodies.
 
 ## Custom authentication extensions
 

@@ -11,10 +11,6 @@ Native authentication user attributes are values that your application collects 
 
 ## Descriptors define the form
 
-Important
-
-The Native Authentication API V2 is in preview. The [Native Authentication API V1](https://learn.microsoft.com/en-us/entra/identity-platform/reference-native-authentication-api-v1) remains generally available. See the [Supplemental Terms of Use for Microsoft Azure Previews](https://azure.microsoft.com/support/legal/preview-supplemental-terms/) for legal terms that apply to preview features.
-
 A response with `action: collectAttributes` contains an `attributes` array and a `submitAttributes` link. Use the descriptors for the current interaction when deciding which values need user input.
 
 | Descriptor | Client use |

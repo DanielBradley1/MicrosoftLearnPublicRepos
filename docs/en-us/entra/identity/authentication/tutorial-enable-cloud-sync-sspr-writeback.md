@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/entra/identity/authentication/tutorial-enable-cloud-sync-sspr-writeback -->
-<!-- Sitemap-Last-Modified: 2026-03-04 -->
+<!-- Sitemap-Last-Modified: 2026-12-15 -->
 
 # Tutorial: Enable Microsoft Entra Cloud Sync password writeback
 
@@ -74,7 +74,7 @@ Set-AADCloudSyncPasswordWritebackConfiguration -Enable $true -Credential $(Get-C
 
 ## Password operation support matrix
 
-Supported password resets and changes write back to AD for both provisioning flows, with the differences shown in the matrix. For UPAD, an end user's forced password change is supported after an administrator reset. An administrator's forced change of their own password is supported after a reset. This doesn't establish support for a forced change solely because it is the first sign-in or the password has expired.
+Supported password resets and changes write back to AD for both provisioning flows, with the differences shown in the matrix. For UPAD, an end user's forced password change is supported after an administrator reset, and an administrator's forced change of their own password is supported after a reset. Forced password changes solely at first sign-in or due to password expiration aren't supported for UPAD.
 
 | **Password operation and where it happens** | **AD-managed users synced to Microsoft Entra ID** | **Cloud-managed users provisioned to AD \(UPAD, preview\)** |
 | --- | --- | --- |

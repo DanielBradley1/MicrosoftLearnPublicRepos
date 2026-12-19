@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/entra/identity-platform/how-to-migrate-native-authentication-v1-v2 -->
-<!-- Sitemap-Last-Modified: 2026-11-17 -->
+<!-- Sitemap-Last-Modified: 2026-12-17 -->
 
 # Migrate embedded native authentication from V1 to V2
 
@@ -8,10 +8,6 @@
 **Authentication approach:** Embedded native authentication.
 
 The Native Authentication API uses service-provided states, actions, and links to drive authentication journeys in Microsoft Entra External ID. This guide helps you migrate an existing V1 integration to that response-driven contract. It covers direct HTTP integration and SDK compatibility. The V1 API reference and linked SDK library references remain available for existing integrations.
-
-Important
-
-The Native Authentication API V2 is in preview. The [Native Authentication API V1](https://learn.microsoft.com/en-us/entra/identity-platform/reference-native-authentication-api-v1) remains generally available. See the [Supplemental Terms of Use for Microsoft Azure Previews](https://azure.microsoft.com/support/legal/preview-supplemental-terms/) for legal terms that apply to preview features.
 
 ## Prerequisites
 
@@ -25,7 +21,7 @@ The Native Authentication API V2 is in preview. The [Native Authentication API V
 Separate native HTTP calls from browser-delegated authentication before changing your app:
 
 1. Inventory calls to `/signup/v1.0/...`, `/resetpassword/v1.0/...`, `/oauth2/v2.0/initiate`, `/oauth2/v2.0/challenge`, `/oauth2/v2.0/introspect`, and V1 registration operations. Also inventory token requests using V1 grant types.
-2. If the app uses an SDK, identify its package version and native interfaces. Verify support for each required V2 scenario in that library's documentation. Use the direct API where a V2 wrapper contract is unavailable.
+2. If the app uses an SDK, identify its package version and native interfaces. Review the [V2 entry points for your platform](#sdk-compatibility).
 3. Record the user flow, required attributes, API scopes, multifactor authentication \(MFA\) policies, registration requirements, browser fallback, and custom-header integrations that the app depends on.
 4. Compare those dependencies with the shared [method and journey matrix](https://learn.microsoft.com/en-us/entra/external-id/customers/concept-supported-features-customers#methods-and-journeys-by-approach). Choose the supported integration for each required capability before migrating it.
 
@@ -51,11 +47,11 @@ CORS and proxy configuration apply to cross-origin browser calls from SPAs with 
 
 ## SDK compatibility
 
-Use a Microsoft Authentication Library \(MSAL\) release that supports the V2 interfaces for your platform. See the linked SDK documentation for platform prerequisites and setup instructions.
+Use the latest stable release of the Microsoft Authentication Library \(MSAL\) for your platform. See the linked SDK documentation for platform prerequisites and setup instructions.
 
 | Platform | SDK requirements | V2 interface |
 | --- | --- | --- |
-| **Android** | [MSAL for Android](https://github.com/AzureAD/microsoft-authentication-library-for-android/) \(`com.microsoft.identity.client:msal`\) 8.7.0 or later. | `INativeAuthPublicClientApplication.signInV2`, `signUpV2`, and `resetPasswordV2`; unified `NativeAuthResultV2` results. |
+| **Android** | Use the latest stable release of [MSAL for Android](https://github.com/AzureAD/microsoft-authentication-library-for-android/releases) \(`com.microsoft.identity.client:msal`\). | `INativeAuthPublicClientApplication.signInV2`, `signUpV2`, and `resetPasswordV2`; unified `NativeAuthResultV2` results. |
 | **iOS and macOS** | Use the latest stable release of [MSAL for iOS and macOS](https://github.com/AzureAD/microsoft-authentication-library-for-objc/releases). | `MSALNativeAuthPublicClientApplication` V2 entry points; scenario-specific parameter types, shared `MSALNativeAuthFlowDelegate`, and typed per-state delegates. |
 | **JavaScript and TypeScript** | [MSAL for JavaScript releases](https://github.com/AzureAD/microsoft-authentication-library-for-js/releases) \(`@azure/msal-browser`\). | `ICustomAuthPublicClientApplicationV2` with `signInV2`, `signUpV2`, and `resetPasswordV2`; use the matching V2 input, result, and state types. |
 
@@ -63,15 +59,16 @@ Display only methods returned for the transaction. Use the shared [method and jo
 
 - **Android:** Email and SMS strong-auth registration, activation-code submission, and resend are implemented. Other enrollment channels aren't implemented.
 - **Apple:** Registration, verification, and MFA resend have implementations. Use the returned states to identify the methods available for the current transaction.
-- **JavaScript:** The V2 SDK APIs are generally available in MSAL Browser. The package implements method selection, MFA, registration, activation, and resend. Use each returned state to determine the next step.
+- **JavaScript:** The V2 SDK APIs in MSAL Browser support method selection, MFA, registration, activation, and resend. Use each returned state to determine the next step.
 
 ### Android migration
 
 Keep the existing client factory, but replace V1 parameter objects with `NativeAuthSignInParametersV2`, `NativeAuthSignUpParametersV2`, and `NativeAuthResetPasswordParametersV2`. Pass them to `signInV2`, `signUpV2`, and `resetPasswordV2`. Select V2 through these entry points, not a configuration flag.
 
-The [Android sample](https://github.com/Azure-Samples/ms-identity-ciam-native-auth-android-sample) demonstrates V1 and V2 journeys.
+For Kotlin examples, see [Use embedded native authentication V2 in an Android app](https://learn.microsoft.com/en-us/entra/identity-platform/how-to-native-authentication-android). The [Android sample](https://github.com/Azure-Samples/ms-identity-ciam-native-auth-android-sample) demonstrates V1 and V2 journeys.
 
 - Dispatch `NativeAuthResultV2` after every entry point and continuation. Retain the returned `nextState`.
+- Handle `AuthMethodSelectionRequired` by showing the returned `authMethods` and passing the user's choice to `nextState.selectAuthMethod(method)`.
 - Classify rejected attributes with `NativeAuthErrorV2.isInvalidAttributes()` and retry `AttributesRequiredStateV2.submitAttributes(...)` on the retained state. Attribute-validation errors don't expose a new state.
 - Handle `NativeAuthResultV2.StrongAuthRegistrationRequired` with `nextState.selectAuthMethod(method, verificationContact)`. Handle `StrongAuthVerificationRequired` with `nextState.submitChallenge(code)` or `nextState.resendChallenge()`.
 - Handle `SignInAfterSignUpRequired` and `SignInAfterResetPasswordRequired` separately from `Complete`. Call `nextState.signIn()` when sign-in is wanted; only `Complete` represents token acquisition.
@@ -193,7 +190,7 @@ Recovery can also start within sign-in by following a password method's `recover
 
 V1 uses `mfa_required` and `registration_required` capability declarations and token suberrors. V2 uses returned methods and actions for additional authentication.
 
-The direct API supports inline email and SMS registration. The [enrollment contract](https://learn.microsoft.com/en-us/entra/identity-platform/reference-native-authentication#authentication-method-enrollment) defines `enroll` and `activate`. Phone registration uses `type: phone` with an advertised `sms` channel; an existing SMS verification method uses `type: sms`. Follow the operations advertised for the transaction, and apply the platform-specific SDK limits in [SDK compatibility](#sdk-compatibility).
+The direct API supports inline email and SMS registration. The [enrollment contract](https://learn.microsoft.com/en-us/entra/identity-platform/reference-native-authentication#authentication-method-enrollment) defines `enroll` and `activate`. Phone registration uses `type: phone` with an advertised `sms` channel; an existing SMS verification method uses `type: sms`. Follow the operations advertised for the transaction. For registration and resend interfaces, see [SDK compatibility](#sdk-compatibility).
 
 ## Replace token acquisition and failure handling
 

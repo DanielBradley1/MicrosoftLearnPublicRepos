@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/entra/identity-platform/how-to-native-authentication-webview-sso -->
-<!-- Sitemap-Last-Modified: 2026-04-22 -->
+<!-- Sitemap-Last-Modified: 2026-11-17 -->
 
 # Authenticate an embedded webview from a native app
 
@@ -10,10 +10,6 @@
 Use a resource access token to open an authenticated web page inside your native app. This guide connects a user signed in through Microsoft Entra External ID to an HTTPS web resource your team controls, such as your app's rewards page, without a second sign-in prompt.
 
 You need a native app with a working sign-in flow and a web resource that can validate bearer tokens. This resource-token flow provides single sign-on \(SSO\) to that resource in the embedded webview.
-
-Important
-
-The Native Authentication API V2 is in preview. The [Native Authentication API V1](https://learn.microsoft.com/en-us/entra/identity-platform/reference-native-authentication-api-v1) remains generally available. See the [Supplemental Terms of Use for Microsoft Azure Previews](https://azure.microsoft.com/support/legal/preview-supplemental-terms/) for legal terms that apply to preview features.
 
 The resource-token pattern for embedded webviews is generally available. It establishes a session for your web resource, independently of the Native Authentication API's support contract.
 

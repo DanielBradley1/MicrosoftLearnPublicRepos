@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/entra/external-id/customers/how-to-customize-languages-customers -->
-<!-- Sitemap-Last-Modified: 2026-04-24 -->
+<!-- Sitemap-Last-Modified: 2026-11-17 -->
 
 # Customize browser language for authentication experience
 
@@ -9,7 +9,7 @@ This article applies to user flows in external tenants. For information about wo
 
 This article explains how to customize the browser language on Microsoft-hosted authentication pages. These settings override hosted branding text; they don't configure native or self-hosted interface text.
 
-**Applies to external tenants:** Feature support varies by authentication approach and API or SDK version. Compare Microsoft-hosted authentication, Embedded native authentication, and Bring Your Own UX \(BYO UX\) in the [authentication approach overview](https://learn.microsoft.com/en-us/entra/external-id/customers/concept-choose-authentication-approach). Check feature availability in the [authentication support matrix](https://learn.microsoft.com/en-us/entra/external-id/customers/concept-supported-features-customers#authentication-approach-supportability).
+**Applies to external tenants:** Compare Microsoft-hosted authentication, Embedded native authentication, and Bring Your Own UX \(BYO UX\) in the [authentication approach overview](https://learn.microsoft.com/en-us/entra/external-id/customers/concept-choose-authentication-approach). Check feature availability in the [authentication support matrix](https://learn.microsoft.com/en-us/entra/external-id/customers/concept-supported-features-customers#authentication-approach-supportability).
 
 ## Prerequisites
 

@@ -5,12 +5,16 @@
 
 This article describes the steps you need to perform in both Uber and Microsoft Entra ID to configure automatic user provisioning. When configured, Microsoft Entra ID automatically provisions and de-provisions users to [Uber](https://www.uber.com/) using the Microsoft Entra provisioning service. For important details on what this service does, how it works, and frequently asked questions, see [Automate user provisioning and deprovisioning to SaaS applications with Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/identity/app-provisioning/user-provisioning).
 
+Important
+
+To improve the security posture of application provisioning, Microsoft is retiring the **OAuth 2.0 Authorization Code Grant** for this application. **Migrate affected provisioning jobs to Workload Identity based or Client Credential Grant authentication by March 31, 2027**, to avoid disruption to provisioning. After this date, provisioning jobs that continue to use Authorization Code Grant might stop working and could eventually be removed from the service. **This change doesn't affect SSO.** Existing provisioned users can continue signing in, but new users won't be provisioned and changes to existing users and groups won't be synchronized while provisioning isn't functioning.
+
 ## Capabilities supported
 
 - Create users in Uber.
 - Remove users in Uber when they don't require access anymore.
 - Keep user attributes synchronized between Microsoft Entra ID and Uber.
-- Code Auth Grant flow authentication supported.
+- Client Credentials Grant and Workload Identity based authentication supported.
 
 ## Prerequisites
 
@@ -18,7 +22,7 @@ The scenario outlined in this article assumes that you already have the followin
 
 - [A Microsoft Entra tenant](https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-create-new-tenant).
 - One of the following roles: [Application Administrator](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference#application-administrator), [Cloud Application Administrator](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference#cloud-application-administrator), or [Application Owner](https://learn.microsoft.com/en-us/entra/fundamentals/users-default-permissions#owned-enterprise-applications).
-- You must be onboarded to a [Uber for Business](https://business.uber.com/) organization and have Admin access to it.
+- You must be onboarded to an [Uber for Business](https://business.uber.com/) organization and have Admin access to it.
 
 ## Step 1: Plan your provisioning deployment
 
@@ -28,13 +32,13 @@ The scenario outlined in this article assumes that you already have the followin
 
 ## Step 2: Configure Uber to support provisioning with Microsoft Entra ID
 
-Before you start the setup, below are the requirements to enable SCIM provisioning end to end
+Before you start the setup, below are the requirements to enable SCIM provisioning end to end.
 
-- You must be onboarded to a [Uber for Business](https://business.uber.com/) organization and have Admin access to it.
-- You must allow syncing via identity providers, you can find this by hovering your mouse above your profile photo in the top right corner and navigating to **Settings > Integrations section > toggle Allow**
-- Grab your `organization-id` and replace it in `https://api.uber.com/v1/scim/organizations/{organization-id}/v2` to create your **Tenant Url** .This Tenant Url is to be entered in the Provisioning tab of your Uber application.
+1. You must be onboarded to an [Uber for Business](https://business.uber.com/) organization and have Admin access to it.
+2. You must allow syncing via identity providers, you can find this by hovering your mouse above your profile photo in the top right corner and navigating to **Settings** > **Integrations section** > **toggle Allow**
+3. Grab your `organization-id` and replace it in `https://api.uber.com/v1/scim/organizations/{organization-id}/v2` to create your **Tenant Url**. This Tenant Url is to be entered in the Provisioning tab of your Uber application.
 
-  ![Screenshot of Grab Organization ID.](https://learn.microsoft.com/en-us/entra/identity/saas-apps/media/uber-provisioning-tutorial/organization-id.png)
+   ![Screenshot of Grab Organization ID.](https://learn.microsoft.com/en-us/entra/identity/saas-apps/media/uber-provisioning-tutorial/organization-id.png)
 
 ## Step 3: Add Uber from the Microsoft Entra application gallery
 
@@ -51,7 +55,7 @@ The Microsoft Entra provisioning service allows you to scope who is provisioned 
 
 This section guides you through the steps to configure the Microsoft Entra provisioning service to create, update, and disable users in Uber based on user assignments in Microsoft Entra ID.
 
-### To configure automatic user provisioning for Uber in Microsoft Entra ID:
+### Configure automatic user provisioning for Uber in Microsoft Entra ID
 
 1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as at least a [Cloud Application Administrator](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference#cloud-application-administrator).
 2. Browse to **Entra ID** > **Enterprise apps**
@@ -70,18 +74,27 @@ This section guides you through the steps to configure the Microsoft Entra provi
 
    ![Screenshot of Provisioning tab automatic.](https://learn.microsoft.com/en-us/entra/identity/saas-apps/common/application-provisioning.png)
 
-6. In the **Tenant URL** field, input your Uber Tenant URL and Secret Token. Select **Test Connection** to ensure Microsoft Entra ID can connect to Uber. If the connection fails, ensure your Uber account has the required admin permissions and try again.
+6. Under **Authentication** method, choose either **workload identity based authentication** option or **client credentials grant** from dropdown.
+7. If you selected the **workload identity based authentication** option, perform the below steps:
 
-   ![Screenshot of Provisioning test connection.](https://learn.microsoft.com/en-us/entra/identity/saas-apps/common/provisioning-test-connection.png)
+   ![Screenshot showing the workload identity based authentication.](https://learn.microsoft.com/en-us/entra/identity/saas-apps/media/uber-provisioning-tutorial/authentication.png)
 
-7. Select **Create** to create your configuration.
-8. Select **Properties** on the **Overview** page.
-9. Select the **Edit** icon to edit the properties. Enable notification emails and provide an email to receive quarantine notifications. Enable **Accidental deletions prevention**. Select **Apply** to save the changes.
 
-   ![Screenshot of Provisioning properties.](https://learn.microsoft.com/en-us/entra/identity/saas-apps/common/provisioning-properties.png)
+   1. In the **Application API URL**, paste the application API URL value.
+   2. Register a new workload identity or select one already configured for this integration.
+   3. Keep the Entra configuration open. Copy the **Token Issuer**, **JWKS URL**, **Subject** **Audience**, and **Authorized Party** values from it into Uber.
+   4. In the **OAuth token endpoint** and **Client identifier** fields, please input their respective values, please refer to the [Microsoft’s workload identity setup guide](https://github.com/AzureAD/SCIMReferenceCode/blob/master/Workload-Identity-Federation-for-SCIM-Provisioning.md#wif-configuration-flow-3-step-admin-setup).
 
-10. Select **Attribute Mapping** in the left panel and select **users**.
-11. Review the user attributes that are synchronized from Microsoft Entra ID to Uber in the **Attribute-Mapping** section. The attributes selected as **Matching** properties are used to match the user accounts in Uber for update operations. If you choose to change the [matching target attribute](https://learn.microsoft.com/en-us/entra/identity/app-provisioning/customize-application-attributes), you need to ensure that the Uber API supports filtering users based on that attribute. Select the **Save** button to commit any changes.
+8. If you selected **OAuth2 Client Credentials Grant** as the authentication method, input the **Tenant URL**, the **OAuth token endpoint**, the **Client identifier** and the **Client secret** which you have copied from Uber.
+9. Select **Test Connection** to ensure Microsoft Entra ID can connect to Uber. If the connection fails, ensure your Uber account has Admin permissions and try again.
+10. Select **Create** to create your configuration.
+11. Select **Properties** on the **Overview** page.
+12. Select the **Edit** icon to edit the properties. Enable notification emails and provide an email to receive quarantine notifications. Enable **Accidental deletions prevention**. Select **Apply** to save the changes.
+
+    ![Screenshot of Provisioning properties.](https://learn.microsoft.com/en-us/entra/identity/saas-apps/common/provisioning-properties.png)
+
+13. Select **Attribute Mapping** in the left panel and select **users**.
+14. Review the user attributes that are synchronized from Microsoft Entra ID to Uber in the **Attribute-Mapping** section. The attributes selected as **Matching** properties are used to match the user accounts in Uber for update operations. If you choose to change the [matching target attribute](https://learn.microsoft.com/en-us/entra/identity/app-provisioning/customize-application-attributes), you need to ensure that the Uber API supports filtering users based on that attribute. Select the **Save** button to commit any changes.
     | Attribute | Type | Supported for filtering | Required by Uber |
     | --- | --- | --- | --- |
     | userName | String | ✓ | ✓ |
@@ -90,9 +103,9 @@ This section guides you through the steps to configure the Microsoft Entra provi
     | name.familyName | String |  | ✓ |
     | externalId | String |  | ✓ |
     | urn:ietf:params:scim:schemas:extension:enterprise:2.0:User:employeeNumber | String |  |  |
-12. To configure scoping filters, refer to the instructions provided in the [Scoping filter article](https://learn.microsoft.com/en-us/entra/identity/app-provisioning/define-conditional-rules-for-provisioning-user-accounts).
-13. Use [on-demand provisioning](https://learn.microsoft.com/en-us/entra/identity/app-provisioning/provision-on-demand) to validate sync with a small number of users before deploying more broadly in your organization.
-14. When you're ready to provision, select **Start Provisioning** from the **Overview** page.
+15. To configure scoping filters, refer to the instructions provided in the [Scoping filter article](https://learn.microsoft.com/en-us/entra/identity/app-provisioning/define-conditional-rules-for-provisioning-user-accounts).
+16. Use [on-demand provisioning](https://learn.microsoft.com/en-us/entra/identity/app-provisioning/provision-on-demand) to validate sync with a small number of users before deploying more broadly in your organization.
+17. When you're ready to provision, select **Start Provisioning** from the **Overview** page.
 
 ## Step 6: Monitor your deployment
 

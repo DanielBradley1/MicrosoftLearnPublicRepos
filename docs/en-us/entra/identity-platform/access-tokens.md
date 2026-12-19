@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/entra/identity-platform/access-tokens -->
-<!-- Sitemap-Last-Modified: 2025-05-14 -->
+<!-- Sitemap-Last-Modified: 2026-12-16 -->
 
 # Access tokens in the Microsoft identity platform
 
@@ -189,6 +189,8 @@ For these applications, Microsoft Entra ID exposes tenant-independent versions o
 - Instead of expecting the issuer claim in the token to exactly match the issuer value from metadata, the application should replace the `{tenantid}` value in the issuer metadata with the tenant ID that is the target of the current request, and then check the exact match \(`tid` claim of the token\).
 - Validate that the `tid` claim is a GUID and the `iss` claim is of the form `https://login.microsoftonline.com/{tid}/v2.0` where `{tid}` is the exact `tid` claim. This validation ties the tenant back to the issuer and back to the scope of the signing key creating a chain of trust.
 - Use `tid` claim when they locate data associated with the subject of the claim. In other words, the `tid` claim must be part of the key used to access the user's data.
+
+For apps using the [OAuth 2.1 profile \(2026-08\)](https://learn.microsoft.com/en-us/entra/identity-platform/oauth-oidc-protocol-versions), `/common` and `/organizations` discovery metadata return the requested path \(such as `.../common/oauth21/2026-08`\) instead of a `{tenantid}` placeholder. ID tokens and `/keys` entries follow the same `tid` and `{tenantid}` validation rules, using the `/oauth21/2026-08` suffix.
 
 ### Validate the signing key issuer
 

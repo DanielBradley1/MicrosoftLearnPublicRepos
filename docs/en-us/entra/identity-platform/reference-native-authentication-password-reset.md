@@ -13,10 +13,6 @@ For existing V1 integrations, use the [V1 API reference](https://learn.microsoft
 
 ## Prerequisites
 
-Important
-
-The Native Authentication API V2 is in preview. The [Native Authentication API V1](https://learn.microsoft.com/en-us/entra/identity-platform/reference-native-authentication-api-v1) remains generally available. See the [Supplemental Terms of Use for Microsoft Azure Previews](https://azure.microsoft.com/support/legal/preview-supplemental-terms/) for legal terms that apply to preview features.
-
 - An [application configured for native authentication](https://learn.microsoft.com/en-us/entra/identity-platform/how-to-native-authentication-configure-app).
 - Password reset enabled for the tenant and customer, with a usable recovery method. See [Enable self-service password reset](https://learn.microsoft.com/en-us/entra/external-id/customers/how-to-enable-password-reset-customers).
 - The delegated permissions and consent required for a target API, if you request an API scope.

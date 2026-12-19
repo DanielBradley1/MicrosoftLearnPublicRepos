@@ -1,13 +1,9 @@
 <!-- Source: https://learn.microsoft.com/en-us/entra/identity/saas-apps/datadog-provisioning-tutorial -->
-<!-- Sitemap-Last-Modified: 2026-12-03 -->
+<!-- Sitemap-Last-Modified: 2026-12-17 -->
 
 # Configure Datadog for automatic user provisioning with Microsoft Entra ID
 
 This article describes the steps you need to perform in both Datadog and Microsoft Entra ID to configure automatic user provisioning. When configured, Microsoft Entra ID automatically provisions and de-provisions users to [Datadog](https://www.datadog.com/) using the Microsoft Entra provisioning service. For important details on what this service does, how it works, and frequently asked questions, see [Automate user provisioning and deprovisioning to SaaS applications with Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/identity/app-provisioning/user-provisioning).
-
-Important
-
-> To improve the security posture of application provisioning, Microsoft is retiring the **OAuth 2.0 Authorization Code Grant** for this application. **Migrate affected provisioning jobs to Workload Identity based authentication by March 31, 2027**, to avoid disruption to provisioning. After this date, provisioning jobs that continue to use Authorization Code Grant might stop working and could eventually be removed from the service. **This change doesn't affect SSO.** Existing provisioned users can continue signing in, but new users won't be provisioned and changes to existing users and groups won't be synchronized while provisioning isn't functioning.
 
 ## Supported capabilities
 
@@ -18,6 +14,10 @@ Datadog supports the following provisioning and access capabilities:
 - Keep user attributes synchronized between Microsoft Entra ID and Datadog.
 - [Single sign-on](https://learn.microsoft.com/en-us/entra/identity/saas-apps/datadog-tutorial) to Datadog \(recommended\).
 - long lived bearer token and workload identity federation \(WIF\) authentication supported.
+
+Note
+
+Group provisioning is turned off by default. To provision groups and group memberships to Datadog, enable group provisioning under **Mappings** in your Datadog provisioning configuration. For steps, see [Configure automatic user provisioning to Datadog](#step-5-configure-automatic-user-provisioning-to-datadog).
 
 ## Prerequisites
 
@@ -103,9 +103,27 @@ The following procedure explains how to configure the Microsoft Entra provisioni
     | title | string |  |  |
     | emails\[type eq "work"\].value | String |  |  |
     | name.formatted | String |  |  |
-18. To configure scoping filters, see the [Define scoping filters for provisioning user accounts](https://learn.microsoft.com/en-us/entra/identity/app-provisioning/define-conditional-rules-for-provisioning-user-accounts).
-19. Use [on-demand provisioning](https://learn.microsoft.com/en-us/entra/identity/app-provisioning/provision-on-demand) to validate sync with a small number of users before deploying more broadly in your organization.
-20. When you're ready to provision, select **Start Provisioning** from the **Overview** page.
+18. **Optional**: To provision groups to Datadog, enable group provisioning. Group provisioning is turned off by default.
+
+    1. Under the **Mappings** section, select **Provision Microsoft Entra ID Groups**.
+    2. Set **Enabled** to **Yes**.
+    3. Select **Save**.
+
+
+    Note
+
+
+    If you don't enable group provisioning, only users are provisioned to Datadog. Existing user provisioning isn't affected by this setting.
+
+19. Review the group attributes that are synchronized from Microsoft Entra ID to Datadog in the **Attribute-Mapping** section. The attributes selected as **Matching** properties are used to match the groups in Datadog for update operations. Select the **Save** button to commit any changes.
+    | Attribute | Type | Supported for filtering | Required by Datadog |
+    | --- | --- | --- | --- |
+    | displayName | String | ✓ | ✓ |
+    | externalId | String |  |  |
+    | members | Reference |  |  |
+20. To configure scoping filters, see the [Define scoping filters for provisioning user accounts](https://learn.microsoft.com/en-us/entra/identity/app-provisioning/define-conditional-rules-for-provisioning-user-accounts).
+21. Use [on-demand provisioning](https://learn.microsoft.com/en-us/entra/identity/app-provisioning/provision-on-demand) to validate sync with a small number of users before deploying more broadly in your organization.
+22. When you're ready to provision, select **Start Provisioning** from the **Overview** page.
 
 ## Step 6: Monitor your deployment
 

@@ -43,6 +43,8 @@ The OAuth request carries the relying application's `client_id`, registered `red
 
 The relying application uses the same OAuth or Microsoft Authentication Library \(MSAL\) integration as a Microsoft-hosted flow. It validates the OAuth response, including its original state, and redeems the code. Use the maintained [authorization-code protocol reference](https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-auth-code-flow) and [MSAL guidance](https://learn.microsoft.com/en-us/entra/identity-platform/msal-overview). Keep confidential-client credentials on the server, outside the browser page.
 
+MSAL isn't supported on the custom authentication page. That page calls the Native Authentication API directly.
+
 ## Authorization handoff
 
 For a request that requires the self-hosted page, Microsoft Entra External ID returns `200 OK` with an HTML page that automatically submits a form to the configured page URL. The browser sends that form as `application/x-www-form-urlencoded`.

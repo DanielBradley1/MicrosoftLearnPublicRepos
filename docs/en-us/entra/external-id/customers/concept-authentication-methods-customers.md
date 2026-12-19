@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/entra/external-id/customers/concept-authentication-methods-customers -->
-<!-- Sitemap-Last-Modified: 2026-04-03 -->
+<!-- Sitemap-Last-Modified: 2026-11-17 -->
 
 # Identity providers in Microsoft Entra External ID
 
@@ -9,7 +9,7 @@ This article applies to External ID in external tenants. For information about w
 
 Microsoft Entra External ID supports several identity providers for your customer-facing apps.
 
-**Applies to external tenants:** Feature support varies by authentication approach and API or SDK version. Compare Microsoft-hosted authentication, Embedded native authentication, and Bring Your Own UX \(BYO UX\) in the [authentication approach overview](https://learn.microsoft.com/en-us/entra/external-id/customers/concept-choose-authentication-approach). Check feature availability in the [authentication support matrix](https://learn.microsoft.com/en-us/entra/external-id/customers/concept-supported-features-customers#authentication-approach-supportability).
+**Applies to external tenants:** Compare Microsoft-hosted authentication, Embedded native authentication, and Bring Your Own UX \(BYO UX\) in the [authentication approach overview](https://learn.microsoft.com/en-us/entra/external-id/customers/concept-choose-authentication-approach). Check feature availability in the [authentication support matrix](https://learn.microsoft.com/en-us/entra/external-id/customers/concept-supported-features-customers#authentication-approach-supportability).
 
 Customers can create a local account with an email address and a password or one-time passcode \(OTP\). They can also use an external identity provider \(IdP\), such as Facebook, Google, Apple, or another Microsoft Entra ID tenant. For custom providers, configure OpenID Connect \(OIDC\), Security Assertion Markup Language \(SAML\), or WS-Federation \(WS-Fed\). During sign-up, Microsoft Entra External ID creates a user object in your directory with the collected identity information.
 
@@ -19,13 +19,9 @@ This article describes the identity providers that are available for primary aut
 
 Configure identity providers in your external tenant. Confirm sign-up, sign-in, and recovery availability for each required method in the [methods and journeys comparison](https://learn.microsoft.com/en-us/entra/external-id/customers/concept-supported-features-customers#methods-and-journeys-by-approach). Review [Choose an authentication approach](https://learn.microsoft.com/en-us/entra/external-id/customers/concept-choose-authentication-approach) for architectural guidance and [Supported features](https://learn.microsoft.com/en-us/entra/external-id/customers/concept-supported-features-customers) for tenant capabilities.
 
-Important
-
-The Native Authentication API V2 is in preview. The [Native Authentication API V1](https://learn.microsoft.com/en-us/entra/identity-platform/reference-native-authentication-api-v1) remains generally available. See the [Supplemental Terms of Use for Microsoft Azure Previews](https://azure.microsoft.com/support/legal/preview-supplemental-terms/) for legal terms that apply to preview features.
-
 For integration guidance, see the [Native Authentication API reference](https://learn.microsoft.com/en-us/entra/identity-platform/reference-native-authentication), [platform-specific SDK guidance](https://learn.microsoft.com/en-us/entra/identity-platform/concept-native-authentication#how-to-use-native-authentication), or [Bring Your Own UX requirements](https://learn.microsoft.com/en-us/entra/external-id/customers/concept-choose-authentication-approach#when-to-use-bring-your-own-ux).
 
-The provider-specific page interactions below describe Microsoft-hosted authentication. Configuring a provider in your tenant doesn't make it available through every Native Authentication API or SDK contract; verify the selected integration in the comparison.
+The provider-specific page interactions below describe Microsoft-hosted authentication. Check the comparison to see which providers your authentication approach supports.
 
 ## Email and password sign-in
 

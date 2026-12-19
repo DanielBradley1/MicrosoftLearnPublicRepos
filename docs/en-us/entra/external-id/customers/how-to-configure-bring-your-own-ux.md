@@ -79,7 +79,7 @@ BYO UX doesn't support user opt-in for **Stay signed in?**. Configure persistenc
 
 ## Connect the page to the browser flow
 
-Start the browser flow from the relying application's existing OAuth or MSAL integration, then handle the website's side of the handoff.
+Start the browser flow from the relying application's existing OAuth or MSAL integration. On the custom authentication page, use the Native Authentication API directly. MSAL isn't supported on that page.
 
 1. Require and decode `context` and `initialResponse` on the self-hosted page. Validate the tenant and client IDs in `context` against your configuration, and handle whichever action is returned in `initialResponse`.
 2. Use the returned actions and links to perform authentication through the Native Authentication API. Resolve relative links against the configured custom-domain service authority, not the page's origin. Validate destinations before sending authentication data.

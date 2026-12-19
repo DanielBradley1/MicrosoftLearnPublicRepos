@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/entra/architecture/backup-authentication-system-apps -->
-<!-- Sitemap-Last-Modified: 2025-07-22 -->
+<!-- Sitemap-Last-Modified: 2026-12-17 -->
 
 # Application requirements for the backup authentication system
 
@@ -52,7 +52,25 @@ The backup authentication system doesn't currently support web applications and 
 
 #### SAML 2.0 single sign-on \(SSO\)
 
-The backup authentication system partially supports the Security Assertion Markup Language \(SAML\) 2.0 single sign-on \(SSO\) protocol. Flows that use the SAML 2.0 Identity Provider \(IdP\) Initiated flow are protected by the backup authentication system. Applications that use the [Service Provider \(SP\) Initiated flow](https://learn.microsoft.com/en-us/entra/identity-platform/single-sign-on-saml-protocol), aren't currently protected by the backup authentication system.
+The backup authentication system supports Security Assertion Markup Language \(SAML\) 2.0 single sign-on \(SSO\) for both [service provider \(SP\)-initiated](https://learn.microsoft.com/en-us/entra/identity-platform/single-sign-on-saml-protocol) and identity provider \(IdP\)-initiated flows.
+
+Protection depends on the application's SAML configuration and the general [user prerequisites for backup authentication](https://learn.microsoft.com/en-us/entra/architecture/backup-authentication-system#what-makes-a-user-supportable-by-the-backup-authentication-system). For example, the user must have successfully authenticated to the same application on the same device or browser within the last three days.
+
+##### Supported SAML configurations
+
+Supported applications use assertion-only signing, unencrypted assertions, and the default signing algorithm. Both standard Microsoft Entra signing certificates and custom token-signing certificates configured directly on the enterprise application are supported.
+
+##### Unsupported SAML configurations
+
+The backup authentication system doesn't support applications that require any of the following:
+
+- Signing the SAML response, either alone or together with the assertion.
+- Encrypting SAML assertions.
+- Mandatory verification of signed SAML authentication requests \(AuthnRequest\) for SP-initiated sign-ins.
+- Custom signing keys configured only through a claims-mapping policy or token-issuance policy, rather than directly on the enterprise application.
+- Signing-algorithm overrides configured on the application or through a token-issuance policy.
+
+WS-Federation and SAML 1.1 web SSO aren't supported.
 
 ### Workload identity authentication protocols supported by the backup authentication system
 

@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/entra/identity-platform/concept-native-authentication-web-fallback -->
-<!-- Sitemap-Last-Modified: 2025-08-08 -->
+<!-- Sitemap-Last-Modified: 2026-11-17 -->
 
 # Embedded native authentication web fallback overview
 
@@ -8,10 +8,6 @@
 **Authentication approach:** Embedded native authentication.
 
 An Embedded native authentication interaction can require behavior that your app can't complete natively. Browser fallback is a recovery path that starts a separate, configured browser sign-in. It doesn't resume the native transaction.
-
-Important
-
-The Native Authentication API V2 is in preview. The [Native Authentication API V1](https://learn.microsoft.com/en-us/entra/identity-platform/reference-native-authentication-api-v1) remains generally available. See the [Supplemental Terms of Use for Microsoft Azure Previews](https://azure.microsoft.com/support/legal/preview-supplemental-terms/) for legal terms that apply to preview features.
 
 ## Service-required and client-initiated fallback
 
