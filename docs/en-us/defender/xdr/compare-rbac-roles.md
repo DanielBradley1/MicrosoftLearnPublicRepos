@@ -150,10 +150,6 @@ Identity security experiences also adhere to permissions granted from [SaaS Secu
 
 Important
 
-- Virtually all app governance experiences are controlled by Microsoft Entra ID roles **only**. The only exception is the [OAuthAppInfo table in advanced hunting](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-oauthappinfo-table). Unified RBAC permissions in SaaS Security grant access to the app governance data in this specific table.
-- In the [unified alerts and incidents experiences in Defender](https://learn.microsoft.com/en-us/defender-xdr/investigate-alerts), access to app governance data is controlled by Microsoft Entra ID **only**.
-
-  For more information about permissions in app governance, see [App governance roles](https://learn.microsoft.com/en-us/defender-cloud-apps/app-governance-get-started#roles).
 - [Activating SaaS Security integration with Defender unified RBAC](https://learn.microsoft.com/en-us/defender-xdr/activate-defender-rbac) has the following results:
 
   - After activating Defender for Cloud Apps integration with Defender unified RBAC, most Microsoft Entra ID roles continue to function as before. Compliance Administrator and Compliance Data Administrator are exceptions and no longer retain tuning permissions.

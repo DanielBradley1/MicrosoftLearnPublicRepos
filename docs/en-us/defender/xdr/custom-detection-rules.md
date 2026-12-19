@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-xdr/custom-detection-rules -->
-<!-- Sitemap-Last-Modified: 2026-10-04 -->
+<!-- Sitemap-Last-Modified: 2026-11-22 -->
 
 # Create custom detection rules in Microsoft Defender XDR
 
@@ -415,6 +415,8 @@ Microsoft Defender correlation activities can link other alerts or merge existin
 
 In **Automated actions**, if your custom detection rule uses Defender data, it can automatically take actions on devices, files, users, or emails that the query returns.
 
+You can also configure [protection actions](#configure-protection-actions) to trigger attack disruption, predictive shielding, or both. You can configure protection actions and remediation actions on the same rule.
+
 [![Screenshot that shows actions for custom detections in the Microsoft Defender portal.](https://learn.microsoft.com/en-us/defender-xdr/media/custom-detection-rules/ah-custom-actions.png)](https://learn.microsoft.com/en-us/defender-xdr/media/custom-detection-rules/ah-custom-actions.png#lightbox)
 
 #### Actions on devices
@@ -465,6 +467,41 @@ For more information on user actions, see [Remediation actions in Microsoft Defe
 
 The columns `NetworkMessageId` and `RecipientEmailAddress` must be present in the output results of the query to apply actions to email messages.
 
+#### Configure protection actions
+
+Note
+
+Protection actions for custom detections are in preview.
+
+Protection-enabled custom detections let you use your own detection logic to trigger attack disruption or predictive shielding, even when Defender hasn't independently identified an active attack. Defender evaluates the attack context and determines whether a suitable protection action is available. An alert doesn't guarantee that an action occurs.
+
+Custom detections, attack disruption, and shielding have distinct roles:
+
+- **Custom detection** identifies compromised assets by using your detection logic.
+- **Attack Disruption**, when enabled, contains the compromised assets identified by your rule.
+- **Shielding**, when enabled, applies suitable predictive shielding controls to related assets in your environment. These include connected devices that the attacker could reach next. Protection isn't limited to the compromised assets returned by your query.
+
+Important
+
+Enable protection only for detections that identify compromised assets with high confidence. Attack disruption can automatically contain the assets identified by your rule and affect connectivity.
+
+To enable protection, you need permissions to create or edit custom detections and configure their actions. Your permissions must include access to all devices required by the rule's scope.
+
+To configure protection for a new or existing custom detection:
+
+1. Create a detection rule, or [edit an existing rule](https://learn.microsoft.com/en-us/defender-xdr/custom-detection-manage#view-rule-details-modify-rule-and-run-rule).
+2. Configure the query and alert settings, including mapping the impacted asset to its ID.
+3. In **Automated actions**, enable **Attack Disruption**, **Shielding**, or both.
+4. Set the rule scope to **All devices**.
+5. Review the configuration and save the rule.
+
+When you select **Shielding**, Defender can apply multiple types of [predictive shielding actions](https://learn.microsoft.com/en-us/defender-xdr/shield-predict-threats#predictive-shielding-actions), based on the attack context. For example, [Application Attack Path Shielding](https://learn.microsoft.com/en-us/defender-endpoint/respond-machine-alerts#automatically-apply-app-exposure-shielding-predictive-shielding) protects connected devices with exploitable vulnerabilities. It blocks the compromised source device from communicating with a specific vulnerable process on a network-reachable target device. Defender takes custom vulnerabilities into account alongside the Common Vulnerabilities and Exposures \(CVEs\) it already supports.
+
+Protection-enabled rules have the following restrictions:
+
+- Protection-enabled detections require **All devices** scope; you can't restrict them to specific device groups.
+- Each protection action targets a single asset. Shielding can protect a different device from the one that triggered the detection, such as a vulnerable device that the attacker could reach next.
+
 ### 6. Set the rule scope
 
 In **Scope**, specify which devices the rule covers. The scope influences rules that check devices and doesn't affect rules that check only mailboxes and user accounts or identities.
@@ -474,7 +511,7 @@ When setting the scope, select:
 - All devices
 - Specific device groups
 
-The rule queries data only from devices in the scope. It takes actions only on those devices.
+The rule queries data only from devices in the scope. Remediation actions target only those devices. Rules with [protection actions](#configure-protection-actions) require **All devices** scope, and shielding can target a different device from the one that triggered the detection.
 
 Note
 

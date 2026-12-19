@@ -96,6 +96,7 @@ Columns and values marked \(Preview\) are in public preview and might change bef
 | `SafeBootGuardPolicyRemoved` | Removes the Safe Boot Guard policy from the device. | Predictive shielding |
 | `GroupPolicyHardeningPolicyApplied` | Applies the Group Policy Hardening policy to the device. | Predictive shielding |
 | `GroupPolicyHardeningPolicyRemoved` | Removes the Group Policy Hardening policy from the device. | Predictive shielding |
+| `VulnerabilityAppShieldingPolicyApplied` | Applies the Application Attack Path Shielding policy to the device. | Predictive shielding |
 
 ## Action request events \(Preview\)
 

@@ -1,7 +1,7 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-xdr/configure-asset-rules -->
 <!-- Sitemap-Last-Modified: 2026-08-11 -->
 
-# Create dynamic rules for devices in asset rule management
+# Create tagging rules in Microsoft Defender XDR
 
 Important
 

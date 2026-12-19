@@ -39,6 +39,8 @@ Defender validates detectors in audit mode before broad release and gradually de
 
 Microsoft security experts continuously review disruption activity, monitor anomalies, and assess impact to preserve high detection quality over time.
 
+These detector-validation practices apply to Defender-authored detections. If you enable protection for custom detections, use only rules that identify compromised assets with high confidence. Attack disruption can automatically contain the assets identified by your rule.
+
 In addition, all automatic actions can be undone by your security team, so you maintain full control over your environment. For more information, see [Details and results of an automatic attack disruption action](https://learn.microsoft.com/en-us/defender-xdr/autoad-results).
 
 If you have critical assets that shouldn't be automatically contained, you can configure exclusions for supported users, devices, and IP addresses. For guidance, see [Exclude assets from automated response actions](https://learn.microsoft.com/en-us/defender-xdr/automatic-attack-disruption-exclusions).
@@ -72,6 +74,7 @@ For containment actions, Defender for Endpoint applies a containment policy on a
 | [Safeboot hardening](https://learn.microsoft.com/en-us/defender-endpoint/respond-machine-alerts#safeboot-hardening) | Predictive shielding | Defender for Endpoint | Applies preventive hardening to block potential tampering through Safe Mode reboots. |
 | [GPO hardening](https://learn.microsoft.com/en-us/defender-endpoint/respond-machine-alerts#gpo-hardening) | Predictive shielding | Defender for Endpoint | Applies preventive hardening to block potential Group Policy abuse. |
 | [Proactive user containment](https://learn.microsoft.com/en-us/defender-endpoint/respond-machine-alerts#contain-user-from-the-network) | Predictive shielding | Defender for Endpoint | Proactively contains a user account to prevent potential misuse before an incident escalates, focusing on users identified as high risk through prediction logic. |
+| [Application Attack Path Shielding](https://learn.microsoft.com/en-us/defender-endpoint/respond-machine-alerts#automatically-apply-app-exposure-shielding-predictive-shielding) | Predictive shielding | Defender for Endpoint | Blocks a compromised source device from communicating with a specific vulnerable process on a network-reachable target device. Other connections remain unaffected by this action. |
 | [Attach deny policy to AWS user](https://learn.microsoft.com/en-us/azure/sentinel/aws-disruption) | Attack disruption | Microsoft Sentinel \(AWS connector\) | Attaches a deny policy to a compromised AWS IAM user or federated role to revoke permissions and block further access to AWS resources. |
 | [Suspend user in Okta](https://learn.microsoft.com/en-us/defender-xdr/okta-attack-disruption) | Attack disruption | Microsoft Sentinel \(Okta connector\) | Suspends a compromised Okta user account to temporarily deactivate the account and block login and activity until the suspension is lifted. |
 

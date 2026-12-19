@@ -10,7 +10,7 @@ Custom detections work with [advanced hunting](https://learn.microsoft.com/en-us
 Custom detections provide:
 
 - Alerts for rule-based detections built from advanced hunting queries
-- Automatic response actions
+- Automatic response actions, including [attack disruption](https://learn.microsoft.com/en-us/defender-xdr/automatic-attack-disruption) and [predictive shielding](https://learn.microsoft.com/en-us/defender-xdr/shield-predict-threats) for high-confidence detections.
 
 Optimizing your queries in custom detection rules is important in avoiding time-outs and ensuring efficiency. There are several resources available that provide guidance on optimizing your queries in [Advanced hunting query best practices](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-best-practices).
 

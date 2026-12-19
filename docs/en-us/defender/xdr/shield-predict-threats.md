@@ -68,6 +68,10 @@ Defender uses multiple layers of insight to make accurate predictions:
 
 Together, these insights create a dynamic understanding of the environment and its risks.
 
+#### Shield custom vulnerabilities \(Preview\)
+
+[Custom vulnerability rules](https://learn.microsoft.com/en-us/defender-xdr/create-custom-vulnerability-rules) let you identify organization-specific vulnerable applications and assets that Defender doesn't track, including vulnerabilities without a CVE. The shielding logic considers these custom vulnerabilities alongside CVEs tracked by Defender.
+
 ### Graph-based logic
 
 Graph-based prediction logic bridges the gap between pre-breach and post-breach systems, providing a unified view of attacker activity across the organizational topology. This unified view includes the organization's assets, connections, and vulnerabilities. Graph-based logic combines live activity data with the structural map of the environment.
@@ -85,6 +89,10 @@ This dynamic understanding allows Defender to move beyond reactive responses, en
 ## Predictive shielding actions
 
 Predictive shielding uses Defender for Endpoint-based actions. To use these actions, you need a Defender for Endpoint license. For a list of actions, see [Automated response actions](https://learn.microsoft.com/en-us/defender-xdr/automatic-attack-disruption#automated-response-actions).
+
+## Trigger predictive shielding with custom detections
+
+You can use custom detections to trigger predictive shielding, even when Defender hasn't independently identified an active attack. Defender still evaluates the attack context and determines whether a suitable protection action is available. To enable protection for a detection, see [Configure protection actions](https://learn.microsoft.com/en-us/defender-xdr/custom-detection-rules#configure-protection-actions).
 
 ## Next steps
 

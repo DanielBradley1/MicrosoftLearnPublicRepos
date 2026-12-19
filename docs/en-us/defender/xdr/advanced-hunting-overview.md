@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-overview -->
-<!-- Sitemap-Last-Modified: 2026-11-09 -->
+<!-- Sitemap-Last-Modified: 2026-11-17 -->
 
 # Proactively hunt for threats with advanced hunting in Microsoft Defender
 
@@ -12,6 +12,8 @@ Advanced hunting supports two modes: guided and advanced. Use [guided mode](http
 <iframe src="https://learn-video.azurefd.net/vod/player?id=a3a3cfd9-6699-4e0d-b372-b0ecf4493eb5" allowfullscreen="true" data-linktype="external" frameborder="0"></iframe>
 
 You can use the same threat hunting queries to build custom detection rules. These rules run automatically to check for and then respond to suspected breach activity, misconfigured machines, and other findings.
+
+You can also [create custom vulnerability rules](https://learn.microsoft.com/en-us/defender-xdr/create-custom-vulnerability-rules) \(Preview\) to identify vulnerable devices and processes. Defender can use the identified vulnerabilities for [predictive shielding](https://learn.microsoft.com/en-us/defender-xdr/shield-predict-threats) during an active attack.
 
 Advanced hunting supports queries that check a broader data set coming from:
 
