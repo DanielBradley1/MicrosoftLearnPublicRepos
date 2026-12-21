@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/resources/appmanagementserviceprincipalconfiguration?view=graph-rest-beta -->
-<!-- Sitemap-Last-Modified: 2024-09-14 -->
+<!-- Sitemap-Last-Modified: 2026-12-17 -->
 
 # appManagementServicePrincipalConfiguration resource type
 
@@ -17,6 +17,7 @@ Inherits from [appManagementConfiguration](https://learn.microsoft.com/en-us/gra
 
 | Property | Type | Description |
 | :--- | :--- | :--- |
+| credentials | [servicePrincipalCredentialConfiguration](https://learn.microsoft.com/en-us/graph/api/resources/serviceprincipalcredentialconfiguration?view=graph-rest-beta) | Configuration object for credential-addition restrictions for a service principal. |
 | keyCredentials | [keyCredentialConfiguration](https://learn.microsoft.com/en-us/graph/api/resources/keycredentialconfiguration?view=graph-rest-beta) collection | Collection of certificate credential restrictions settings to be applied to an application or service principal. Inherited from [appManagementConfiguration](https://learn.microsoft.com/en-us/graph/api/resources/appmanagementconfiguration?view=graph-rest-beta). |
 | passwordCredentials | [passwordCredentialConfiguration](https://learn.microsoft.com/en-us/graph/api/resources/passwordcredentialconfiguration?view=graph-rest-beta) collection | Collection of password restrictions settings to be applied to an application or service principal. Inherited from [appManagementConfiguration](https://learn.microsoft.com/en-us/graph/api/resources/appmanagementconfiguration?view=graph-rest-beta). |
 
@@ -40,6 +41,9 @@ The following JSON representation shows the resource type.
     {
       "@odata.type": "microsoft.graph.keyCredentialConfiguration"
     }
-  ]
+  ],
+  "credentials": {
+    "@odata.type": "microsoft.graph.servicePrincipalCredentialConfiguration"
+  }
 }
 ```

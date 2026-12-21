@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/crosstenantaccesspolicyconfigurationdefault-list-m365capabilities?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2026-09-05 -->
+<!-- Sitemap-Last-Modified: 2026-12-16 -->
 
 # List Microsoft 365 capabilities for default policy
 
@@ -7,11 +7,13 @@ Namespace: microsoft.graph
 
 Get a list of Microsoft 365 cross-tenant capabilities configured for the [default cross-tenant access policy](https://learn.microsoft.com/en-us/graph/api/resources/crosstenantaccesspolicyconfigurationdefault?view=graph-rest-1.0). The returned collection is a heterogeneous collection of derived types of [m365CapabilityBase](https://learn.microsoft.com/en-us/graph/api/resources/m365capabilitybase?view=graph-rest-1.0), differentiated by their **@odata.type** property.
 
+## API availability
+
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 
 | Global service | US Government L4 | US Government L5 \(DOD\) | China operated by 21Vianet |
 | --- | --- | --- | --- |
-| ✅ | ❌ | ❌ | ❌ |
+| ✅ | ✅ | ✅ | ❌ |
 
 ## Permissions
 
