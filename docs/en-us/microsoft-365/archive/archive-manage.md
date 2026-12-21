@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/microsoft-365/archive/archive-manage?view=o365-worldwide -->
-<!-- Sitemap-Last-Modified: 2026-09-24 -->
+<!-- Sitemap-Last-Modified: 2026-12-17 -->
 
 # Manage Microsoft 365 Archive
 
@@ -34,16 +34,35 @@ When a site is archived, compliance features such as eDiscovery and retention la
 
    Note
 
-   To archive a hub site, you first need to unregister it as a hub site. Archiving Microsoft Teams-connected sites is only partially supported. For more information, see [Archive a site connected to Teams](https://learn.microsoft.com/en-us/microsoft-365/archive/archive-manage?view=o365-worldwide#archive-a-site-connected-to-teams).
+   To archive a hub site, you first need to unregister it as a hub site. For more information, see [Archive a site connected to Teams](https://learn.microsoft.com/en-us/microsoft-365/archive/archive-manage?view=o365-worldwide#archive-a-site-connected-to-teams).
 
 ### Archive a site connected to Teams
 
-Sites associated with Teams that use only standard channels are supported for archiving.
+Teams that use only standard channels can have their team site archived from the SharePoint admin center. If a team has shared or private channels, use PowerShell to archive its team site. The SharePoint admin center doesn't support archiving that team site. Archiving the team site archives the SharePoint content for its standard channels, but doesn't archive the separate sites for shared or private channels.
 
-Sites associated with Teams that include private or shared channels are only partially supported:
+#### Archive or reactivate shared and private channel sites \(preview\)
 
-- SharePoint admin center: Archiving a site with channel sites is not possible. \(Message: "The group connected site with channel sites associated can't be archived."\)
-- PowerShell and Graph API: Archiving a site with channel sites isn't blocked. Only the main site associated with the Team and its standard channels is archived. Private and shared channel sites remain active. Archiving channel sites directly isn't possible because these sites use unsupported site templates.
+This feature is in public preview for Worldwide tenants. Before archiving a channel site, make sure Microsoft 365 Archive is enabled and pay-as-you-go billing is configured. For more information, see [Pricing model for Microsoft 365 Archive](https://learn.microsoft.com/en-us/microsoft-365/archive/archive-pricing?view=o365-worldwide).
+
+Use the SharePoint Online Management Shell to archive or reactivate each shared or private channel site separately. Replace the example URL with the channel's SharePoint site URL.
+
+To archive a channel site, run:
+
+```powershell
+Set-SPOSiteArchiveState -Identity "https://contoso.sharepoint.com/sites/ChannelSite" -ArchiveState Archived
+```
+
+To reactivate a channel site, run:
+
+```powershell
+Set-SPOSiteArchiveState -Identity "https://contoso.sharepoint.com/sites/ChannelSite" -ArchiveState Active
+```
+
+To archive a team site and its channel sites, archive the channel sites first, then the team site. To reactivate them, reactivate the team site first, then the channel sites.
+
+When a Global Administrator or an admin who has both the Teams Administrator and SharePoint Administrator roles archives or reactivates a channel site, Teams automatically archives or reactivates the connected channel. An admin with only the SharePoint Administrator role can change the site's archive state, but that action doesn't automatically change the channel's state in Teams.
+
+Users can't open an archived channel site until an admin reactivates it. When users open the site in a browser or select the channel's **Shared** tab in Teams, they see a message that the content is archived. Reactivation is immediate within seven days of archiving. After seven days, it can take up to 24 hours.
 
 ## Manage file-level archive
 
@@ -98,6 +117,8 @@ When a user needs to regain access to an archived file, they can easily reactiva
 There is no fee for reactivating an archived file. After reactivation, the file can't be archived manually or by policy for 120 days. After the cooldown, an admin-defined policy can archive the file when the policy next evaluates it and the file still meets the policy criteria.
 
 ## Reactivate a site
+
+To reactivate a shared or private Teams channel site, follow the [PowerShell steps for channel sites](#archive-or-reactivate-shared-and-private-channel-sites-preview).
 
 If there's a need to access the site content again, the sites need to be reactivated. The activation time depends on the archive state of the site \("Recently archived" or "Archived"\). For more information, see the [Archive states in Microsoft 365 Archive](https://learn.microsoft.com/en-us/microsoft-365/archive/archive-states?view=o365-worldwide).
 

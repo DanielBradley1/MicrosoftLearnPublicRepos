@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support?view=o365-worldwide -->
-<!-- Sitemap-Last-Modified: 2026-01-26 -->
+<!-- Sitemap-Last-Modified: 2026-12-18 -->
 
 # Get support for Microsoft 365 for business
 
@@ -11,7 +11,7 @@ Check out [Microsoft 365 small business help](https://go.microsoft.com/fwlink/?l
 
 Check out this video and others on our [YouTube channel](https://go.microsoft.com/fwlink/?linkid=2197598).
 
-<iframe src="https://learn-video.azurefd.net/vod/player?id=470edf48-3b59-4538-9c05-5518960bed02" allowfullscreen="true" data-linktype="external" frameborder="0"></iframe>
+<iframe src="https://learn-video.azurefd.net/vod/player?id=5625c872-7b37-4842-934e-15b1dfc30473" allowfullscreen="true" data-linktype="external" frameborder="0"></iframe>
 
 Need to speak to someone right away? Admins have your account details ready when you call Support.
 
@@ -23,17 +23,34 @@ Start by [checking the current health of your services](https://learn.microsoft.
 
 ## Online support
 
-Save time by starting your service request online. We can help you find a solution or connect you to technical support.
+Do more with Copilot for Microsoft Support Portals. Leverage our newest support experience to find solutions and diagnostics for Self-Help to speed to resolution. While we diagnose your issue, we are also identifying the optimal path and resources in Technical Support to connect you.
 
 Important
 
-You must have at least one subscription bought through Microsoft to access Microsoft support. If you bought all your subscriptions through a partner, contact your partner for support.
+You must have at least one subscription purchased through Microsoft to access Microsoft support. If you purchased all your subscriptions through a partner, contact your partner for support.
 
-1. Go to the admin center at [https://admin.cloud.microsoft](https://go.microsoft.com/fwlink/p/?linkid=2024339). If you get a message that says you don't have permission to access this page or perform this action, you aren't an admin. For more information, see [Who has admin permissions in my business?](https://learn.microsoft.com/en-us/microsoft-365/admin-center/admin-center-overview#who-has-admin-permissions-in-my-business).
+1. Go to the admin center at [https://admin.cloud.microsoft](https://go.microsoft.com/fwlink/p/?linkid=2024339). If you get a message that says you don't have permission to access this page or perform this action, you aren't an admin. For more information, see [Who has admin permissions in my business?](https://learn.microsoft.com/en-us/microsoft-365/admin/admin-overview/admin-center-overview?view=o365-worldwide#who-has-admin-permissions-in-my-business).
 2. On the bottom right side of the page, select **Help & support**.
-3. On the Support Assistant page, type your message or question into the text box. You will get a set of results to your question or message.
-4. If the results don't help, select the **Contact Support \(headset\)** icon at the top of the page or bottom left on the page.
-5. Choose your contact method, phone or email. Add and confirm your contact details and select **Contact me**. The expected wait time is indicated in the **Contact support** pane.
+
+   ![Screenshot of the Help & support button in the Microsoft 365 admin center.](https://learn.microsoft.com/en-us/microsoft-365/admin/media/get-help-support/helpandsupportbutton.png?view=o365-worldwide)
+3. Or, on the top right, select the Question Mark for **Help**
+
+   ![Screenshot of the Help question mark at the top of the Microsoft 365 admin center.](https://learn.microsoft.com/en-us/microsoft-365/admin/media/get-help-support/help-question-mark.png?view=o365-worldwide)
+4. Using natural language, describe your issue or question. Explain to the Support Assistant what product you are using, any errors received, and the symptom.
+
+   ![Screenshot of the Support Assistant with an error message typed into the text box.](https://learn.microsoft.com/en-us/microsoft-365/admin/media/get-help-support/support-assistant-describe-issue.png?view=o365-worldwide)
+5. Leverage Auto-Suggest to more precisely communicate your reason for engaging Support.
+
+   ![Screenshot of suggested phrasings that appear as you type in the Support Assistant.](https://learn.microsoft.com/en-us/microsoft-365/admin/media/get-help-support/support-assistant-auto-suggest.png?view=o365-worldwide)
+6. See Solutions or Run Diagnostics
+
+   ![Screenshot of step-by-step solutions returned by the Support Assistant.](https://learn.microsoft.com/en-us/microsoft-365/admin/media/get-help-support/support-assistant-solutions.png?view=o365-worldwide)
+7. While you engage with the Support Assistant, we are mapping your support needs to the correct support path. Select **Create a Ticket** to connect with Technical Support.
+
+   ![Screenshot of the Create a ticket button in the Support Assistant.](https://learn.microsoft.com/en-us/microsoft-365/admin/media/get-help-support/support-assistant-create-ticket.png?view=o365-worldwide)
+8. We will prefill your case form with the necessary details, show you options to connect with Technical support and get you on your way! Track your ticket the same way you always have:
+
+   - Select **Support History** in Support Assistant or **View Service Requests** in the portal.
 
 Note
 
