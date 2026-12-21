@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-detection-protection -->
-<!-- Sitemap-Last-Modified: 2026-09-03 -->
+<!-- Sitemap-Last-Modified: 2026-11-17 -->
 
 # Detect and investigate threats to AI agents using Microsoft Defender \(Preview\)
 
@@ -44,7 +44,7 @@ Microsoft Defender correlates AI agent alerts into incidents and surfaces the re
 
 ### Investigate incidents and alerts
 
-Microsoft Defender correlates AI agent alerts from near‑real‑time detections into incidents. Real‑time protection audit and block events are recorded as behaviors in the `BehaviorInfo` table, which you can correlate with alerts during investigation.
+Microsoft Defender correlates AI agent alerts from near‑real‑time detections into incidents. Real‑time protection block events are recorded as behaviors in the `BehaviorInfo` table, which you can correlate with alerts during investigation.
 
 Security analysts can use the incident graph and investigation experience to understand the full context of a potential attack, including relationships between involved entities and the blast radius of AI agent threats. For more information, see [Incidents and alerts in the Microsoft Defender portal](https://learn.microsoft.com/en-us/defender-xdr/incidents-overview).
 
@@ -73,7 +73,7 @@ The following Advanced Hunting tables provide visibility into [AI agent configur
 | [CloudAppEvents](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-cloudappevents-table) | Contains Agent 365 observability data for AI agent activity, including agent actions, tool invocations, and data access events. | Hunt for suspicious agent behavior, trace agent actions, and perform root-cause analysis using Agent 365 observability data. |
 | [AgentsInfo](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-agentsinfo-table) | Contains inventory and configuration details for AI agents, including agent identity, platform, ownership, and metadata. | Review agent posture, identify risky or misconfigured agents, and correlate agent identity with alerts and activity. |
 | [AlertEvidence](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-alertevidence-table) | Contains entities and artifacts associated with alerts, such as agents, users, tools, URLs, or resources. | Understand the scope of an alert and identify related entities involved in an AI agent incident. |
-| [BehaviorInfo](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-behaviorinfo-table) | Contains behaviors that record real-time protection rule activity, including audit and block events, as queryable telemetry. | Build custom detections, hunting queries, and downstream automation based on real-time protection events. |
+| [BehaviorInfo](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-behaviorinfo-table) | Contains behaviors that record real-time protection block events, as queryable telemetry. | Build custom detections, hunting queries, and downstream automation based on real-time protection events. |
 | [BehaviorEntities](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-behaviorentities-table) | Contains the entities and artifacts associated with behaviors, such as agents, users, tools, and resources. | Correlate behaviors with related entities to investigate the scope of real-time protection events. |
 
 ## Next steps

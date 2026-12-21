@@ -185,7 +185,13 @@ For every alert it processes, the agent provides a detailed explanation of its v
 
 ### Collaborate with the agent
 
-To maintain transparency, the agent routinely updates incident fields during the triage process. When triaging starts, the agent assigns the alert to itself and adds an **Agent** tag to the corresponding incident. Analysts can filter the incident queue to see only incidents tagged by the agent, which simplifies oversight and prioritization.
+To maintain transparency, the agent routinely updates incident fields during the triage process. When triaging starts, the agent assigns the alert to itself. The agent can add an **Agent** tag to the corresponding incident only if it has access to all alerts in that incident. Analysts can filter the incident queue to see only incidents tagged by the agent, which simplifies oversight and prioritization.
+
+Important
+
+If the agent can't access all alerts in an incident, the incident isn't tagged. The agent's activity also isn't shown on the incident page. You can still view the agent's runs on the [Phishing Triage Agent page](#monitor-and-manage-the-phishing-triage-agent).
+
+To resolve this issue, update the permissions assigned to the agent's identity so it can access all alerts in the incident.
 
 Tip
 
