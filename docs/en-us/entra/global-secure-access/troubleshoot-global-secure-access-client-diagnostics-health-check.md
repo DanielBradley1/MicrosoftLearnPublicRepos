@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/entra/global-secure-access/troubleshoot-global-secure-access-client-diagnostics-health-check -->
-<!-- Sitemap-Last-Modified: 2026-02-24 -->
+<!-- Sitemap-Last-Modified: 2026-11-06 -->
 
 # Troubleshoot the Global Secure Access client for Windows: Health check tab
 
@@ -384,7 +384,7 @@ To investigate the process dump file when a process crashes:
 
 Keep QUIC enabled in Microsoft Edge, Chrome, and Firefox. To prevent QUIC connections from bypassing Internet Access inspection, acquire and block the traffic with **Custom Acquire** and cloud firewall instead of disabling QUIC in browsers.
 
-Cloud firewall for clients supports QUIC acquisition and blocking in preview, not end-to-end QUIC forwarding. An **Allow** rule for UDP port `443` doesn't enable supported end-to-end QUIC connectivity.
+Cloud firewall supports QUIC traffic acquisition and blocking. However, known client issues can affect QUIC connectivity on some platforms, so connections might succeed or fail depending on the client platform and application, even when a firewall rule allows UDP port `443`. Browsers and other HTTP applications that support fallback can use HTTP/2 or HTTP/1.1 over TCP when QUIC fails. Applications without a fallback mechanism might lose connectivity.
 
 Tip
 

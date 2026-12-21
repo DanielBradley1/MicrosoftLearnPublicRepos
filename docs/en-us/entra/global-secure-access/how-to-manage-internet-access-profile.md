@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-manage-internet-access-profile -->
-<!-- Sitemap-Last-Modified: 2026-10-27 -->
+<!-- Sitemap-Last-Modified: 2026-12-16 -->
 
 # How to manage the Internet Access traffic forwarding profile
 
@@ -42,7 +42,7 @@ For example, a cloud firewall rule for UDP traffic doesn't cause the **Default A
 
 Choose the configuration steps for your traffic source:
 
-- [Configure cloud firewall for Global Secure Access clients \(preview\)](https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-configure-cloud-firewall-clients).
+- [Configure cloud firewall for Global Secure Access clients](https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-configure-cloud-firewall-clients).
 - [Configure cloud firewall for remote networks](https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-configure-cloud-firewall).
 
 For broader acquisition, see [Acquire traffic with wildcard destinations](#acquire-traffic-with-wildcard-destinations-preview).
@@ -102,7 +102,7 @@ The `0.0.0.0/0` destination covers IPv4, not IPv6. You can restrict the port ran
 
 Important
 
-QUIC acquisition and blocking through cloud firewall are supported in the preview, but end-to-end QUIC forwarding isn't supported. An Allow rule for UDP port 443 doesn't enable supported end-to-end QUIC connectivity.
+Cloud firewall supports QUIC traffic acquisition and blocking. However, known client issues can affect QUIC connectivity on some platforms, so connections might succeed or fail depending on the client platform and application, even when a firewall rule allows UDP port 443. Browsers and other HTTP applications that support fallback can use HTTP/2 or HTTP/1.1 over TCP when QUIC fails. Applications without a fallback mechanism might lose connectivity. Cloud firewall is generally available on Windows, iOS, and Android, and remains in preview on macOS.
 
 Acquisition wildcard syntax doesn't define firewall-rule FQDN matching behavior. For firewall configuration and the specific-port acquisition example, see [Configure cloud firewall for Global Secure Access clients](https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-configure-cloud-firewall-clients).
 

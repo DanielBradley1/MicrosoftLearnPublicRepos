@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/entra/global-secure-access/concept-ai-agent-discovery -->
-<!-- Sitemap-Last-Modified: 2026-06-16 -->
+<!-- Sitemap-Last-Modified: 2026-11-23 -->
 
 # AI agent discovery in Global Secure Access \(preview\)
 
@@ -137,6 +137,7 @@ After you review discovered agents, you can move from visibility to control:
 ## Related content
 
 - [Shadow AI discovery in Global Secure Access](https://learn.microsoft.com/en-us/entra/global-secure-access/concept-shadow-ai-discovery)
+- [MCP server discovery in Global Secure Access](https://learn.microsoft.com/en-us/entra/global-secure-access/concept-mcp-server-discovery)
 - [How to view Model Context Protocol \(MCP\) traffic logs in Global Secure Access](https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-view-model-context-protocol-logging)
 - [Configure Global Secure Access MCP firewall to secure MCP traffic](https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-configure-mcp-firewall)
 - [Configure Secure Web and AI Gateway for Microsoft Copilot Studio agents](https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-secure-web-ai-gateway-agents)

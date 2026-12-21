@@ -100,6 +100,7 @@ Use this information to assess risk and determine whether to allow or block traf
 
 ## Next steps
 
+- [MCP server discovery in Global Secure Access](https://learn.microsoft.com/en-us/entra/global-secure-access/concept-mcp-server-discovery)
 - [View network traffic logs](https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-view-traffic-logs)
 - [Access the Global Secure Access audit logs](https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-access-audit-logs)
 - [Microsoft Sentinel integration](https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-sentinel-integration)

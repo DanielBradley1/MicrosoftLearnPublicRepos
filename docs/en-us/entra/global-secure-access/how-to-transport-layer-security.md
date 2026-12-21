@@ -61,7 +61,7 @@ To test the configuration:
 2. Set up the Global Secure Access client:
 
    - Disable secure DNS and built-in DNS.
-   - Block QUIC traffic from your device. QUIC isn't supported in Microsoft Entra Internet Access. Most websites support fallback to TCP when QUIC can't be established. For an improved user experience, deploy a Windows Firewall rule that blocks outbound UDP 443: `New-NetFirewallRule -DisplayName "Block QUIC" -Direction Outbound -Action Block -Protocol UDP -RemotePort 443`.
+   - Acquire and block QUIC traffic with cloud firewall because TLS inspection doesn't inspect QUIC. HTTP applications that support fallback can use HTTP/2 or HTTP/1.1 over TCP; applications without fallback might lose connectivity. Known client issues can also cause QUIC failures on some platforms even when traffic is allowed, but don't rely on these failures to enforce inspection. See [Control QUIC traffic on UDP port 443](https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-configure-cloud-firewall-clients#control-quic-traffic-on-udp-port-443).
    - Make sure Internet Access Traffic Forwarding is enabled.
 
 3. Open a browser on a client device and test various websites. Inspect the certificate information and confirm the Global Secure Access certificate.  ![Screenshot of the Certificate Viewer with the Global Secure Access certificate highlighted.](https://learn.microsoft.com/en-us/entra/global-secure-access/media/how-to-transport-layer-security/certificate-viewer.png)
