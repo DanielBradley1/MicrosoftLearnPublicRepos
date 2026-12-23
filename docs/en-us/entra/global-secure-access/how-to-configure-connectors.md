@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-configure-connectors -->
 <!-- Sitemap-Last-Modified: 2026-05-26 -->
 
-# How to configure private network connectors for Microsoft Entra Private Access and Microsoft Entra application proxy
+# Configure Windows private network connectors for Microsoft Entra Private Access and application proxy
 
 ## Overview
 
 Connectors are lightweight agents that run on a server in a private network and facilitate outbound connections to the Global Secure Access service. Connectors must be installed on a Windows Server that has access to the backend resources and applications. You can organize connectors into connector groups, with each group handling traffic to specific applications. To learn more about connectors, see [Microsoft Entra private network connectors](https://learn.microsoft.com/en-us/entra/global-secure-access/concept-connectors).
+
+This article covers Windows connectors. To deploy the container-based Linux connector for Microsoft Entra Private Access, see [Configure Linux connectors \(preview\)](https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-configure-linux-connectors).
 
 ## Prerequisites
 
@@ -184,7 +186,7 @@ The Private Network Connector is now available on [Azure Marketplace](https://az
 
 ## Things to know
 
-If you've previously installed a connector, reinstall it to get the latest version. When upgrading, uninstall the existing connector and delete any related folders. To see information about previously released versions and what changes they include, see [Application Proxy: Version Release History](https://learn.microsoft.com/en-us/azure/active-directory/app-proxy/application-proxy-release-version-history).
+If you've previously installed a connector, reinstall it to get the latest version. When upgrading, uninstall the existing connector and delete any related folders. To see information about previously released Windows versions and what changes they include, see [Windows connector version release history](https://learn.microsoft.com/en-us/entra/global-secure-access/reference-version-history).
 
 If you choose to have more than one Windows server for your on-premises applications, you need to install and register the connector on each server. You can organize the connectors into connector groups. For more information, see [connector groups](https://learn.microsoft.com/en-us/entra/global-secure-access/concept-connector-groups).
 

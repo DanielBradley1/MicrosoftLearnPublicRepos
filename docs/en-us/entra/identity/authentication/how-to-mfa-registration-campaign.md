@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-mfa-registration-campaign -->
-<!-- Sitemap-Last-Modified: 2026-12-03 -->
+<!-- Sitemap-Last-Modified: 2026-12-09 -->
 
 # Run a registration campaign to set up a passkey or Microsoft Authenticator
 
@@ -486,7 +486,7 @@ It depends on the registration campaign:
 - Passkey registration campaigns are supported on mobile devices, including:
 
   - Browser-based experiences on mobile devices.
-  - Native iOS mobile apps. Native Android mobile app support isn't currently available.
+  - Native iOS and Android mobile apps. For supported Microsoft apps on Android, see [Microsoft app support without authentication broker](https://learn.microsoft.com/en-us/entra/identity/authentication/concept-fido2-compatibility?tabs=native#microsoft-app-support-without-authentication-broker).
 
 ### How long does the campaign run?
 

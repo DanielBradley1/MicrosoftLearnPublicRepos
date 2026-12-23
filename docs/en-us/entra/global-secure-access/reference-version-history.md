@@ -1,15 +1,17 @@
 <!-- Source: https://learn.microsoft.com/en-us/entra/global-secure-access/reference-version-history -->
 <!-- Sitemap-Last-Modified: 2026-11-09 -->
 
-# Microsoft Entra private network connector: version release history
+# Microsoft Entra private network connector for Windows: version release history
 
 ## Overview
 
-This article lists the versions and features of the Microsoft Entra private network connector. The Microsoft Entra ID team regularly updates the private network connector with new features and functionality. Look into the release notes for information on whether the connector version will be pushed for automatic update or available for download and manual update only.
+This article lists the Windows versions and features of the Microsoft Entra private network connector. The Microsoft Entra ID team regularly updates the private network connector with new features and functionality. Look into the release notes for information on whether the connector version will be pushed for automatic update or available for download and manual update only.
+
+For the container-based Linux connector, see [Linux connector version release history](https://learn.microsoft.com/en-us/entra/global-secure-access/reference-linux-connector-release-history). Windows and Linux connectors have separate packages and update procedures.
 
 Important
 
-Microsoft Entra application proxy and Microsoft Entra Private Access use the private network connector.
+Microsoft Entra application proxy and Microsoft Entra Private Access use the Windows private network connector.
 
 Make sure that auto updates are enabled for your connectors to get the latest features and bug fixes. Microsoft Support might ask you to install the latest connector version to resolve a problem.
 
@@ -20,6 +22,19 @@ Here's a list of related resources:
 | How to enable application proxy | Prerequisites for enabling application proxy and installing and registering a connector are described in this [tutorial](https://learn.microsoft.com/en-us/entra/identity/app-proxy/application-proxy-add-on-premises-application). |
 | Understand Microsoft Entra private network connectors | Find out more about [connector management](https://learn.microsoft.com/en-us/entra/global-secure-access/concept-connectors) and how connectors [autoupgrade](https://learn.microsoft.com/en-us/entra/global-secure-access/concept-connectors#connector-updates). |
 | Microsoft Entra private network connector Download | [Download the latest connector](https://download.msappproxy.net/subscription/d3c8b69d-6bf7-42be-a529-3fe9c2e70c90/connector/download). |
+
+## Version 1.5.5193.0
+
+### Release status
+
+December 21, 2026: Released for download. This version is available only for manual installation from the download page in the Microsoft Entra admin center.
+
+### New features and improvements
+
+- Diagnostics: Expanded performance charts to show CPU and memory usage, as well as TCP and UDP port usage and capacity. Improved endpoint connectivity checks and simplified log collection.
+- Metrics: Added reporting on dynamic port usage and capacity, including TCP port reuse. Improved the accuracy of resource usage metrics.
+- DNS resolution: Improved how the connector applies Windows DNS suffix search list policies and suffix devolution settings.
+- Security: Strengthened connector security, improved update validation, and enhanced protection of sensitive diagnostic data.
 
 ## Version 1.5.5130.0
 
