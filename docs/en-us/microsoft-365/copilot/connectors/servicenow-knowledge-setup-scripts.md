@@ -7,12 +7,16 @@ You can run background scripts that automate some configuration steps for the [S
 
 The scripts are hosted in the [ServiceNow Knowledge connector setup scripts GitHub repo](https://github.com/microsoft/copilot-servicenow-connector-setup-scripts).
 
+Start with the [setup checklist](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-knowledge-admin-setup#setup-checklist) to identify which scripts apply to your authentication method and user criteria flow. The step numbers in this article match the checklist. Run only the scripts that apply to your flow.
+
 ## Prerequisites
 
 The scripts require the following prerequisites:
 
 - ServiceNow admin account with the `security_admin` role elevated.
 - Access to **System Definition** > **Scripts - Background** in your ServiceNow instance.
+
+For each script, edit only its **CONFIGURATION** section, select **Run script**, and review the output summary before continuing.
 
 ## Scripts overview
 
@@ -32,7 +36,7 @@ All scripts are:
 - **Non-destructive** — The scripts don't modify, delete, or overwrite any existing records.
 - **Self-contained** — No external dependencies or network calls outside your ServiceNow instance.
 
-## Set up federated authentication
+## Step 1: Set up federated authentication
 
 If you deploy the connector by using the **Federated Auth \(Federated Identity Credentials\)** authentication option, run the `federated_auth_setup.js` script first. It configures the OpenID Connect \(OIDC\) provider, the Application Registry entity, the `useraccount` auth scope, and the machine integration user that the connector authenticates as. For other authentication methods, such as Basic auth or OAuth 2.0, skip this section.
 
@@ -46,9 +50,9 @@ If you deploy the connector by using the **Federated Auth \(Federated Identity C
 4. Select **Run script**.
 5. Review the output summary to confirm all steps completed successfully.
 
-When you run the `row_level_acl_setup.js` script in the next step, set its `USER_ID` to the same service principal object ID so that the read role and ACLs are assigned to the integration user that the connector maps to.
+Next, [verify the OIDC configuration and integration user](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-knowledge-deployment#verification). Skip the manual creation steps. After verification, use the same service principal object ID as `USER_ID` in step 2.
 
-## Step 1: Create service account and grant row-level access
+## Step 2: Grant row-level access
 
 The `row_level_acl_setup.js` script creates a service account user, a custom role, assigns the role to the user, and creates row-level READ ACLs for all tables required by the connector.
 
@@ -58,46 +62,47 @@ The `row_level_acl_setup.js` script creates a service account user, a custom rol
 
    Tip
 
-   Review the **CONFIGURATION** section at the top of the script before running. You can change the role name, user ID, and user name to match your organization's naming conventions.
+   In the **CONFIGURATION** section, enter the required `USER_ID`. The script has no default for this value. Use the ID for your authentication method: the first-party service principal object ID for Federated Auth, your registered app's service principal object ID for Entra OIDC, or your service account's User ID for Basic or OAuth. Keep the same crawl role name in subsequent scripts.
 4. Select **Run script**.
 5. Review the output summary to confirm all steps completed successfully.
 
 **What the script doesn't do:**
 
-- It doesn't grant field-level access. If the service account can view rows but field values aren't visible, you need to grant field-level access separately. See [Step 3](#step-3-grant-field-level-access-if-needed).
-- It doesn't set the service account password. You must set the password manually after running the script.
+- It doesn't grant field-level access. If the service account can view rows but field values aren't visible, you need to grant field-level access separately. See [Grant field-level access](#grant-field-level-access-if-needed).
+- It doesn't set the service account password. If your authentication method requires a password, set it manually.
 
-## Step 2: Verify row-level access
+### Verify row-level access
 
-After running the row-level script, verify that the service account can access the required tables.
+For Federated Auth or Microsoft Entra ID OpenID Connect, first check that the integration user identified by the service principal object ID has the crawl role and that the target table's read ACLs grant access to that role. These checks confirm the configuration, not that the user can read the data.
 
-1. Set a strong, unique password for the service account that complies with your organization's password policy.
-2. Use a REST client \(for example, curl or Postman\) to query a table as the service account:
+To verify access for any authentication method, query the target table as the ServiceNow user the connector authenticates as. For Basic authentication, first set a strong, unique password that meets your organization's password policy, and use the service account's credentials in a REST client. For example, the following request reads one knowledge article:
 
-   ```http
-   GET https://<instance>.service-now.com/api/now/table/kb_knowledge?sysparm_limit=1
-   ```
+```http
+GET https://<instance>.service-now.com/api/now/table/kb_knowledge?sysparm_limit=1
+```
 
-
-   Authenticate with the service account credentials \(Basic Auth\).
-
-3. Confirm that rows are returned in the response.
+Confirm that the response returns a row. Check that the row includes the expected field values. This request verifies access only to the table you queried. During [connector setup](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-knowledge-deployment#roll-out), **Preview data** provides an additional check of article fields, not a substitute for reading the target table.
 
 Note
 
-On Zurich and later releases, the script marks the service account as a machine identity \(`identity_type = machine`\), which automatically enables "Web service access only". Machine identity accounts can't be impersonated through the ServiceNow UI. Use the REST API to verify access instead.
+On Zurich and later releases, the script marks the service account as a machine identity \(`identity_type = machine`\), which automatically enables "Web service access only". Machine identity accounts can't be impersonated through the ServiceNow UI. Don't use impersonation for these checks.
 
-If rows are returned with field values populated, skip to [Step 4](#step-4-set-up-rest-api-for-advanced-flow). If rows are returned but field values are empty, continue to Step 3.
+If a query returns rows but expected field values are missing, [check field-level access](#grant-field-level-access-if-needed) on that table.
 
-## Step 3: Grant field-level access \(if needed\)
+Once you confirm the expected rows and fields are readable, follow the next step for your flow:
 
-Run this step **only** if the service account can view rows but field values appear empty. The `field_level_acl_setup.js` script creates a field-level READ ACL \(`table.*`\) for each table you list and links it to the custom role created in Step 1.
+- **Simple:** Skip the Advanced API setup and [complete the predeployment checks](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-knowledge-admin-setup#before-you-create-the-connection).
+- **Advanced:** [Create the user criteria API \(step 3\)](#set-up-rest-api-for-advanced-flow).
+
+### Grant field-level access \(if needed\)
+
+Run this step **only** if the service account can view rows but field values appear empty. The `field_level_acl_setup.js` script creates a field-level READ ACL \(`table.*`\) for each table you list and links it to the custom role used for row-level access.
 
 Warning
 
 On a table that has no existing field-level read ACL, creating a `table.*` read ACL **removes field read access for every user that doesn't have the connector role**. ServiceNow has no default `*.*` read ACL to fall through to, so the new `table.*` ACL becomes the only match. To limit the impact, the script ships with an **empty `TABLES` list** and with `DRY_RUN` set to `true`, so the first run makes **no changes** and only reports what it would do. Review that output, add only the tables you verified actually restrict field values, and prefer per-field ACLs for shared, platform-wide tables \(such as `sys_user`, `sys_user_group`, `sys_dictionary`, `sys_properties`, and `core_company`\). For details, see [Grant field-level access](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/granting-table-access-servicenow-knowledge#grant-field-level-access).
 
-1. Confirm which tables need field-level access. Query each candidate table as the service account \(same REST approach as Step 2\) and note only the tables where rows return but field values are empty.
+1. [Query each candidate table as the connector user](#verify-row-level-access). Include a table only if you confirm that the connector user can read its rows but not the affected fields.
 2. Elevate your role to `security_admin` in ServiceNow.
 3. Go to **All** > **System Definition** > **Scripts - Background**.
 4. Copy the script from [field\_level\_acl\_setup.js](https://github.com/microsoft/copilot-servicenow-connector-setup-scripts/blob/main/field_level_acl_setup.js) and paste it into the script editor.
@@ -108,10 +113,12 @@ On a table that has no existing field-level read ACL, creating a `table.*` read 
 
 **How to verify:**
 
-1. Use a REST client to query the table as the service account \(same approach as Step 2\), and confirm that both rows **and** field values are now returned. This confirms the connector can read the fields.
+1. As the connector user, repeat the [table query](#verify-row-level-access) that showed the missing values. Confirm that the same rows now include the expected field values.
 2. Check the side effect on other users. Sign in as \(or impersonate\) an affected non-admin user who doesn't have the connector role, and confirm they still have the field access they need. Don't use the service account for this check. It holds the connector role, so it keeps access and would report success even if other users are locked out. Admins also bypass the restriction when **Admin overrides** is set.
 
-## Step 4: Set up REST API for advanced flow
+After verifying field access, return to the [next step for your flow](#verify-row-level-access).
+
+## Step 3: Create the user criteria API \(Advanced only\)
 
 If your ServiceNow instance uses advanced scripts in user criteria \(rather than simple user or group-based criteria\), select the **Advanced** flow when you configure the connector in the Microsoft 365 admin center. Run the `scripted_rest_api_setup.js` script to create the `GetAllUserCriteriaV2` resource that the connector calls to resolve user criteria at query time.
 
@@ -130,13 +137,15 @@ To determine whether your instance uses advanced user criteria, see [Check for a
 
 1. Go to **Scripted REST APIs** > **Microsoft Copilot**. Under **Security**, confirm **Default ACLs** shows **Microsoft Copilot, Scripted REST External Default**.
 2. Open the **GetAllUserCriteriaV2** resource. Under **Security**, confirm **Requires authentication** and **Requires ACL authorization** are checked, and **ACLs** shows **Microsoft Copilot, Scripted REST External Default**.
-3. Confirm the resource uses the `POST` method and `/user_criteria_v2` relative path. The Microsoft 365 admin enters the API namespace when they [deploy the ServiceNow Knowledge connector](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-knowledge-deployment).
+3. Confirm the resource uses the `POST` method and `/user_criteria_v2` relative path. Record the API namespace for the Microsoft 365 admin to enter in step 5.
 
 For the complete resource configuration and script, see [Set up REST API](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-knowledge-admin-setup#set-up-rest-api).
 
-## Step 5: Set up incremental identity sync
+If you want incremental identity sync, [configure it next](#set-up-incremental-identity-sync). Otherwise, [complete the predeployment checks](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-knowledge-admin-setup#before-you-create-the-connection).
 
-Incremental identity sync keeps identity changes—new or removed users, role and group memberships, and user criteria definitions—up to date between full crawls. It applies only to the **Advanced** flow. Run the `incremental_identity_sync_setup.js` script after `scripted_rest_api_setup.js`.
+## Step 4: Add incremental identity sync \(Advanced, optional\)
+
+Incremental identity sync keeps identity changes—new or removed users, role and group memberships, and user criteria definitions—up to date between full crawls. This step is optional and applies only to the **Advanced** flow. Run the `incremental_identity_sync_setup.js` script after you create the **Microsoft Copilot** scripted REST API \(by script or manually\).
 
 1. Elevate your role to `security_admin` in ServiceNow.
 2. Go to **All** > **System Definition** > **Scripts - Background**.
@@ -160,17 +169,19 @@ Incremental identity sync keeps identity changes—new or removed users, role an
 
 For the complete resource configuration, script, and auditing requirements, see [Set up REST API for incremental identity sync](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-knowledge-admin-setup#set-up-rest-api-for-incremental-identity-sync).
 
+Next, [complete the predeployment checks](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-knowledge-admin-setup#before-you-create-the-connection).
+
 ## Configuration options
 
 Each script includes a clearly marked **CONFIGURATION** section at the top where you can customize:
 
 - **Role name** — Default: `copilot_connector`
-- **Service account user ID** — Default: `microsoft.copilot`
+- **Service account user ID \(`USER_ID`\)** — Required for `row_level_acl_setup.js`; no default value. For Basic or OAuth 2.0, enter the User ID of the ServiceNow account that the connector uses to crawl \(for example, `microsoft.copilot`\). For Federated Auth or Microsoft Entra ID OpenID Connect, use the service principal object ID for your [authentication method](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-knowledge-admin-setup#setup-checklist).
 - **Table lists** — Add or remove tables based on your instance requirements
 
 ## Verify service account permissions
 
-After you run the scripts, use the **Copilot Connector Checker Tool** to confirm that all required permissions are configured correctly:
+For Basic or OAuth authentication, use the **Copilot Connector Checker Tool** to confirm that all required permissions are configured correctly:
 
 1. Open the [Copilot Connector Checker Tool](https://testconnectivity.microsoft.com/tests/CopilotServiceNowGraphConnectors/input).
 2. Choose the authentication type in the **Authentication Type** field: Basic or OAuth \(recommended\).

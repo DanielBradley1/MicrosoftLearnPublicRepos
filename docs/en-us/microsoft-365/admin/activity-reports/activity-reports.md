@@ -59,6 +59,7 @@ Depending on your subscription, the following reports are available in all envir
 | Report | Public | GCC | GCC-High | DoD | Microsoft 365 operated by 21Vianet |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [Active Users](https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/active-users-ww?view=o365-worldwide) | Yes | Yes | Yes | Yes | Yes |
+| [Clipchamp usage report](https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/clipchamp-activity?view=o365-worldwide) | Yes | N/A | N/A | N/A | N/A |
 | [Microsoft browser usage](https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/browser-usage-report?view=o365-worldwide) | Yes | N/A<sup>1</sup> | N/A<sup>1</sup> | N/A<sup>1</sup> | N/A<sup>1</sup> |
 | [Microsoft Copilot readiness](https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/microsoft-365-copilot-readiness?view=o365-worldwide) | Yes | N/A<sup>1</sup> | N/A<sup>1</sup> | N/A<sup>2</sup> | N/A<sup>2</sup> |
 | [Microsoft Copilot usage](https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/microsoft-365-copilot-usage?view=o365-worldwide) | Yes | Yes | Yes | Yes | N/A<sup>2</sup> |
@@ -94,7 +95,6 @@ Depending on your subscription, the following reports are available in all envir
 | [Viva Learning activity](https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/viva-learning-activity?view=o365-worldwide) | Yes | N/A<sup>2</sup> | N/A<sup>2</sup> | N/A<sup>2</sup> | N/A<sup>2</sup> |
 | [Viva Insights activity](https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/viva-insights-activity?view=o365-worldwide) | Yes | Yes | N/A<sup>1</sup> | N/A<sup>1</sup> | N/A<sup>2</sup> |
 | [Planner activity](https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/planner-activity?view=o365-worldwide) | Yes | Yes | Yes | Yes | N/A<sup>2</sup> |
-| [Project activity](https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/project-activity?view=o365-worldwide) | Yes | Yes | N/A<sup>1</sup> | N/A<sup>1</sup> | N/A<sup>2</sup> |
 | [Visio activity](https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/visio-activity?view=o365-worldwide) | Yes | Yes | N/A<sup>1</sup> | N/A<sup>1</sup> | N/A<sup>2</sup> |
 | [Viva Goals activity](https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/viva-goals-activity?view=o365-worldwide) | Yes | N/A<sup>2</sup> | N/A<sup>2</sup> | N/A<sup>2</sup> | N/A<sup>2</sup> |
 

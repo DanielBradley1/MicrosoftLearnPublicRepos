@@ -95,7 +95,15 @@ All users and groups included in the identity mapping file that you uploaded to 
 
 ## Legal holds
 
-OneDrive accounts with a Hold policy applied are blocked from migration. To migrate these OneDrive accounts, remove the hold policy, migrate, then reapply the hold as needed on the target tenant.
+OneDrive accounts that are covered by a Microsoft Purview retention policy or an eDiscovery hold are blocked from migration, and the migration fails with error -109. To migrate these accounts, exclude them from every retention policy that retains their content and release any holds, wait for the changes to finish applying, migrate, and then reapply the retention policies and holds as needed in the target tenant.
+
+Caution
+
+When you exclude a OneDrive account from a retention policy, there's no 30-day grace period. Files in the account's Preservation Hold library are deleted without the usual 30-day delay. If your organization must keep that content, work with your compliance team before you exclude the account.
+
+If a retention policy that covers the account has Preservation Lock, the policy can't be reduced or turned off, so you can't release the account from it. To check, run `Get-RetentionCompliancePolicy -Identity "<policy name>" | Format-List` in Security & Compliance PowerShell and look for `RestrictiveRetention` set to `True`.
+
+For more information, see [Releasing a policy for retention](https://learn.microsoft.com/en-us/purview/retention#releasing-a-policy-for-retention) and [Use Preservation Lock to restrict changes to retention policies](https://learn.microsoft.com/en-us/purview/retention-preservation-lock).
 
 ## Shared files
 

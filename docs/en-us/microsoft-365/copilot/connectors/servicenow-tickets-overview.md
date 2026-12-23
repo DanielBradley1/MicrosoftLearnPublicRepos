@@ -32,7 +32,7 @@ The following examples show prompts that agent builders can use to help their us
 
 The ServiceNow Tickets connector enables users to:
 
-- Perform natural language queries to retrieve ticket details, including attachments and comments.
+- Perform natural language queries to retrieve ticket details, including attachments.
 - Search across incident, change request, problem, service catalog request \(`sc_request`\), service catalog request item \(`sc_req_item`\), service catalog task \(`sc_task`\), and change task \(`change_task`\) records.
 - Filter results by ticket status, priority, assignment group, and other indexed properties.
 - View ticket metadata such as creation date, assigned user, and resolution notes.
@@ -71,4 +71,4 @@ The connector supports the **Only people with access to this data source** permi
 
 ## Next step
 
-[Deploy the ServiceNow Tickets connector](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-tickets-deployment)
+[Prepare ServiceNow for the Tickets connection](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-tickets-admin-setup#setup-checklist)

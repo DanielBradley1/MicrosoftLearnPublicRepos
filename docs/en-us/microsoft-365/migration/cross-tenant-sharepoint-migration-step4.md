@@ -52,7 +52,7 @@ To ensure that SharePoint permissions are retained as part of the migration, a m
 2. Sign in to the Microsoft Graph Management Shell as an Microsoft 365 admin with rights to make changes with graph. Enter the password for target tenant when prompted.
 
    ```PowerShell
-   Connect-MgGraph -Scopes "User.ReadWrite.All"
+   Connect-MgGraph -Scopes "Group.ReadWrite.All"
    ```
 
 [Get started with the Microsoft Graph PowerShell SDK](https://learn.microsoft.com/en-us/powershell/microsoftgraph/get-started)
@@ -84,6 +84,12 @@ To ensure that SharePoint permissions are retained as part of the migration, a m
 ## For tenants with Multi-Geo
 
 When creating Microsoft 365 group objects, we recommend you assign the group to the geo instance the site's to be migrated to at the time of creation. The "MailboxRegion" is used to set the residency of the group object.
+
+Setting `-PreferredDataLocation` requires the `Directory.ReadWrite.All` scope, and the admin who signs in needs a supported role, such as SharePoint Administrator. For the full list of roles, see the `preferredDataLocation` property in [group resource type](https://learn.microsoft.com/en-us/graph/api/resources/group#properties). If you connected with `Group.ReadWrite.All` earlier in this step, connect again with this scope before you create the group:
+
+```powershell
+Connect-MgGraph -Scopes "Directory.ReadWrite.All"
+```
 
 ```PowerShell
 New-mgBetaGroup -GroupTypes Unified -MailNickname <Group Alias> -DisplayName "Group Name" -ResourceBehaviorOptions "ProvisionSiteOnDemand" -MailEnabled:$False -SecurityEnabled -PreferredDataLocation <EUR,GBR,CAN...> 

@@ -5,7 +5,7 @@
 
 The ServiceNow Tickets Microsoft 365 Copilot connector allows organizations to index ticket records from ServiceNow and makes them searchable across Microsoft 365 experiences, including Microsoft 365 Copilot and Microsoft Search. This article describes the steps to deploy and customize the ServiceNow Tickets connector.
 
-For advanced ServiceNow configuration information, see [Set up the ServiceNow service for connector ingestion](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-tickets-admin-setup).
+To prepare the ServiceNow instance for your authentication method, start with the [ServiceNow Tickets setup checklist](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-tickets-admin-setup#setup-checklist).
 
 ## Prerequisites
 
@@ -14,7 +14,7 @@ Before you deploy the ServiceNow Tickets connector, make sure that the ServiceNo
 | Role | Task |
 | --- | --- |
 | ServiceNow admin | [Configure the environment](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-tickets-admin-setup#configure-the-servicenow-environment) |
-| ServiceNow admin/Network admin | [Set up prerequisites](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-tickets-admin-setup#set-up-connector-prerequisites) |
+| ServiceNow admin/Network admin | [Grant table access and complete the deployment prerequisites](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-tickets-admin-setup#step-2-grant-table-access) |
 | Microsoft 365 admin | [Deploy the connector in the Microsoft 365 admin center](#deploy-the-connector) |
 | Microsoft 365 admin | [Customize connector settings](#customize-settings) |
 
@@ -27,6 +27,8 @@ Before you deploy the connector, make sure that you meet the following prerequis
 - You provisioned OAuth or OpenID Connect credentials, if applicable.
 
 ## Deploy the connector
+
+Use the authentication method and ServiceNow account you prepared in the setup checklist.
 
 To add the ServiceNow Tickets connector for your organization:
 
@@ -66,7 +68,7 @@ Federated Auth uses a Microsoft application with OpenID Connect \(OIDC\) so that
 - A ServiceNow admin account with privileges to create OIDC providers and users.
 - Your Microsoft Entra tenant ID \(Directory ID\), available from the Azure portal under **Microsoft Entra ID** > **Overview**.
 
-#### Step 1: Get the service principal object ID
+#### Get the service principal object ID
 
 You need the Service Principal Object ID of the first-party connector application in your tenant. This is the Object ID of the service principal \(enterprise application\), not a new app registration.
 
@@ -106,7 +108,7 @@ Tip
 
 If you get a permissions error in Graph Explorer, select **Modify Permissions** and grant consent for the required permissions.
 
-#### Step 2: Create the OIDC provider in ServiceNow
+#### Create the OIDC provider in ServiceNow
 
 1. In ServiceNow, go to **All** > **System OAuth** > **Application Registry**.
 2. Select **New**.
@@ -151,7 +153,7 @@ For **User Claim**, enter `sub` when the Microsoft Entra ID token's subject shou
 
 Set **Scope Restriction** \(labeled **Auth Scope** in some releases\) to **Useraccount scoped** \(`useraccount`\).
 
-#### Step 3: Create the ServiceNow integration user
+#### Create the ServiceNow integration user
 
 1. In ServiceNow, go to **All** > **User Administration** > **Users**.
 2. Select **New**.
@@ -159,7 +161,7 @@ Set **Scope Restriction** \(labeled **Auth Scope** in some releases\) to **Usera
 
 | Field | Value |
 | --- | --- |
-| User ID | Service principal object ID from Step 1 |
+| User ID | Object ID of the Microsoft connector's service principal in your tenant |
 | Identity Type | Machine |
 | Active | Checked |
 
@@ -175,12 +177,13 @@ If you assigned a customer role to the service account you created for crawling 
 
 #### Verification
 
-After completing all three steps:
+Before you grant table access, verify the OIDC configuration and the integration user:
 
 1. **OIDC provider** — Go to **System OAuth** > **Application Registry** and confirm the Microsoft Entra ID entry is **Active** with the correct Client ID and metadata URL.
 2. **OAuth scope and user claim** — On the OAuth OIDC entity, confirm that **Scope Restriction** \(labeled **Auth Scope** in some releases\) is set to **Useraccount scoped** \(`useraccount`\). On the OIDC Provider Configuration, confirm that **User Claim** is `sub` or `oid` and that it matches the value stored as the integration user's **User ID**.
 3. **Integration user** — Go to **User Administration** > **Users**, find the user by the service principal object ID, and confirm that the correct roles are assigned.
-4. **Connector setup** — When you configure the connector in the Microsoft 365 admin center, select **Federated Auth** as the authentication method and provide your ServiceNow instance URL. The connector authenticates using the OIDC token issued by Microsoft Entra ID.
+
+Next, [grant table access to this integration user](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-tickets-admin-setup#step-2-grant-table-access). When you create the connection in the Microsoft 365 admin center, select **Federated Auth** as the authentication method and provide your ServiceNow instance URL. The connector authenticates using the OIDC token issued by Microsoft Entra ID.
 
 #### OAuth 2.0
 
@@ -200,7 +203,7 @@ Use the information in the following table to complete the endpoint creation for
 | Access token lifespan | The number of seconds that an access token is valid. | 43,200 \(12 hours\) |
 | Auth Scope | The level of access an application has to a resource | useraccount |
 
-Enter the client ID and client secret to connect to your instance. After you connect, use a ServiceNow account credential to authenticate permission to crawl. The account should at least have read access to the `task` and `sys_user` tables. For information about read access to the required table records, see [Assign read permissions](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-tickets-admin-setup#create-service-account-and-assign-read-permissions).
+Choose the ServiceNow account that authorizes crawling. It needs at least read access to the `task` and `sys_user` tables. [Grant the required table permissions](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-tickets-admin-setup#step-2-grant-table-access) to that account. When you create the connection, enter the endpoint's client ID and client secret and authorize crawling with the same account.
 
 #### Microsoft Entra ID OpenID Connect
 
@@ -228,7 +231,7 @@ To use Microsoft Entra ID OpenID Connect:
     Get-AzADServicePrincipal -ApplicationId "Application-ID"
 ```
 
-Replace "Application-ID" with the Application \(client\) ID of the application you registered in step 2. Note the value of the ID object from the PowerShell output; this value is the Service Principal Object ID.  
+Replace "Application-ID" with the Application \(client\) ID of the app you just registered. Note the value of the ID object from the PowerShell output; this value is the Service Principal Object ID.  
 Alternatively, you can retrieve the information from the Microsoft Entra admin center:  
 a. On the app registration, go to **Overview**.  
 b. Choose **managed application in local directory**.  
@@ -271,7 +274,7 @@ Set **Scope Restriction** \(labeled **Auth Scope** in some releases\) to **Usera
 | User ID | Service Principal ID |
 | Web service access only | Checked |
 
-10. Assign the **itil** role read access to the `task` and `sys_user` tables to the ServiceNow account. For details, see [Assign a role to a user](https://docs.servicenow.com/bundle/xanadu-platform-administration/page/administer/users-and-groups/task/t_AssignARoleToAUser.html). Use the **Application ID** as the Client ID and **Client secret** in the admin center configuration wizard to authenticate with Microsoft Entra ID OpenID Connect.
+10. Assign the **itil** role read access to the `task` and `sys_user` tables to the ServiceNow account. For details, see [Assign a role to a user](https://docs.servicenow.com/bundle/xanadu-platform-administration/page/administer/users-and-groups/task/t_AssignARoleToAUser.html). Next, [grant table access to this user](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-tickets-admin-setup#step-2-grant-table-access). When you create the connection in the Microsoft 365 admin center, enter the Entra app's **Application \(client\) ID** and **client secret**.
 
 Note
 

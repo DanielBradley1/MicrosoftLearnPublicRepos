@@ -75,7 +75,7 @@ You must configure the target \(destination\) first. To complete these steps, yo
 
    On the top-right corner of the page, see the notification dialog box that states the app was successfully created.
 6. Go back to the Home page, go to **Microsoft Entra ID**, and then select **App registrations**.
-7. Under **Owned applications**, find the app you created, and then select it.
+7. Under **All applications**, find the app you created, and then select it.
 8. Under **Essentials**, copy the **Application \(client\) ID**. You need this information later to create a URL for the target tenant.
 9. In the navigation pane, select **API permissions** to view permissions assigned to your app.
 10. By default, **User.Read** permissions are assigned to the app you created, but these permissions aren't required for mailbox migrations. You can remove those permissions.
@@ -107,17 +107,9 @@ Now that the migration application and secret is successfully created, the next 
 2. Select **Grant admin consent for \[your tenant\]**. A new browser window opens.
 3. Select **Accept**.
 4. Go back to your portal window and select **Refresh** to confirm your acceptance.
-5. Formulate the URL to send to your trusted partner \(source tenant administrator\) so that they can also accept the application to enable mailbox migration.
+5. Formulate the URL to send to your trusted partner \(source tenant administrator\) so that they can also accept the application to enable mailbox migration. In the following URL, replace `[source_tenant_name]` with the source tenant's name \(for example, `contoso` for contoso.onmicrosoft.com\), and replace `[application_id_of_the_app_you_just_created]` with the **Application \(client\) ID** that you copied earlier:
 
-   Here's an example of the URL to provide to them:
-
-   `https://login.microsoftonline.com/contoso.onmicrosoft.com/adminconsent?client_id=[application_id_of_the_app_you_just_created]&redirect_uri=https://office.com`
-
-   Note
-
-   - You need the application ID of the mailbox migration app you just created.
-   - You need to replace contoso.onmicrosoft.com in the previous example with your source tenant's correct onmicrosoft.com name.
-   - You also need to replace \[application\_id\_of\_the\_app\_you\_just\_created\] with the application ID of the mailbox migration app you just created.
+   `https://login.microsoftonline.com/[source_tenant_name].onmicrosoft.com/adminconsent?client_id=[application_id_of_the_app_you_just_created]&redirect_uri=https://office.com`
 
 ### Prepare the target tenant by creating the Exchange Online migration endpoint and organization relationship
 
@@ -639,7 +631,7 @@ Once enabling an archive or auto expanding archive for a user, ensure the correc
 
 ### Do autoexpanded archive mailboxes move?
 
-**Issue: Auto Expanded archives cannot be migrated.** Yes, if the user in source has autoexpanding archives enabled and has additional auxiliary archives, cross-tenant mailbox migration works. We support moving users that have no more than 12 auxiliary archive mailboxes. Additionally, users with large primary, large main archive, and large auxiliary archive mailboxes requires extra time to synchronize. These users should be submitted well in advance of the cut-over date. If the source mailbox is expanded during the mailbox migration process, the migration fails as a new auxiliary archive is created in the source, but not in the target. In this case, you need to remove the user from the batch and resubmit them.
+**Issue: Auto Expanded archives cannot be migrated.** Yes, if the user in source has autoexpanding archives enabled and has additional auxiliary archives, cross-tenant mailbox migration works. We support moving users that have no more than 30 auxiliary archive mailboxes. Additionally, users with large primary, large main archive, and large auxiliary archive mailboxes requires extra time to synchronize. These users should be submitted well in advance of the cut-over date. If the source mailbox is expanded during the mailbox migration process, the migration fails as a new auxiliary archive is created in the source, but not in the target. In this case, you need to remove the user from the batch and resubmit them.
 
 ### Can I perform a cross cloud tenant to tenant migration?
 

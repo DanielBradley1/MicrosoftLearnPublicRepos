@@ -79,4 +79,4 @@ Admins can map ServiceNow identities to Microsoft Entra IDs by using default or 
 
 ## Next step
 
-[Deploy the ServiceNow Catalog connector](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-catalog-deployment)
+[Prepare ServiceNow for the Catalog connection](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-catalog-admin-setup#setup-checklist)

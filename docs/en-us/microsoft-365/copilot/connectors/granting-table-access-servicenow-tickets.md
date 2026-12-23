@@ -12,13 +12,13 @@ This article explains how to grant table access to a service account in ServiceN
 
 ## Create a user
 
-To create a user:
+Use the account identified in [step 1 of the setup checklist](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/servicenow-tickets-admin-setup#step-1-prepare-authentication). If it already exists, skip to [Create a role](#create-a-role). If you need a new service account for Basic authentication or OAuth 2.0, create it as follows:
 
 1. Go to **User Administration > Users**.
 2. Select **New** to create a new user.
 3. Fill in the user details:
 
-   - For the **User ID**: `microsoft.copilot`. The **User ID** is required for successful crawls.
+   - For **User ID**, enter the ID you chose for the service account \(for example, `microsoft.copilot`\).
    - For the **First Name** and **Last Name**: `Microsoft` and `Copilot`.
    - Set **Identity Type** to `Machine`. For earlier versions of ServiceNow, check **Web service access only**.
 
@@ -38,13 +38,13 @@ To create a role:
 To assign the role to a user:
 
 1. Go to **User Administration > Users**.
-2. Open the user record for the intended user \(for example, `Microsoft Copilot`\).
+2. Open the record for the same ServiceNow user you identified during authentication setup.
 3. In the **Roles** related list, select **Edit**.
 4. Add the newly created role \(`Copilot Connector Account`\).
 
    Note
 
-   You might also assign the following roles to the service account so knowledge articles are indexed without any blocking ACL issues: `itil`, `user_admin`. Assigning these roles is optional.
+   To avoid blocking ACL issues, assign the following roles to the service account so it can index tickets: `itil`, `user_admin`. Assigning these roles is optional.
 5. Select **Save** to finalize the assignment.
 6. Select **Update** to update the user record.
 
