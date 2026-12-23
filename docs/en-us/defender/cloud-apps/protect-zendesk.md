@@ -1,11 +1,11 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-cloud-apps/protect-zendesk -->
 <!-- Sitemap-Last-Modified: 2026-07-03 -->
 
-# How Defender for Cloud Apps helps protect your Zendesk environment
+# Protect your Zendesk environment with SaaS security in Microsoft Defender
 
 As a customer service software solution, Zendesk holds the sensitive information to your organization. Any abuse of Zendesk by a malicious actor or any human error might expose your most critical assets and services to potential attacks.
 
-Connecting Zendesk to Defender for Cloud Apps gives you improved insights into your Zendesk admin activities and provides threat detection for anomalous user and admin activity in Zendesk.
+Connecting Zendesk to Microsoft Defender gives you improved insights into your Zendesk admin activities and provides threat detection for anomalous user and admin activity in Zendesk.
 
 ## Main threats to your Zendesk environment
 
@@ -16,9 +16,9 @@ Zendesk usage without proper protection can expose your organization to the foll
 - Insufficient security awareness
 - Unmanaged bring your own device \(BYOD\)
 
-## How Defender for Cloud Apps helps to protect your environment
+## How Defender helps protect your environment
 
-Use the following Defender for Cloud Apps best practices to help protect your Zendesk environment:
+Use the following Defender best practices to help protect your Zendesk environment:
 
 - [Detect cloud threats, compromised accounts, and malicious insiders](https://learn.microsoft.com/en-us/defender-cloud-apps/best-practices#detect-cloud-threats-compromised-accounts-malicious-insiders-and-ransomware)
 - [Use the audit trail of activities for forensic investigations](https://learn.microsoft.com/en-us/defender-cloud-apps/best-practices#use-the-audit-trail-of-activities-for-forensic-investigations)
@@ -50,7 +50,7 @@ Review our best practices for [securing and collaborating with external users](h
 
 ## SaaS security posture management for Zendesk
 
-Software as a Service \(SaaS\) security posture management helps you evaluate and improve the security configuration of your SaaS apps. After you connect Zendesk to Microsoft Defender for Cloud Apps, you automatically get security posture recommendations for Zendesk in Microsoft Secure Score. In Secure Score, select **Recommended actions** and filter by **Product** = **Zendesk**. For example, recommendations for Zendesk include:
+Software as a Service \(SaaS\) security posture management helps you evaluate and improve the security configuration of your SaaS apps. After you connect Zendesk to Defender, you automatically get security posture recommendations for Zendesk in Microsoft Secure Score. In Secure Score, select **Recommended actions** and filter by **Product** = **Zendesk**. For example, recommendations for Zendesk include:
 
 - *Enable multifactor authentication \(MFA\)*
 - *Enable session timeout for users*
@@ -62,7 +62,7 @@ For more information, see:
 - [Security posture management for SaaS apps](https://learn.microsoft.com/en-us/defender-cloud-apps/security-saas)
 - [Microsoft Secure Score](https://learn.microsoft.com/en-us/microsoft-365/security/defender/microsoft-secure-score)
 
-## Connect Zendesk to Microsoft Defender for Cloud Apps
+## Connect Zendesk to Defender
 
 The following instructions explain how to connect Microsoft Defender for Cloud Apps to your existing Zendesk using the App Connector APIs. This connection gives you visibility into and control over your organization's Zendesk use.
 
@@ -99,7 +99,7 @@ Perform the following steps in Zendesk to create the OAuth credentials required 
 
 3. Copy the **Secret** that was generated. You'll need it in the upcoming steps.
 
-### Configure Defender for Cloud Apps
+### Configure the connector in Defender
 
 Note
 

@@ -1,11 +1,11 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-cloud-apps/protect-workplace -->
 <!-- Sitemap-Last-Modified: 2026-08-11 -->
 
-# How Defender for Cloud Apps helps protect your Workplace environment \(Preview\)
+# Protect your Workplace environment \(Preview\) with SaaS security in Microsoft Defender
 
 Workplace by Meta is a collaboration tool built by Meta. It brings group work, instant messaging, video calls, and news sharing into one place. Cloud collaboration has many benefits, but it can also expose critical assets to threats. These assets include messages, posts, and files that might contain sensitive data or partnership details. You need continuous monitoring to stop malicious actors or careless insiders from leaking this data.
 
-Connect Workplace by Meta to Defender for Cloud Apps to get better insights into user activity and detect unusual behavior.
+Connect Workplace by Meta to Microsoft Defender to get better insights into user activity and detect unusual behavior.
 
 ## Main threats to Workplace by Meta
 
@@ -15,9 +15,9 @@ The main threats to Workplace by Meta include the following:
 - Insufficient security awareness
 - Unmanaged bring your own device \(BYOD\)
 
-## How Defender for Cloud Apps helps to protect your environment
+## How Defender helps protect your environment
 
-Defender for Cloud Apps helps protect your Workplace by Meta environment in the following ways:
+Defender helps protect your Workplace by Meta environment in the following ways:
 
 - [Detect cloud threats, compromised accounts, and malicious insiders](https://learn.microsoft.com/en-us/defender-cloud-apps/best-practices#detect-cloud-threats-compromised-accounts-malicious-insiders-and-ransomware)
 - [Use the audit trail of activities for forensic investigations](https://learn.microsoft.com/en-us/defender-cloud-apps/best-practices#use-the-audit-trail-of-activities-for-forensic-investigations)
@@ -56,7 +56,7 @@ For more information, see:
 - [Security posture management for SaaS apps](https://learn.microsoft.com/en-us/defender-cloud-apps/security-saas)
 - [Microsoft Secure Score](https://learn.microsoft.com/en-us/microsoft-365/security/defender/microsoft-secure-score)
 
-## Connect Workplace by Meta to Microsoft Defender for Cloud Apps
+## Connect Workplace by Meta to Defender
 
 The following information describes the current support status for connecting Workplace by Meta to Defender for Cloud Apps using the API connector.
 

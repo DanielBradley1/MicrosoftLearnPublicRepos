@@ -1,11 +1,11 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-cloud-apps/mde-integration -->
 <!-- Sitemap-Last-Modified: 2026-07-03 -->
 
-# Integrate Microsoft Defender for Endpoint with Microsoft Defender for Cloud Apps
+# Integrate endpoint security and SaaS security capabilities in Microsoft Defender
 
-[Microsoft Defender for Endpoint](https://learn.microsoft.com/en-us/microsoft-365/security/defender-endpoint/microsoft-defender-endpoint) is a security platform for intelligent protection, detection, investigation, and response. Defender for Endpoint protects endpoints from cyber threats, detects advanced attacks and data breaches, automates security incidents, and improves security posture.
+Microsoft Defender provides [endpoint security capabilities](https://learn.microsoft.com/en-us/microsoft-365/security/defender-endpoint/microsoft-defender-endpoint) for protection, detection, investigation, and response. These capabilities help protect endpoints from cyber threats, detect advanced attacks and data breaches, automate security incidents, and improve security posture.
 
-The out-of-the-box integration between Microsoft Defender for Cloud Apps and Microsoft Defender for Endpoint simplifies cloud discovery and enables device-based investigation.
+The out-of-the-box integration between endpoint security and SaaS security capabilities in Defender simplifies cloud discovery and enables device-based investigation.
 
 Important
 
@@ -45,25 +45,25 @@ While Microsoft Defender Antivirus is highly recommended for discovery, it's not
 
 ## How it works
 
-On its own, Defender for Cloud Apps collects logs from your endpoints using either [logs you upload](https://learn.microsoft.com/en-us/defender-cloud-apps/create-snapshot-cloud-discovery-reports) or by [configuring automatic log upload](https://learn.microsoft.com/en-us/defender-cloud-apps/discovery-docker). The out-of-the-box integration enables you to take advantage of the logs Defender for Endpoint's agent creates when it runs on Windows and monitors network transactions. Use these Defender for Endpoint network transaction logs for Shadow IT discovery across the Windows devices on your network.
+For cloud discovery, Defender collects logs from your endpoints using either [logs you upload](https://learn.microsoft.com/en-us/defender-cloud-apps/create-snapshot-cloud-discovery-reports) or by [configuring automatic log upload](https://learn.microsoft.com/en-us/defender-cloud-apps/discovery-docker). The out-of-the-box integration enables you to take advantage of the logs Defender for Endpoint's agent creates when it runs on Windows and monitors network transactions. Use these Defender for Endpoint network transaction logs for Shadow IT discovery across the Windows devices on your network.
 
 The integration doesn't require extra deployment steps or routing or mirroring traffic from your endpoints. It provides the following capabilities:
 
-- **Logs from your endpoints that are sent to Defender for Cloud Apps provide user and device information for traffic activities**. Pairing device context with the username provides a full picture across your network enabling you to determine which user did which activity from which device.
+- **Logs from your endpoints that are sent to SaaS security in Defender provide user and device information for traffic activities**. Pairing device context with the username provides a full picture across your network enabling you to determine which user did which activity from which device.
 - **When you identify a risky user, check the devices that the user accessed to detect potential risks**. If you identify a risky device, check all the users who used it to detect further potential risks.
-- **Once traffic information is collected, you're ready to [deep dive into cloud app use](https://learn.microsoft.com/en-us/defender-cloud-apps/discovered-apps#deep-dive-into-discovered-apps) in your organization**. Defender for Cloud Apps takes advantage of Defender for Endpoint Network Protection capabilities to block endpoint device access to cloud apps. For more information about governing the discovered apps, see [Govern discovered apps using Microsoft Defender for Endpoint](https://learn.microsoft.com/en-us/defender-cloud-apps/mde-govern).
+- **Once traffic information is collected, you're ready to [deep dive into cloud app use](https://learn.microsoft.com/en-us/defender-cloud-apps/discovered-apps#deep-dive-into-discovered-apps) in your organization**. Defender takes advantage of Defender for Endpoint Network Protection capabilities to block endpoint device access to cloud apps. For more information about governing the discovered apps, see [Govern discovered apps using Microsoft Defender for Endpoint](https://learn.microsoft.com/en-us/defender-cloud-apps/mde-govern).
 
 Customers integrating with macOS devices may observe a spike in CPU consumption.
 
 Tip
 
-Watch these videos showing the benefits of using Defender for Endpoint with Defender for Cloud Apps: [Discover and block Shadow IT using Defender for Endpoint](https://www.youtube.com/watch?v=MsHkTOoqSQo) and [Shadow IT discovery beyond the corporate network](https://www.youtube.com/watch?v=f8hbvbY1Hnc).
+Watch these videos showing the benefits of connecting endpoint security and SaaS security capabilities in Defender: [Discover and block Shadow IT using Defender for Endpoint](https://www.youtube.com/watch?v=MsHkTOoqSQo) and [Shadow IT discovery beyond the corporate network](https://www.youtube.com/watch?v=f8hbvbY1Hnc).
 
-## Integrate Microsoft Defender for Endpoint with Defender for Cloud Apps 
+## Enable the integration 
 
 Use the [Microsoft Defender portal](https://security.microsoft.com), the central management portal for Microsoft Defender services, to configure the integration.
 
-To enable Defender for Endpoint integration with Defender for Cloud Apps:
+To enable the integration between endpoint security and SaaS security:
 
 1. In the Microsoft Defender portal, from the navigation pane, select **Settings** > **Endpoints** > **General** > **Advanced features**.
 2. Toggle the **Microsoft Defender for Cloud Apps** to **On**.
@@ -71,7 +71,7 @@ To enable Defender for Endpoint integration with Defender for Cloud Apps:
 
 Note
 
-It takes up to two hours after you enable the integration for the data to show up in Defender for Cloud Apps.
+It takes up to two hours after you enable the integration for the data to show up in Defender.
 
 ![Screenshot of the Defender for Endpoint Advanced features settings page with the Microsoft Defender for Cloud Apps toggle enabled.](https://learn.microsoft.com/en-us/defender-cloud-apps/media/turn-on-advanced-features-for-microsoft-defender-for-cloud-apps.png)
 
@@ -93,7 +93,7 @@ After you enable the integration, use the following articles to investigate and 
 
 ## Related videos
 
-The following videos provide additional background and examples for using Defender for Endpoint with Defender for Cloud Apps.
+The following videos provide background and examples for connecting endpoint security and SaaS security capabilities in Defender.
 
 [Discover and block Shadow IT using Defender for Endpoint](https://www.youtube.com/watch?v=MsHkTOoqSQo)
 

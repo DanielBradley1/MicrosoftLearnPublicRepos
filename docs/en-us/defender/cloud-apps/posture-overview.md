@@ -3,11 +3,11 @@
 
 # SaaS security posture management \(SSPM\) overview
 
-One of the pillars of Microsoft Defender for Cloud Apps is SaaS security posture management \(SSPM\). SSPM offers detailed visibility into the security state of your software as a service \(SaaS\) applications. It also provides actionable guidance to help you strengthen your security posture efficiently.
+One of the pillars of Microsoft Defender is SaaS security posture management \(SSPM\). SSPM offers detailed visibility into the security state of your software as a service \(SaaS\) applications. It also provides actionable guidance to help you strengthen your security posture efficiently.
 
-Defender for Cloud Apps provides security configuration assessments to help you identify and mitigate potential risks in your SaaS application environments. These recommendations appear in [Microsoft Security Exposure Management](https://learn.microsoft.com/en-us/security-exposure-management/microsoft-security-exposure-management) after you connect the SaaS application by using an app connector in Defender for Cloud Apps.
+Defender provides security configuration assessments to help you identify and mitigate potential risks in your SaaS application environments. These recommendations appear in [Microsoft Security Exposure Management](https://learn.microsoft.com/en-us/security-exposure-management/microsoft-security-exposure-management) after you connect the SaaS application by using an app connector in Defender.
 
-Additionally, Defender for Cloud Apps includes OAuth applications in both the Attack Path and Attack Surface Map experiences. To learn more about investigating OAuth application attack paths, see [How to investigate OAuth application attack paths in Defender for Cloud Apps \(Preview\)](https://learn.microsoft.com/en-us/defender-cloud-apps/attack-paths)
+Additionally, Defender includes OAuth applications in both the Attack Path and Attack Surface Map experiences. To learn more about investigating OAuth application attack paths, see [Investigate OAuth application attack paths for SaaS security in Microsoft Defender \(Preview\)](https://learn.microsoft.com/en-us/defender-cloud-apps/attack-paths)
 
 Note
 
@@ -68,7 +68,7 @@ You can also find various SSPM recommendations under other initiatives:
 
 ### Investigate attack paths for OAuth apps \(Preview\)
 
-After configuring SaaS posture recommendations in Defender for Cloud Apps, you can use the attack paths capability to expand your investigation. Attack paths show how an attacker might move laterally from a vulnerable entry point, through an OAuth application, to gain high privileges in your Microsoft 365 SaaS environment. Attack path visibility helps you investigate potential threats and take steps to remediate them. To learn more, see [How to investigate OAuth application attack paths in Defender for Cloud Apps \(Preview\)](https://learn.microsoft.com/en-us/defender-cloud-apps/attack-paths)
+After configuring SaaS posture recommendations in Defender, you can use the attack paths capability to expand your investigation. Attack paths show how an attacker might move laterally from a vulnerable entry point, through an OAuth application, to gain high privileges in your Microsoft 365 SaaS environment. Attack path visibility helps you investigate potential threats and take steps to remediate them. To learn more, see [Investigate OAuth application attack paths for SaaS security in Microsoft Defender \(Preview\)](https://learn.microsoft.com/en-us/defender-cloud-apps/attack-paths)
 
 ## Next steps
 

@@ -1,7 +1,7 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-cloud-apps/app-governance-get-started -->
-<!-- Sitemap-Last-Modified: 2026-11-18 -->
+<!-- Sitemap-Last-Modified: 2026-12-04 -->
 
-# Turn on app governance for Microsoft Defender for Cloud Apps
+# Turn on app governance for SaaS security in Microsoft Defender
 
 Use app governance, a SaaS security capability in Microsoft Defender, to monitor and govern OAuth-enabled apps. Before you begin, review the prerequisites for licensing, administrator roles, and supported billing regions.
 

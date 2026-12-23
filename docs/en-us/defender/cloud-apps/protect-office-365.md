@@ -1,23 +1,23 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-cloud-apps/protect-office-365 -->
 <!-- Sitemap-Last-Modified: 2026-07-03 -->
 
-# How Defender for Cloud Apps helps protect your Microsoft 365 environment
+# Protect your Microsoft 365 environment with SaaS security in Microsoft Defender
 
 Microsoft 365 is a productivity suite that provides tools for cloud file storage, collaboration, business intelligence \(BI\), and customer relationship management \(CRM\). Microsoft 365 helps users share documents within your organization and with external partners in a streamlined and efficient way. Using Microsoft 365 might expose your sensitive data not only internally, but also to external collaborators, or even worse make it publicly available via a shared link. These data exposure incidents might occur due to a malicious actor or an unaware employee. Microsoft 365 also provides a large third-party app eco-system to help boost productivity. Using third-party apps in Microsoft 365 can expose your organization to the risk of malicious apps or use of apps with excessive permissions.
 
-Connecting Microsoft 365 to Defender for Cloud Apps gives you improved insights into your users' activities. Defender for Cloud Apps helps detect threats using machine learning based anomaly detections and information protection detections, such as detecting external information sharing. Defender for Cloud Apps also applies automated remediation controls and detects threats from enabled third-party apps in your organization.
+Connecting Microsoft 365 to Microsoft Defender gives you improved insights into your users' activities. Defender helps detect threats using machine learning based anomaly detections and information protection detections, such as detecting external information sharing. Defender also applies automated remediation controls and detects threats from enabled third-party apps in your organization.
 
-Defender for Cloud Apps integrates directly with [Microsoft 365's audit logs](https://learn.microsoft.com/en-us/microsoft-365/compliance/detailed-properties-in-the-office-365-audit-log?view=o365-worldwide&preserve-view=true) and provides protection for all supported services. For a list of supported services, see [Microsoft 365 services that support auditing](https://learn.microsoft.com/en-us/microsoft-365/compliance/search-the-audit-log-in-security-and-compliance#microsoft-365-services-that-support-auditing).
+Defender integrates directly with [Microsoft 365's audit logs](https://learn.microsoft.com/en-us/microsoft-365/compliance/detailed-properties-in-the-office-365-audit-log?view=o365-worldwide&preserve-view=true) and provides protection for all supported services. For a list of supported services, see [Microsoft 365 services that support auditing](https://learn.microsoft.com/en-us/microsoft-365/compliance/search-the-audit-log-in-security-and-compliance#microsoft-365-services-that-support-auditing).
 
 Use this app connector to access SaaS Security Posture Management \(SSPM\) features, via security controls reflected in Microsoft Secure Score. [Learn more](https://learn.microsoft.com/en-us/microsoft-365/security/defender/microsoft-secure-score).
 
 ## File scanning updates for Microsoft 365
 
-To enhance file scanning efficiency and accuracy within Microsoft 365 environments, Defender for Cloud Apps updated the file scanning process for Microsoft 365. Unless you activate information protection policies, Defender for Cloud Apps doesn't scan or store organizational files.
+To enhance file scanning efficiency and accuracy within Microsoft 365 environments, Defender updated the file scanning process for Microsoft 365. Unless you activate information protection policies, Defender doesn't scan or store organizational files.
 
 When you actively use information protection policies, organizational files might have significant scanning durations due to high volumes of file scanning activities.
 
-Defender for Cloud Apps added new file scanning improvements for SharePoint and OneDrive:
+Defender added new file scanning improvements for SharePoint and OneDrive:
 
 - Faster near-real-time scanning speed for files in SharePoint and OneDrive.
 - Better identification for a file's access level in SharePoint: the file access level in SharePoint is marked by default as **Internal**, and not as **Private** \(since every file in SharePoint is accessible by the site owner, and not only by the file owner\).
@@ -39,9 +39,9 @@ Key threats to your Microsoft 365 environment include:
 - Ransomware
 - Unmanaged bring your own device \(BYOD\)
 
-## How Defender for Cloud Apps helps to protect your environment
+## How Defender helps protect your environment
 
-Defender for Cloud Apps helps protect your environment in the following ways:
+Defender helps protect your environment in the following ways:
 
 - [Detect cloud threats, compromised accounts, and malicious insiders](https://learn.microsoft.com/en-us/defender-cloud-apps/best-practices#detect-cloud-threats-compromised-accounts-malicious-insiders-and-ransomware)
 - [Discover, classify, label, and protect regulated and sensitive data stored in the cloud](https://learn.microsoft.com/en-us/defender-cloud-apps/best-practices#discover-classify-label-and-protect-regulated-and-sensitive-data-stored-in-the-cloud)
@@ -70,7 +70,7 @@ To maintain file-based data protection, [Migrate file policies to Microsoft Purv
 | File policy template | Detect a file shared with an unauthorized domain  <br>Detect a file shared with personal email addresses  <br>Detect files with PII/PCI/PHI |
 | OAuth app anomaly detection policy | [Misleading OAuth app name](https://learn.microsoft.com/en-us/defender-cloud-apps/app-permission-policy#oauth-app-anomaly-detection-policies)  <br>[Misleading publisher name for an OAuth app](https://learn.microsoft.com/en-us/defender-cloud-apps/app-permission-policy#oauth-app-anomaly-detection-policies)  <br>[Malicious OAuth app consent](https://learn.microsoft.com/en-us/defender-cloud-apps/app-permission-policy#oauth-app-anomaly-detection-policies) |
 
-For more information about creating policies, see [Create a Defender for Cloud Apps policy](https://learn.microsoft.com/en-us/defender-cloud-apps/control-cloud-apps-with-policies#create-a-policy).
+For more information about creating policies, see [Create a SaaS security policy in Microsoft Defender](https://learn.microsoft.com/en-us/defender-cloud-apps/control-cloud-apps-with-policies#create-a-policy).
 
 ## Automate governance controls
 
@@ -88,15 +88,15 @@ For more information about remediating threats from connected cloud apps, see [G
 
 Review our best practices for [securing and collaborating with external users](https://learn.microsoft.com/en-us/defender-cloud-apps/best-practices#secure-collaboration-with-external-users-by-enforcing-real-time-session-controls) and [blocking and protecting the download of sensitive data to unmanaged or risky devices](https://learn.microsoft.com/en-us/defender-cloud-apps/best-practices#block-and-protect-download-of-sensitive-data-to-unmanaged-or-risky-devices).
 
-## Defender for Cloud Apps integration with Microsoft 365
+## SaaS security integration with Microsoft 365 in Microsoft Defender
 
 Defender for Cloud Apps supports the legacy Microsoft 365 Dedicated Platform and the latest offerings of Microsoft 365 services, commonly referred as the *vNext* release family of Microsoft 365.
 
 In some cases, a service in the vNext release family differs slightly at the administrative and management levels from the standard multi-tenant Microsoft 365 service offering.
 
-### How audit logging works with Defender for Cloud Apps
+### How audit logging works with SaaS security in Microsoft Defender
 
-Defender for Cloud Apps integrates directly with [Microsoft 365's audit logs](https://learn.microsoft.com/en-us/purview/audit-log-detailed-properties) and receives all audited events from all supported services. For a list of supported services, see [Microsoft 365 services that support auditing](https://learn.microsoft.com/en-us/purview/audit-search#microsoft-365-services-that-support-auditing).
+Defender integrates directly with [Microsoft 365's audit logs](https://learn.microsoft.com/en-us/purview/audit-log-detailed-properties) and receives all audited events from all supported services. For a list of supported services, see [Microsoft 365 services that support auditing](https://learn.microsoft.com/en-us/purview/audit-search#microsoft-365-services-that-support-auditing).
 
 - Exchange administrator audit logging is enabled by default in Microsoft 365. It logs an event in the Microsoft 365 audit log when an administrator \(or a user with administrative privileges\) makes a change in your Exchange Online organization. Changes made using the Exchange admin center or by running a cmdlet in Windows PowerShell are logged in the Exchange admin audit log. For more information about admin audit logging in Exchange, see [Administrator audit logging](https://learn.microsoft.com/en-us/exchange/security-and-compliance/exchange-auditing-reports/view-administrator-audit-log).
 - Events from **Exchange**, **Power BI**, and **Teams** only appear after activities from those services are detected in the portal.
@@ -108,23 +108,23 @@ Defender for Cloud Apps integrates directly with [Microsoft 365's audit logs](ht
 Microsoft Entra integration has the following behaviors and limitations:
 
 - If your Microsoft Entra ID is set to automatically sync with the users in your Active Directory on-premises environment the settings in the on-premises environment override the Microsoft Entra settings and use of the **Suspend user** governance action is reverted.
-- For Microsoft Entra sign-in activities, Defender for Cloud Apps only surfaces interactive sign-in activities and sign-in activities from legacy protocols such as ActiveSync.
+- For Microsoft Entra sign-in activities, Defender only surfaces interactive sign-in activities and sign-in activities from legacy protocols such as ActiveSync.
 
   Note
 
-  Microsoft Defender for Cloud Apps shows non-interactive sign-in events in certain scenarios, such as sign-in activities labeled `Call: OrgIdWsTrust2:process`.
+  Defender shows non-interactive sign-in events in certain scenarios, such as sign-in activities labeled `Call: OrgIdWsTrust2:process`.
 
   Non-interactive sign-in activities can be viewed in the Microsoft Entra audit log.
-- If Office apps are enabled, groups that are part of Microsoft 365 are also imported to Defender for Cloud Apps from the specific Office apps. For example, if SharePoint is enabled, Microsoft 365 groups are imported as SharePoint groups.
+- If Office apps are enabled, groups that are part of Microsoft 365 are also imported to Defender from the specific Office apps. For example, if SharePoint is enabled, Microsoft 365 groups are imported as SharePoint groups.
 
 ### Quarantine support in Microsoft 365
 
 Quarantine support for SharePoint and OneDrive has the following limitations:
 
-- In SharePoint and OneDrive, Defender for Cloud Apps supports user quarantine only for files in **Shared Documents** libraries \(SharePoint Online\) and files in the **Documents** library \(OneDrive for Business\).
-- In SharePoint, Defender for Cloud Apps supports quarantine tasks only for files with **Shared Documents** in path in English.
+- In SharePoint and OneDrive, Defender supports user quarantine only for files in **Shared Documents** libraries \(SharePoint Online\) and files in the **Documents** library \(OneDrive for Business\).
+- In SharePoint, Defender supports quarantine tasks only for files with **Shared Documents** in path in English.
 
-## Connect Microsoft 365 to Microsoft Defender for Cloud Apps
+## Connect Microsoft 365 to Defender
 
 Use the following steps to connect Microsoft Defender for Cloud Apps to your existing Microsoft 365 account using the app connector API. Connecting Defender for Cloud Apps to Microsoft 365 gives you visibility into and control over Microsoft 365 use. For information about how Defender for Cloud Apps protects Microsoft 365, see [Protect Microsoft 365](https://learn.microsoft.com/en-us/defender-cloud-apps/protect-office-365).
 

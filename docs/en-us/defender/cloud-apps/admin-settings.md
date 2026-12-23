@@ -1,9 +1,9 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-cloud-apps/admin-settings -->
 <!-- Sitemap-Last-Modified: 2026-06-24 -->
 
-# Configure admin notifications in Microsoft Defender for Cloud Apps
+# Configure admin notifications for SaaS security in Microsoft Defender
 
-Microsoft Defender for Cloud Apps allows you to customize admin email notification settings. As an administrator, you can configure which policy violation alerts trigger email notifications and set the minimum severity level for those notifications. Email notifications are sent to the email alias associated with your administrator account. Notifications aren't sent for Microsoft Entra IPC events.
+Microsoft Defender allows you to customize admin email notification settings. As an administrator, you can configure which policy violation alerts trigger email notifications and set the minimum severity level for those notifications. Email notifications are sent to the email alias associated with your administrator account. Notifications aren't sent for Microsoft Entra IPC events.
 
 ## Customize admin email notification settings
 

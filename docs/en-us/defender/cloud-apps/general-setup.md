@@ -1,17 +1,17 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-cloud-apps/general-setup -->
 <!-- Sitemap-Last-Modified: 2026-08-08 -->
 
-# Basic setup for Defender for Cloud Apps
+# Basic setup for SaaS security in Microsoft Defender
 
-The following procedure gives you instructions for customizing your Microsoft Defender for Cloud Apps environment.
+Customize the SaaS security settings in Microsoft Defender for your environment.
 
 ## Prerequisites
 
 For portal access requirements, see [Portal access](https://learn.microsoft.com/en-us/defender-cloud-apps/network-requirements#portal-access).
 
-## Set up your Defender for Cloud Apps environment
+## Set up your SaaS security environment in Microsoft Defender
 
-Perform the following steps to set up your Defender for Cloud Apps environment:
+Perform the following steps to set up your Defender environment:
 
 1. In the Microsoft Defender Portal, select **Settings**. Then choose **Cloud Apps**.
 2. Under **System** -> **Organization details**, it's important that you provide an **Organization display name** for your organization.
@@ -37,13 +37,13 @@ After you enable Identity Inventory Integration, the integration can't be disabl
 
 Review the following important considerations before enabling this setting:
 
-- As Microsoft Defender moves toward a fully unified identity platform, some Defender for Cloud Apps data pipelines remain separate. These improvements **don't currently affect the following Defender for Cloud Apps capabilities**:
+- As Microsoft Defender moves toward a fully unified identity platform, some SaaS security data pipelines remain separate. These improvements **don't currently affect the following Defender for Cloud Apps capabilities**:
 
   - Built-in detections
   - UEBA \(User and Entity Behavior Analytics\)
   - Scoped deployment
   - Governance actions
-  - Defender for Cloud Apps policies
+  - SaaS security policies
   - Activity log
   - Cloud discovery user enrichment and anonymization
   - RBAC scoping

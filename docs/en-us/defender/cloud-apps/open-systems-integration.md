@@ -1,12 +1,12 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-cloud-apps/open-systems-integration -->
 <!-- Sitemap-Last-Modified: 2026-08-11 -->
 
-# Integrate Defender for Cloud Apps with Open Systems
+# Integrate SaaS security with Open Systems in Microsoft Defender
 
-If you work with both Defender for Cloud Apps and Open Systems, you can integrate the two products to enhance your security cloud discovery experience. Open Systems, as a standalone Secure Web Gateway, monitors your organization's traffic enabling you to set policies for blocking transactions. Together, Defender for Cloud Apps and Open Systems provide the following capabilities:
+If you work with both Microsoft Defender and Open Systems, you can integrate the two products to enhance your security cloud discovery experience. Open Systems, as a standalone Secure Web Gateway, monitors your organization's traffic enabling you to set policies for blocking transactions. Together, Defender and Open Systems provide the following capabilities:
 
-- Seamless deployment of cloud discovery - Use Open Systems to proxy your traffic and send it to Defender for Cloud Apps. This eliminates the need for installation of log collectors on your network endpoints to enable cloud discovery.
-- Open Systems' block capabilities are automatically applied on apps you set as unsanctioned in Defender for Cloud Apps.
+- Seamless deployment of cloud discovery - Use Open Systems to proxy your traffic and send it to Defender. This eliminates the need for installation of log collectors on your network endpoints to enable cloud discovery.
+- Open Systems' block capabilities are automatically applied on apps you set as unsanctioned in Defender.
 
 ## Prerequisites
 
@@ -17,7 +17,7 @@ Before you begin, make sure you have the following licenses:
 
 ## Deployment
 
-To deploy the integration between Defender for Cloud Apps and Open Systems, follow these steps:
+To deploy the integration between Defender and Open Systems, follow these steps:
 
 1. Contact your Technical Account Manager in Open Systems to get the *Microsoft Cloud App Security with Secure Web Gateway Configuration Guide* to integrate the products.
 2. Investigate cloud apps discovered on your network. For more information and investigation steps, see [Working with cloud discovery](https://learn.microsoft.com/en-us/defender-cloud-apps/working-with-cloud-discovery-data).

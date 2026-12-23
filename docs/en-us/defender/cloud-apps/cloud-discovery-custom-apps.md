@@ -3,11 +3,11 @@
 
 # Add custom apps to cloud discovery
 
-Cloud discovery analyzes your traffic logs against the Defender for Cloud Apps catalog. Over 31,000 cloud apps are in the cloud app catalog. The catalog contains publicly available cloud apps only, for which Defender for Cloud Apps provides visibility and risk information.
+Cloud discovery, a SaaS security capability in Microsoft Defender, analyzes your traffic logs against the cloud app catalog. Over 31,000 cloud apps are in the cloud app catalog. The catalog contains publicly available cloud apps only, for which Defender provides visibility and risk information.
 
-To gain visibility into cloud apps that are excluded from the cloud app catalog, Defender for Cloud Apps enables you to discover use of custom cloud apps \(LOB apps\) that were developed or assigned specifically for your organization.
+To gain visibility into cloud apps that are excluded from the cloud app catalog, Defender enables you to discover use of custom cloud apps \(LOB apps\) that were developed or assigned specifically for your organization.
 
-By adding a new custom cloud app, Defender for Cloud Apps can match uploaded firewall and proxy traffic log messages to the app and then provide you with visibility into the use of this app across your organization in the cloud discovery pages, such as how many users use the app, how many unique source IP addresses use it, and how much traffic is transmitted to and from the app.
+By adding a new custom cloud app, Defender can match uploaded firewall and proxy traffic log messages to the app and then provide you with visibility into the use of this app across your organization in the cloud discovery pages, such as how many users use the app, how many unique source IP addresses use it, and how much traffic is transmitted to and from the app.
 
 ## Add a new custom cloud app
 

@@ -1,7 +1,7 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-cloud-apps/saas-security-initiative -->
 <!-- Sitemap-Last-Modified: 2026-08-08 -->
 
-# Use the SaaS Security Initiative in Defender for Cloud Apps
+# Use the SaaS Security Initiative in Microsoft Defender
 
 This article shows you how to view and prioritize SaaS security recommendations in Microsoft Defender XDR by using the SaaS Security Initiative. Before you start, make sure you meet the [prerequisites](#prerequisites).
 

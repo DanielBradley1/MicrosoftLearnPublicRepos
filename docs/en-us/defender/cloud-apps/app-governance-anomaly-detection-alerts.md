@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-cloud-apps/app-governance-anomaly-detection-alerts -->
-<!-- Sitemap-Last-Modified: 2026-10-15 -->
+<!-- Sitemap-Last-Modified: 2026-11-16 -->
 
 # Investigate OAuth app threat detection alerts
 
@@ -7,9 +7,9 @@ App governance provides security detections and alerts for malicious activities.
 
 Important
 
-As of October 15, 2026, Microsoft Defender for Cloud Apps has retired the Exchange Web Services \(EWS\)-based detections marked **Retired** in this article. These detections no longer generate alerts.
+As of October 15, 2026, Microsoft Defender has retired the Exchange Web Services \(EWS\)-based detections marked **Retired** in this article. These detections no longer generate alerts.
 
-For more information, see [App governance in Microsoft Defender for Cloud Apps](https://learn.microsoft.com/en-us/defender-cloud-apps/app-governance-manage-app-governance)
+For more information, see [App governance for SaaS security in Microsoft Defender](https://learn.microsoft.com/en-us/defender-cloud-apps/app-governance-manage-app-governance)
 
 Note
 

@@ -3,7 +3,7 @@
 
 # Investigate activities
 
-Microsoft Defender for Cloud Apps gives you visibility into all the activities from your connected apps. After you connect Defender for Cloud Apps to an app using the App connector, Defender for Cloud Apps scans all the activities that happened - the retroactive scan period differs per app - and then it's updated constantly with new activities.
+Microsoft Defender provides SaaS security capabilities that give you visibility into all the activities from your connected apps. After you connect Defender to an app using the App connector, Defender scans all the activities that happened - the retroactive scan period differs per app - and then it's updated constantly with new activities.
 
 Note
 
@@ -11,11 +11,11 @@ The activity types \(such as `FileCreated`, `FileCreatedOnNetworkShare`, `Archiv
 
 Microsoft Defender for Cloud Apps displays these activity names and types exactly as received and doesn't define or modify them. To understand the meaning of an activity, refer to the relevant third‑party API documentation.
 
-The action types for events and activities are determined by the source service, whether it's a first-party or third-party service. Microsoft Defender for Cloud Apps \(MDA\) supports a wide range of action types and isn't restricted to specific ones. For a full list of Microsoft 365 activities monitored by Defender for Cloud Apps, see [Search the audit log in the Microsoft Purview portal](https://learn.microsoft.com/en-us/microsoft-365/compliance/search-the-audit-log-in-security-and-compliance#audited-activities).
+The action types for events and activities are determined by the source service, whether it's a first-party or third-party service. Defender supports a wide range of action types and isn't restricted to specific ones. For a full list of Microsoft 365 activities monitored by Defender, see [Search the audit log in the Microsoft Purview portal](https://learn.microsoft.com/en-us/microsoft-365/compliance/search-the-audit-log-in-security-and-compliance#audited-activities).
 
 Note
 
-As Microsoft Defender moves toward a fully unified identity platform, some Defender for Cloud Apps data pipelines remain separate. The activity log uses a separate data pipeline that isn't yet integrated with the [Identity inventory](https://learn.microsoft.com/en-us/defender-for-identity/identity-inventory). Correlations defined in the Identity inventory don't affect the user details shown in the activity log. For a full list of affected features, see [Enable Identity inventory integration](https://learn.microsoft.com/en-us/defender-cloud-apps/general-setup#enable-identity-inventory-integration).
+As Microsoft Defender moves toward a fully unified identity platform, some SaaS security data pipelines remain separate. The activity log uses a separate data pipeline that isn't yet integrated with the [Identity inventory](https://learn.microsoft.com/en-us/defender-for-identity/identity-inventory). Correlations defined in the Identity inventory don't affect the user details shown in the activity log. For a full list of affected features, see [Enable Identity inventory integration](https://learn.microsoft.com/en-us/defender-cloud-apps/general-setup#enable-identity-inventory-integration).
 
 The **Activity log** can be filtered to enable you to find specific activities. You create policies based on the activities and then define what you want to be alerted about and act on. You can search for activities performed on certain files. The type of activities and the information we get for each activity depends on the app and what kind of data the app can provide.
 

@@ -1,22 +1,22 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-cloud-apps/protect-smartsheet -->
 <!-- Sitemap-Last-Modified: 2026-07-03 -->
 
-# How Defender for Cloud Apps helps protect your Smartsheet environment
+# Protect your Smartsheet environment with SaaS security in Microsoft Defender
 
 As a productivity and collaboration cloud solution, Smartsheet holds sensitive information to your organization. Any abuse of Smartsheet by a malicious actor or any human error may expose your most critical assets and services to potential attacks.
 
-Connecting Smartsheet to Defender for Cloud Apps gives you improved insights into your Smartsheet activities and provides threat detection for anomalous behavior.
+Connecting Smartsheet to Microsoft Defender gives you improved insights into your Smartsheet activities and provides threat detection for anomalous behavior.
 
 ## Main threats to your Smartsheet environment
 
-Connecting Smartsheet to Defender for Cloud Apps helps you address threats such as:
+Connecting Smartsheet to Defender helps you address threats such as:
 
 - Compromised accounts and insider threats
 - Data leakage
 - Insufficient security awareness
 - Unmanaged bring your own device \(BYOD\)
 
-## How Defender for Cloud Apps helps to protect your environment
+## How Defender helps protect your environment
 
 Use the following best practices to help protect your environment:
 
@@ -41,7 +41,7 @@ For more information about creating policies, see [Create a policy](https://lear
 
 ## Automate governance controls
 
-You can automate the following Smartsheet governance actions in Defender for Cloud Apps to fix detected threats:
+You can automate the following Smartsheet governance actions in Defender to fix detected threats:
 
 | **Type** | **Action** |
 | --- | --- |
@@ -53,7 +53,7 @@ For more information about remediating threats from apps, see [Governing connect
 
 Review our best practices for [securing and collaborating with external users](https://learn.microsoft.com/en-us/defender-cloud-apps/best-practices#secure-collaboration-with-external-users-by-enforcing-real-time-session-controls) and [blocking and protecting the download of sensitive data to unmanaged or risky devices](https://learn.microsoft.com/en-us/defender-cloud-apps/best-practices#block-and-protect-download-of-sensitive-data-to-unmanaged-or-risky-devices).
 
-## Connect Smartsheet to Microsoft Defender for Cloud Apps
+## Connect Smartsheet to Defender
 
 The following instructions describe how to connect Microsoft Defender for Cloud Apps to your existing Smartsheet via the App Connector APIs. The resulting connection gives you visibility into and control over your organization's use of Smartsheet.
 
@@ -106,7 +106,7 @@ Before you connect Smartsheet, make sure the following prerequisites are met:
 
 5. Select **Save**. Copy the **App client id** and the **App secret** that are generated. You'll need these values when you configure Defender for Cloud Apps.
 
-### Configure Defender for Cloud Apps
+### Configure the connector in Defender
 
 Note
 

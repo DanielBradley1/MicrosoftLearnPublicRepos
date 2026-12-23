@@ -1,11 +1,11 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-cloud-apps/protect-asana -->
 <!-- Sitemap-Last-Modified: 2026-08-08 -->
 
-# How Defender for Cloud Apps helps protect your Asana environment
+# Protect your Asana environment with SaaS security in Microsoft Defender
 
 Asana is a cloud-based tool for project management. Your users can collaborate on projects and tasks across your organization and with partners. Asana holds critical data, which makes it a target for malicious actors.
 
-Connect Asana to Defender for Cloud Apps to get better insights into user activity. You also get threat detection through machine learning anomaly detections.
+Connect Asana to Microsoft Defender to get better insights into user activity. You also get threat detection through machine learning anomaly detections.
 
 This article explains how to connect Asana to Defender for Cloud Apps using the App Connector API, configure policies to monitor Asana activity, and automate governance actions.
 
@@ -37,7 +37,7 @@ You can also automate Asana governance actions to fix detected threats. The foll
 
 For more information about remediating threats from apps, see [Governing connected apps](https://learn.microsoft.com/en-us/defender-cloud-apps/governance-actions).
 
-## Connect Asana to Defender for Cloud Apps
+## Connect Asana to Defender
 
 Use the App Connector APIs to connect Microsoft Defender for Cloud Apps to your existing Asana account. The connection gives you visibility into and control over your organization's Asana use.
 
@@ -56,9 +56,9 @@ Collect the access token and workspace ID from Asana by completing the following
 2. If you have an existing service account, you might need to select **Reset and generate new token** before continuing. Copy the service account token.
 3. Copy the workspace ID from the URL and save it for future reference.
 
-### Configure Defender for Cloud Apps
+### Configure the connector in Defender
 
-After you collect the required Asana values, complete the connection in Microsoft Defender for Cloud Apps.
+After you collect the required Asana values, complete the connection in Defender.
 
 1. In the [Microsoft Defender portal](https://security.microsoft.com), navigate to **Settings > Cloud Apps > Connected apps > App Connectors**.
 2. Select **Connect an app** and then select **Asana.**

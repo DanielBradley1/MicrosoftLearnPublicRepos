@@ -1,7 +1,7 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-cloud-apps/dcs-inspection -->
-<!-- Sitemap-Last-Modified: 2026-07-06 -->
+<!-- Sitemap-Last-Modified: 2026-12-09 -->
 
-# Integrate Microsoft Data Classification Services with Microsoft Defender for Cloud Apps
+# Integrate Microsoft Data Classification Services with SaaS security in Microsoft Defender
 
 Important
 
@@ -12,7 +12,7 @@ Data Loss Prevention \(DLP\) file policies in Microsoft Defender for Cloud Apps 
 
 To maintain file-based data protection, [Migrate file policies to Microsoft Purview](https://learn.microsoft.com/en-us/defender-cloud-apps/migrate-file-policies-to-purview).
 
-Microsoft Defender for Cloud Apps enables you to natively use the Microsoft Data Classification Service to classify the files in your cloud apps. Microsoft Data Classification Service provides a unified information protection experience across Microsoft 365, Microsoft Information Protection, and Microsoft Defender for Cloud Apps. The classification service allows you to extend your data classification efforts to the third-party cloud apps protected by Microsoft Defender for Cloud Apps, using the decisions you already made across an even greater number of apps.
+Microsoft Defender enables you to natively use the Microsoft Data Classification Service to classify the files in your cloud apps. Microsoft Data Classification Service provides a unified information protection experience across Microsoft 365, Microsoft Information Protection, and Defender. The classification service allows you to extend your data classification efforts to the third-party cloud apps protected by Defender, using the decisions you already made across an even greater number of apps.
 
 Note
 
@@ -24,7 +24,7 @@ To enable the Data Classification Service option in File Policies, the "Microsof
 
 ## Enable content inspection with Data Classification Services
 
-You can set the **Inspection method** to use the **Microsoft Data Classification Service** with no additional configuration required. This option is useful when creating a data leak prevention policy for your files in Microsoft Defender for Cloud Apps.
+You can set the **Inspection method** to use the **Microsoft Data Classification Service** with no additional configuration required. This option is useful when creating a data leak prevention policy for your files in Defender.
 
 1. In the [file policy](https://learn.microsoft.com/en-us/defender-cloud-apps/data-protection-policies) page, under **Inspection method**, select **Data Classification Service**. You can also set the **Inspection method** in the [session policy](https://learn.microsoft.com/en-us/defender-cloud-apps/session-policy-aad) page with **Control file download \(with inspection\)** selected.
 
@@ -47,7 +47,7 @@ Setting these policies enables you to easily extend the strength of the Microsof
 
 ## Examine evidence \(preview\)
 
-Defender for Cloud Apps already includes the ability to explore policy file matches that contain sensitive information types \(SITs\). Now Defender for Cloud Apps also allows you to differentiate between multiple SITs in the same file match. This feature, known as short evidence, lets Defender for Cloud Apps better manage and protect your organization's sensitive data.
+Defender already includes the ability to explore policy file matches that contain sensitive information types \(SITs\). Now Defender also allows you to differentiate between multiple SITs in the same file match. This feature, known as short evidence, lets Defender better manage and protect your organization's sensitive data.
 
 The short evidence feature is relevant for file policies that contain content inspection using the Data Classification Service \(DCS\) engine.
 

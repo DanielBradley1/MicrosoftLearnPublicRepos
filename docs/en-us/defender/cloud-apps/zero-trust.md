@@ -1,7 +1,7 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-cloud-apps/zero-trust -->
 <!-- Sitemap-Last-Modified: 2024-10-23 -->
 
-# Zero Trust and Microsoft Defender for Cloud Apps
+# Zero Trust and SaaS security in Microsoft Defender
 
 [Zero Trust](https://learn.microsoft.com/en-us/security/zero-trust/zero-trust-overview) is a security strategy for designing and implementing the following sets of security principles:
 
@@ -9,19 +9,19 @@
 | --- | --- | --- |
 | Always authenticate and authorize based on all available data points. | Limit user access with Just-In-Time and Just-Enough-Access \(JIT/JEA\), risk-based adaptive policies, and data protection. | Minimize blast radius and segment access. Verify end-to-end encryption and use analytics to get visibility, drive threat detection, and improve defenses. |
 
-Microsoft Defender for Cloud apps is a primary component of a Zero Trust strategy and your deployment with Microsoft Defender. Microsoft Defender for Cloud Apps gathers signals from your organization's use of cloud apps and protects data flowing between your environment and these apps, including both sanctioned and unsanctioned cloud apps. For example, Microsoft Defender for Cloud Apps notices anomalous behavior like impossible-travel, credential access, and unusual download, file share, or mail forwarding activity and reports these to the security team for mitigation.
+SaaS security capabilities in Microsoft Defender support a Zero Trust strategy. Defender gathers signals from your organization's use of cloud apps and protects data flowing between your environment and these apps, including both sanctioned and unsanctioned cloud apps. For example, Defender notices anomalous behavior like impossible-travel, credential access, and unusual download, file share, or mail forwarding activity and reports these to the security team for mitigation.
 
 ## Monitoring for Zero Trust
 
-When monitoring for Zero Trust, use Defender for Cloud Apps to [discover and secure](https://learn.microsoft.com/en-us/defender-cloud-apps/best-practices#discover-and-assess-cloud-apps) the SaaS apps being used in your organization and deploy policies that define how you want your users to behave in the cloud.
+When monitoring for Zero Trust, use Defender to [discover and secure](https://learn.microsoft.com/en-us/defender-cloud-apps/best-practices#discover-and-assess-cloud-apps) the SaaS apps being used in your organization and deploy policies that define how you want your users to behave in the cloud.
 
-Respond to threats with Defender for Cloud Apps's user and entity behavioral analytics \(UEBA\) and anomaly detection, malware protection, OAuth app protection, incident investigation, and remediation. Monitor for [security anomaly alerts](https://learn.microsoft.com/en-us/defender-cloud-apps/investigate-anomaly-alerts), such as for impossible travel, suspicious inbox rules, and ransomware. Focus on identifying app usage patterns, assessing risk levels and business readiness of apps, preventing data leaks to noncompliant apps, and limiting access to regulated data.
+Respond to threats with Defender's user and entity behavioral analytics \(UEBA\) and anomaly detection, malware protection, OAuth app protection, incident investigation, and remediation. Monitor for [security anomaly alerts](https://learn.microsoft.com/en-us/defender-cloud-apps/investigate-anomaly-alerts), such as for impossible travel, suspicious inbox rules, and ransomware. Focus on identifying app usage patterns, assessing risk levels and business readiness of apps, preventing data leaks to noncompliant apps, and limiting access to regulated data.
 
 Use Defender for Cloud Apps to inform Microsoft Entra ID about what happened to the user after they authenticated and received a token. If the user pattern starts to look suspicious, such as if a user starts to download gigabytes of data from OneDrive or starts to send spam emails in Exchange Online, notify Microsoft Entra ID that the user seems to be compromised or high risk. On the next access request from this user, Microsoft Entra ID can correctly take action to verify the user or block them.
 
 ### IaaS and PaaS security
 
-Beyond SaaS applications, Defender for Cloud Apps helps you strengthen your security posture for IaaS and PaaS services by getting visibility into the security configuration and compliance status across your public cloud platforms. This enables a risk-based investigation of the entire platform configuration status. [Integrate Microsoft Purview with Defender for Cloud Apps](https://learn.microsoft.com/en-us/defender-cloud-apps/azip-integration#how-to-integrate-microsoft-purview-with-defender-for-cloud-apps) to label your apps and protect data across your apps, preventing inadvertent exposure to sensitive information.
+Beyond SaaS applications, Defender helps you strengthen your security posture for IaaS and PaaS services by getting visibility into the security configuration and compliance status across your public cloud platforms. This enables a risk-based investigation of the entire platform configuration status. [Integrate Microsoft Purview with SaaS security in Microsoft Defender](https://learn.microsoft.com/en-us/defender-cloud-apps/azip-integration#how-to-integrate-microsoft-purview-with-defender-for-cloud-apps) to label your apps and protect data across your apps, preventing inadvertent exposure to sensitive information.
 
 ## Next steps
 
@@ -31,7 +31,7 @@ For application-centric concepts and deployment objectives, see [Secure applicat
 
 See these articles for additional Zero Trust policies and best practices for applications:
 
-- [Recommended Microsoft Defender for Cloud Apps policies for SaaS apps](https://learn.microsoft.com/en-us/microsoft-365/security/office-365-security/mcas-saas-access-policies)
+- [Recommended SaaS security policies for SaaS apps in Microsoft Defender](https://learn.microsoft.com/en-us/microsoft-365/security/office-365-security/mcas-saas-access-policies)
 - [Application integrations for Zero Trust](https://learn.microsoft.com/en-us/security/zero-trust/integrate/applications)
 - [Create Defender for Cloud App policies for Zero Trust](https://learn.microsoft.com/en-us/security/zero-trust/create-policies)
 - [Deploy information protection for SaaS apps](https://learn.microsoft.com/en-us/security/zero-trust/deploy-information-protection-saas)

@@ -3,7 +3,7 @@
 
 # Integrate with Microsoft Power Automate for custom alert automation
 
-Defender for Cloud Apps integrates with [Microsoft Power Automate](https://learn.microsoft.com/en-us/power-automate/getting-started) to provide custom alert automation and orchestration playbooks. By using the [Power Automate connectors](https://learn.microsoft.com/en-us/connectors/) available in Power Automate, you can automate the triggering of playbooks when Defender for Cloud Apps generates alerts. For example, automatically create an issue in ticketing systems using [ServiceNow connector](https://learn.microsoft.com/en-us/connectors/service-now/) or send an approval email to execute a custom governance action when an alert is triggered in Defender for Cloud Apps. Before you begin, make sure you meet the [prerequisites](#prerequisites).
+The SaaS security capabilities in Microsoft Defender integrate with [Microsoft Power Automate](https://learn.microsoft.com/en-us/power-automate/getting-started) to provide custom alert automation and orchestration playbooks. By using the [Power Automate connectors](https://learn.microsoft.com/en-us/connectors/) available in Power Automate, you can automate the triggering of playbooks when Defender generates alerts. For example, automatically create an issue in ticketing systems using [ServiceNow connector](https://learn.microsoft.com/en-us/connectors/service-now/) or send an approval email to execute a custom governance action when an alert is triggered in Defender. Before you begin, make sure you meet the [prerequisites](#prerequisites).
 
 ## Prerequisites
 
@@ -14,13 +14,13 @@ Before you create playbooks, make sure you meet the following prerequisites:
 
 ## How it works
 
-On its own, Defender for Cloud Apps provides predefined governance options such as suspend a user or make a file private when defining policies. By creating a playbook in Power Automate using a Defender for Cloud Apps connector, you can create workflows to enable customized governance options for your policies. After the playbook is created in Power Automate, it will be automatically synchronized to Defender for Cloud Apps. Then associate the playbook with a policy in Defender for Cloud Apps to send alerts to Power Automate. Microsoft Power Automate offers several connectors and conditions to create a customized workflow for your organization.
+On its own, Defender provides predefined governance options such as suspend a user or make a file private when defining policies. By creating a playbook in Power Automate using a Defender connector, you can create workflows to enable customized governance options for your policies. After the playbook is created in Power Automate, it will be automatically synchronized to Defender. Then associate the playbook with a policy in Defender to send alerts to Power Automate. Microsoft Power Automate offers several connectors and conditions to create a customized workflow for your organization.
 
-The [Defender for Cloud Apps connector](https://learn.microsoft.com/en-us/connectors/cloudappsecurity/) in Power Automate supports automated triggers and actions. Power Automate is triggered automatically when Defender for Cloud Apps generates an alert. Actions include changing the alert status in Defender for Cloud Apps.
+The [Microsoft Defender for Cloud Apps connector](https://learn.microsoft.com/en-us/connectors/cloudappsecurity/) in Power Automate supports automated triggers and actions. Power Automate is triggered automatically when Defender generates an alert. Actions include changing the alert status in Defender.
 
-## Create Power Automate playbooks for Defender for Cloud Apps
+## Create Power Automate playbooks
 
-Perform the following steps to create a Power Automate playbook for Defender for Cloud Apps:
+Perform the following steps to create a Power Automate playbook for Defender:
 
 1. [Create an API token](https://learn.microsoft.com/en-us/defender-cloud-apps/api-tokens-legacy) in Defender for Cloud Apps.
 2. Navigate to the [Power Automate portal](https://flow.microsoft.com/), select **My flows**, select **New flow**, and in the drop-down, under **Build your own from blank**, select **Automated cloud flow**.

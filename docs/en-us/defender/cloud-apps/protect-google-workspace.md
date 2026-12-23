@@ -1,15 +1,15 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-cloud-apps/protect-google-workspace -->
 <!-- Sitemap-Last-Modified: 2026-07-03 -->
 
-# How Defender for Cloud Apps helps protect your Google Workspace environment
+# Protect your Google Workspace environment with SaaS security in Microsoft Defender
 
 Google Workspace lets your users share documents across your organization and with partners. However, it can also expose sensitive data to external users or make it public through shared links. These risks can come from malicious actors or from employees who are unaware of the danger. Google Workspace also has a large third-party app ecosystem. These apps can put your organization at risk from malicious apps or apps with too many permissions.
 
-When you connect Google Workspace to Defender for Cloud Apps, you get better visibility into user activity. You also get threat detection through machine learning, data protection alerts \(such as external sharing\), automated remediation controls, and detection of threats from third-party apps.
+When you connect Google Workspace to Microsoft Defender, you get better visibility into user activity. You also get threat detection through machine learning, data protection alerts \(such as external sharing\), automated remediation controls, and detection of threats from third-party apps.
 
 ## Main threats to your Google Workspace environment
 
-Connecting Google Workspace to Defender for Cloud Apps helps you address the following threats:
+Connecting Google Workspace to Defender helps you address the following threats:
 
 - Compromised accounts and insider threats
 - Data leakage
@@ -19,9 +19,9 @@ Connecting Google Workspace to Defender for Cloud Apps helps you address the fol
 - Ransomware
 - Unmanaged bring your own device \(BYOD\)
 
-## How Defender for Cloud Apps helps to protect your environment
+## How Defender helps protect your environment
 
-Use Defender for Cloud Apps with Google Workspace to:
+Use Defender with Google Workspace to:
 
 - [Detect cloud threats, compromised accounts, and malicious insiders](https://learn.microsoft.com/en-us/defender-cloud-apps/best-practices#detect-cloud-threats-compromised-accounts-malicious-insiders-and-ransomware)
 - [Discover, classify, label, and protect sensitive data in the cloud](https://learn.microsoft.com/en-us/defender-cloud-apps/best-practices#discover-classify-label-and-protect-regulated-and-sensitive-data-stored-in-the-cloud)
@@ -78,7 +78,7 @@ For more information about remediating threats from apps, see [Governing connect
 
 Review our best practices for [securing and collaborating with external users](https://learn.microsoft.com/en-us/defender-cloud-apps/best-practices#secure-collaboration-with-external-users-by-enforcing-real-time-session-controls) and [blocking and protecting the download of sensitive data to unmanaged or risky devices](https://learn.microsoft.com/en-us/defender-cloud-apps/best-practices#block-and-protect-download-of-sensitive-data-to-unmanaged-or-risky-devices).
 
-## Connect Google Workspace to Microsoft Defender for Cloud Apps
+## Connect Google Workspace to Defender
 
 The following instructions describe how to connect Microsoft Defender for Cloud Apps to your existing Google Workspace account using the connector APIs. This connection gives you visibility into and control over Google Workspace use.
 
@@ -86,7 +86,7 @@ The following Google Workspace connector setup steps must be completed by a Goog
 
 Note
 
-Defender for Cloud Apps doesn’t display file download activities for Google Workspace.
+Defender doesn’t display file download activities for Google Workspace.
 
 ### Configure Google Workspace
 
@@ -122,9 +122,9 @@ As a Google Workspace Super Admin, perform these steps to prepare your environme
 
 In the Google admin console, enable the service status for Google Drive for the Super Admin user that will be used for the connector. We recommend that you enable the service status for all users.
 
-### Configure Defender for Cloud Apps
+### Configure the connector in Defender
 
-Perform the following steps in Defender for Cloud Apps to complete the Google Workspace connection:
+Perform the following steps in Defender to complete the Google Workspace connection:
 
 1. In the Microsoft Defender Portal, select **Settings**. Then choose **Cloud Apps**. Under **Connected apps**, select **App Connectors**.
 2. Select +**Connect an app** and then select **Google Workspace** from the list of apps.
@@ -160,7 +160,7 @@ Perform the following steps in Defender for Cloud Apps to complete the Google Wo
 
 After connecting Google Workspace, you'll receive events for seven days prior to connection.
 
-After connecting Google Workspace, Defender for Cloud Apps performs a full scan. Depending on how many files and users you have, completing the full scan can take a while. To enable near real-time scanning, files on which activity is detected are moved to the beginning of the scan queue. For example, a file that is edited, updated, or shared is scanned right away. Near real-time scanning doesn't apply to files that aren't inherently modified. For example, files that are viewed, previewed, printed, or exported are scanned during the regular scan.
+After connecting Google Workspace, Defender performs a full scan. Depending on how many files and users you have, completing the full scan can take a while. To enable near real-time scanning, files on which activity is detected are moved to the beginning of the scan queue. For example, a file that is edited, updated, or shared is scanned right away. Near real-time scanning doesn't apply to files that aren't inherently modified. For example, files that are viewed, previewed, printed, or exported are scanned during the regular scan.
 
 SaaS Security Posture Management \(SSPM\) data \(Preview\) is shown in the Microsoft Defender Portal on the **Secure Score** page. For more information, see [Security posture management for SaaS apps](https://learn.microsoft.com/en-us/defender-cloud-apps/security-saas).
 

@@ -3,7 +3,7 @@
 
 # Cloud discovery data anonymization
 
-Cloud discovery data anonymization enables you to protect user privacy. Once the data log is uploaded to Microsoft Defender for Cloud Apps, the log is sanitized and all username information is replaced with encrypted usernames. By replacing usernames with encrypted values, all cloud activities are kept anonymous. When necessary, for a specific security investigation \(for example, a security breach or suspicious user activity\), admins can resolve the real username. If an admin has a reason to suspect a specific user, they can also look up the encrypted username of a known username, and then start investigating using the encrypted username. Each username conversion is audited in the portal's **Governance log**.
+Cloud discovery data anonymization, a SaaS security capability in Microsoft Defender, enables you to protect user privacy. Once the data log is uploaded to Microsoft Defender, the log is sanitized and all username information is replaced with encrypted usernames. By replacing usernames with encrypted values, all cloud activities are kept anonymous. When necessary, for a specific security investigation \(for example, a security breach or suspicious user activity\), admins can resolve the real username. If an admin has a reason to suspect a specific user, they can also look up the encrypted username of a known username, and then start investigating using the encrypted username. Each username conversion is audited in the portal's **Governance log**.
 
 Key points:
 
@@ -11,7 +11,7 @@ Key points:
 - Private data is encrypted using AES-128 with a dedicated key per tenant.
 - Resolving usernames is done ad-hoc, per-username by deciphering a given encrypted username.
 - Anonymization capabilities aren't supported when using the "Defender for Cloud Apps Proxy" stream.
-- As Microsoft Defender moves toward a fully unified identity platform, some Defender for Cloud Apps data pipelines remain separate. Cloud discovery data anonymization uses a separate data pipeline that isn't yet integrated with the [Identity inventory](https://learn.microsoft.com/en-us/defender-for-identity/identity-inventory). Correlations defined in the Identity inventory don't affect anonymization. For a full list of affected features, see [Enable Identity inventory integration](https://learn.microsoft.com/en-us/defender-cloud-apps/general-setup#enable-identity-inventory-integration).
+- As Microsoft Defender moves toward a fully unified identity platform, some SaaS security data pipelines remain separate. Cloud discovery data anonymization uses a separate data pipeline that isn't yet integrated with the [Identity inventory](https://learn.microsoft.com/en-us/defender-for-identity/identity-inventory). Correlations defined in the Identity inventory don't affect anonymization. For a full list of affected features, see [Enable Identity inventory integration](https://learn.microsoft.com/en-us/defender-cloud-apps/general-setup#enable-identity-inventory-integration).
 
 ## Prerequisites
 
@@ -31,7 +31,7 @@ Microsoft recommends that you use roles with the fewest permissions. Using roles
      ![Screenshot of the option to anonymize private information when creating a snapshot report.](https://learn.microsoft.com/en-us/defender-cloud-apps/media/anonymize-log.png)
    - You can anonymize data from a new data source by selecting **Anonymize private information** when you [set up an automated log upload](https://learn.microsoft.com/en-us/defender-cloud-apps/discovery-docker).  
      ![Screenshot of the option to anonymize private information for an automated data source upload.](https://learn.microsoft.com/en-us/defender-cloud-apps/media/anonymize-autolog.png)
-   - You can set the default in Defender for Cloud Apps to anonymize all data from both snapshot reports from uploaded log files and continuous reports from log collectors as follows:
+   - You can set the default in Defender to anonymize all data from both snapshot reports from uploaded log files and continuous reports from log collectors as follows:
 
      1. In the Microsoft Defender Portal, select **Settings**. Then choose **Cloud Apps**.
      2. Under **Cloud Discovery**, select **Anonymization**. To anonymize usernames by default, select **Anonymize private information by default in new reports and data sources**. You can also select **Anonymize device information by default in 'Defender-managed endpoints' report**.

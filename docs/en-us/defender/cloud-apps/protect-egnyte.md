@@ -1,23 +1,23 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-cloud-apps/protect-egnyte -->
 <!-- Sitemap-Last-Modified: 2026-08-08 -->
 
-# How Defender for Cloud Apps helps protect your Egnyte environment
+# Protect your Egnyte environment with SaaS security in Microsoft Defender
 
 Egnyte is a cloud platform for file sharing and data governance. Cloud tools like Egnyte help teams work together, but they can also expose critical assets to threats. You need to monitor Egnyte so that bad actors or careless insiders can't leak sensitive data.
 
-Connecting Egnyte to Defender for Cloud Apps gives you improved insights into your users' activities and provides threat detection for anomalous behavior.
+Connecting Egnyte to Microsoft Defender gives you improved insights into your users' activities and provides threat detection for anomalous behavior.
 
 ## Main threats
 
-Using Egnyte without Defender for Cloud Apps exposes your organization to the following threats:
+Using Egnyte without Defender exposes your organization to the following threats:
 
 - Compromised accounts and insider threats
 - Insufficient security awareness
 - Unmanaged bring your own device \(BYOD\)
 
-## How Defender for Cloud Apps helps to protect your environment
+## How Defender helps protect your environment
 
-Defender for Cloud Apps helps protect your Egnyte environment in the following ways:
+Defender helps protect your Egnyte environment in the following ways:
 
 - [Detect cloud threats, compromised accounts, and malicious insiders](https://learn.microsoft.com/en-us/defender-cloud-apps/best-practices#detect-cloud-threats-compromised-accounts-malicious-insiders-and-ransomware)
 - [Use the audit trail of activities for forensic investigations](https://learn.microsoft.com/en-us/defender-cloud-apps/best-practices#use-the-audit-trail-of-activities-for-forensic-investigations)
@@ -47,7 +47,7 @@ For more information about remediating threats from apps, see [Governing connect
 
 Review our best practices for [securing and collaborating with external users](https://learn.microsoft.com/en-us/defender-cloud-apps/best-practices#secure-collaboration-with-external-users-by-enforcing-real-time-session-controls) and [blocking and protecting the download of sensitive data to unmanaged or risky devices](https://learn.microsoft.com/en-us/defender-cloud-apps/best-practices#block-and-protect-download-of-sensitive-data-to-unmanaged-or-risky-devices).
 
-## Connect Egnyte to Microsoft Defender for Cloud Apps
+## Connect Egnyte to Defender
 
 Use the App Connector APIs to connect Microsoft Defender for Cloud Apps to your existing Egnyte environment. The resulting connection gives you visibility into and control over your organization's use of Egnyte.
 

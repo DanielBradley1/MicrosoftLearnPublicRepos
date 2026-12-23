@@ -1,11 +1,11 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-cloud-apps/get-started -->
 <!-- Sitemap-Last-Modified: 2025-07-24 -->
 
-# Get started with Microsoft Defender for Cloud Apps
+# Get started with SaaS security in Microsoft Defender
 
-This quickstart describes how to start working with Microsoft Defender for Cloud Apps on the Microsoft Defender Portal.
+Use the SaaS security capabilities in Microsoft Defender to gain visibility into cloud app use and protect your organization's data. Set up and manage these capabilities in the Defender portal.
 
-Defender for Cloud Apps can help you use the benefits of cloud applications while maintaining control of your corporate resources. Defender for Cloud Apps improves your visibility into cloud activity and helps increase protection over your corporate data.
+Defender can help you use the benefits of cloud applications while maintaining control of your corporate resources. Defender improves your visibility into cloud activity and helps increase protection over your corporate data.
 
 Tip
 
@@ -27,7 +27,7 @@ Microsoft Defender for Cloud Apps depends on the following Microsoft Entra ID ap
 - Microsoft Defender for Cloud Apps - MIP Server \(ID: 0858ddce-8fca-4479-929b-4504feeed95e\)
 - Microsoft Defender for Cloud Apps - Data Loss Prevention - SPO \(ID: 71559765-2fa9-4207-b59f-a8bd85269d4a\)
 
-## Access Defender for Cloud Apps
+## Access SaaS security in the Defender portal
 
 1. Obtain a Defender for Cloud Apps license for each user you want protected by Defender for Cloud Apps. For more information, see the [Microsoft 365 licensing datasheet](https://aka.ms/M365EnterprisePlans).
 
@@ -111,7 +111,7 @@ You can use policies to help you monitor trends, see security threats, and gener
 
 **How to page**: [Set up cloud discovery](https://learn.microsoft.com/en-us/defender-cloud-apps/set-up-cloud-discovery)
 
-**Required task**: Enable Defender for Cloud Apps to view your cloud app use
+**Required task**: Enable Defender to view your cloud app use
 
 1. [Integrate with Microsoft Defender for Endpoint](https://learn.microsoft.com/en-us/defender-cloud-apps/mde-integration) to automatically enable Defender for Cloud Apps to monitor your Windows 10 and Windows 11 devices inside and outside your corporation.
 2. If you use [Zscaler, integrate](https://learn.microsoft.com/en-us/defender-cloud-apps/zscaler-integration) it with Defender for Cloud Apps.
@@ -123,7 +123,7 @@ You can use policies to help you monitor trends, see security threats, and gener
    4. On the **Log collectors** tab, configure the log collector.
 
 **Migration recommendation**  
-We recommend using Defender for Cloud Apps discovery in parallel with your current CASB solution. Start by configuring automatic firewall log upload to Defender for Cloud Apps [log collectors](https://learn.microsoft.com/en-us/defender-cloud-apps/discovery-docker). If you use Defender for Endpoint, in the Defender portal, make sure you [turn on the option](https://learn.microsoft.com/en-us/defender-cloud-apps/mde-integration#how-to-integrate-microsoft-defender-for-endpoint-with-defender-for-cloud-apps) to forward signals to Defender for Cloud Apps. Configuring cloud discovery won't conflict with the log collection of your current CASB solution.
+We recommend using Defender discovery in parallel with your current CASB solution. Start by configuring automatic firewall log upload to Defender [log collectors](https://learn.microsoft.com/en-us/defender-cloud-apps/discovery-docker). If you use Defender for Endpoint, in the Defender portal, make sure you [turn on the option](https://learn.microsoft.com/en-us/defender-cloud-apps/mde-integration#how-to-integrate-microsoft-defender-for-endpoint-with-defender-for-cloud-apps) to forward signals to Defender. Configuring cloud discovery won't conflict with the log collection of your current CASB solution.
 
 ### To create a snapshot cloud discovery report
 

@@ -13,7 +13,7 @@ An employee logged in to SharePoint Online from the corporate office. During the
 
 ## The solution
 
-Protect your organization by requiring Microsoft Entra Conditional Access policies to be reassessed during sensitive session actions the Defender for Cloud Apps conditional access app control.
+Protect your organization by requiring Microsoft Entra Conditional Access policies to be reassessed during sensitive session actions with Conditional Access app control, a SaaS security capability in Microsoft Defender.
 
 ## Prerequisites
 
@@ -23,7 +23,7 @@ Protect your organization by requiring Microsoft Entra Conditional Access polici
 
 ## Create a policy to enforce step-up authentication
 
-Defender for Cloud Apps session policies allow you to restrict a session based on device state. To accomplish control of a session using its device as a condition, create both a Conditional Access policy **and** a session policy.
+Defender session policies allow you to restrict a session based on device state. To accomplish control of a session using its device as a condition, create both a Conditional Access policy **and** a session policy.
 
 **To create your policy**:
 

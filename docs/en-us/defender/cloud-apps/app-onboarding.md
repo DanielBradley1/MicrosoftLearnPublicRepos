@@ -22,7 +22,7 @@ Fully performing and testing the procedures in this article requires that you ha
 
 ## Supported Apps
 
-All SaaS apps listed in the Microsoft Entra ID catalog will be available for filtering within the Microsoft Defender for Cloud Apps session and access policies. Each app chosen in the filter will automatically be onboarded into the system and will be controlled.
+All SaaS apps listed in the Microsoft Entra ID catalog will be available for filtering within the Microsoft Defender session and access policies. Each app chosen in the filter will automatically be onboarded into the system and will be controlled.
 
 ![Screenshot of the filter showing automatically onboarded apps.](https://learn.microsoft.com/en-us/defender-cloud-apps/media/caac-app-onboarding/filter.png)
 

@@ -1,12 +1,12 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-cloud-apps/menlo-integration -->
 <!-- Sitemap-Last-Modified: 2024-10-23 -->
 
-# Integrate Defender for Cloud Apps with Menlo Security
+# Integrate SaaS security with Menlo Security in Microsoft Defender
 
-If you work with both Defender for Cloud Apps and Menlo Security, you can integrate the two products to enhance your security cloud discovery experience. Menlo Security, as a standalone Secure Web Gateway, monitors your organization's traffic enabling you to set policies for blocking transactions. Together, Defender for Cloud Apps and Menlo Security provide the following capabilities:
+If you work with both Microsoft Defender and Menlo Security, you can integrate the two products to enhance your security cloud discovery experience. Menlo Security, as a standalone Secure Web Gateway, monitors your organization's traffic enabling you to set policies for blocking transactions. Together, Defender and Menlo Security provide the following capabilities:
 
-- Seamless deployment of cloud discovery - Use Menlo Security to proxy your traffic and send it to Defender for Cloud Apps. This eliminates the need for installation of log collectors on your network endpoints to enable cloud discovery.
-- Menlo Security's block capabilities are automatically applied on apps you set as unsanctioned in Defender for Cloud Apps.
+- Seamless deployment of cloud discovery - Use Menlo Security to proxy your traffic and send it to Defender. This eliminates the need for installation of log collectors on your network endpoints to enable cloud discovery.
+- Menlo Security's block capabilities are automatically applied on apps you set as unsanctioned in Defender.
 
 ## Prerequisites
 

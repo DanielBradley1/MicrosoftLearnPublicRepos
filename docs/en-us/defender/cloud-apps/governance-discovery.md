@@ -1,9 +1,9 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-cloud-apps/governance-discovery -->
 <!-- Sitemap-Last-Modified: 2026-08-11 -->
 
-# Govern discovered apps in Microsoft Defender for Cloud Apps
+# Govern discovered apps for SaaS security in Microsoft Defender
 
-Microsoft Defender for Cloud Apps lets you govern discovered apps by approving safe apps \(**Sanctioned**\) or prohibiting unwanted apps \(**Unsanctioned**\). Sanctioned apps are marked as approved for use, while unsanctioned apps can be monitored or blocked. This article covers how to sanction or unsanction apps, block apps by using built-in streams or block scripts, and resolve governance conflicts.
+Microsoft Defender lets you govern discovered apps by approving safe apps \(**Sanctioned**\) or prohibiting unwanted apps \(**Unsanctioned**\). Sanctioned apps are marked as approved for use, while unsanctioned apps can be monitored or blocked. This article covers how to sanction or unsanction apps, block apps by using built-in streams or block scripts, and resolve governance conflicts.
 
 ## Prerequisites
 
@@ -31,7 +31,7 @@ If your tenant uses Zscaler NSS, iboss, Corrata, Menlo, or Open Systems, unsanct
 
 ## Block apps by exporting a block script
 
-Defender for Cloud Apps enables you to block access to unsanctioned apps by using your existing on-premises security appliances. You can generate a dedicated block script and import it to your appliance. Using a block script doesn't require redirection of all of the organization's web traffic to a proxy.
+Defender enables you to block access to unsanctioned apps by using your existing on-premises security appliances. You can generate a dedicated block script and import it to your appliance. Using a block script doesn't require redirection of all of the organization's web traffic to a proxy.
 
 Before you begin, make sure you have a supported on-premises security appliance configured and available to import the block script.
 
@@ -60,7 +60,7 @@ In the **Discovered apps** page, filter all *Unsanctioned* apps and then use the
 
 ## Nonblockable applications
 
-Some services are critical to business operations. To prevent downtime, you can't block these services in Defender for Cloud Apps, whether through the UI or policies:
+Some services are critical to business operations. To prevent downtime, you can't block these services in Defender, whether through the UI or policies:
 
 - Microsoft Defender for Cloud Apps
 - Microsoft Defender Security Center

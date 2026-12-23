@@ -5,7 +5,7 @@
 
 The apps you sanction employees to use, often store some of your most sensitive corporate data and secrets. In the modern workplace, users access these apps in many risky situations. These users could be partners in your organization over who you have little visibility, or employees using unmanaged devices or coming from public IP addresses. Due to the wide range of risks in this landscape, a zero-trust strategy must be employed. Often, it's not enough to know about breaches and data loss in these apps after the fact; therefore, many information protection and cyberthreat scenarios must be addressed or prevented in real time.
 
-In this tutorial, you'll learn how to use access and session controls to monitor and control access to apps and their data. Adaptively managing access to your data and mitigating against threats allows Defender for Cloud Apps to protect your most sensitive assets. Specifically, we'll cover the following scenarios:
+In this tutorial, you'll learn how to use access and session controls to monitor and control access to apps and their data. Adaptively managing access to your data and mitigating against threats allows Microsoft Defender to protect your most sensitive assets. Specifically, we'll cover the following scenarios:
 
 - [Monitor user activities for anomalies](#phase-1-monitor-user-activities-for-anomalies)
 - [Protect your data when it's exfiltrated](#phase-2-protect-your-data-when-its-exfiltrated)
@@ -19,7 +19,7 @@ Use this process to roll out real-time controls in your organization.
 
 Microsoft Entra ID apps are automatically deployed for Conditional Access app control, and are monitored in real time for immediate insights into their activities and related information. Use this information to identify anomalous behavior.
 
-Use the Defender for Cloud Apps' [Activity Log](https://learn.microsoft.com/en-us/defender-cloud-apps/activity-filters) to monitor and characterize app use in your environment, and understand their risks. Narrow the scope of activities listed by using [search, filters, and queries](https://learn.microsoft.com/en-us/defender-cloud-apps/activity-filters-queries) to quickly identify risky activities.
+Use the Defender [Activity Log](https://learn.microsoft.com/en-us/defender-cloud-apps/activity-filters) to monitor and characterize app use in your environment, and understand their risks. Narrow the scope of activities listed by using [search, filters, and queries](https://learn.microsoft.com/en-us/defender-cloud-apps/activity-filters-queries) to quickly identify risky activities.
 
 ### Phase 2: Protect your data when it's exfiltrated
 

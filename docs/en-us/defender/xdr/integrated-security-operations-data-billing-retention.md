@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-xdr/integrated-security-operations-data-billing-retention -->
-<!-- Sitemap-Last-Modified: 2026-09-23 -->
+<!-- Sitemap-Last-Modified: 2026-11-24 -->
 
 # Data ingestion, retention, and billing for ISOC in Microsoft Defender
 
@@ -130,6 +130,10 @@ Additional ingestion and retention charges will apply depending on the data you 
 ## Threat intelligence ingestion
 
 Threat intelligence ingestion is free for ISOC customers through all ingestion methods, including TAXII, upload APIs, STIX APIs, and threat intelligence vendor connectors.
+
+## Defender for Servers Plan 2 data ingestion benefit
+
+If you have Microsoft Defender for Servers Plan 2, the 500 MB per server per day [data ingestion benefit](https://learn.microsoft.com/en-us/azure/defender-for-cloud/data-ingestion-benefit) continues to apply after you move to ISOC. The benefit applies to eligible security tables ingested into the ISOC analytics tier.
 
 ## Choose a retention option
 

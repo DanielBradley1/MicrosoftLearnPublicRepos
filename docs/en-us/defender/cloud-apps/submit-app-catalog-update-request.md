@@ -3,7 +3,7 @@
 
 # Submit an App Catalog update request
 
-To keep the Microsoft Defender for Cloud Apps \(MDA\) catalog accurate, use the submission method that fits your role and the type of update you need. App owners can submit updates through a self-attestation questionnaire, while other users can request risk score changes or suggest catalog corrections. This article explains each submission path and what to expect during processing.
+To keep the cloud app catalog for SaaS security in Microsoft Defender accurate, use the submission method that fits your role and the type of update you need. App owners can submit updates through a self-attestation questionnaire, while other users can request risk score changes or suggest catalog corrections. This article explains each submission path and what to expect during processing.
 
 ## Submit updates as an app owner or verified vendor
 
@@ -22,7 +22,7 @@ If you're a verified app vendor or developer, complete the [Self-Attestation Que
 Even if you're not the app owner, you can help improve the app catalog's accuracy:
 
 - You can [request a risk score update](https://learn.microsoft.com/en-us/defender-cloud-apps/risk-score#customize-the-risk-score) for apps in use by your organization.
-- You can [suggest a change to the cloud app catalog](https://learn.microsoft.com/en-us/defender-cloud-apps/risk-score#suggest-a-change-to-the-cloud-app-catalog) if you find a new app in your environment that hasn't been scored by Defender for Cloud Apps, or if you want to request a review for a new risk factor, a score update, or outdated app data.
+- You can [suggest a change to the cloud app catalog](https://learn.microsoft.com/en-us/defender-cloud-apps/risk-score#suggest-a-change-to-the-cloud-app-catalog) if you find a new app in your environment that hasn't been scored by Microsoft Defender, or if you want to request a review for a new risk factor, a score update, or outdated app data.
 
 ## Validation and processing timeline
 

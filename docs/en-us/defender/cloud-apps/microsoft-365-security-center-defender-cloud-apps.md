@@ -1,29 +1,29 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-cloud-apps/microsoft-365-security-center-defender-cloud-apps -->
 <!-- Sitemap-Last-Modified: 2026-02-02 -->
 
-# Microsoft Defender for Cloud Apps in the Microsoft Defender portal
+# SaaS security in the Microsoft Defender portal
 
-Microsoft Defender for Cloud Apps is available inside the Microsoft Defender portal. The Defender portal is the home for monitoring and managing security across your Microsoft identities, data, devices, apps, and infrastructure, allowing security admins to perform their security tasks in one location, across multiple Microsoft Defender services.
+Microsoft Defender brings SaaS security capabilities into the Defender portal, the primary place for security work. Security admins can monitor and manage identities, data, devices, apps, and infrastructure in one location.
 
-SOC analysts can triage, investigate, and hunt in all Microsoft Defender XDR workloads, including cloud apps.
+Security operations center \(SOC\) analysts can use Defender's extended detection and response \(XDR\) capabilities to triage, investigate, and hunt threats, including threats in cloud apps.
 
 Take a look in the Microsoft Defender portal at [https://security.microsoft.com](https://security.microsoft.com).
 
-Learn more about the benefits: [Overview of Microsoft Defender XDR](https://learn.microsoft.com/en-us/defender-xdr/microsoft-365-defender).
+Learn more about the benefits of [extended detection and response capabilities in Microsoft Defender](https://learn.microsoft.com/en-us/defender-xdr/microsoft-365-defender).
 
 ## Perform cloud app security tasks
 
-Find Defender for Cloud Apps functionality in the Microsoft Defender portal under **Cloud Apps**. For example:
+Find SaaS security capabilities in the Microsoft Defender portal under **Cloud Apps**. For example:
 
 [![Screenshot that shows the Defender for Cloud Apps Cloud discovery page.](https://learn.microsoft.com/en-us/defender-cloud-apps/media/microsoft-365-security-center-defender-cloud-apps/cloud-apps.png)](https://learn.microsoft.com/en-us/defender-cloud-apps/media/microsoft-365-security-center-defender-cloud-apps/cloud-apps.png#lightbox)
 
 ## Investigate cloud app alerts
 
-Defender for Cloud Apps alerts show in the Defender portal's incident and alerts queues, with relevant content inside alert pages for each type of an alert. For more information, see [Investigate incidents in Microsoft Defender XDR](https://learn.microsoft.com/en-us/defender-xdr/investigate-incidents).
+SaaS security alerts show in the Defender portal's incident and alerts queues, with relevant content inside alert pages for each type of an alert. For more information, see [Investigate incidents in Microsoft Defender](https://learn.microsoft.com/en-us/defender-xdr/investigate-incidents).
 
 ## Global search for your connected cloud apps
 
-Use the Microsoft Defender portal's global search bar at the top of the page to search for connected apps in Defender for Cloud Apps.
+Use the Microsoft Defender portal's global search bar at the top of the page to search for connected apps in Defender.
 
 [![Screenshot that shows searching for connected apps.](https://learn.microsoft.com/en-us/defender/media/global-search-apps.png)](https://learn.microsoft.com/en-us/defender/media/global-search-apps.png#lightbox)
 

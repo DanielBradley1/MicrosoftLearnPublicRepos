@@ -1,13 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-cloud-apps/iboss-integration -->
 <!-- Sitemap-Last-Modified: 2026-08-11 -->
 
-# Integrate Defender for Cloud Apps with iboss
+# Integrate SaaS security with iboss in Microsoft Defender
 
-If you work with both Defender for Cloud Apps and iboss, you can integrate the two products to enhance your security cloud discovery experience. iboss is a standalone secure cloud gateway that monitors your organization's traffic and enables you to set policies that block transactions. Together, Defender for Cloud Apps and iboss provide the following capabilities:
+If you work with both Microsoft Defender and iboss, you can integrate the two products to enhance your security cloud discovery experience. iboss is a standalone secure cloud gateway that monitors your organization's traffic and enables you to set policies that block transactions. Together, Defender and iboss provide the following capabilities:
 
-- Seamless deployment of cloud discovery - Use iboss to proxy your traffic and send it to Defender for Cloud Apps. Proxying traffic through iboss eliminates the need for installation of log collectors on your network endpoints to enable cloud discovery.
-- iboss's block capabilities are automatically applied on apps you set as unsanctioned in Defender for Cloud Apps.
-- Enhance your iboss admin portal with the Defender for Cloud Apps risk assessment of the top 100 cloud apps in your organization, which can be viewed directly in the iboss admin portal.
+- Seamless deployment of cloud discovery - Use iboss to proxy your traffic and send it to Defender. Proxying traffic through iboss eliminates the need for installation of log collectors on your network endpoints to enable cloud discovery.
+- iboss's block capabilities are automatically applied on apps you set as unsanctioned in Defender.
+- Enhance your iboss admin portal with the Defender risk assessment of the top 100 cloud apps in your organization, which can be viewed directly in the iboss admin portal.
 
 ## Prerequisites
 
@@ -18,7 +18,7 @@ Before you begin, make sure you have the following licenses:
 
 ## Deploy the iboss integration
 
-To deploy the iboss integration with Defender for Cloud Apps, complete the following steps:
+To deploy the iboss integration with Defender, complete the following steps:
 
 1. In the [Microsoft Defender Portal](https://security.microsoft.com/), do the following integration steps:
 

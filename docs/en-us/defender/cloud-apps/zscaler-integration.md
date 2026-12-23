@@ -1,13 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-cloud-apps/zscaler-integration -->
 <!-- Sitemap-Last-Modified: 2026-08-08 -->
 
-# Integrate Defender for Cloud Apps with Zscaler
+# Integrate SaaS security with Zscaler in Microsoft Defender
 
-This article explains how to configure the integration between Microsoft Defender for Cloud Apps and Zscaler, including prerequisites and setup steps. If you work with both Microsoft Defender for Cloud Apps and [Zscaler](https://www.zscaler.com/), integrate the two to enhance your cloud discovery experience. Zscaler, as a standalone cloud proxy, monitors your organization's traffic and enables you set policies for blocking transactions. Together, Defender for Cloud Apps and Zscaler provide the following capabilities:
+This article explains how to configure the integration between Microsoft Defender and Zscaler, including prerequisites and setup steps. If you work with both Defender and [Zscaler](https://www.zscaler.com/), integrate the two to enhance your cloud discovery experience. Zscaler, as a standalone cloud proxy, monitors your organization's traffic and enables you set policies for blocking transactions. Together, Defender and Zscaler provide the following capabilities:
 
-- **Seamless cloud discovery**: Use Zscaler to proxy your traffic and send it to Defender for Cloud Apps. Integrating the two services means that you don't need to install log collectors on your network endpoints to enable cloud discovery.
-- **Automatic blocking**: After configuring the integration, Zscaler's block capabilities are automatically applied on any apps you set as *unsanctioned* in Defender for Cloud Apps.
-- **Enhanced Zscalar data**: Enhance your Zscaler portal with the Defender for Cloud Apps risk assessment for leading cloud apps, which can be viewed directly in the Zscaler portal.
+- **Seamless cloud discovery**: Use Zscaler to proxy your traffic and send it to Defender. Integrating the two services means that you don't need to install log collectors on your network endpoints to enable cloud discovery.
+- **Automatic blocking**: After configuring the integration, Zscaler's block capabilities are automatically applied on any apps you set as *unsanctioned* in Defender.
+- **Enhanced Zscalar data**: Enhance your Zscaler portal with the Defender risk assessment for leading cloud apps, which can be viewed directly in the Zscaler portal.
 
 ## Prerequisites
 
@@ -45,7 +45,7 @@ Perform the following steps to deploy and complete the Zscaler integration:
 
    3. To view a sample discovery log, select **View sample of expected log file** > **Download sample log**. Make sure that the downloaded sample log matches your log files.
 
-After completing the integration steps, any app that you set as *unsanctioned* in Defender for Cloud Apps is pinged by Zscaler every two hours, and then blocked according to the blocking settings configured in your Zscaler portal. For more information, see [Sanctioning/unsanctioning an app](https://learn.microsoft.com/en-us/defender-cloud-apps/governance-discovery#sanctioningunsanctioning-an-app).
+After completing the integration steps, any app that you set as *unsanctioned* in Defender is pinged by Zscaler every two hours, and then blocked according to the blocking settings configured in your Zscaler portal. For more information, see [Sanctioning/unsanctioning an app](https://learn.microsoft.com/en-us/defender-cloud-apps/governance-discovery#sanctioningunsanctioning-an-app).
 
 Continue by investigating cloud apps discovered on your network. For more information and investigation steps, see [Working with cloud discovery](https://learn.microsoft.com/en-us/defender-cloud-apps/working-with-cloud-discovery-data).
 

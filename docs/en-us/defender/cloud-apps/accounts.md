@@ -3,11 +3,11 @@
 
 # Investigate accounts from connected apps
 
-Microsoft Defender for Cloud Apps shows you account information from your connected applications. This article explains how to view and use the Cloud application accounts inventory to investigate accounts, filter by account type, and take actions on accounts from connected apps.
+Microsoft Defender provides SaaS security capabilities that show you account information from your connected applications. This article explains how to view and use the Cloud application accounts inventory to investigate accounts, filter by account type, and take actions on accounts from connected apps.
 
 After you connect an app using the [App connector](https://learn.microsoft.com/en-us/defender-cloud-apps/enable-instant-visibility-protection-and-governance-actions-for-your-apps), Defender for Cloud Apps reads account data including permissions, group memberships, aliases, and app usage.
 
-When Defender for Cloud Apps detects a new account in a connected app, for example through activities or file sharing, it adds the account to the accounts list. This lets you see activity from people outside the organization in your cloud apps.
+When Defender detects a new account in a connected app, for example through activities or file sharing, it adds the account to the accounts list. This lets you see activity from people outside the organization in your cloud apps.
 
 You can view the **Cloud application accounts** inventory from the tile at the top of the [Identity Inventory page](https://learn.microsoft.com/en-us/defender-for-identity/identity-inventory).
 
@@ -44,7 +44,7 @@ Predefined filters include:
   ![Icon indicating an admin account, shown as a red tie.](https://learn.microsoft.com/en-us/defender-cloud-apps/media/accounts-admin-icon.png)
 
 - **App**: Filter by any connected app used by accounts in your organization.
-- **Groups**: Filter by members of user groups in Defender for Cloud Apps, both built-in and imported user groups.
+- **Groups**: Filter by members of user groups in Defender, both built-in and imported user groups.
 - **Show Admins only**: Filter for admin accounts only.
 
 ### Additional actions for cloud application accounts

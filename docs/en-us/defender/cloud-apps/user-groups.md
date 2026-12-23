@@ -3,9 +3,9 @@
 
 # Import user groups from connected apps
 
-When you connect apps using API connectors, Microsoft Defender for Cloud Apps enables you to import user groups, for example from Microsoft 365 and Microsoft Entra ID. There are two types of user groups:
+When you connect apps using API connectors, the SaaS security capabilities in Microsoft Defender enable you to import user groups, for example from Microsoft 365 and Microsoft Entra ID. There are two types of user groups:
 
-- **Automatic groups:** Automatic groups are created by default by Microsoft Defender for Cloud Apps. For example, there's an automatic user group called **External** that combines all users from all apps who are external to your organization and have access to files or were in user activities in your tenant. The following automatic groups exist in Defender for Cloud Apps:
+- **Automatic groups:** Automatic groups are created by default by Microsoft Defender. For example, there's an automatic user group called **External** that combines all users from all apps who are external to your organization and have access to files or were in user activities in your tenant. The following automatic groups exist in Defender:
 
   - External
   - Dropbox administrator

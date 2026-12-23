@@ -3,9 +3,9 @@
 
 # Onboard non-Microsoft IdP catalog apps for Conditional Access app control
 
-Access and session controls in Microsoft Defender for Cloud apps work with both catalog and custom apps. While Microsoft Entra ID apps are automatically onboarded to use Conditional Access app control, if you're working with a non-Microsoft IdP, you'll need to onboard your app manually.
+Access and session controls in Microsoft Defender work with both catalog and custom apps. While Microsoft Entra ID apps are automatically onboarded to use Conditional Access app control, if you're working with a non-Microsoft IdP, you'll need to onboard your app manually.
 
-This article describes how to configure your IdP to work with Defender for Cloud Apps. Integrating your IdP with Defender for Cloud Apps automatically onboards all catalog apps from your IdP for Conditional Access app control.
+This article describes how to configure your IdP to work with Defender. Integrating your IdP with Defender automatically onboards all catalog apps from your IdP for Conditional Access app control.
 
 ## Prerequisites
 
@@ -24,9 +24,9 @@ Fully performing and testing the procedures in this article requires that you ha
 - [Create Microsoft Defender for Cloud Apps access policies](https://learn.microsoft.com/en-us/defender-cloud-apps/access-policy-aad)
 - [Create Microsoft Defender for Cloud Apps session policies](https://learn.microsoft.com/en-us/defender-cloud-apps/session-policy-aad)
 
-## Configure your IdP to work with Defender for Cloud Apps
+## Configure your IdP to work with SaaS security in Microsoft Defender
 
-The following procedure describes how to route app sessions from other IdP solutions to Defender for Cloud Apps.
+The following procedure describes how to route app sessions from other IdP solutions to Defender.
 
 Tip
 
@@ -58,7 +58,7 @@ The following articles provide detailed examples of this procedure:
    The steps required may differ, depending on your IdP. We recommend that you perform the external configuration as described for the following reasons:
 
    - Some identity providers do not allow you to change the SAML attributes or URL properties of a gallery / catalog app.
-   - When you configure a custom app, you can test the app with Defender for Cloud Apps access and session controls, without changing your organization's existing configured behavior.
+   - When you configure a custom app, you can test the app with Defender access and session controls, without changing your organization's existing configured behavior.
 
 
    Copy your app's single sign-on configuration information because you will enter it in the IdP configuration steps that follow. When you're finished, select **Next** to continue.
@@ -92,26 +92,26 @@ The following articles provide detailed examples of this procedure:
 
 11. In the wizard, select **Finish** to complete the configuration.
 
-After saving your app's single-sign on settings with the values customized by Defender for Cloud Apps, all associated sign-in requests to the app are routed though Defender for Cloud Apps and Conditional Access app control.
+After saving your app's single-sign on settings with the values customized by Defender, all associated sign-in requests to the app are routed though Defender and Conditional Access app control.
 
 Note
 
-The Defender for Cloud Apps SAML certificate is valid for 1 year. After it expires, you'll need to generate and upload a new one.
+The Defender SAML certificate is valid for 1 year. After it expires, you'll need to generate and upload a new one.
 
 ## Sign in to your app using a user scoped to the policy
 
 After you've created your access or session policy, sign in to each app configured in the policy. Make sure that you've first signed out of all existing sessions, and that you sign in with a user configured in the policy.
 
-Defender for Cloud Apps will sync your policy details to its servers for each new app you sign in to. This may take up to one minute.
+Defender will sync your policy details to its servers for each new app you sign in to. This may take up to one minute.
 
 For more information, see:
 
-- [Create Microsoft Defender for Cloud Apps access policies](https://learn.microsoft.com/en-us/defender-cloud-apps/access-policy-aad)
-- [Create Microsoft Defender for Cloud Apps session policies](https://learn.microsoft.com/en-us/defender-cloud-apps/session-policy-aad)
+- [Create SaaS security access policies in Microsoft Defender](https://learn.microsoft.com/en-us/defender-cloud-apps/access-policy-aad)
+- [Create SaaS security session policies in Microsoft Defender](https://learn.microsoft.com/en-us/defender-cloud-apps/session-policy-aad)
 
 ## Verify that apps are configured to use access and session controls
 
-This procedure describes how to verify that your apps are configured to use access and session controls in Defender for Cloud Apps and configure those settings if needed.
+This procedure describes how to verify that your apps are configured to use access and session controls for SaaS security in Microsoft Defender and configure those settings if needed.
 
 Note
 
@@ -122,7 +122,7 @@ While you can't remove session control settings for an app, no behavior is chang
 
 ## Related content
 
-- [Protect apps with Microsoft Defender for Cloud Apps Conditional Access app control](https://learn.microsoft.com/en-us/defender-cloud-apps/proxy-intro-aad)
+- [Protect apps with SaaS security Conditional Access app control in Microsoft Defender](https://learn.microsoft.com/en-us/defender-cloud-apps/proxy-intro-aad)
 - [Deploy Conditional Access app control for custom apps with non-Microsoft identity providers](https://learn.microsoft.com/en-us/defender-cloud-apps/proxy-deployment-any-app-idp)
 - [Troubleshooting access and session controls](https://learn.microsoft.com/en-us/defender-cloud-apps/troubleshooting-proxy)
 

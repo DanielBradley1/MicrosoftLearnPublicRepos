@@ -1,9 +1,9 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-cloud-apps/policy-template-reference -->
 <!-- Sitemap-Last-Modified: 2026-07-03 -->
 
-# Defender for Cloud Apps policy templates
+# SaaS security policy templates in Microsoft Defender
 
-We recommend that you simplify policy creation by starting with existing templates whenever possible. This article lists several policy templates available with Microsoft Defender for Cloud Apps.
+We recommend that you simplify policy creation by starting with existing templates whenever possible. This article lists several policy templates available with Microsoft Defender.
 
 For the full list of templates, check the [Microsoft Defender Portal](https://security.microsoft.com).
 

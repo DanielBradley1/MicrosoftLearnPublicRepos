@@ -1,7 +1,7 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-cloud-apps/enable-instant-visibility-protection-and-governance-actions-for-your-apps -->
 <!-- Sitemap-Last-Modified: 2026-07-03 -->
 
-# Connect apps to get visibility and control with Microsoft Defender for Cloud Apps
+# Connect apps to get visibility and control with SaaS security in Microsoft Defender
 
 App connectors use the APIs of app providers to enable greater visibility and control by Microsoft Defender for Cloud Apps over the apps you connect to. This article describes the supported app connectors, how they scan and collect data, how to enable or disable connectors, and the prerequisites for connecting apps.
 
@@ -9,7 +9,7 @@ Microsoft Defender for Cloud Apps uses the APIs provided by the cloud provider. 
 
 Important
 
-Starting **September 1, 2024**, Microsoft deprecated the **Files** page from Microsoft Defender for Cloud Apps. For more information, see [File policies in Microsoft Defender for Cloud Apps](https://learn.microsoft.com/en-us/defender-cloud-apps/data-protection-policies).
+Starting **September 1, 2024**, Microsoft deprecated the **Files** page from Microsoft Defender. For more information, see [File policies for SaaS security in Microsoft Defender](https://learn.microsoft.com/en-us/defender-cloud-apps/data-protection-policies).
 
 ## Multi-instance support
 
@@ -21,7 +21,7 @@ Multi-instance isn't supported for Microsoft 365 and Azure.
 
 ## How app connectors scan and collect data
 
-Defender for Cloud Apps is deployed with system admin privileges to allow full access to all objects in your environment.
+Defender is deployed with system admin privileges to allow full access to all objects in your environment.
 
 The App Connector flow is as follows:
 
@@ -176,9 +176,9 @@ To enable an app connector, perform these steps:
 
 Each cloud app has its own enablement process based on the APIs it supports.
 
-### ExpressRoute integration with Defender for Cloud Apps
+### ExpressRoute integration with SaaS security in Microsoft Defender
 
-Defender for Cloud Apps is deployed in Azure and fully integrated with [ExpressRoute](https://learn.microsoft.com/en-us/azure/expressroute/expressroute-introduction). All interactions with the Defender for Cloud Apps apps and traffic sent to Defender for Cloud Apps, including upload of discovery logs, is routed via ExpressRoute for improved latency, performance, and security. For more information about Microsoft Peering, see [ExpressRoute circuits and routing domains](https://learn.microsoft.com/en-us/azure/expressroute/expressroute-circuit-peerings).
+Defender is deployed in Azure and fully integrated with [ExpressRoute](https://learn.microsoft.com/en-us/azure/expressroute/expressroute-introduction). All interactions with the Defender apps and traffic sent to Defender, including upload of discovery logs, is routed via ExpressRoute for improved latency, performance, and security. For more information about Microsoft Peering, see [ExpressRoute circuits and routing domains](https://learn.microsoft.com/en-us/azure/expressroute/expressroute-circuit-peerings).
 
 ## Disable app connectors
 

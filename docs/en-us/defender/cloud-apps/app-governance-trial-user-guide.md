@@ -1,7 +1,7 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-cloud-apps/app-governance-trial-user-guide -->
-<!-- Sitemap-Last-Modified: 2026-09-28 -->
+<!-- Sitemap-Last-Modified: 2026-11-18 -->
 
-# Get started with app governance in Defender for Cloud Apps
+# Get started with app governance for SaaS security in Microsoft Defender
 
 App governance provides SaaS security capabilities in Microsoft Defender to help you identify and respond to risky OAuth app behavior.
 

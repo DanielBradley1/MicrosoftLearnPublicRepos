@@ -1,9 +1,9 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-cloud-apps/attack-paths -->
 <!-- Sitemap-Last-Modified: 2026-07-03 -->
 
-# Investigate OAuth application attack paths in Defender for Cloud Apps \(Preview\)
+# Investigate OAuth application attack paths for SaaS security in Microsoft Defender \(Preview\)
 
-[Microsoft Security Exposure Management](https://learn.microsoft.com/en-us/security-exposure-management/microsoft-security-exposure-management) helps you to manage your company's attack surface and exposure risk effectively. By combining assets and techniques, [attack paths](https://learn.microsoft.com/en-us/security-exposure-management/review-attack-paths) illustrate the end-to-end paths that attackers can use to move from an entry point within your organization to your critical assets. Microsoft Defender for Cloud Apps observed an increase in attackers using OAuth applications to access sensitive data in business-critical applications like Microsoft Teams, SharePoint, Outlook, and more. To support investigation and mitigation, these applications are integrated into the attack path and attack surface map views in Microsoft Security Exposure Management.
+[Microsoft Security Exposure Management](https://learn.microsoft.com/en-us/security-exposure-management/microsoft-security-exposure-management) helps you to manage your company's attack surface and exposure risk effectively. By combining assets and techniques, [attack paths](https://learn.microsoft.com/en-us/security-exposure-management/review-attack-paths) illustrate the end-to-end paths that attackers can use to move from an entry point within your organization to your critical assets. Microsoft Defender observed an increase in attackers using OAuth applications to access sensitive data in business-critical applications like Microsoft Teams, SharePoint, Outlook, and more. To support investigation and mitigation, these applications are integrated into the attack path and attack surface map views in Microsoft Security Exposure Management.
 
 ## Prerequisites
 
@@ -135,6 +135,6 @@ ExposureGraphEdges
 
 For more information, see:
 
-- [App governance in Microsoft Defender for Cloud Apps](https://learn.microsoft.com/en-us/defender-cloud-apps/app-governance-manage-app-governance)
+- [App governance for SaaS security in Microsoft Defender](https://learn.microsoft.com/en-us/defender-cloud-apps/app-governance-manage-app-governance)
 - [Overview of attack surface management](https://learn.microsoft.com/en-us/security-exposure-management/cross-workload-attack-surfaces)
 - [Overview of attack paths](https://learn.microsoft.com/en-us/security-exposure-management/work-attack-paths-overview)

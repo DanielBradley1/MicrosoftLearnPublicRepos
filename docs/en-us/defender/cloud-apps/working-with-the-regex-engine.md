@@ -1,7 +1,7 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-cloud-apps/working-with-the-regex-engine -->
-<!-- Sitemap-Last-Modified: 2026-08-08 -->
+<!-- Sitemap-Last-Modified: 2026-12-09 -->
 
-# Work with the regular expression engine in Defender for Cloud Apps
+# Work with the regular expression engine for SaaS security in Microsoft Defender
 
 Important
 
@@ -12,11 +12,11 @@ Data Loss Prevention \(DLP\) file policies in Microsoft Defender for Cloud Apps 
 
 To maintain file-based data protection, [Migrate file policies to Microsoft Purview](https://learn.microsoft.com/en-us/defender-cloud-apps/migrate-file-policies-to-purview).
 
-Microsoft Defender for Cloud Apps supports regular expressions \(RegEx\) for pattern matching in content inspection and file policies. This article covers the supported RegEx syntax, known limitations, and provides examples to help you build effective expressions for your policies.
+Microsoft Defender supports regular expressions \(RegEx\) for pattern matching in content inspection and file policies. This article covers the supported RegEx syntax, known limitations, and provides examples to help you build effective expressions for your policies.
 
-## Regular expressions in Defender for Cloud Apps
+## Regular expressions for SaaS security in Microsoft Defender
 
-The Microsoft Defender for Cloud Apps content inspection policies use RegEx for pattern matching. Content inspection may be applied as part of file policies.
+The Defender content inspection policies use RegEx for pattern matching. Content inspection may be applied as part of file policies.
 
 ### Testing regular expressions
 
@@ -25,7 +25,7 @@ To test regular expressions, you can use the following websites:
 - [RegexPal regular expression tester](https://www.regexpal.com/) - Make sure you select **Case insensitive**.
 - [Regex101 regular expression tester](https://regex101.com/) - Provides detailed analysis of the RegEx.
 
-### Limitations of regular expressions in Defender for Cloud Apps
+### Limitations of regular expressions for SaaS security in Microsoft Defender
 
 The following limitations are imposed on custom regular expressions:
 

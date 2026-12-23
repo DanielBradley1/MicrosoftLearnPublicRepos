@@ -1,7 +1,7 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-cloud-apps/user-activity-policies -->
 <!-- Sitemap-Last-Modified: 2026-07-03 -->
 
-# Create Microsoft Defender for Cloud Apps activity policies
+# Create SaaS security activity policies in Microsoft Defender
 
 Activity policies allow you to enforce a wide range of automated processes using the app provider's APIs. These policies enable you to monitor specific activities carried out by various users, or follow unexpectedly high rates of one certain type of activity.
 

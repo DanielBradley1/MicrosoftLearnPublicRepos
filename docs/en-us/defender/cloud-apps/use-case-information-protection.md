@@ -23,7 +23,7 @@ In this tutorial, you'll learn how to identify which public permissions are set 
 
 Defender for Cloud Apps integration with Microsoft Purview Information Protection enables an added level of protection by automatically encrypting files. When Microsoft Purview Information Protection encrypts files, applications that support Microsoft Purview Information Protection like Microsoft 365, know how to open the files and honors permissions set in the sensitivity labels. Use labels to apply specific protection rules. For example, set a file that can be opened but not shared, printed, forwarded, or edited.
 
-This strong level of protection travels with the file. The file is still protected if you send the file, copy it, or store it in your online storage app. If one of your employees loses a thumb drive with the file on it, the file will be locked. Should someone try to open the file, the file owner will receive an alert. With Defender for Cloud Apps, you can apply protection automatically. For example, set all files that have credit card numbers, or were uploaded by the finance department and are shared externally, to be automatically protected with a sensitivity label.
+This strong level of protection travels with the file. The file is still protected if you send the file, copy it, or store it in your online storage app. If one of your employees loses a thumb drive with the file on it, the file will be locked. Should someone try to open the file, the file owner will receive an alert. With Microsoft Defender, you can apply protection automatically. For example, set all files that have credit card numbers, or were uploaded by the finance department and are shared externally, to be automatically protected with a sensitivity label.
 
 ## The threat
 
@@ -31,7 +31,7 @@ A user in your organization saves confidential customer information files to One
 
 ## The solution
 
-Use Defender for Cloud Apps with Microsoft Purview Information Protection to embed classification and protection information for persistent protection that follows your data — so it stays protected no matter where it's stored or who it's shared with. This protection enables you to share data safely with coworkers, customers, and partners. Define who can access data and what they can do with it. For instance, allow users to view and edit files but not print or forward. You can also add other [governance actions](https://learn.microsoft.com/en-us/defender-cloud-apps/governance-actions) supported by Defender for Cloud Apps to the files such as remove collaborators and remove sharing abilities.
+Use Defender with Microsoft Purview Information Protection to embed classification and protection information for persistent protection that follows your data — so it stays protected no matter where it's stored or who it's shared with. This protection enables you to share data safely with coworkers, customers, and partners. Define who can access data and what they can do with it. For instance, allow users to view and edit files but not print or forward. You can also add other [governance actions](https://learn.microsoft.com/en-us/defender-cloud-apps/governance-actions) supported by Defender to the files such as remove collaborators and remove sharing abilities.
 
 ## Prerequisites
 
@@ -59,7 +59,7 @@ Let's set up a policy that looks for credit card numbers in files stored in your
 
    6. In the **Governance actions** area, expand the **Microsoft OneDrive for Business** dropdown, and select **Apply sensitivity label**. Select the label you want to apply, such as **Confidential - Finance**.
 
-      [Defender for Cloud Apps is integrated with Microsoft Purview Information Protection](https://learn.microsoft.com/en-us/defender-cloud-apps/azip-integration), which allows you to select from your existing list of sensitivity labels to be used to protect the data.
+      [SaaS security is integrated with Microsoft Purview Information Protection in Microsoft Defender](https://learn.microsoft.com/en-us/defender-cloud-apps/azip-integration), which allows you to select from your existing list of sensitivity labels to be used to protect the data.
    7. Select **Create**.
 
 ## Investigate your matches
@@ -78,8 +78,8 @@ After setting up your policy to watch for credit card information in the selecte
 
 Note
 
-- Defender for Cloud Apps currently supports automatic application of sensitivity labels on Box, GSuite, SharePoint and OneDrive for business.
-- When a document is labeled by Defender for Cloud Apps, visual markings, such as headers, footers, or watermarks, are not applied. For more information, see [Learn about sensitivity labels](https://learn.microsoft.com/en-us/microsoft-365/compliance/sensitivity-labels).
+- Defender currently supports automatic application of sensitivity labels on Box, GSuite, SharePoint and OneDrive for business.
+- When a document is labeled by Defender, visual markings, such as headers, footers, or watermarks, are not applied. For more information, see [Learn about sensitivity labels](https://learn.microsoft.com/en-us/microsoft-365/compliance/sensitivity-labels).
 
 ## Next steps
 

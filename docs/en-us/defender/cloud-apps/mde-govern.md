@@ -3,15 +3,15 @@
 
 # Govern discovered apps using Microsoft Defender for Endpoint
 
-The Microsoft Defender for Cloud Apps [Integrate Defender for Cloud Apps with Microsoft Defender for Endpoint](https://learn.microsoft.com/en-us/defender-cloud-apps/mde-integration) provides a seamless Shadow IT visibility and control solution. Our integration enables Defender for Cloud Apps administrators to block access of end users to cloud apps, by natively integrating Defender for Cloud Apps app governance controls with Microsoft Defender for Endpoint's network protection. Alternatively, administrators can take a gentler approach of warning users when they access risky cloud apps.
+The [integration between endpoint security and SaaS security capabilities in Microsoft Defender](https://learn.microsoft.com/en-us/defender-cloud-apps/mde-integration) provides a seamless Shadow IT visibility and control solution. Our integration enables Defender administrators to block access of end users to cloud apps, by natively integrating Defender app governance controls with Microsoft Defender for Endpoint's network protection. Alternatively, administrators can take a gentler approach of warning users when they access risky cloud apps.
 
-Defender for Cloud Apps uses the built-in **Unsanctioned** app tag to mark cloud apps as prohibited for use, available in both the **Cloud Discovery** and **Cloud App Catalog** pages. For more information, see [Sanction or unsanction an app](https://learn.microsoft.com/en-us/defender-cloud-apps/governance-discovery#sanctioningunsanctioning-an-app). By enabling the integration with Defender for Endpoint, you can seamlessly block access to unsanctioned apps with a single click in Defender for Cloud Apps.
+Defender uses the built-in **Unsanctioned** app tag to mark cloud apps as prohibited for use, available in both the **Cloud Discovery** and **Cloud App Catalog** pages. For more information, see [Sanction or unsanction an app](https://learn.microsoft.com/en-us/defender-cloud-apps/governance-discovery#sanctioningunsanctioning-an-app). By enabling the integration with Defender for Endpoint, you can seamlessly block access to unsanctioned apps with a single click in Defender.
 
-Apps marked as **Unsanctioned** in Defender for Cloud Apps are automatically synced to Defender for Endpoint. More specifically, the domains used by these unsanctioned apps are propagated to endpoint devices to be blocked by Microsoft Defender Antivirus within the Network Protection SLA.
+Apps marked as **Unsanctioned** in Defender are automatically synced to Defender for Endpoint. More specifically, the domains used by these unsanctioned apps are propagated to endpoint devices to be blocked by Microsoft Defender Antivirus within the Network Protection SLA.
 
 Note
 
-The time latency to block an app via Defender for Endpoint is up to three hours from the moment you mark the app as unsanctioned in Defender for Cloud Apps to the moment the app is blocked in the device. This latency is due to up to one hour of synchronization of Defender for Cloud Apps sanctioned/unsanctioned apps to Defender for Endpoint, and up to two hours to push the policy to the devices in order to block the app once the indicator was created in Defender for Endpoint.
+The time latency to block an app via Defender for Endpoint is up to three hours from the moment you mark the app as unsanctioned in Defender to the moment the app is blocked in the device. This latency is due to up to one hour of synchronization of Defender sanctioned/unsanctioned apps to Defender for Endpoint, and up to two hours to push the policy to the devices in order to block the app once the indicator was created in Defender for Endpoint.
 
 ## Prerequisites
 
@@ -55,7 +55,7 @@ Use the following steps to enable access control for cloud apps:
 
 2. In Microsoft Defender XDR, go to **Settings** > **Endpoints** > **Advanced features**, and then select **Custom network indicators**. For information about network indicators, see [Create indicators for IPs and URLs/domains](https://learn.microsoft.com/en-us/microsoft-365/security/defender-endpoint/indicator-ip-domain).
 
-   Enabling custom network indicators allows you to leverage Microsoft Defender Antivirus network protection capabilities to block access to a predefined set of URLs using Defender for Cloud Apps, either by manually [sanctioning or unsanctioning apps using app tags](https://learn.microsoft.com/en-us/defender-cloud-apps/governance-discovery#sanctioningunsanctioning-an-app) or automatically by [creating an app discovery policy](https://learn.microsoft.com/en-us/defender-cloud-apps/cloud-discovery-policies#creating-an-app-discovery-policy).
+   Enabling custom network indicators allows you to leverage Microsoft Defender Antivirus network protection capabilities to block access to a predefined set of URLs using Defender, either by manually [sanctioning or unsanctioning apps using app tags](https://learn.microsoft.com/en-us/defender-cloud-apps/governance-discovery#sanctioningunsanctioning-an-app) or automatically by [creating an app discovery policy](https://learn.microsoft.com/en-us/defender-cloud-apps/cloud-discovery-policies#creating-an-app-discovery-policy).
 
    ![Screenshot of the Advanced features settings page in Microsoft Defender XDR with the Custom network indicators toggle.](https://learn.microsoft.com/en-us/defender-cloud-apps/media/mde-custom-network-indicators.png)
 
@@ -63,7 +63,7 @@ Use the following steps to enable access control for cloud apps:
 
 Admins can now configure and embed a support/help URL for block pages. With this configuration, admins can educate users when they access blocked apps. Users are prompted with a custom redirect link to a company page listing apps blocked for use and necessary steps to be followed to secure an exception on block pages. End users will be redirected to this URL that is configured by admin when they click on "Visit the Support page” on the block page.
 
-Defender for Cloud Apps uses the built-in **Unsanctioned** app tag to mark cloud apps as blocked for use. The tag is available on both the **Cloud Discovery** and **Cloud App Catalog** pages. By enabling the integration with Defender for Endpoint, you can seamlessly educate users on apps blocked for use and steps to secure an exception with a single click in Defender for Cloud Apps.
+Defender uses the built-in **Unsanctioned** app tag to mark cloud apps as blocked for use. The tag is available on both the **Cloud Discovery** and **Cloud App Catalog** pages. By enabling the integration with Defender for Endpoint, you can seamlessly educate users on apps blocked for use and steps to secure an exception with a single click in Defender.
 
 Apps marked as **Unsanctioned** are automatically synced to Defender for Endpoint's custom URL indicators, usually within a few minutes. More specifically, the domains used by blocked apps are propagated to endpoint devices to provide a message by Microsoft Defender Antivirus within the Network Protection SLA.
 
@@ -79,11 +79,11 @@ Use the following steps to configure a custom help/support URL pointing to a com
 
 ## Disable informational alerts for unsanctioned app access \(Preview\)
 
-By default, when users access an unsanctioned app, Defender for Cloud Apps generates an informational alert. To reduce alert noise and improve SOC focus in Microsoft Defender XDR, you can turn off these alerts using the **Generate alert for blocked app access** toggle.
+By default, when users access an unsanctioned app, Defender generates an informational alert. To reduce alert noise and improve SOC focus in Microsoft Defender XDR, you can turn off these alerts using the **Generate alert for blocked app access** toggle.
 
 When the toggle is off:
 
-- Defender for Cloud Apps stops generating alerts for unsanctioned or blocked app access.
+- Defender stops generating alerts for unsanctioned or blocked app access.
 - Existing alerts aren't retroactively removed.
 - Other Cloud Discovery or Defender alerts remain unaffected.
 - Blocking enforcement continues to work as expected.
@@ -129,7 +129,7 @@ To block an app, do the following steps:
 Note
 
 - The enforcement ability is based on Defender for Endpoint’s custom URL indicators.
-- Any organizational scoping that was set manually on indicators that were created by Defender for Cloud Apps before the release of this feature will be overridden by Defender for Cloud Apps. Any required organizational scoping for app blocking should be set from the Defender for Cloud Apps scoped profiles experience.
+- Any organizational scoping that was set manually on indicators that were created by Defender before the release of this feature will be overridden by Defender. Any required organizational scoping for app blocking should be set from the Defender scoped profiles experience.
 - To remove a selected scoping profile from an unsanctioned app, remove the unsanctioned tag and then tag the app again with the required scoped profile.
 - It can take up to two hours for app domains to propagate and be updated in the endpoint devices once they're marked with the relevant tag or/and scoping.
 - When an app is tagged as *Monitored*, the option to apply a scoped profile shows only if the built-in *Win10 Endpoint Users* data source has consistently received data during the past 30 days.
@@ -139,7 +139,7 @@ Note
 
 Admins have the option to warn users when they access risky apps. Rather than blocking users, they're prompted with a message providing a custom redirect link to a company page listing apps approved for use. The warning prompt provides options for users to bypass the warning and continue to the app. Admins are also able to monitor the number of users that bypass the warning message.
 
-Defender for Cloud Apps uses the built-in **Monitored** app tag to mark cloud apps as risky for use. The tag is available on both the **Cloud Discovery** and **Cloud App Catalog** pages. By enabling the integration with Defender for Endpoint, you can seamlessly warn users on access to monitored apps with a single click in Defender for Cloud Apps.
+Defender uses the built-in **Monitored** app tag to mark cloud apps as risky for use. The tag is available on both the **Cloud Discovery** and **Cloud App Catalog** pages. By enabling the integration with Defender for Endpoint, you can seamlessly warn users on access to monitored apps with a single click in Defender.
 
 Apps marked as **Monitored** are automatically synced to Defender for Endpoint's custom URL indicators, usually within a few minutes. More specifically, the domains used by monitored apps are propagated to endpoint devices to provide a warning message by Microsoft Defender Antivirus within the Network Protection SLA.
 

@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-cloud-apps/investigate-risky-oauth -->
-<!-- Sitemap-Last-Modified: 2024-10-23 -->
+<!-- Sitemap-Last-Modified: 2026-11-16 -->
 
 # Investigate and remediate risky OAuth apps
 
@@ -31,7 +31,7 @@ This article uses samples and screenshots from the **OAuth apps** page, which is
 
 If you are using [preview features](https://learn.microsoft.com/en-us/microsoft-365/security/defender/preview) and have app governance turned on, the same functionality is available from the **App governance** page instead.
 
-For more information, see [App governance in Microsoft Defender for Cloud Apps](https://learn.microsoft.com/en-us/defender-cloud-apps/app-governance-manage-app-governance).
+For more information, see [App governance for SaaS security in Microsoft Defender](https://learn.microsoft.com/en-us/defender-cloud-apps/app-governance-manage-app-governance).
 
 ## How to detect risky OAuth apps
 

@@ -3,7 +3,7 @@
 
 # In-browser protection with Microsoft Edge for Business \(Preview\)
 
-Defender for Cloud Apps users who use Microsoft Edge for Business or Purview Data Loss Prevention policies for Cloud Apps in Edge and are subject to session policies are protected directly from within the browser. In-browser protection reduces the need for proxies, improving both security and productivity.
+Users of SaaS security capabilities in Microsoft Defender who use Microsoft Edge for Business or Purview Data Loss Prevention policies for Cloud Apps in Edge and are subject to session policies are protected directly from within the browser. In-browser protection reduces the need for proxies, improving both security and productivity.
 
 Protected users experience a smooth experience with their cloud apps, without latency or app compatibility issues, and with a higher level of security protection.
 
@@ -44,7 +44,7 @@ For instance, these scenarios are served by the reverse proxy:
 
 ## User experience with in-browser protection
 
-To confirm that in-browser protection is active, users need to select the "lock" icon in the browser's address bar and look for the "suitcase" symbol in the form that appears. The suitcase symbol indicates that the session is protected by Defender for Cloud Apps. For example:
+To confirm that in-browser protection is active, users need to select the "lock" icon in the browser's address bar and look for the "suitcase" symbol in the form that appears. The suitcase symbol indicates that the session is protected by Defender. For example:
 
 ![Screenshot of the lock icon in the Edge address bar showing the suitcase symbol indicating the session is protected by Defender for Cloud Apps.](https://learn.microsoft.com/en-us/defender-cloud-apps/media/in-browser-protection/edge-in-browser-indication.png)
 
@@ -79,9 +79,9 @@ In-browser protection with Microsoft Edge for Business is turned on by default, 
 
 ## Working with Microsoft Purview Endpoint data loss prevention
 
-Endpoint data loss prevention \(DLP\) policies are prioritized and applied if the same context and action are configured for the Endpoint policy and either a Defender for Cloud Apps session policy or a [Purview DLP policy for cloud apps](https://learn.microsoft.com/en-us/purview/dlp-browser-dlp-learn#activities-you-can-monitor-and-take-action-on).
+Endpoint data loss prevention \(DLP\) policies are prioritized and applied if the same context and action are configured for the Endpoint policy and either a Defender session policy or a [Purview DLP policy for cloud apps](https://learn.microsoft.com/en-us/purview/dlp-browser-dlp-learn#activities-you-can-monitor-and-take-action-on).
 
-For example, if you have an Endpoint DLP policy that blocks a file upload to Salesforce and a Defender for Cloud Apps session policy that monitors file uploads to Salesforce, the Endpoint DLP policy takes priority and is applied.
+For example, if you have an Endpoint DLP policy that blocks a file upload to Salesforce and a Defender session policy that monitors file uploads to Salesforce, the Endpoint DLP policy takes priority and is applied.
 
 For more information, see [Learn about Endpoint data loss prevention](https://learn.microsoft.com/en-us/purview/endpoint-dlp-learn-about).
 
@@ -113,4 +113,4 @@ Because the barrier to circumventing session controls using Microsoft Edge is mu
 
 ## Related content
 
-For more information, see [Microsoft Defender for Cloud Apps Conditional Access app control](https://learn.microsoft.com/en-us/defender-cloud-apps/proxy-intro-aad).
+For more information, see [SaaS security Conditional Access app control in Microsoft Defender](https://learn.microsoft.com/en-us/defender-cloud-apps/proxy-intro-aad).

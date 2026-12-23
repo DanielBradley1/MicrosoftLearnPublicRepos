@@ -1,7 +1,7 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-cloud-apps/policies-information-protection -->
 <!-- Sitemap-Last-Modified: 2026-07-03 -->
 
-# Commonly used Microsoft Defender for Cloud Apps information protection policies
+# Commonly used SaaS security information protection policies in Microsoft Defender
 
 Important
 
@@ -12,9 +12,9 @@ Data Loss Prevention \(DLP\) file policies in Microsoft Defender for Cloud Apps 
 
 To maintain file-based data protection, [Migrate file policies to Microsoft Purview](https://learn.microsoft.com/en-us/defender-cloud-apps/migrate-file-policies-to-purview).
 
-This article shows how to create and configure Defender for Cloud Apps file and session policies for common information protection scenarios. These scenarios include detecting external sharing of sensitive data, encrypting data at rest, blocking downloads, and more. Each scenario lists its own prerequisites, such as connected apps or Microsoft Purview Information Protection integration.
+This article shows how to create and configure Microsoft Defender file and session policies for common information protection scenarios. These scenarios include detecting external sharing of sensitive data, encrypting data at rest, blocking downloads, and more. Each scenario lists its own prerequisites, such as connected apps or Microsoft Purview Information Protection integration.
 
-Defender for Cloud Apps can monitor any file type. It supports more than 20 metadata filters, such as access level and file type. Several of the policies in this article use the Data Classification Service \(DCS\), which inspects file content to identify sensitive information types. For more information, see [File policies](https://learn.microsoft.com/en-us/defender-cloud-apps/data-protection-policies#file-policy-reference).
+Defender can monitor any file type. It supports more than 20 metadata filters, such as access level and file type. Several of the policies in this article use the Data Classification Service \(DCS\), which inspects file content to identify sensitive information types. For more information, see [File policies](https://learn.microsoft.com/en-us/defender-cloud-apps/data-protection-policies#file-policy-reference).
 
 ## Detect and prevent external sharing of sensitive data
 
@@ -76,7 +76,7 @@ Use the following steps to create the policy:
 
    Note
 
-   The ability to apply a sensitivity label directly in Defender for Cloud Apps is currently only supported for Box, Google Workspace, SharePoint online and OneDrive for Business.
+   The ability to apply a sensitivity label directly in Defender is currently only supported for Box, Google Workspace, SharePoint online and OneDrive for Business.
 4. Create the file policy.
 
 ## Detect data access from an unauthorized location
@@ -202,7 +202,7 @@ Use the following steps to create the GDPR-related data protection policy:
 
 ## Block downloads for external users in real time
 
-Prevent company data from being exfiltrated by external users, by blocking file downloads in real time, using the Defender for Cloud Apps [session controls](https://learn.microsoft.com/en-us/defender-cloud-apps/proxy-intro-aad).
+Prevent company data from being exfiltrated by external users, by blocking file downloads in real time, using the Defender [session controls](https://learn.microsoft.com/en-us/defender-cloud-apps/proxy-intro-aad).
 
 ### Prerequisites
 
@@ -227,7 +227,7 @@ Perform the following steps to block downloads for external users in real time:
 
 ## Enforce read-only mode for external users in real time
 
-Prevent company data from being exfiltrated by external users, by blocking print and copy/paste activities in real time, using the Defender for Cloud Apps [session controls](https://learn.microsoft.com/en-us/defender-cloud-apps/proxy-intro-aad).
+Prevent company data from being exfiltrated by external users, by blocking print and copy/paste activities in real time, using the Defender [session controls](https://learn.microsoft.com/en-us/defender-cloud-apps/proxy-intro-aad).
 
 ### Prerequisites
 
@@ -258,7 +258,7 @@ Perform the following steps to enforce read-only mode for external users:
 
 ## Block upload of unclassified documents in real time
 
-Prevent users from uploading unprotected data to the cloud, by using the Defender for Cloud Apps [session controls](https://learn.microsoft.com/en-us/defender-cloud-apps/proxy-intro-aad).
+Prevent users from uploading unprotected data to the cloud, by using the Defender [session controls](https://learn.microsoft.com/en-us/defender-cloud-apps/proxy-intro-aad).
 
 ### Prerequisites
 
@@ -285,7 +285,7 @@ Use the following procedure to block uploads of unclassified documents in real t
 
 Note
 
-For the list of file types that Defender for Cloud Apps currently supports for sensitivity labels from Microsoft Purview Information Protection, see [Microsoft Purview Information Protection integration prerequisites](https://learn.microsoft.com/en-us/defender-cloud-apps/azip-integration#prerequisites).
+For the list of file types that Defender currently supports for sensitivity labels from Microsoft Purview Information Protection, see [Microsoft Purview Information Protection integration prerequisites](https://learn.microsoft.com/en-us/defender-cloud-apps/azip-integration#prerequisites).
 
 ## Next steps
 

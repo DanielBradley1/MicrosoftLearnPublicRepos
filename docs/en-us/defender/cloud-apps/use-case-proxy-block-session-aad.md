@@ -18,7 +18,7 @@ In this case, your users sign into Salesforce using their corporate credentials,
 
 ## The solution
 
-Protect your organization by monitoring and controlling cloud app use with Defender for Cloud Apps Conditional Access app control.
+Protect your organization by monitoring and controlling cloud app use with Conditional Access app control, a SaaS security capability in Microsoft Defender.
 
 ## Prerequisites
 
@@ -28,9 +28,9 @@ Protect your organization by monitoring and controlling cloud app use with Defen
 
 ## Create a block download policy for unmanaged devices
 
-This procedure describes how to create a Defender for Cloud Apps session policy only, which allows you to restrict a session based on a device's state.
+This procedure describes how to create a Defender session policy only, which allows you to restrict a session based on a device's state.
 
-To control a session using a device as a *condition*, you must also create a Defender for Cloud Apps access policy. For more information, see [Create Microsoft Defender for Cloud Apps access policies](https://learn.microsoft.com/en-us/defender-cloud-apps/access-policy-aad).
+To control a session using a device as a *condition*, you must also create a Defender access policy. For more information, see [Create SaaS security access policies in Microsoft Defender](https://learn.microsoft.com/en-us/defender-cloud-apps/access-policy-aad).
 
 **To create your session policy**
 

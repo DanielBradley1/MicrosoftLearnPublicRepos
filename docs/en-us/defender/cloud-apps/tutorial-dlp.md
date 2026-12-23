@@ -14,9 +14,9 @@ To maintain file-based data protection, [Migrate file policies to Microsoft Purv
 
 In a perfect world, all your employees understand the importance of information protection and work within your policies. In the real world, it's likely that a busy partner who frequently works with accounting information will inadvertently upload a sensitive document to your Box repository with incorrect permissions. A week later you realize your enterprise's confidential information was leaked to your competition.
 
-To help you prevent this from happening, Microsoft Defender for Cloud Apps provides you with an expansive suite of DLP capabilities that cover the various data leak points that exist in organizations.
+To help you prevent this from happening, Microsoft Defender provides you with an expansive suite of DLP capabilities that cover the various data leak points that exist in organizations.
 
-In this tutorial, you'll learn how to use Defender for Cloud Apps to discover potentially exposed sensitive data and apply controls to prevent their exposure:
+In this tutorial, you'll learn how to use Defender to discover potentially exposed sensitive data and apply controls to prevent their exposure:
 
 - [Discover your data](#phase-1-discover-your-data)
 - [Classify sensitive information](#phase-2-classify-sensitive-information)
@@ -36,7 +36,7 @@ Our approach to information protection can be split into the following phases th
    - **Use an app connector**: Our app connectors use the APIs supplied by app providers. They provide greater visibility into and control over the apps used in your organization. Scans are performed periodically \(every 12 hours\) and in real time \(triggered each time a change is detected\). For more information and instructions on how to add apps, see [Connecting apps](https://learn.microsoft.com/en-us/defender-cloud-apps/enable-instant-visibility-protection-and-governance-actions-for-your-apps).
    - **Use conditional access app control**: Our Conditional Access app control solution uses a reverse proxy architecture that is uniquely integrated with Microsoft Entra Conditional Access, and allows you to apply controls to any app.
 
-     Microsoft Edge users benefit from direct, in-browser protection. Conditional Access app control is applied in other browsers using a reverse proxy architecture. For more information, see [Protect apps with Microsoft Defender for Cloud Apps Conditional Access app control](https://learn.microsoft.com/en-us/defender-cloud-apps/proxy-intro-aad) and [In-browser protection with Microsoft Edge for Business \(Preview\)](https://learn.microsoft.com/en-us/defender-cloud-apps/in-browser-protection).
+     Microsoft Edge users benefit from direct, in-browser protection. Conditional Access app control is applied in other browsers using a reverse proxy architecture. For more information, see [Protect apps with SaaS security Conditional Access app control in Microsoft Defender](https://learn.microsoft.com/en-us/defender-cloud-apps/proxy-intro-aad) and [In-browser protection with Microsoft Edge for Business \(Preview\)](https://learn.microsoft.com/en-us/defender-cloud-apps/in-browser-protection).
 
 2. **Investigate**: After you connect an app to Defender for Cloud Apps using its API connector, Defender for Cloud Apps scans all the files it uses. In the Microsoft Defender Portal, under **Cloud Apps**, go to **Files** to get an overview of the files shared by your cloud apps, their accessibility, and their status. For more information, see [Investigate files](https://learn.microsoft.com/en-us/defender-cloud-apps/file-filters).
 
@@ -62,7 +62,7 @@ Our approach to information protection can be split into the following phases th
    2. Select **Create Policy**, and then select **File policy**.
    3. Under **Inspection method**, choose and configure one of the following classification services:
 
-      - **[Data Classification Services](https://learn.microsoft.com/en-us/defender-cloud-apps/dcs-inspection)**: Uses classification decisions you've made across Microsoft 365, Microsoft Purview Information Protection, and Defender for Cloud Apps to provide a unified labeling experience. This is the preferred content inspection method as it provides a consistent and unified experience across Microsoft products.
+      - **[Data Classification Services](https://learn.microsoft.com/en-us/defender-cloud-apps/dcs-inspection)**: Uses classification decisions you've made across Microsoft 365, Microsoft Purview Information Protection, and Defender to provide a unified labeling experience. This is the preferred content inspection method as it provides a consistent and unified experience across Microsoft products.
 
    4. For highly sensitive files, select **Create an alert for each matching file** and choose the alerts you require, so that you're informed when there are files with unprotected sensitive information in your organization.
    5. Select **Create**.
@@ -82,7 +82,7 @@ Our approach to information protection can be split into the following phases th
    3. Under **Session control type**, choose one of the options with DLP.
    4. Under **Inspection method**, choose and configure one of the following classification services:
 
-      - **[Data Classification Services](https://learn.microsoft.com/en-us/defender-cloud-apps/dcs-inspection)**: Uses classification decisions you've made across Microsoft 365, Microsoft Purview Information Protection, and Defender for Cloud Apps to provide a unified labeling experience. This is the preferred content inspection method as it provides a consistent and unified experience across Microsoft products.
+      - **[Data Classification Services](https://learn.microsoft.com/en-us/defender-cloud-apps/dcs-inspection)**: Uses classification decisions you've made across Microsoft 365, Microsoft Purview Information Protection, and Defender to provide a unified labeling experience. This is the preferred content inspection method as it provides a consistent and unified experience across Microsoft products.
 
    5. For highly sensitive files, select **Create an alert** and choose the alerts you require, so that you're informed when there are files with unprotected sensitive information in your organization.
    6. Select **Create**.
@@ -110,7 +110,7 @@ So now you can detect files with sensitive information, but what you really want
    - Automatically apply a sensitivity label to files that match the policy's file filters. Use this option to protect the download of sensitive files.
 
 
-   For more information, see [Create Microsoft Defender for Cloud Apps session policies](https://learn.microsoft.com/en-us/defender-cloud-apps/session-policy-aad).
+   For more information, see [Create SaaS security session policies in Microsoft Defender](https://learn.microsoft.com/en-us/defender-cloud-apps/session-policy-aad).
 
 ### Phase 4: Monitor and report on your data
 

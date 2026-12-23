@@ -1,11 +1,11 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-cloud-apps/protect-workday -->
 <!-- Sitemap-Last-Modified: 2026-08-11 -->
 
-# How Defender for Cloud Apps helps protect your Workday environment
+# Protect your Workday environment with SaaS security in Microsoft Defender
 
 As a major HCM solution, Workday holds some of the most sensitive information in your organization such as employees' personal data, contracts, vendor details, and more. Preventing exposure of this data requires continuous monitoring to prevent any malicious actors or security unaware insiders from exfiltrating the sensitive information.
 
-Connecting Workday to Defender for Cloud Apps gives you improved insights into your users' activities and provides threat detection for anomalous behavior. Before you begin, review the [prerequisites](#prerequisites) for connecting Workday to Defender for Cloud Apps.
+Connecting Workday to Microsoft Defender gives you improved insights into your users' activities and provides threat detection for anomalous behavior. Before you begin, review the [prerequisites](#prerequisites) for connecting Workday to Defender.
 
 ## Main threats to your Workday environment
 
@@ -16,9 +16,9 @@ Workday deployments commonly face the following threats:
 - Insufficient security awareness
 - Unmanaged bring your own device \(BYOD\)
 
-## How Defender for Cloud Apps helps to protect your environment
+## How Defender helps protect your environment
 
-Use the following guidance to help protect your Workday environment with Defender for Cloud Apps:
+Use the following guidance to help protect your Workday environment with Defender:
 
 - [Detect cloud threats, compromised accounts, and malicious insiders](https://learn.microsoft.com/en-us/defender-cloud-apps/best-practices#detect-cloud-threats-compromised-accounts-malicious-insiders-and-ransomware)
 - [Use the audit trail of activities for forensic investigations](https://learn.microsoft.com/en-us/defender-cloud-apps/best-practices#use-the-audit-trail-of-activities-for-forensic-investigations)
@@ -44,11 +44,11 @@ For more information about remediating threats from apps, see [Governing connect
 
 Review our best practices for [securing and collaborating with external users](https://learn.microsoft.com/en-us/defender-cloud-apps/best-practices#secure-collaboration-with-external-users-by-enforcing-real-time-session-controls) and [blocking and protecting the download of sensitive data to unmanaged or risky devices](https://learn.microsoft.com/en-us/defender-cloud-apps/best-practices#block-and-protect-download-of-sensitive-data-to-unmanaged-or-risky-devices).
 
-## Connect Workday to Microsoft Defender for Cloud Apps
+## Connect Workday to Defender
 
 The following instructions explain how to connect Microsoft Defender for Cloud Apps to your existing Workday account using the app connector API. Connecting Defender for Cloud Apps to your Workday account through the app connector API gives you visibility into and control over Workday use. For information about how Defender for Cloud Apps protects Workday, see [Protect Workday](https://learn.microsoft.com/en-us/defender-cloud-apps/protect-workday).
 
-### Quick start: Connect Workday to Defender for Cloud Apps
+### Quick start: Connect Workday to Defender
 
 Watch our quick start video showing how to configure the prerequisites and perform the steps in Workday. Once you've completed the Workday prerequisite and configuration steps shown in the quick start video, you can proceed to add the Workday connector.
 
@@ -81,7 +81,7 @@ Note
 
 For more information about setting up Workday integration users, security groups, and permissions, see steps 1 to 4 of the [Grant Integration or External Endpoint Access to Workday](https://go.microsoft.com/fwlink/?linkid=2103212) guide \(accessible with Workday documentation/community credentials\).
 
-### How to connect Workday to Defender for Cloud Apps using OAuth
+### How to connect Workday to Defender using OAuth
 
 Perform the following steps in Workday to prepare the OAuth connection:
 
@@ -122,9 +122,9 @@ If the Workday account is enabled with SAML SSO, then append the query string pa
 
 If the authorization endpoint already has other query string parameters, then append `'&redirect=n'` to the end of authorization endpoint. If the authorization endpoint doesn't have any query string parameters, then append `'?redirect=n'` to the end of authorization endpoint.
 
-### How to connect Defender for Cloud Apps to Workday
+### How to connect SaaS security to Workday in Microsoft Defender
 
-Complete the following steps in Microsoft Defender for Cloud Apps to add the Workday connector:
+Complete the following steps in Defender to add the Workday connector:
 
 1. In the Microsoft Defender Portal, select **Settings**. Then choose **Cloud Apps**. Under **Connected apps**, select **App Connectors**.
 2. In the **App connectors** page, select **+Connect an app**, and then **Workday**.
@@ -153,7 +153,7 @@ After connecting Workday, you'll receive events for seven days prior to connecti
 
 Note
 
-If you are connecting Defender for Cloud Apps to a Workday sandbox account for testing, note that Workday refreshes their sandbox account every week, causing the Defender for Cloud Apps connection to fail. You should reconnect the sandbox environment every week with Defender for Cloud Apps to continue testing.
+If you are connecting Defender to a Workday sandbox account for testing, note that Workday refreshes their sandbox account every week, causing the Defender connection to fail. You should reconnect the sandbox environment every week with Defender to continue testing.
 
 If you have any problems connecting the app, see [Troubleshooting App Connectors](https://learn.microsoft.com/en-us/defender-cloud-apps/troubleshooting-api-connectors-using-error-messages).
 

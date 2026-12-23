@@ -1,7 +1,7 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-cloud-apps/content-inspection -->
-<!-- Sitemap-Last-Modified: 2026-07-06 -->
+<!-- Sitemap-Last-Modified: 2026-12-09 -->
 
-# DLP content inspection in Microsoft Defender for Cloud Apps
+# DLP content inspection for SaaS security in Microsoft Defender
 
 Important
 
@@ -12,7 +12,7 @@ Data Loss Prevention \(DLP\) file policies in Microsoft Defender for Cloud Apps 
 
 To maintain file-based data protection, [Migrate file policies to Microsoft Purview](https://learn.microsoft.com/en-us/defender-cloud-apps/migrate-file-policies-to-purview).
 
-Data loss prevention \(DLP\) in Microsoft Defender for Cloud Apps uses content inspection to detect sensitive information in files. When content inspection is enabled, Defender for Cloud Apps analyzes files for text patterns defined by expressions. Text that meets these expressions is treated as a match and can be used to determine a policy violation.
+Data loss prevention \(DLP\) in Microsoft Defender uses content inspection to detect sensitive information in files. When content inspection is enabled, Defender analyzes files for text patterns defined by expressions. Text that meets these expressions is treated as a match and can be used to determine a policy violation.
 
 You can use preset or custom expressions and define a threshold for when a match constitutes a violation. For example, you can set a threshold of 10 to alert when a file contains at least 10 credit card numbers.
 

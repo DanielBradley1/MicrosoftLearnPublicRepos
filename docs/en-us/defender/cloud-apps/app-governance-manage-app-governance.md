@@ -1,7 +1,7 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-cloud-apps/app-governance-manage-app-governance -->
-<!-- Sitemap-Last-Modified: 2026-09-29 -->
+<!-- Sitemap-Last-Modified: 2026-11-18 -->
 
-# App governance in Microsoft Defender for Cloud Apps
+# App governance for SaaS security in Microsoft Defender
 
 Cyber attacks have become increasingly sophisticated in the ways they exploit the apps you have deployed in your on-premises and cloud infrastructure, establishing a starting point for privilege escalation, lateral movement, and data exfiltration.
 
@@ -39,7 +39,7 @@ App governance alerts show up in the Defender alerts list as alerts with the **D
 
 View the **App governance > Overview** tab in the [Microsoft Defender portal](https://aka.ms/appgovernance). Your sign-in account must have one of the [administrator roles](https://learn.microsoft.com/en-us/defender-cloud-apps/app-governance-get-started#roles) to view any app governance data.
 
-For more information, see [Turn on app governance for Microsoft Defender for Cloud Apps](https://learn.microsoft.com/en-us/defender-cloud-apps/app-governance-get-started).
+For more information, see [Turn on app governance for SaaS security in Microsoft Defender](https://learn.microsoft.com/en-us/defender-cloud-apps/app-governance-get-started).
 
 **Training**:
 

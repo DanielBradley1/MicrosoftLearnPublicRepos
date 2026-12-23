@@ -1,7 +1,7 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-cloud-apps/protect-zoom -->
 <!-- Sitemap-Last-Modified: 2026-08-11 -->
 
-# Connect Zoom to Microsoft Defender for Cloud Apps \(Preview\)
+# Connect Zoom to SaaS security in Microsoft Defender \(Preview\)
 
 Zoom is an online video conferencing and collaboration tool. Zoom holds critical data of your organization, and this exposure makes Zoom a target for malicious actors. This article explains how to connect your Zoom environment to Microsoft Defender for Cloud Apps by using the API connector. After you complete this connection, you can monitor Zoom activity, detect threats, and review security posture recommendations to help protect your organization's Zoom data. Before you begin, review the prerequisites listed in the following section to make sure your environment is ready to connect Zoom to Defender for Cloud Apps.
 
@@ -33,9 +33,9 @@ Before connecting Zoom to Defender for Cloud Apps, make sure that you have the f
 
 ### Limitations
 
-Be aware of the following limitations when connecting Zoom to Defender for Cloud Apps:
+Be aware of the following limitations when connecting Zoom to Microsoft Defender:
 
-- The admin account is used only to grant initial consent while connecting Zoom to Defender for Cloud Apps. Defender for Cloud Apps uses an OAuth app for daily transactions.
+- The admin account is used only to grant initial consent while connecting Zoom to Defender. Defender uses an OAuth app for daily transactions.
 - The authentication mechanism utilized in the Zoom connector doesn't support two separate connectors utilizing the same user credentials.
 - Creating a new instance with an existing authentication token revokes the old connector token and will cause a "Bad credentials" error.
 
@@ -46,9 +46,9 @@ The Zoom connector is subject to the following API rate limits:
 - **Pro accounts**: 30 requests per second
 - **Business accounts**: 80 requests per second
 
-## How to connect Zoom to Defender for Cloud Apps
+## How to connect Zoom to Defender
 
-Perform the following steps to connect Zoom to Microsoft Defender for Cloud Apps:
+Perform the following steps to connect Zoom to Defender:
 
 1. Sign into Zoom as an account owner or admin.
 2. In the Microsoft Defender Portal, select **Settings**. Then choose **Cloud Apps**. Under **Connected apps**, select **App Connectors**.

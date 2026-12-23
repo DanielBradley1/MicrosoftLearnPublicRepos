@@ -1,9 +1,9 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-cloud-apps/ops-guide/ops-guide -->
 <!-- Sitemap-Last-Modified: 2026-06-14 -->
 
-# Microsoft Defender for Cloud Apps operational guide
+# SaaS security operational guide in Microsoft Defender
 
-This section of the Microsoft Defender for Cloud Apps documentation helps security operations \(SOC\) teams and security administrators to plan and run regular security activities with Microsoft Defender for Cloud Apps.
+This section helps security operations center \(SOC\) teams and security administrators plan and run regular SaaS security activities in Microsoft Defender.
 
 ## Prerequisites
 
@@ -11,7 +11,7 @@ The activities in this article assume that you deployed Defender for Cloud Apps.
 
 ## Activity reference
 
-The following table lists activities that we recommend you perform regularly with Defender for Cloud Apps:
+The following table lists activities that we recommend you perform regularly with Defender:
 
 | Frequency | Activities |
 | --- | --- |

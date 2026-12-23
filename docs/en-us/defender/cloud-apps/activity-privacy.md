@@ -3,11 +3,11 @@
 
 # Configure activity monitoring to protect user privacy
 
-Learn how to configure activity privacy in Microsoft Defender for Cloud Apps to monitor users while complying with your organization's privacy regulations. This article covers how to set up privacy user groups, assign admin permissions to view private activities, and view those activities in the activity log.
+Learn how to configure activity privacy for SaaS security in Microsoft Defender to monitor users while complying with your organization's privacy regulations. This article covers how to set up privacy user groups, assign admin permissions to view private activities, and view those activities in the activity log.
 
 ## Activity privacy overview
 
-Microsoft Defender for Cloud Apps allows enterprises to granularly determine which users they want to monitor based on group membership. Activity privacy will enable you to follow your organization's compliance regulations without compromising user privacy. Activity privacy is achieved by allowing you to monitor users while maintaining their privacy by hiding their activities in the activity log. Only authorized admins can choose to view these private activities, with each instance being audited in the governance log.
+Microsoft Defender allows enterprises to granularly determine which users they want to monitor based on group membership. Activity privacy will enable you to follow your organization's compliance regulations without compromising user privacy. Activity privacy is achieved by allowing you to monitor users while maintaining their privacy by hiding their activities in the activity log. Only authorized admins can choose to view these private activities, with each instance being audited in the governance log.
 
 Note
 
@@ -15,9 +15,9 @@ Private activities aren't forwarded to Microsoft Defender XDR Advanced hunting, 
 
 ## Configure activity privacy user groups
 
-You may have users in Defender for Cloud Apps that you want to monitor, but, due to compliance regulations, you need to limit the people who can do so. Activity privacy lets you define a user group for which activities performed by members of that group will be hidden by default.
+You may have users in Defender that you want to monitor, but, due to compliance regulations, you need to limit the people who can do so. Activity privacy lets you define a user group for which activities performed by members of that group will be hidden by default.
 
-To configure your user privacy groups, you must first [import user groups](https://learn.microsoft.com/en-us/defender-cloud-apps/user-groups) to Defender for Cloud Apps. By default, you'll see the following groups:
+To configure your user privacy groups, you must first [import user groups](https://learn.microsoft.com/en-us/defender-cloud-apps/user-groups) to Defender. By default, you'll see the following groups:
 
 - **Application** user group - A built-in group that enables you to see activities performed by Microsoft 365 and Microsoft Entra applications.
 - **External users** group - All users who aren't members of any managed domains you configured for your organization.

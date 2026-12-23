@@ -1,11 +1,11 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-cloud-apps/protect-mural -->
 <!-- Sitemap-Last-Modified: 2026-08-11 -->
 
-# How Microsoft Defender for Cloud Apps helps protect your Mural environment \(Preview\)
+# Protect your Mural environment \(Preview\) with SaaS security in Microsoft Defender
 
 Mural is an online workspace where teams can organize and work together on projects. Mural holds key data for your organization, which makes it a target for malicious actors.
 
-When you connect Mural to Defender for Cloud Apps, you get better visibility into user activity. You also get threat detection with machine learning based anomaly detections.
+When you connect Mural to Microsoft Defender, you get better visibility into user activity. You also get threat detection with machine learning based anomaly detections.
 
 ## Main threats to your Mural environment
 
@@ -16,9 +16,9 @@ Connecting Mural without adequate protection exposes your organization to the fo
 - Insufficient security awareness
 - Unmanaged bring your own device \(BYOD\)
 
-## How Defender for Cloud Apps helps to protect your environment
+## How Defender helps protect your environment
 
-Defender for Cloud Apps can help protect your Mural environment in the following ways:
+Defender can help protect your Mural environment in the following ways:
 
 - [Detect cloud threats, compromised accounts, and malicious insiders](https://learn.microsoft.com/en-us/defender-cloud-apps/best-practices#detect-cloud-threats-compromised-accounts-malicious-insiders-and-ransomware)
 - [Use the audit trail of activities for forensic investigations](https://learn.microsoft.com/en-us/defender-cloud-apps/best-practices#use-the-audit-trail-of-activities-for-forensic-investigations)
@@ -48,7 +48,7 @@ You can also apply and automate these Mural governance actions to fix detected t
 
 To learn more about fixing threats from apps, see [Governing connected apps](https://learn.microsoft.com/en-us/defender-cloud-apps/governance-actions).
 
-## Connect Mural to Microsoft Defender for Cloud Apps
+## Connect Mural to Defender
 
 The following instructions explain how to connect Microsoft Defender for Cloud Apps to your existing Mural account using the App Connector APIs. This connection gives you visibility into and control over Mural usage.
 
@@ -57,9 +57,9 @@ The following instructions explain how to connect Microsoft Defender for Cloud A
 - A Mural enterprise account.
 - You must be signed-in as an admin to Mural.
 
-### Connect Mural to Defender for Cloud Apps
+### Connect Mural to Defender
 
-Perform the following steps to connect Mural to Defender for Cloud Apps:
+Perform the following steps to connect Mural to Defender:
 
 1. Sign into your [Mural](https://app.mural.co/) account.
 2. Create an API Key and then copy the key.
