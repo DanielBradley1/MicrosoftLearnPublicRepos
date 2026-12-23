@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/ref-android-settings -->
-<!-- Sitemap-Last-Modified: 2026-08-20 -->
+<!-- Sitemap-Last-Modified: 2026-11-12 -->
 
 # Review Android settings catalog settings in Microsoft Intune
 
@@ -628,7 +628,7 @@ Note
   - Android Enterprise corporate owned fully managed \(COBO\)
   - Android Enterprise corporate owned dedicated devices \(COSU\)
 
-- **Number of days work profile is allowed to be switched off**: Enter the number of days the work profile can stay off. Enter `0` to disable this setting. For any other value, the minimum is `3` days. There's no documented upper limit.
+- **Maximum days to turn off work profile**: Enter the number of days the work profile can stay off. Enter `0` to disable this setting. For any other value, the minimum is `3` days. There's no documented upper limit.
 
   Applies to:
 
