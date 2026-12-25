@@ -15,9 +15,11 @@ From the Microsoft 365 admin center, you can choose between various release opti
 
 Important
 
-As of November 2026, admins in commerical clouds no longer have the ability to enroll additional users or tenants in [Targeted release](https://learn.microsoft.com/en-us/microsoft-365/change-management/release-options-in-office-365?view=o365-worldwide). In January 2027, Targeted release will be retired for commerical clouds and no longer available to use. For more information, see [Plan for the retirement of Targeted release](https://learn.microsoft.com/en-us/microsoft-365/change-management/targeted-release-retirement?view=o365-worldwide).
+Microsoft is retiring Targeted release for Microsoft 365 services in January 2027 for commercial clouds and February 2027 for government clouds.
 
-We recommend configuring release preferences for Frontier, Standard release, and Deferred release audiences to align with the new release model as Microsoft begins delivering an increasing number of major features through it before Targeted release is retired. For more information, see [Configure Standard and Deferred release options for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/change-management/configure-release-options?view=o365-worldwide).
+As of November 2026, admins in commercial clouds can no longer add users to, remove users from, or otherwise modify Targeted release enrollment. This enrollment restriction takes effect in government clouds in January 2027. For more information, see [Plan for the retirement of Targeted release](https://learn.microsoft.com/en-us/microsoft-365/change-management/targeted-release-retirement?view=o365-worldwide).
+
+Existing users Targeted release enrollments remain in effect until retirement. Microsoft 365 feature updates that currently use Targeted release will transition to Frontier, Standard release, and Deferred release. After retirement, users will receive feature updates according to their configured release preferences. Use Message center to stay informed about upcoming feature releases and changes. For more information, see [Configure Standard and Deferred release options for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/change-management/configure-release-options?view=o365-worldwide).
 
 ### General availability
 
@@ -29,9 +31,9 @@ Microsoft thoroughly tests and validates all features and services before releas
 
 For more information about modern release options and how to configure them, see [Configure Standard and Deferred release options for Microsoft 365](https://learn.microsoft.com/en-us/microsoft-365/change-management/configure-release-options?view=o365-worldwide).
 
-Note
+Important
 
-Currently, Deferred release and Frontier aren't available in government cloud environments. Check this article for future updates regarding availability.
+For customers in GCC, GCC High, and DoD environments, Standard release and Deferred release are the supported release options following the retirement of Targeted release. Currently, Frontier isn't available in government cloud environments. Check this article for future updates regarding availability.
 
 ### Before general availability
 

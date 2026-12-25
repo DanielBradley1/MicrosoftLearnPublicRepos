@@ -5,9 +5,9 @@
 
 Important
 
-As of November 2026, commercial clouds no longer have the ability to enroll additional users or tenants in Targeted release. However, commercial clouds can view existing Targeted release users via the unified release experience and configure Frontier, Standard release, and Deferred release all in one place. For more information, see [Configure Standard and Deferred release](https://learn.microsoft.com/en-us/microsoft-365/change-management/configure-release-options?view=o365-worldwide). In January 2027, Targeted release will be retired and no longer available to use. For more information, see [Targeted release retirement](https://learn.microsoft.com/en-us/microsoft-365/change-management/targeted-release-retirement?view=o365-worldwide).
+Microsoft is retiring Targeted release for Microsoft 365 services in January 2027 for commercial clouds and February 2027 for government clouds. As of November 2026, admins in commercial clouds can no longer add users to, remove users from, or otherwise modify Targeted release enrollment. This enrollment restriction takes effect in government clouds in January 2027.
 
-We recommend configuring release preferences for Standard release and Deferred audiences to align with the new release model as Microsoft begins delivering an increasing number of major features through it before Targeted release is retired.
+Existing Targeted release enrollments remain in effect until retirement. Microsoft 365 feature updates that currently use Targeted release will transition to Frontier, Standard release, and Deferred release. After retirement, users will receive feature updates according to their [configured Standard release and Deferred release preferences](https://learn.microsoft.com/en-us/microsoft-365/change-management/configure-release-options?view=o365-worldwide). Use the Message center to stay informed about these updates. For more information, see [Plan for retirement of Targeted release](https://learn.microsoft.com/en-us/microsoft-365/change-management/targeted-release-retirement?view=o365-worldwide).
 
 With Microsoft 365, you receive new product updates and features as they become available instead of doing costly updates every few years. You can manage how your organization receives these updates. For example, you can sign up for an early release so that your organization receives updates first. You can designate that only certain individuals receive the updates. Or, you can remain on the default release schedule and receive the updates later. This article explains Targeted release and Standard release options and how you can use them for your organization.
 
@@ -17,7 +17,7 @@ Important
 
 The Microsoft 365 updates described in this article apply to New Outlook for Windows, Outlook on the web, OneDrive, SharePoint Online, Office for the web, Microsoft Teams, and Microsoft 365 admin center. These release options are targeted, best effort ways to release changes to Microsoft 365 but can't be guaranteed at all times or for all updates. They don't currently apply to services other than those listed previously. For information about release options for Microsoft 365 Apps, see [Overview of update channels for Microsoft 365 Apps](https://learn.microsoft.com/en-us/deployoffice/overview-update-channels).
 
-For customers in GCC, GCC High, and DoD environments, Standard release \(general availability\) remains the supported release option following the [retirement of Targeted release](#prepare-for-targeted-release-retirement). Currently, Deferred release and Frontier aren't available in government cloud environments. Check this article for future updates regarding availability.
+For customers in GCC, GCC High, and DoD environments, Standard release and Deferred release are the supported release options following the [retirement of Targeted release](https://learn.microsoft.com/en-us/microsoft-365/change-management/targeted-release-retirement?view=o365-worldwide). Currently, Frontier isn't available in government cloud environments. Check this article for future updates regarding availability.
 
 ## How release validation works
 
@@ -87,7 +87,7 @@ Microsoft recommends that you use roles with the fewest permissions. Using roles
 
 ## Configure Targeted release release in the Microsoft 365 admin center
 
-Government cloud customers can manage Targeted release preferences for Microsoft 365 updates by following these steps:
+Until [retirement](https://learn.microsoft.com/en-us/microsoft-365/change-management/targeted-release-retirement?view=o365-worldwide), admins of government clouds can manage Targeted release preferences for Microsoft 365 updates by following these steps:
 
 1. In the Microsoft 365 admin center, go to **Settings** > **Org settings**.
 2. Under the [**Organization profile** tab](https://go.microsoft.com/fwlink/p/?linkid=2067339), choose **Release preferences**.

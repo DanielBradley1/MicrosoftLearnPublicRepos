@@ -97,11 +97,15 @@ No. This change only applies to Microsoft 365 release preferences. Microsoft 365
 
 ## What's happening to Targeted release?
 
-In November 2026, commercial clouds can no longer add, remove, or modify Targeted release assignments. In January 2027, Targeted release will be retired and no longer available to use. However, commercial clouds can view existing Targeted release users via the unified release experience and admins can configure Frontier, Standard release, and Deferred release all in one place. Government clouds can continue to add, remove, or modify Targeted release assignments until its retirement.
+| Timeline | Event |
+| --- | --- |
+| Nov 2026 | - Commercial clouds can't add, remove, or modify Targeted release assignments  <br>- Commercial clouds can view existing Targeted release users and configure Standard release, Deferred release, and opt users into Frontier via the unified release experience in the Microsoft 365 admin center |
+| Jan 2027 | - Targeted release retires for commercial clouds  <br>- Government clouds can't add, remove, or modify Targeted release assignments |
+| February 2027 | - Targeted release retires for government clouds  <br>- Government clouds can configure Standard release and Deferred release via the unified release experience in the Microsoft 365 admin center |
 
 If you're currently using Targeted release, you can continue to do so until its retirement. We recommend configuring release preferences for Frontier, Standard release, and Deferred release audiences to align with the new release model as Microsoft begins delivering an increasing number of major features through it over time. Use the [Message center](https://learn.microsoft.com/en-us/microsoft-365/change-management/message-center?view=o365-worldwide) to keep up with new products and services using this audience-based release model. For more information about the retirement of Targeted release, see [Plan for the retirement of Targeted release](https://learn.microsoft.com/en-us/microsoft-365/change-management/targeted-release-retirement?view=o365-worldwide).
 
-For more information about Standard release and Deferred release, see [Configure standard release and deferred release](https://learn.microsoft.com/en-us/microsoft-365/change-management/configure-release-options?view=o365-worldwide). For more information about the Frontier program, see [Get started with the Microsoft Frontier program](https://learn.microsoft.com/en-us/microsoft-365/change-management/get-started-frontier?view=o365-worldwide).
+For more information about Standard release and Deferred release, see [Configure standard release and deferred release](https://learn.microsoft.com/en-us/microsoft-365/change-management/configure-release-options?view=o365-worldwide). For more information about Frontier, see [Get started with the Microsoft Frontier program](https://learn.microsoft.com/en-us/microsoft-365/change-management/get-started-frontier?view=o365-worldwide).
 
 ## If my organization only has a subset of users in Targeted release, how should I align with the new release model of with Standard release and Deferred release?
 
@@ -121,11 +125,11 @@ No, Microsoft won't automatically modify your release preference settings.
 
 ## How long will users continue receiving Targeted release features?
 
-Users and tenants currently assigned to Targeted release continue to receive eligible Targeted Release features until Targeted release is retired in January 2027.
+Users and tenants in commercial clouds currently assigned to Targeted release continue to receive eligible Targeted Release features until Targeted release is retired in January 2027. Government clouds will continue
 
 ## Can I add or remove users from Targeted release after November 2026?
 
-No. In November 2026, administrators can no longer add users to, remove users from, or modify Targeted release assignments. Organizations should review their Targeted release users and release preferences before enrollment changes before this date. Admins can view existing Targeted release users from the unified release experience in the Microsoft 365 admin center.
+No. Since November 2026, admins of commercial clouds can no longer add users to, remove users from, or modify Targeted release assignments. In January 2027, this restriction applies to government clouds as well. Organizations should review their Targeted release users and release preferences before enrollment changes before this date. Admins can view existing Targeted release users from the unified release experience in the Microsoft 365 admin center.
 
 ## Does the retirement of Targeted release affect existing Microsoft 365 functionality?
 

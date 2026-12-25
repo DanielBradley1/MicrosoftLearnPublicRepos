@@ -17,7 +17,9 @@ Use these new release options to align feature delivery with your organization's
 
 Important
 
-Since November 2026, commercial clouds can no longer add users to, remove users from, or modify Targeted release enrollment. However, commercial clouds can view existing Targeted release users via the unified release experience and admins can configure Frontier, Standard release, and Deferred release all in one place. In January 2027, Targeted release will be retired for commercial clouds and no longer available to use.
+Microsoft is retiring Targeted release for Microsoft 365 services in January 2027 for commercial clouds and February 2027 for government clouds. As of November 2026, admins in commercial clouds can no longer add users to, remove users from, or otherwise modify Targeted release enrollment. This enrollment restriction takes effect in government clouds in January 2027.
+
+Existing Targeted release enrollments remain in effect until retirement. Microsoft 365 feature updates that currently use Targeted release will transition to Frontier, Standard release, and Deferred release. After retirement, users will receive feature updates according to their configured release preferences
 
 To prepare for the retirement of Targeted release, we recommend configuring Standard release and Deferred release options to manage when users in your organization receive generally available Microsoft 365 services as Microsoft delivers features through the new release model. If your organization has configured Targeted release in the Microsoft 365 admin center, you can continue using your existing configuration until its retired. Use the Message center to stay informed about these updates. For more information, see [Plan for retirement of Targeted release](https://learn.microsoft.com/en-us/microsoft-365/change-management/targeted-release-retirement?view=o365-worldwide).
 
@@ -25,7 +27,7 @@ To prepare for the retirement of Targeted release, we recommend configuring Stan
 
 For pre-GA availability, [Frontier](https://www.microsoft.com/microsoft-365-copilot/frontier-program) provides preview access to innovative and emerging AI and now non-AI capabilities in Microsoft 365 before those features reach general availability. You can opt in users to both Frontier preview *and* assign them to Standard release or Deferred release. Users who are opted in to Frontier receive eligible Microsoft 365 features before general availability. For features that aren't part of Frontier, the user's existing Standard release or Deferred release preference determines when they receive features at GA.
 
-For more information about getting started with the Frontier preview, see [Get started with the Microsoft Frontier program](https://learn.microsoft.com/en-us/microsoft-365/change-management/get-started-frontier?view=o365-worldwide).
+For more information on how to opt in users to Frontier preview, follow the instructions in [Configure Frontier preview for Microsoft 365 services](https://learn.microsoft.com/en-us/microsoft-365/change-management/get-started-frontier?view=o365-worldwide).
 
 ### Standard release
 
@@ -100,11 +102,11 @@ To manage group-based exceptions, create or identify a dedicated Microsoft Entra
 
 Important
 
-For customers in GCC, GCC High, and DoD environments, Standard release \(general availability\) remains the supported release option following the [retirement of Targeted release](https://learn.microsoft.com/en-us/microsoft-365/change-management/targeted-release-retirement?view=o365-worldwide). Currently, Deferred release and Frontier aren't available in government cloud environments. Check this article for future updates regarding availability.
+For customers in GCC, GCC High, and DoD environments, Standard release and Deferred release are the supported release options following the [retirement of Targeted release](https://learn.microsoft.com/en-us/microsoft-365/change-management/targeted-release-retirement?view=o365-worldwide). Currently, Frontier isn't available in government cloud environments. Check this article for future updates regarding availability.
 
-By default, use Standard release for Microsoft 365 service updates. This option meets the needs of most customers. To better manage your organization's readiness and testing needs, you can change the default release selection to Deferred release at any time in the Microsoft 365 admin center. It can take up to 24 hours for the following changes to take effect in Microsoft 365.
+By default, use Standard release for Microsoft 365 service updates. This option meets the needs of most customers. To better manage your organization's readiness and testing needs, you can change the default release selection to Deferred release at any time in the Microsoft 365 admin center. It can take up to 24 hours for the following changes to take effect in Microsoft 365. If you move users from Standard release to Deferred release, they might lose access to features that aren't available yet in Deferred release.
 
-To assign users or [security groups](https://learn.microsoft.com/en-us/entra/fundamentals/concept-learn-about-groups) to Standard release or Deferred release, follow these steps:
+To assign users or non-nested [security groups](https://learn.microsoft.com/en-us/entra/fundamentals/concept-learn-about-groups) to Standard release or Deferred release, follow these steps:
 
 1. In the Microsoft 365 admin center, go to **Settings** > **Org settings**.
 2. Under the [**Organization profile** tab](https://go.microsoft.com/fwlink/p/?linkid=2067339), select **Release preferences**.
@@ -118,11 +120,9 @@ To assign users or [security groups](https://learn.microsoft.com/en-us/entra/fun
 
 5. Select **Save**.
 
-To opt in to Frontier preview, follow the instructions in [Configure Frontier preview for Microsoft 365 services](https://learn.microsoft.com/en-us/microsoft-365/change-management/get-started-frontier?view=o365-worldwide).
-
 Note
 
-If you move users from Standard release to Deferred release, they might lose access to features that aren't available yet in Deferred release.
+As of November 2026, release preferences for Frontier, Standard release, and Deferred release can be managed by admins of commercial clouds through the unified release preferences experience in the Microsoft 365 admin center. In February 2027, release preferences for Standard release and Deferred release can be managed by admins of goverment clouds through a similar unified release preferences experience. To maintain visibility over release settings prior to the retirement of Targeted release, admins for commericial or government clouds can view existing Targeted release enrollments in the unified release experience.
 
 ## Release option best practices
 
