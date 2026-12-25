@@ -15,7 +15,9 @@ For policy structure, metadata, parameters, and examples, see [Author policies w
 
 The Rego package name supplies the definition's **uniqueName** and **version**, using the format `graph.<uniqueName>["<semantic-version>"]`. The semantic version has three numeric components: `major.minor.patch`. For example, `package graph.require_application_name["1.0.0"]` identifies version `1.0.0` of `require_application_name`.
 
-The service extracts **displayName** from `__metadata__.title`, **description** from `__metadata__.description`, and **category** from `__metadata__.category`. It computes **rule.appliesTo** from `__metadata__.selector`. The selector must contain a supported, case-sensitive **resourceName** and a nonempty **operations** array. For example, the following declarations select application creation and update operations:
+For initial-version requirements and constraints on changing an existing definition's version, parameter schema, or selected resource type, see [Create](https://learn.microsoft.com/en-us/graph/api/resourcepolicydefinition-create?view=graph-rest-beta), [Update](https://learn.microsoft.com/en-us/graph/api/resourcepolicydefinition-update?view=graph-rest-beta), and [Upsert](https://learn.microsoft.com/en-us/graph/api/resourcepolicydefinition-upsert?view=graph-rest-beta).
+
+The service extracts **displayName** from `__metadata__.title`, **description** from `__metadata__.description`, and **category** from `__metadata__.category`. It computes **rule.appliesTo** from `__metadata__.selector`. The selector must contain a supported, case-sensitive **resourceName** and a nonempty **operations** array. For example, the following declarations select application creation:
 
 ```rego
 package graph.require_application_name["1.0.0"]
@@ -26,7 +28,7 @@ __metadata__ := {
   "category": "identityAndTenant",
   "selector": {
     "resourceName": "microsoft.graph.application",
-    "operations": ["create", "updateOrUpsert"]
+    "operations": ["create"]
   }
 }
 ```

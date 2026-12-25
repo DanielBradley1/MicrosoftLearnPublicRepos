@@ -23,13 +23,11 @@ Each report type must be enabled \(onboarded\) for the tenant before its data is
 
 \[!NOTE\] CSV column headers use PascalCase \(for example, `BilledStandardRequestCount`\), and JSON properties use camelCase \(for example, `billedStandardRequestCount`\) to maintain consistency with other Microsoft Graph reporting APIs.
 
-## API availability
-
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 
 | Global service | US Government L4 | US Government L5 \(DOD\) | China operated by 21Vianet |
 | --- | --- | --- | --- |
-| ✅ | ❌ | ❌ | ❌ |
+| ✅ | ✅ | ✅ | ✅ |
 
 ## Permissions
 

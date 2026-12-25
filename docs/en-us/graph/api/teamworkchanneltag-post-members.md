@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/teamworkchanneltag-post-members?view=graph-rest-beta -->
-<!-- Sitemap-Last-Modified: 2026-11-07 -->
+<!-- Sitemap-Last-Modified: 2026-11-21 -->
 
 # Create channel tag member
 
@@ -29,7 +29,7 @@ Choose the permission or permissions marked as least privileged for this API. Us
 
 | Permission type | Least privileged permissions | Higher privileged permissions |
 | :--- | :--- | :--- |
-| Delegated \(work or school account\) | Not supported. | Not supported. |
+| Delegated \(work or school account\) | TeamworkTag.ReadWrite | Not available. |
 | Delegated \(personal Microsoft account\) | Not supported. | Not supported. |
 | Application | TeamworkTag.ReadWrite.All | Not available. |
 
