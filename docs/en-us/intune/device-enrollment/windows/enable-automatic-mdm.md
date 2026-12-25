@@ -113,6 +113,11 @@ Intune also supports unlicensed admin access, which lets administrators sign in 
 
 - Device users must access the Company Portal website through Microsoft Edge to view apps assigned for specific versions of Windows. Other browsers such as Google Chrome, Mozilla Firefox, and Internet Explorer do not support this type of filtering.
 - After enrollment, you'll see two records in the Microsoft Intune admin center if automatic MDM enrollment is disabled and devices are joined to Microsoft Entra ID. To stop the duplicate records, instruct users on joined devices to **Settings** > **Accounts** > **Access work or school**. Then they can **Connect** using the same account.
+- **Allow time for MDM user scope changes to take effect.** Changes to **MDM user scope** \(**None**, **Some**, or **All**\) might not take effect immediately across Microsoft Entra services. During this propagation period, some device sign-ins might use the previous configuration.
+
+  If the previous configuration doesn't include the user in MDM user scope, Windows might complete the Microsoft Entra join without initiating Intune enrollment. Intune enrollment restrictions aren't evaluated when no enrollment request is made.
+
+  Before starting Windows device joins that depend on the updated scope, allow time for the change to take effect. This includes joins during the out-of-box experience \(OOBE\).
 
 ## Known issues
 
