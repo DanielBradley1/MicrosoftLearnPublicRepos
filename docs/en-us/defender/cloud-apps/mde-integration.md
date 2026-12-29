@@ -77,11 +77,11 @@ It takes up to two hours after you enable the integration for the data to show u
 
 To configure the severity for alerts sent to Microsoft Defender for Endpoint:
 
-1. In the Microsoft Defender Portal, select **Settings** > **Cloud Apps** > **Cloud Discovery** > **Microsoft Defender for Endpoint**.
-2. Under **Alerts**, select the global severity level for alerts.
+1. In the Microsoft Defender portal, select **Settings** > **SaaS security** > **SaaS discovery** > **Endpoint security**.
+2. Under **Alert Severity**, select the global severity level for alerts.
 3. Select **Save**.
 
-   [![Screenshot that shows the Defender for Endpoint alert settings.](https://learn.microsoft.com/en-us/defender-cloud-apps/media/mde-alert-severity-settings.png)](https://learn.microsoft.com/en-us/defender-cloud-apps/media/mde-alert-severity-settings.png#lightbox)
+   [![Screenshot of endpoint security integration and alert severity settings under SaaS security.](https://learn.microsoft.com/en-us/defender-cloud-apps/media/mde-alert-severity-settings.png)](https://learn.microsoft.com/en-us/defender-cloud-apps/media/mde-alert-severity-settings.png#lightbox)
 
 ## Next steps
 

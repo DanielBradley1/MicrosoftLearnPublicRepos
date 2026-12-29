@@ -13,9 +13,9 @@ By adding a new custom cloud app, Defender can match uploaded firewall and proxy
 
 To add a new custom cloud app, perform the following steps:
 
-1. In the Microsoft Defender Portal, under **Cloud Apps**, select **Cloud Discovery**. You should see the cloud discovery dashboard.
+1. In the Microsoft Defender portal, under **SaaS security**, select **SaaS discovery**. You should see the SaaS discovery dashboard.
 
-   ![Screenshot of the Cloud Discovery dashboard menu in the Microsoft Defender Portal.](https://learn.microsoft.com/en-us/defender-cloud-apps/media/cloud-discovery-dashboard-menu.png)
+   ![Screenshot of the SaaS discovery dashboard and navigation in the Microsoft Defender portal.](https://learn.microsoft.com/en-us/defender-cloud-apps/media/cloud-discovery-dashboard-menu.png)
 
 2. In the top right corner, select the **Action** menu and then select **Add new custom app**.
 

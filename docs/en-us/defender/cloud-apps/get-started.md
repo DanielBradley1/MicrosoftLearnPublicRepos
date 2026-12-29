@@ -36,9 +36,9 @@ Microsoft Defender for Cloud Apps depends on the following Microsoft Entra ID ap
    Note
 
    Microsoft Defender for Cloud Apps is a security tool and therefore doesn't require Microsoft 365 productivity suite licenses. For more information, see [What are the differences between Microsoft Defender for Cloud Apps and Microsoft 365 Cloud App Security?](https://learn.microsoft.com/en-us/defender-cloud-apps/editions-cloud-app-security-o365).
-2. Access Defender for Cloud Apps on the **[Microsoft Defender Portal](https://security.microsoft.com)** under **Cloud Apps**. For example:
+2. Access SaaS security on the **[Microsoft Defender Portal](https://security.microsoft.com)** under **SaaS security**. For example:
 
-   [![Screenshot of the Defender for Cloud Apps Cloud Discovery page.](https://learn.microsoft.com/en-us/defender-cloud-apps/media/get-started/defender-for-cloud-apps-intro.png)](https://learn.microsoft.com/en-us/defender-cloud-apps/media/get-started/defender-for-cloud-apps-intro.png#lightbox)
+   [![Screenshot of the SaaS discovery dashboard under SaaS security in the Microsoft Defender portal.](https://learn.microsoft.com/en-us/defender-cloud-apps/media/get-started/defender-for-cloud-apps-intro.png)](https://learn.microsoft.com/en-us/defender-cloud-apps/media/get-started/defender-for-cloud-apps-intro.png#lightbox)
 
 ## Step 1: Set instant visibility, protection, and governance actions for your apps
 
@@ -46,7 +46,7 @@ Microsoft Defender for Cloud Apps depends on the following Microsoft Entra ID ap
 
 **Required task**: Connect apps
 
-1. In the Microsoft Defender Portal, select **Settings**. Then choose **Cloud Apps**.
+1. In the Microsoft Defender Portal, select **Settings**. Then choose **SaaS security**.
 2. Under **Connected Apps**, select **App Connectors**.
 3. Select the **+Connect an app** to add an app and then select an app.
 4. Follow the configuration steps to connect the app.
@@ -72,7 +72,7 @@ To maintain file-based data protection, [Migrate file policies to Microsoft Purv
 
 - To enable File monitoring of Microsoft 365 files, you are required to use a relevant Entra Admin ID, such as Application Administrator or Cloud Application Administrator. For more details, see [Microsoft Entra built-in roles](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference).
 
-1. In the Microsoft Defender Portal, select **Settings**. Then choose **Cloud Apps**.
+1. In the Microsoft Defender Portal, select **Settings**. Then choose **SaaS security**.
 2. Under **Information Protection**, select **Files**.
 3. Select **Enable file monitoring** and then select **Save**.
 4. If you use sensitivity labels from Microsoft Purview Information Protection, under **Information Protection**, select **Microsoft Information Protection**.
@@ -94,10 +94,10 @@ For third-party apps, verify that the current load does not exceed the app's max
 
 ### To create policies
 
-1. In the Microsoft Defender Portal, under **Cloud Apps**, choose **Policies** -> **Policy templates**.
+1. In the Microsoft Defender Portal, under **SaaS security**, choose **Policies** -> **Policy templates**.
 2. Choose a policy template from the list, and then select the **+** icon to create the policy.
 3. Customize the policy \(select filters, actions, and other settings\), and then choose **Create**.
-4. Under **Cloud Apps**, choose **Policies** -> **Policy management**, to choose the policy and see the relevant matches \(activities, files, alerts\).
+4. Under **SaaS security**, choose **Policies** -> **Policy management**, to choose the policy and see the relevant matches \(activities, files, alerts\).
 
 Tip
 
@@ -117,8 +117,8 @@ You can use policies to help you monitor trends, see security threats, and gener
 2. If you use [Zscaler, integrate](https://learn.microsoft.com/en-us/defender-cloud-apps/zscaler-integration) it with Defender for Cloud Apps.
 3. To achieve full coverage, create a continuous cloud discovery report
 
-   1. In the Microsoft Defender Portal, select **Settings**. Then choose **Cloud Apps**.
-   2. Under **Cloud Discovery**, choose **Automatic log upload**.
+   1. In the Microsoft Defender Portal, select **Settings**. Then choose **SaaS security**.
+   2. Under **SaaS discovery**, choose **Automatic log upload**.
    3. On the **Data sources** tab, add your sources.
    4. On the **Log collectors** tab, configure the log collector.
 
@@ -127,7 +127,7 @@ We recommend using Defender discovery in parallel with your current CASB solutio
 
 ### To create a snapshot cloud discovery report
 
-1. In the Microsoft Defender Portal, under **Cloud Apps**, choose **Cloud discovery**.
+1. In the Microsoft Defender Portal, under **SaaS security**, choose **SaaS discovery**.
 2. In the top right-hand corner, select **Actions** -> **Create Cloud Discovery snapshot report**.
 
 ### Why should you configure cloud discovery reports?
@@ -142,7 +142,7 @@ Having visibility into shadow IT in your organization is critical. After your lo
 
 ### To enter email settings
 
-1. In the Microsoft Defender Portal, select **Settings**. Then choose **Cloud Apps**.
+1. In the Microsoft Defender Portal, select **Settings**. Then choose **SaaS security**.
 2. Under **System**, select **Mail settings**.
 3. Under **Email sender identity**, enter your email addresses and display name.
 4. Under **Email design**, upload your organization's email template.
@@ -155,8 +155,8 @@ Having visibility into shadow IT in your organization is critical. After your lo
 
 ### To customize the score metrics
 
-1. In the Microsoft Defender Portal, select **Settings**. Then choose **Cloud Apps**.
-2. Under **Cloud Discovery**, choose **Score metrics**.
+1. In the Microsoft Defender Portal, select **Settings**. Then choose **SaaS security**.
+2. Under **SaaS discovery**, choose **Score metrics**.
 3. Configure the importance of various risk values.
 4. Choose **Save**.
 
@@ -174,7 +174,7 @@ Some features work best when they're customized to your needs. Provide a better 
 
 ### To create IP address tags
 
-1. In the Microsoft Defender Portal, select **Settings**. Then choose **Cloud Apps**.
+1. In the Microsoft Defender Portal, select **Settings**. Then choose **SaaS security**.
 2. Under **System**, select **IP address ranges**.
 3. Select **+ Add IP address range** to add an IP address range.
 4. Enter the IP range **Name**, **IP address ranges**, **Category**, and **Tags**.
@@ -184,8 +184,8 @@ Some features work best when they're customized to your needs. Provide a better 
 
 ### To create continuous reports
 
-1. In the Microsoft Defender Portal, select **Settings**. Then choose **Cloud Apps**.
-2. Under **Cloud Discovery**, choose **Continuous reports**.
+1. In the Microsoft Defender Portal, select **Settings**. Then choose **SaaS security**.
+2. Under **SaaS discovery**, choose **Continuous reports**.
 3. Choose **Create report**.
 4. Follow the configuration steps.
 5. Choose **Create**.
@@ -194,7 +194,7 @@ Now you can view discovered data based on your own preferences, such as business
 
 ### To add domains
 
-1. In the Microsoft Defender Portal, select **Settings**. Then choose **Cloud Apps**.
+1. In the Microsoft Defender Portal, select **Settings**. Then choose **SaaS security**.
 2. Under **System**, choose **Organization details**.
 3. Add your organization's internal domains.
 4. Choose **Save**.

@@ -1,9 +1,9 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-for-identity/ops-guide/ops-guide-quarterly -->
 <!-- Sitemap-Last-Modified: 2026-08-08 -->
 
-# Quarterly / ad-hoc operational guide - Microsoft Defender for Identity
+# Quarterly or ad-hoc operational guide - Identity security in Microsoft Defender
 
-This article reviews the Microsoft Defender for Identity activities we recommend for your team on a quarterly or ad-hoc basis, depending on your organization's needs and processes.
+Review recommended identity security activities in Microsoft Defender for your team on a quarterly or ad-hoc basis, depending on your organization's needs and processes.
 
 Perform ad hoc activities as issues arise in your organization, or as part of a quarterly operational review.
 
@@ -49,7 +49,7 @@ For more information, see:
 ## Related content
 
 - [Microsoft Defender Security operations overview](https://learn.microsoft.com/en-us/security/operations/overview)
-- [Microsoft Defender for Identity operational guide](https://learn.microsoft.com/en-us/defender-for-identity/ops-guide/ops-guide)
-- [Daily operational guide - Microsoft Defender for Identity](https://learn.microsoft.com/en-us/defender-for-identity/ops-guide/ops-guide-daily)
-- [Weekly operational guide - Microsoft Defender for Identity](https://learn.microsoft.com/en-us/defender-for-identity/ops-guide/ops-guide-weekly)
-- [Monthly operational guide - Microsoft Defender for Identity](https://learn.microsoft.com/en-us/defender-for-identity/ops-guide/ops-guide-monthly)
+- [Identity security operational guide](https://learn.microsoft.com/en-us/defender-for-identity/ops-guide/ops-guide)
+- [Daily operational guide - Identity security in Microsoft Defender](https://learn.microsoft.com/en-us/defender-for-identity/ops-guide/ops-guide-daily)
+- [Weekly operational guide - Identity security in Microsoft Defender](https://learn.microsoft.com/en-us/defender-for-identity/ops-guide/ops-guide-weekly)
+- [Monthly operational guide - Identity security in Microsoft Defender](https://learn.microsoft.com/en-us/defender-for-identity/ops-guide/ops-guide-monthly)

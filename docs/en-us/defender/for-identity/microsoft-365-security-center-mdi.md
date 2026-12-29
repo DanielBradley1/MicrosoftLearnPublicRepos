@@ -1,16 +1,16 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-for-identity/microsoft-365-security-center-mdi -->
 <!-- Sitemap-Last-Modified: 2026-03-25 -->
 
-# Microsoft Defender for Identity in the Microsoft Defender portal
+# Identity security in the Microsoft Defender portal
 
 **Applies to:**
 
-- What is Microsoft Defender?
+- Microsoft Defender
 - [Microsoft Defender for Identity](https://learn.microsoft.com/en-us/defender-for-identity/)
 
-Microsoft Defender for Identity is part of the Microsoft Defender portal, the home for monitoring and managing security across your Microsoft identities, data, devices, apps, and infrastructure. The Microsoft Defender portal allows security admins to perform their security tasks in one location, which simplifies workflows and integrating functionality from other Microsoft Defender services.
+Identity security capabilities are available in the Microsoft Defender portal, the home for monitoring and managing security for your Microsoft identities, data, devices, apps, and infrastructure. The Microsoft Defender portal allows security admins to perform their security tasks in one location, which simplifies workflows and integration with other Microsoft Defender capabilities.
 
-Microsoft Defender for Identity contributes identity focused information into the incidents and alerts that the Microsoft Defender portal presents. This information is key to providing context and correlating alerts from the other products within Microsoft Defender.
+Identity security contributes identity-focused information to incidents and alerts in the Microsoft Defender portal. This information provides context and helps correlate alerts from other security capabilities in Microsoft Defender.
 
 ## Converged experiences in the Microsoft Defender portal
 

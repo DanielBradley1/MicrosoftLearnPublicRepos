@@ -1,19 +1,19 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-for-identity/whats-new -->
-<!-- Sitemap-Last-Modified: 2026-10-28 -->
+<!-- Sitemap-Last-Modified: 2026-11-19 -->
 
-# What's new in Microsoft Defender for Identity
+# What's new in identity security
 
-This article is updated frequently to let you know what's new in the latest releases of Microsoft Defender for Identity.
+Find the latest identity security features and updates in Microsoft Defender.
 
 ## What's new scope and references
 
-Defender for Identity releases are deployed gradually to customer organizations. If you don't see a feature documented here in your organization yet, check back later for the update.
+Identity security updates are deployed gradually to customer organizations. If you don't see a feature documented here in your organization yet, check back later for the update.
 
 For more information, see also:
 
-- [What's new in Microsoft Defender XDR](https://learn.microsoft.com/en-us/microsoft-365/security/defender/whats-new)
-- [What's new in Microsoft Defender for Endpoint](https://learn.microsoft.com/en-us/microsoft-365/security/defender-endpoint/whats-new-in-microsoft-defender-endpoint)
-- [What's new in Microsoft Defender for Cloud Apps](https://learn.microsoft.com/en-us/cloud-app-security/release-notes)
+- [What's new in Microsoft Defender](https://learn.microsoft.com/en-us/microsoft-365/security/defender/whats-new)
+- [What's new in endpoint security](https://learn.microsoft.com/en-us/microsoft-365/security/defender-endpoint/whats-new-in-microsoft-defender-endpoint)
+- [What's new in SaaS security](https://learn.microsoft.com/en-us/cloud-app-security/release-notes)
 
 For updates about versions and features released six months ago or earlier, see the [What's new archive for Microsoft Defender for Identity](https://learn.microsoft.com/en-us/defender-for-identity/whats-new-archive).
 

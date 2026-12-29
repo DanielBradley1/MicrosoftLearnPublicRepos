@@ -1,11 +1,11 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-for-identity/defender-for-identity-cyber-ark-overview -->
 <!-- Sitemap-Last-Modified: 2026-03-20 -->
 
-# How Microsoft Defender for Identity protects your CyberArk identity accounts \(Preview\)
+# How Microsoft Defender protects your CyberArk identity accounts \(preview\)
 
 CyberArk Identity is a SaaS-based privileged access management \(PAM\) solution that manages privileged accounts across cloud and enterprise environments.
 
-When you connect CyberArk Identity with Microsoft Defender for Identity, identity data from CyberArk Identity is added to the identity inventory and correlated with identities from on-premises Active Directory and Microsoft Entra ID. Accounts that are managed by CyberArk Identity as PAM accounts are tagged in the inventory.
+When you connect CyberArk Identity with Microsoft Defender, identity data from CyberArk Identity is added to the identity inventory and correlated with identities from on-premises Active Directory and Microsoft Entra ID. Accounts that are managed by CyberArk Identity as PAM accounts are tagged in the inventory.
 
 ## What you can do after connecting CyberArk Identity to Microsoft Defender for Identity
 

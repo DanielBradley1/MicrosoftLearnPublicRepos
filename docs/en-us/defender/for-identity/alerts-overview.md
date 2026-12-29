@@ -1,9 +1,9 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-for-identity/alerts-overview -->
 <!-- Sitemap-Last-Modified: 2026-11-18 -->
 
-# Security alerts in Microsoft Defender for Identity
+# Identity security alerts in Microsoft Defender
 
-## What are Microsoft Defender for Identity security alerts?
+## What are identity security alerts?
 
 Microsoft Defender's identity security alerts provide information about suspicious activities and the actors and computers involved in each threat. Alert evidence lists contain direct links to the involved users and computers, to help make your investigations easy and direct.
 
@@ -42,8 +42,8 @@ For example, there are categories for:
 
 For detailed information about each alert see:
 
-- [Microsoft Defender for Identity classic alerts](https://learn.microsoft.com/en-us/defender-for-identity/alerts-mdi-classic)
-- [Microsoft Defender for Identity Defender alerts](https://learn.microsoft.com/en-us/defender-for-identity/alerts-xdr)
+- [Classic identity security alerts](https://learn.microsoft.com/en-us/defender-for-identity/alerts-mdi-classic)
+- [Defender-format identity security alerts](https://learn.microsoft.com/en-us/defender-for-identity/alerts-xdr)
 
 ## See Also
 

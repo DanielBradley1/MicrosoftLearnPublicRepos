@@ -1,7 +1,7 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-for-identity/ops-guide/ops-guide-monthly -->
 <!-- Sitemap-Last-Modified: 2026-07-02 -->
 
-# Monthly operational guide - Microsoft Defender for Identity
+# Monthly operational guide - Identity security in Microsoft Defender
 
 This article reviews the Microsoft Defender for Identity activities we recommend for your team on a monthly basis. These tasks include reviewing and adjusting alert tuning configurations and tracking new feature changes across Microsoft Defender XDR and Defender for Identity. This guide is intended for security administrators and SOC analysts responsible for maintaining an effective detection and response posture.
 
@@ -35,7 +35,7 @@ Use the following resources to stay informed about recent changes and new featur
 ## Related content
 
 - [Microsoft Defender Security operations overview](https://learn.microsoft.com/en-us/security/operations/overview)
-- [Microsoft Defender for Identity operational guide](https://learn.microsoft.com/en-us/defender-for-identity/ops-guide/ops-guide)
-- [Daily operational guide - Microsoft Defender for Identity](https://learn.microsoft.com/en-us/defender-for-identity/ops-guide/ops-guide-daily)
-- [Weekly operational guide - Microsoft Defender for Identity](https://learn.microsoft.com/en-us/defender-for-identity/ops-guide/ops-guide-weekly)
-- [Quarterly / Ad hoc operational guide - Microsoft Defender for Identity](https://learn.microsoft.com/en-us/defender-for-identity/ops-guide/ops-guide-quarterly)
+- [Identity security operational guide](https://learn.microsoft.com/en-us/defender-for-identity/ops-guide/ops-guide)
+- [Daily operational guide - Identity security in Microsoft Defender](https://learn.microsoft.com/en-us/defender-for-identity/ops-guide/ops-guide-daily)
+- [Weekly operational guide - Identity security in Microsoft Defender](https://learn.microsoft.com/en-us/defender-for-identity/ops-guide/ops-guide-weekly)
+- [Quarterly or ad-hoc operational guide - Identity security in Microsoft Defender](https://learn.microsoft.com/en-us/defender-for-identity/ops-guide/ops-guide-quarterly)

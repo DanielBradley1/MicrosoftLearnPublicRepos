@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-schema-tables -->
-<!-- Sitemap-Last-Modified: 2026-11-09 -->
+<!-- Sitemap-Last-Modified: 2026-12-13 -->
 
 # Understand the advanced hunting schema
 
@@ -97,6 +97,7 @@ The following reference lists all the tables in the schema. Each table name link
 | **[MessagePostDeliveryEvents](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-messagepostdeliveryevents-table)** | Security events that occurred after the delivery of a Microsoft Teams message in your organization |
 | **[MessageUrlInfo](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-messageurlinfo-table)** | URLs sent through Microsoft Teams messages in your organization |
 | **[OAuthAppInfo](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-oauthappinfo-table)** \(Preview\) | Microsoft 365-connected OAuth applications registered with Microsoft Entra ID and available in the Defender for Cloud Apps app governance capability |
+| **[SOCHealth](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-sochealth-table)** \(Preview\) | Health records from supported Microsoft Defender workloads, currently the execution health of actions and playbooks, including failures and their reasons |
 | **[UrlClickEvents](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-urlclickevents-table)** | Safe Links clicks from email messages, Teams, and Office 365 apps |
 
 ## Related topics

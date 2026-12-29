@@ -3,9 +3,9 @@
 
 # View discovered apps with the Cloud discovery dashboard
 
-The **Cloud discovery** page provides a dashboard designed to give you more insight into how cloud apps are being used in your organization. The dashboard provides an at-a-glance view of the types of apps being used, your open alerts, and the risk levels of apps in your organization. It also shows who your top app users are, and provides an **App headquarter location** map.
+The **SaaS discovery** page provides a dashboard designed to give you more insight into how cloud apps are being used in your organization. The dashboard provides an at-a-glance view of the types of apps being used, your open alerts, and the risk levels of apps in your organization. It also shows who your top app users are, and provides an **App headquarter location** map.
 
-Filter your **Cloud discovery** data to generate specific views, depending on what interests you most. For more information, see [Discovered app filters](https://learn.microsoft.com/en-us/defender-cloud-apps/discovered-app-queries#discovered-app-filters).
+Filter your **SaaS discovery** data to generate specific views, depending on what interests you most. For more information, see [Discovered app filters](https://learn.microsoft.com/en-us/defender-cloud-apps/discovered-app-queries#discovered-app-filters).
 
 ## Prerequisites
 
@@ -13,13 +13,13 @@ For information about roles required, see [Manage admin access](https://learn.mi
 
 ## Review the cloud discovery dashboard
 
-This procedure describes how to get an initial, general picture of your cloud discovery apps in the **Cloud discovery** dashboard.
+This procedure describes how to get an initial, general picture of your cloud discovery apps in the **SaaS discovery** dashboard.
 
-1. In the Microsoft Defender portal, select **Cloud apps > Cloud discovery**.
+1. In the Microsoft Defender portal, select **SaaS security > SaaS discovery**.
 
    For example:
 
-   [![Screenshot of the Cloud discovery dashboard](https://learn.microsoft.com/en-us/defender-cloud-apps/media/cloud-discovery-dashboard.png)](https://learn.microsoft.com/en-us/defender-cloud-apps/media/cloud-discovery-dashboard.png#lightbox)
+   [![Screenshot of the SaaS discovery dashboard.](https://learn.microsoft.com/en-us/defender-cloud-apps/media/cloud-discovery-dashboard.png)](https://learn.microsoft.com/en-us/defender-cloud-apps/media/cloud-discovery-dashboard.png#lightbox)
 
    Supported apps include Windows and macOS apps, which are both listed under the **Defender - managed endpoints** stream.
 2. Review the following information:
@@ -37,7 +37,7 @@ To dive deeper in to cloud discovery data, use the filters to check for risky or
 
 For example, if you want to identify commonly used, risky cloud storage and collaboration apps, use the **Discovered apps** page to filter for the apps you want. Then, [unsanction or block discovered apps](https://learn.microsoft.com/en-us/defender-cloud-apps/governance-discovery) as follows:
 
-1. In the Microsoft Defender portal, under **Cloud Apps**, select **Cloud discovery**. Then choose the **Discovered apps** tab.
+1. In the Microsoft Defender portal, under **SaaS security**, select **SaaS discovery**. Then choose the **Discovered apps** tab.
 2. In the **Discovered apps** tab, under **Browse by category** select both **Cloud storage** and **Collaboration**.
 3. Use the advanced filters to set **Compliance risk factor** to **SOC 2** = **No**.
 4. For **Usage**, set **Users** to greater than 50 users and **Transactions** to greater than 100.
@@ -71,7 +71,7 @@ Discovery of IaaS and PaaS resources is supported only in firewalls and proxies 
 
 **To view discovered resources**:
 
-1. In the Microsoft Defender portal, under **Cloud Apps**, select **Cloud discovery**. Then choose the **Discovered resources** tab.
+1. In the Microsoft Defender portal, under **SaaS security**, select **SaaS discovery**. Then choose the **Discovered resources** tab.
 
    [![Screenshot that shows the discovered resources menu.](https://learn.microsoft.com/en-us/defender-cloud-apps/media/discovered-resources-menu.png)](https://learn.microsoft.com/en-us/defender-cloud-apps/media/discovered-resources-menu.png#lightbox)
 2. In the **Discovered resources** page, drill down into each resource to see what kinds of transactions occurred, who accessed it, and then drill down to investigate the users even further.
@@ -85,8 +85,8 @@ The best way to get an overview of Shadow IT use across your organization is by 
 
 **To generate a cloud discovery executive report**:
 
-1. In the Microsoft Defender portal, under **Cloud Apps**, select **Cloud discovery**.
-2. From the **Cloud discovery** page, select **Actions** > **Generate Cloud Discovery executive report**.
+1. In the Microsoft Defender portal, under **SaaS security**, select **SaaS discovery**.
+2. From the **SaaS discovery** page, select **Actions** > **Generate Cloud Discovery executive report**.
 3. Optionally, change the report name, and then select **Generate**.
 
 Note
@@ -99,7 +99,7 @@ If you have system users, IP addresses, or devices that are noisy but uninterest
 
 **To create an exclusion:**
 
-1. In the Microsoft Defender portal, select **Settings** > **Cloud Apps** > **Cloud Discovery** > **Exclude entities**.
+1. In the Microsoft Defender portal, select **Settings** > **SaaS security** > **SaaS discovery** > **Exclude entities**.
 2. Select either the **Excluded users**, **Excluded groups**, **Excluded IP addresses**, or **Excluded devices** tab and select the **+Add** button to add your exclusion.
 3. Add a user alias, IP address, or device name. We recommend adding information about why the exclusion was made.
 
@@ -119,7 +119,7 @@ Custom continuous reports provide you with more granularity when monitoring your
 
 **To create a new continuous report**:
 
-1. In the Microsoft Defender portal, select **Settings** > **Cloud Apps** > **Cloud Discovery** > **Continuous report** > **Create report**.
+1. In the Microsoft Defender portal, select **Settings** > **SaaS security** > **SaaS discovery** > **Continuous reports** > **Create report**.
 2. Enter a report name.
 3. Select the data sources you want to include \(all or specific\).
 4. Set the filters you want on the data. These filters can be **User groups**, **IP address tags**, or **IP address ranges**. For more information on working with IP address tags and IP address ranges, see [Organize the data according to your needs](https://learn.microsoft.com/en-us/defender-cloud-apps/ip-tags).
@@ -144,7 +144,7 @@ Make sure you want to delete data before doing so. Deleting cloud discovery data
 
 **To delete cloud discovery data**:
 
-1. In the Microsoft Defender Portal, select **Settings** > **Cloud Apps** > **Cloud Discovery** > **Delete data**.
+1. In the Microsoft Defender portal, select **Settings** > **SaaS security** > **SaaS discovery** > **Delete data**.
 2. Select the **Delete** button.
 
    [![Screenshot of deleting cloud discovery data.](https://learn.microsoft.com/en-us/defender-cloud-apps/media/delete-data.png)](https://learn.microsoft.com/en-us/defender-cloud-apps/media/delete-data.png#lightbox)

@@ -97,8 +97,15 @@ Enhanced alert trigger rules have the following limitations:
 - You can create up to 500 active automation rules per tenant.
 - You can execute one action per rule.
 
+## Monitor automation health \(preview\)
+
+Use the [SOCHealth](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-sochealth-table) table in advanced hunting to check whether your automation ran as expected. Each action and playbook that runs as a Microsoft Defender action reports when it starts and finishes. Its health records also identify any failure reason, what started the action or playbook, and the object it ran on. For an overview of SOCHealth monitoring, see [Monitor SOCHealth in the Microsoft Defender portal](https://learn.microsoft.com/en-us/defender-xdr/sochealth-overview). For step-by-step guidance, see [Monitor automation health in Microsoft Defender](https://learn.microsoft.com/en-us/defender-xdr/sochealth-monitor-automation).
+
 ## Related content
 
 - [Create automation rules with ISOC](https://learn.microsoft.com/en-us/defender-xdr/siem-defender-create-automation-rules)
 - [Generate playbooks using AI with ISOC](https://learn.microsoft.com/en-us/defender-xdr/siem-defender-generate-playbooks)
 - [Automation integrations with ISOC in Microsoft Defender](https://learn.microsoft.com/en-us/defender-xdr/siem-defender-automation-integrations)
+- [Monitor SOCHealth in the Microsoft Defender portal](https://learn.microsoft.com/en-us/defender-xdr/sochealth-overview)
+- [Monitor automation health in Microsoft Defender](https://learn.microsoft.com/en-us/defender-xdr/sochealth-monitor-automation)
+- [SOCHealth table in the advanced hunting schema](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-sochealth-table)

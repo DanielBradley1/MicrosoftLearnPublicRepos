@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-for-identity/identity-inventory -->
-<!-- Sitemap-Last-Modified: 2026-07-02 -->
+<!-- Sitemap-Last-Modified: 2026-11-09 -->
 
 # View the Identity inventory
 
@@ -9,18 +9,18 @@ When you [enable the Identity inventory integration](https://learn.microsoft.com
 
 Important
 
-As Microsoft Defender moves toward a fully unified identity platform, some Defender for Cloud Apps data pipelines remain separate from the Identity inventory. As a result, identity correlations defined in the Identity inventory, including manual and policy-based correlations, don't currently affect the following Defender for Cloud Apps capabilities:
+As Microsoft Defender moves toward a fully unified identity platform, some SaaS security data pipelines remain separate from the Identity inventory. As a result, identity correlations defined in the Identity inventory, including manual and policy-based correlations, don't currently affect the following SaaS security capabilities:
 
 - Built-in detections
 - UEBA \(User and Entity Behavior Analytics\)
 - Scoped deployment
 - Governance actions
-- Defender for Cloud Apps policies
+- SaaS security policies
 - Activity log
 - Cloud discovery user enrichment and anonymization
 - RBAC scoping
 
-These features continue to use the Cloud Application Accounts inventory. For more information, see the relevant Defender for Cloud Apps documentation.
+These features continue to use the Cloud Application Accounts inventory. For more information, see the relevant SaaS security documentation.
 
 The **Identity inventory** page includes tabs for:
 

@@ -17,9 +17,9 @@ Custom mail settings aren't available for US Government offering customers.
 
 Defender enables you to customize the email notifications sent to end users involved in breaches. To set parameters for email notifications, follow this procedure. For information about the Defender email server IP address that you should allow in your anti-spam service, see [Network requirements](https://learn.microsoft.com/en-us/defender-cloud-apps/network-requirements).
 
-1. In the Microsoft Defender Portal, select **Settings** > **Cloud Apps** > **System** > **Mail settings**.
+1. In the Microsoft Defender portal, select **Settings** > **SaaS security** > **System** > **Mail settings**.
 
-   ![Screenshot of the Mail settings tab in Microsoft Defender Portal.](https://learn.microsoft.com/en-us/defender-cloud-apps/media/mail-settings/email-settings.png)
+   ![Screenshot of the Mail settings tab under SaaS security in the Microsoft Defender portal.](https://learn.microsoft.com/en-us/defender-cloud-apps/media/mail-settings/email-settings.png)
 
 
    The **Default settings** option is always selected for the **Email sender identity**, and Defender always sends notifications using the default settings.

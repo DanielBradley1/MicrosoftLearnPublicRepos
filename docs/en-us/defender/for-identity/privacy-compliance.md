@@ -3,7 +3,7 @@
 
 # Privacy with Microsoft Defender for Identity
 
-This article describes how Microsoft Defender for Identity collects data in a manner that protects personal privacy.
+Microsoft Defender for Identity collects data to help detect threats while protecting personal privacy. The following data handling details apply to the Microsoft Defender for Identity service.
 
 Note
 

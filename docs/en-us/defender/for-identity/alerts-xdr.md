@@ -1,7 +1,7 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-for-identity/alerts-xdr -->
-<!-- Sitemap-Last-Modified: 2026-10-14 -->
+<!-- Sitemap-Last-Modified: 2026-11-16 -->
 
-# Microsoft Defender for Identity alerts in Microsoft Defender format
+# Identity security alerts in Microsoft Defender format
 
 Use this reference to review identity security alerts in the Defender format in the Microsoft Defender portal.
 
@@ -9,7 +9,7 @@ Identity security alerts in Defender use both the Defender format and the [class
 
 Note
 
-For guidance on Classic vs Defender-format alerts and alert tuning, see [Security alerts in Microsoft Defender for Identity](https://learn.microsoft.com/en-us/defender-for-identity/alerts-overview).
+For guidance on Classic vs Defender-format alerts and alert tuning, see [Security alerts in Microsoft Defender](https://learn.microsoft.com/en-us/defender-for-identity/alerts-overview).
 
 ## Alert name mapping
 

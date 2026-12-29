@@ -62,7 +62,7 @@ The alerts page provides context into the alert, by combining attack signals and
 
 Note
 
-Identity security alerts currently appear in two different layouts in the Microsoft Defender portal. While the alert views show different information, all alerts are based on Defender for Identity collected data. The differences between these two alert layouts are part of an ongoing transition to a unified alerting experience in Defender.
+Identity security alerts currently appear in two different layouts in the Microsoft Defender portal. While the alert views show different information, all alerts are based on data collected by Defender for Identity sensors. The differences between these two alert layouts are part of an ongoing transition to a unified alerting experience in Defender.
 
 To view alerts from both Defender for Identity and Defender XDR, select **Filter**, then under **Service sources** choose **Microsoft Defender for Identity** and **Defender XDR**, and select **Apply**:
 

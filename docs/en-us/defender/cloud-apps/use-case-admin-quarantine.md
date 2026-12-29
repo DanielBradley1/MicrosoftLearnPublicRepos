@@ -77,9 +77,9 @@ When you restore a file:
 
       ![quarantine warning.](https://learn.microsoft.com/en-us/defender-cloud-apps/media/quarantine-warning.png)
 
-      To set admin quarantine settings, in the Microsoft Defender Portal, select **Settings**. Then choose **Cloud Apps**. Under **Information Protection**, choose **Admin quarantine**. Provide a site for the quarantine folder location and a user notification that your user will receive when their file is quarantined.
+      To set admin quarantine settings, in the Microsoft Defender portal, select **Settings**. Then choose **SaaS security**. Under **Information Protection**, choose **Admin quarantine**. Provide a site for the quarantine folder location and a user notification that your user will receive when their file is quarantined.
 
-      [![quarantine settings.](https://learn.microsoft.com/en-us/defender-cloud-apps/media/quarantine-settings.png)](https://learn.microsoft.com/en-us/defender-cloud-apps/media/quarantine-settings.png#lightbox)
+      [![Screenshot of admin quarantine settings under SaaS security.](https://learn.microsoft.com/en-us/defender-cloud-apps/media/quarantine-settings.png)](https://learn.microsoft.com/en-us/defender-cloud-apps/media/quarantine-settings.png#lightbox)
 
       Note
 

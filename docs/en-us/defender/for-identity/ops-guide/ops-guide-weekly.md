@@ -1,9 +1,9 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-for-identity/ops-guide/ops-guide-weekly -->
 <!-- Sitemap-Last-Modified: 2026-08-08 -->
 
-# Weekly operational guide - Microsoft Defender for Identity
+# Weekly operational guide - Identity security in Microsoft Defender
 
-This article reviews the Microsoft Defender for Identity activities we recommend for your team on a weekly basis. These tasks include reviewing Secure Score recommendations, responding to emerging threats with custom detections, and proactively hunting for threats. Performing these checks each week helps security administrators and SOC analysts identify identity-related risks early and maintain a strong security posture.
+Review recommended identity security activities in Microsoft Defender for your team on a weekly basis. These tasks include reviewing Secure Score recommendations, responding to emerging threats with custom detections, and proactively hunting for threats. Performing these checks each week helps security administrators and SOC analysts identify identity-related risks early and maintain a strong security posture.
 
 ## Review Secure score recommendations
 
@@ -54,7 +54,7 @@ For more information, see [Proactively hunt for threats with advanced hunting in
 ## Related content
 
 - [Microsoft Defender Security operations overview](https://learn.microsoft.com/en-us/security/operations/overview)
-- [Microsoft Defender for Identity operational guide](https://learn.microsoft.com/en-us/defender-for-identity/ops-guide/ops-guide)
-- [Daily operational guide - Microsoft Defender for Identity](https://learn.microsoft.com/en-us/defender-for-identity/ops-guide/ops-guide-daily)
-- [Monthly operational guide - Microsoft Defender for Identity](https://learn.microsoft.com/en-us/defender-for-identity/ops-guide/ops-guide-monthly)
-- [Quarterly / Ad hoc operational guide - Microsoft Defender for Identity](https://learn.microsoft.com/en-us/defender-for-identity/ops-guide/ops-guide-quarterly)
+- [Identity security operational guide](https://learn.microsoft.com/en-us/defender-for-identity/ops-guide/ops-guide)
+- [Daily operational guide - Identity security in Microsoft Defender](https://learn.microsoft.com/en-us/defender-for-identity/ops-guide/ops-guide-daily)
+- [Monthly operational guide - Identity security in Microsoft Defender](https://learn.microsoft.com/en-us/defender-for-identity/ops-guide/ops-guide-monthly)
+- [Quarterly or ad-hoc operational guide - Identity security in Microsoft Defender](https://learn.microsoft.com/en-us/defender-for-identity/ops-guide/ops-guide-quarterly)

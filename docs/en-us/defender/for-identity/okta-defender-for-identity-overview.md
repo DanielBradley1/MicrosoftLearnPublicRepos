@@ -1,11 +1,11 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-for-identity/okta-defender-for-identity-overview -->
-<!-- Sitemap-Last-Modified: 2025-09-01 -->
+<!-- Sitemap-Last-Modified: 2026-11-16 -->
 
-# How Microsoft Defender for Identity protects your Okta accounts
+# How Microsoft Defender protects your Okta accounts
 
 Okta is a cloud-based identity and access management \(IAM\) platform that helps organizations control how users and administrators sign in and access enterprise applications. Okta manages high-value identities, including privileged accounts and API tokens. As a result, it’s a frequent target for misuse or attack. Many organizations use Okta alongside on-premises systems like Active Directory and cloud services like Microsoft Entra ID. This hybrid model can make it harder to monitor identity activity and detect threats consistently across platforms.
 
-When you connect Okta to Microsoft Defender for Identity, you can extend your identity threat detection and investigation capabilities to include Okta-managed users. Defender for Identity ingests user and activity data from Okta and correlates it with identity data from Active Directory and Microsoft Entra ID. This integration gives you a centralized view of user activity, posture risks, and suspicious behavior across your identity infrastructure, and you can take the necessary remediation actions.
+When you connect Okta to Microsoft Defender, you can extend your identity threat detection and investigation capabilities to include Okta-managed users. Defender ingests user and activity data from Okta and correlates it with identity data from Active Directory and Microsoft Entra ID. This integration gives you a centralized view of user activity, posture risks, and suspicious behavior in your identity infrastructure, and you can take the necessary remediation actions.
 
 Note
 
