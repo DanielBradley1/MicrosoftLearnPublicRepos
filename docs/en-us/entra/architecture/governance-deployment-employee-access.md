@@ -82,7 +82,7 @@ Have [Azure subscription resources](https://learn.microsoft.com/en-us/cli/azure/
 - Get user information from applications
 - Write back user information to external systems
 - Call an external web API to trigger actions on external systems
-- Create task sets in [Microsoft Planner](https://learn.microsoft.com/en-us/office365/servicedescriptions/project-online-service-description/microsoft-planner-service-description)
+- Create task sets in [Microsoft Planner](https://learn.microsoft.com/en-us/office365/servicedescriptions/microsoft-planner-service-description)
 - Generate a temporary access pass \(TAP\)
 
 ## Deploy access package custom extensions
