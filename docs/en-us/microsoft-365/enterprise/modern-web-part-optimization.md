@@ -57,7 +57,7 @@ There are three categories of possible causes for poor web part performance. Use
   - Move the less frequent scenarios and edit mode code \(like the property pane\) to separate chunks using the *import\(\)* statement.
   - Review dependencies of the *package.json* file to remove any dead code completely. Move any test/build only dependencies to devDependencies.
   - Use of the Office 365 CDN is required for optimal static resource download. Public CDN origins are preferable for *js/css* files. For more information about using the Office 365 CDN, see [Use the Office 365 Content Delivery Network \(CDN\) with SharePoint](https://learn.microsoft.com/en-us/microsoft-365/networking/use-microsoft-365-cdn-with-spo).
-  - Reuse frameworks like *React* and *Fabric imports* that come as part of the SharePoint Framework \(SPFx\). For more information, see [Overview of the SharePoint Framework](https://learn.microsoft.com/en-us/sharepoint/dev/spfx/sharepoint-framework-overview).
+  - Reuse supported frameworks and UI libraries, such as *React* and *Fluent UI*, where appropriate. Use the React and Fluent UI package versions compatible with your SharePoint Framework \(SPFx\) version, and avoid unnecessary duplicate dependencies. For more information, see [Overview of the SharePoint Framework](https://learn.microsoft.com/en-us/sharepoint/dev/spfx/sharepoint-framework-overview).
   - Ensure that you're using the latest version of the SharePoint Framework, and upgrade to new versions as they become available.
 
 - Data fetching/caching

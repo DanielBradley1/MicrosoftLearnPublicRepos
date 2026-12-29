@@ -41,6 +41,8 @@ The image rendition resizing works by taking the smallest dimension you define, 
 
 The steps are relatively simple but for images to use the renditions, the renditions need to be on the SharePoint site before you add the images. In addition, you also need to have the SharePoint Server Publishing Infrastructure \(Site Collection Level\) and SharePoint Server Publishing \(Site Level\) features turned on.
 
+Image renditions require a publishing site collection with the appropriate publishing features enabled. For SharePoint Server environments, the BLOB cache must also be enabled on each front-end web server where image renditions are used. If the BLOB cache is not enabled, SharePoint uses the original image instead of the rendition.
+
 ### Add an image rendition to speed up page loading
 
 1. Verify that the user account that's performing this procedure has, at minimum, Design permissions to the top-level site of the site collection, and that the site is being published to a webpage.
@@ -61,4 +63,4 @@ The steps are relatively simple but for images to use the renditions, the rendit
 
 ## Custom cropping with image renditions
 
-By default, an image rendition is generated from the center of the image. You can adjust the image rendition for individual images by cropping the portion of the image that you want to use. You can crop the images on an individual basis, per rendition. Cropping the images speeds up page loading by using SharePoint's blob cache to create a version of the image for each rendition. This way the server load is reduced because the image is only resized once and is then ready to serve to end users multiple times. For more information on how to crop an image rendition, see [Crop an image rendition](https://learn.microsoft.com/en-us/sharepoint/dev/general-development/sharepoint-design-manager-device-channels).
+By default, an image rendition is generated from the center of the image. You can adjust the image rendition for individual images by cropping the portion of the image that you want to use. You can crop the images on an individual basis, per rendition. Cropping the images speeds up page loading by using SharePoint's blob cache to create a version of the image for each rendition. This way the server load is reduced because the image is only resized once and is then ready to serve to end users multiple times. For more information on how to crop an image rendition, see [Crop an image rendition](https://learn.microsoft.com/en-us/sharepoint/dev/general-development/sharepoint-design-manager-image-renditions#crop-an-image-rendition).
