@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/reportroot-concept-overview -->
-<!-- Sitemap-Last-Modified: 2025-04-22 -->
+<!-- Sitemap-Last-Modified: 2026-12-19 -->
 
 # Microsoft Graph reports API overview
 
@@ -44,9 +44,10 @@ You can use the reports API to access the data sets listed in the following tabl
 | Reports API | Data set |
 | :--- | :--- |
 | Identity and access reports such as directory activities, sign-ins, authentication message usage, application usage | /graph/api/resources/report-identity-access |
+| Clipchamp \(preview\) | [Activity](https://learn.microsoft.com/en-us/graph/api/resources/reportroot?view=graph-rest-beta&preserve-view=true#clipchamp-activity-preview) |
 | Microsoft Teams | [Device usage](https://learn.microsoft.com/en-us/graph/api/resources/reportroot#microsoft-teams-device-usage)  <br>[Team activity](https://learn.microsoft.com/en-us/graph/api/resources/reportroot#microsoft-teams-team-activity)  <br>[User activity](https://learn.microsoft.com/en-us/graph/api/resources/reportroot#microsoft-teams-user-activity) |
 | Microsoft 365 \(general\) | [Activations](https://learn.microsoft.com/en-us/graph/api/resources/reportroot#microsoft-365-activations)  <br>[Active users](https://learn.microsoft.com/en-us/graph/api/resources/reportroot#microsoft-365-active-users)  <br>[Apps usage](https://learn.microsoft.com/en-us/graph/api/resources/reportroot#microsoft-365-apps-usage)  <br>[Browser usage \(preview\)](https://learn.microsoft.com/en-us/graph/api/resources/reportroot?view=graph-rest-beta&preserve-view=true#microsoft-365-browser-usage)  <br>[Groups activity](https://learn.microsoft.com/en-us/graph/api/resources/reportroot#microsoft-365-groups-activity) |
-| Microsoft Graph \(preview\) | [API usage](https://learn.microsoft.com/en-us/graph/api/resources/reportroot#microsoft-graph-api-usage?view=graph-rest-beta&preserve-view=true) |
+| Microsoft Graph \(preview\) | [API usage](https://learn.microsoft.com/en-us/graph/api/resources/reportroot?view=graph-rest-beta&preserve-view=true#microsoft-graph-api-usage-preview) |
 | OneDrive | [Activity](https://learn.microsoft.com/en-us/graph/api/resources/reportroot#onedrive-activity)  <br>[Usage](https://learn.microsoft.com/en-us/graph/api/resources/reportroot#onedrive-usage) |
 | Outlook | [Activity](https://learn.microsoft.com/en-us/graph/api/resources/reportroot#outlook-activity)  <br>[App usage](https://learn.microsoft.com/en-us/graph/api/resources/reportroot#outlook-app-usage)  <br>[Mailbox usage](https://learn.microsoft.com/en-us/graph/api/resources/reportroot#outlook-mailbox-usage) |
 | Partner billing | [Billed usage](https://learn.microsoft.com/en-us/graph/api/resources/partners-billing-billedusage)  <br>[Unbilled usage](https://learn.microsoft.com/en-us/graph/api/resources/partners-billing-unbilledusage) |

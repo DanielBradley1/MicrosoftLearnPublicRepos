@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/resources/community?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-12-11 -->
+<!-- Sitemap-Last-Modified: 2026-12-19 -->
 
 # community resource type
 
@@ -28,7 +28,7 @@ Inherits from [entity](https://learn.microsoft.com/en-us/graph/api/resources/ent
 | Property | Type | Description |
 | :--- | :--- | :--- |
 | description | String | The description of the community. The maximum length is 1,024 characters. |
-| displayName | String | The name of the community. The maximum length is 255 characters. |
+| displayName | String | The name of the community. The maximum length is 255 characters. For more information about community naming requirements, see [Viva Engage and Microsoft 365 Groups](https://learn.microsoft.com/en-us/viva/engage/engage-microsoft-365-groups#community-naming-requirements-and-microsoft-365-groups). |
 | groupId | String | The ID of the [Microsoft 365 group](https://learn.microsoft.com/en-us/graph/api/resources/group?view=graph-rest-1.0) that manages the membership of this community. |
 | id | String | The unique identifier of the community. Read-only. Inherited from [entity](https://learn.microsoft.com/en-us/graph/api/resources/entity?view=graph-rest-1.0). |
 | privacy | [communityPrivacy](https://learn.microsoft.com/en-us/graph/api/resources/community?view=graph-rest-1.0#communityprivacy-values) | Defines the privacy level of the community. The possible values are: `public`, `private`, `unknownFutureValue`. |

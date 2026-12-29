@@ -1,11 +1,13 @@
 <!-- Source: https://learn.microsoft.com/en-us/graph/api/community-update?view=graph-rest-1.0 -->
-<!-- Sitemap-Last-Modified: 2025-09-24 -->
+<!-- Sitemap-Last-Modified: 2026-12-19 -->
 
 # Update community
 
 Namespace: microsoft.graph
 
 Update the properties of an existing Viva Engage [community](https://learn.microsoft.com/en-us/graph/api/resources/community?view=graph-rest-1.0).
+
+## API availability
 
 This API is available in the following [national cloud deployments](https://learn.microsoft.com/en-us/graph/deployments).
 
@@ -45,7 +47,7 @@ The following table specifies the properties that can be updated.
 | Property | Type | Description |
 | :--- | :--- | :--- |
 | description | String | The description of the community. Maximum length is 1,024 characters. |
-| displayName | String | The name of the community. Maximum length is 255 characters. |
+| displayName | String | The name of the community. Maximum length is 255 characters. For more information about community naming requirements, see [Viva Engage and Microsoft 365 Groups](https://learn.microsoft.com/en-us/viva/engage/engage-microsoft-365-groups#community-naming-requirements-and-microsoft-365-groups). |
 | privacy | [communityPrivacy](https://learn.microsoft.com/en-us/graph/api/resources/community?view=graph-rest-1.0#communityprivacy-values) | Defines the privacy level of the community. The possible values are: `public`, `private`, `unknownFutureValue`. |
 
 ## Response
