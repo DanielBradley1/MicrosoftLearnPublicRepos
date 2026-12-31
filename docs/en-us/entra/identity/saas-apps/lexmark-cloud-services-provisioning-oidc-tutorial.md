@@ -78,31 +78,27 @@ This section guides you through the steps to configure the Microsoft Entra provi
 
    ![Screenshot shows the provisioning tab.](https://learn.microsoft.com/en-us/entra/identity/saas-apps/common/provisioning.png "Tab")
 
-5. Set **+ New configuration**.
+5. For new provisioning jobs, select **+ New configuration**. For existing provisioning jobs, navigate to the **Connectivity** tab.
 
    ![Screenshot of Provisioning tab automatic.](https://learn.microsoft.com/en-us/entra/identity/saas-apps/common/application-provisioning.png)
 
-6. In the Tenant URL field, input your Lexmark Cloud Services \(OIDC\) Tenant URL. Select **Test Connection** to ensure Microsoft Entra ID can connect to Lexmark Cloud Services \(OIDC\). If the connection fails, ensure your Lexmark Cloud Services \(OIDC\) account has the required permissions and try again.
-
-   ![Screenshot of Provisioning test connection.](https://learn.microsoft.com/en-us/entra/identity/saas-apps/media/lexmark-cloud-services-provisioning-saml-tutorial/provisioning-test-connection.png)
-
-7. In connectivity tab, paste the Tenant URL, Token endpoint, Client identifier, and Client secret which you have copied from Lexmark Cloud Services \(OIDC\) provisioning page and Select **Test Connection**.
+6. Paste the Tenant URL, Token endpoint, Client identifier, and Client secret which you have copied from Lexmark Cloud Services \(OIDC\) provisioning page and select **Test Connection**.
 
    ![Screenshot of Connectivity test connection.](https://learn.microsoft.com/en-us/entra/identity/saas-apps/media/lexmark-cloud-services-provisioning-saml-tutorial/provisioning-connectivity.png)
 
-8. Select **Create** to create your configuration.
-9. Select **Properties** in the **Overview** page.
-10. Select the pencil to edit the properties:
+7. Select **Create** to create your configuration.
+8. Select **Properties** in the **Overview** page.
+9. Select the pencil to edit the properties:
 
-    1. Enable notification emails and provide an email to receive quarantine emails.
-    2. Enable accidental deletions prevention.
-    3. Select **Apply** to save the changes.
+   1. Enable notification emails and provide an email to receive quarantine emails.
+   2. Enable accidental deletions prevention.
+   3. Select **Apply** to save the changes.
 
 
-    ![Screenshot of Provisioning properties.](https://learn.microsoft.com/en-us/entra/identity/saas-apps/common/provisioning-properties.png)
+   ![Screenshot of Provisioning properties.](https://learn.microsoft.com/en-us/entra/identity/saas-apps/common/provisioning-properties.png)
 
-11. Select **Attribute Mapping** in the left panel and select users.
-12. Review the user attributes that are synchronized from Microsoft Entra ID to Lexmark Cloud Services \(OIDC\) in the **Attribute-Mapping** section. The attributes selected as **Matching** properties are used to match the user accounts in Lexmark Cloud Services \(OIDC\) for update operations. If you choose to change the [matching target attribute](https://learn.microsoft.com/en-us/entra/identity/app-provisioning/customize-application-attributes), you need to ensure that the Lexmark Cloud Services \(OIDC\) API supports filtering users based on that attribute. Select the **Save** button to commit any changes.
+10. Select **Attribute Mapping** in the left panel and select users.
+11. Review the user attributes that are synchronized from Microsoft Entra ID to Lexmark Cloud Services \(OIDC\) in the **Attribute-Mapping** section. The attributes selected as **Matching** properties are used to match the user accounts in Lexmark Cloud Services \(OIDC\) for update operations. If you choose to change the [matching target attribute](https://learn.microsoft.com/en-us/entra/identity/app-provisioning/customize-application-attributes), you need to ensure that the Lexmark Cloud Services \(OIDC\) API supports filtering users based on that attribute. Select the **Save** button to commit any changes.
     | Attribute | Type | Supported for filtering | Required by Lexmark Cloud Services \(OIDC\) |
     | --- | --- | --- | --- |
     | userName | String | ✓ | ✓ |
@@ -126,8 +122,8 @@ This section guides you through the steps to configure the Microsoft Entra provi
 
     To create and map the custom attributes please follow the instructions in [this article](https://learn.microsoft.com/en-us/entra/external-id/customers/how-to-define-custom-attributes).
 
-13. To configure scoping filters, refer to the following instructions provided in the [Scoping filter article](https://learn.microsoft.com/en-us/entra/identity/app-provisioning/define-conditional-rules-for-provisioning-user-accounts) article.
-14. When you're ready to provision, select **Start Provisioning** from the **Overview** page.
+12. To configure scoping filters, refer to the following instructions provided in the [Scoping filter article](https://learn.microsoft.com/en-us/entra/identity/app-provisioning/define-conditional-rules-for-provisioning-user-accounts) article.
+13. When you're ready to provision, select **Start Provisioning** from the **Overview** page.
 
 ## Step 5: Monitor your deployment
 

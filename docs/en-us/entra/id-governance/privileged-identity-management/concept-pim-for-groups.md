@@ -25,6 +25,14 @@ Microsoft Entra ID doesn't allow you to remove the last \(active\) owner of a gr
 
 PIM will try to deactivate user B's ownership for up to 30 days. If another active owner C is added to the group, the deactivation will succeed. If deactivation is unsuccessful after 30 days, PIM will stop trying to deactivate user B's ownership and user B will continue to be an active owner.
 
+## Groups enabled in Privileged Identity Management
+
+Groups are automatically enabled in PIM when you add a role assignment through PIM interfaces or modify the group's PIM policy.
+
+Enabling a group in PIM is a one-way operation. After a group is enabled in PIM, you can't change its status back to not enabled.
+
+Enabling a group in PIM doesn't prevent it from having active \(standing\) members. If you accidentally enable a group in PIM, you can continue using the group as before. The only change is that the group now appears when **Show only PIM enabled groups** is turned on.
+
 ## What are Microsoft Entra role-assignable groups?
 
 When working with Microsoft Entra ID, you can assign a Microsoft Entra security group or Microsoft 365 group to a Microsoft Entra role. This is possible only with groups that are created as role-assignable.
@@ -99,7 +107,6 @@ There's functionality that triggers provisioning right after group membership is
 
 ## Next steps
 
-- [Bring groups into Privileged Identity Management](https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/groups-discover-groups)
 - [Assign eligibility for a group in Privileged Identity Management](https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/groups-assign-member-owner)
 - [Activate your group membership or ownership in Privileged Identity Management](https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/groups-activate-roles)
 - [Approve activation requests for group members and owners](https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/groups-approval-workflow)

@@ -14,6 +14,23 @@ You can download the current version of the Global Secure Access client from the
 3. Select the **macOS** tab.
 4. Select **Download Client**.  ![Screenshot of the client download screen with the Download Client button highlighted.](https://learn.microsoft.com/en-us/entra/global-secure-access/media/reference-macos-client-release-history/macos-client-download-screen.png)
 
+## Version 1.1.26090806
+
+Released for download on December 29, 2026.
+
+### Functional changes
+
+- Added support for internal source IP addresses in Cloud Firewall scenarios.
+- Added Intelligent Local Access \(ILA\) private network configuration details to the **Forwarding Profile** tab of the Advanced Diagnostics tool.
+- Added the traffic forwarding profile name and ID to the **Forwarding Profile** tab of the Advanced Diagnostics tool.
+
+### Other changes
+
+- Security improvements.
+- Accessibility improvements.
+- Enhanced telemetry for better supportability and monitoring.
+- Miscellaneous bug fixes and improvements.
+
 ## Version 1.1.26060207
 
 Released for download on August 24, 2026.

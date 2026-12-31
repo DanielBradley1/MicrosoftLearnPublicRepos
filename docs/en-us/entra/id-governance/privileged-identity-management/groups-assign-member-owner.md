@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/groups-assign-member-owner -->
-<!-- Sitemap-Last-Modified: 2026-06-23 -->
+<!-- Sitemap-Last-Modified: 2026-11-17 -->
 
 # Assign eligibility for a group in Privileged Identity Management
 
@@ -41,9 +41,7 @@ Administrators and group owners can manage groups through the Groups experience 
 
 1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com).
 2. Browse to **ID Governance** > **Privileged Identity Management** > **Groups**.
-3. Here you can view groups that are already enabled for PIM for Groups.
-
-   [![Screenshot of where to view groups that are already enabled for PIM for Groups.](https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/media/pim-for-groups/pim-group-1.png)](https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/media/pim-for-groups/pim-group-1.png#lightbox)
+3. \(Optional\) Turn on **Show only PIM enabled groups** to view only [groups enabled in PIM](https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/concept-pim-for-groups#groups-enabled-in-privileged-identity-management).
 4. Select the group you need to manage.
 5. Select **Assignments**.
 6. Use **Eligible assignments** and **Active assignments** blades to review existing membership or ownership assignments for selected group.
@@ -99,9 +97,7 @@ Administrators and group owners can manage groups through the Groups experience 
 
 1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) with a role that has the [required permissions](#permissions).
 2. Browse to **ID Governance** > **Privileged Identity Management** > **Groups**.
-3. Here you can view groups that are already enabled for PIM for Groups.
-
-   [![Screenshot of where to view groups that are already enabled for PIM for Groups.](https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/media/pim-for-groups/pim-group-1.png)](https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/media/pim-for-groups/pim-group-1.png#lightbox)
+3. \(Optional\) Turn on **Show only PIM enabled groups** to view only [groups enabled in PIM](https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/concept-pim-for-groups#groups-enabled-in-privileged-identity-management).
 4. Select the group you need to manage.
 5. Select **Assignments**.
 6. Use **Eligible assignments** and **Active assignments** blades to review existing membership or ownership assignments for selected group.
