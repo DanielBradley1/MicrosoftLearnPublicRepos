@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-xdr/configure-attack-disruption -->
-<!-- Sitemap-Last-Modified: 2026-08-07 -->
+<!-- Sitemap-Last-Modified: 2026-12-17 -->
 
 # Configure automatic attack disruption in Microsoft Defender XDR
 
@@ -7,7 +7,7 @@ Microsoft Defender XDR includes powerful [automated attack disruption](https://l
 
 Configure automatic attack disruption capabilities in [Microsoft Defender XDR](https://go.microsoft.com/fwlink/p/?linkid=2077139). Before you begin, review the [prerequisites](#prerequisites) for licensing, permissions, and product-specific setup requirements. After you're all set up, you can view and manage containment actions in Incidents and the Action center. And, if necessary, you can make changes to automatic attack disruption settings.
 
-When Microsoft Defender for Endpoint is deployed, automatic attack disruption can contain unmanaged devices and users or automatically isolate a compromised workstation from the network. Automatic device isolation is currently in preview. For details about each response action, see [Automated response actions](https://learn.microsoft.com/en-us/defender-xdr/automatic-attack-disruption#automated-response-actions).
+When Microsoft Defender for Endpoint is deployed, automatic attack disruption can contain unmanaged devices and users or isolate a compromised device from the network. Automatic device isolation is currently in preview. For details about each response action, see [Automated response actions](https://learn.microsoft.com/en-us/defender-xdr/automatic-attack-disruption#automated-response-actions).
 
 ## Prerequisites
 
@@ -25,7 +25,9 @@ To support automatic attack disruption, Microsoft Defender for Endpoint requires
 
 #### Automatic device isolation prerequisites and safeguards \(preview\)
 
-Automatic device isolation works only on end-user workstations that are onboarded and managed by Microsoft Defender for Endpoint. Isolation blocks most network traffic while maintaining connectivity to required Defender for Endpoint security services. The action is scoped to devices involved in the incident and is automatically undone after a defined time window. Security operators can release the device earlier.
+Automatic attack disruption normally isolates only end-user workstations that are onboarded to and managed by Microsoft Defender for Endpoint. Defender might also isolate servers to stop the attacker's progress, but only if it determines that a compromise involves an agentic offensive framework \(AOF\).
+
+Isolation blocks most network traffic while maintaining connectivity to required Defender for Endpoint security services. The action is scoped to devices involved in the incident and is automatically undone after a defined time window. Security operators can release the device earlier.
 
 If isolated devices need access to specific processes or destinations, configure [selective isolation exclusions](https://learn.microsoft.com/en-us/defender-endpoint/network-isolation-exclusions). To prevent automatic attack disruption from isolating selected devices, configure [automatic attack disruption exclusions](https://learn.microsoft.com/en-us/defender-xdr/automatic-attack-disruption-exclusions).
 

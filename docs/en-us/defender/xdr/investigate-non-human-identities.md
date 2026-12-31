@@ -39,6 +39,8 @@ Each identity type shows different columns, filters, and detail tabs in the inve
 - **Entra ID, Google Workspace, and Salesforce OAuth apps**: For inventory columns, filtering options, and identity details, see [View your app details with app governance](https://learn.microsoft.com/en-us/defender-cloud-apps/app-governance-visibility-insights-view-apps).
 - **Active Directory service accounts**: For inventory columns, connections, and classification rules, see [Investigate and protect Service Accounts](https://learn.microsoft.com/en-us/defender-for-identity/service-account-discovery).
 
+If you're investigating a compromised application, see how the [App compromise action](https://learn.microsoft.com/en-us/defender-xdr/automatic-attack-disruption#app-compromise) disables its service principal in Microsoft Entra ID.
+
 ## Related content
 
 - [View the identity inventory](https://learn.microsoft.com/en-us/defender-for-identity/identity-inventory)

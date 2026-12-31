@@ -1,13 +1,9 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-xdr/shield-predict-threats -->
 <!-- Sitemap-Last-Modified: 2026-12-17 -->
 
-# Predictive shielding in Microsoft Defender \(Preview\)
+# Predictive shielding in Microsoft Defender
 
-Important
-
-Some information in this article relates to a prereleased product which may be substantially modified before it's commercially released. Microsoft makes no warranties, expressed or implied, with respect to the information provided here.
-
-Predictive shielding \(Preview\) is a proactive defense strategy designed to anticipate and mitigate threats as part of an ongoing attack. Predictive shielding [expands the Microsoft Defender autonomous protection stack](#how-predictive-shielding-expands-on-automatic-attack-disruption), enhancing automatic attack disruption capabilities with proactive measures.
+Predictive shielding is a proactive defense strategy designed to anticipate and mitigate threats as part of an ongoing attack. Predictive shielding [expands the Microsoft Defender autonomous protection stack](#how-predictive-shielding-expands-on-automatic-attack-disruption), enhancing automatic attack disruption capabilities with proactive measures.
 
 This article provides an overview of predictive shielding so that you can understand its capabilities and how it enhances your security posture.
 

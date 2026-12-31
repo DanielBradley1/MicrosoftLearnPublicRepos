@@ -1,5 +1,5 @@
 <!-- Source: https://learn.microsoft.com/en-us/defender-xdr/autoad-results -->
-<!-- Sitemap-Last-Modified: 2026-05-18 -->
+<!-- Sitemap-Last-Modified: 2026-12-16 -->
 
 # Details and results of an automatic attack disruption action
 
@@ -34,6 +34,8 @@ To review the summary card:
    - A summary of the automatic actions taken as part of this incident.
    - [**View activities**](#track-the-action-status-in-the-activities-tab-preview) — navigates to the **Activities** tab where you can see all automated actions.
    - **View related assets** — lists the assets \(endpoints, accounts, mailboxes, applications\) where automated actions were applied.
+
+When the [App compromise](https://learn.microsoft.com/en-us/defender-xdr/automatic-attack-disruption#app-compromise) action succeeds, Defender disables the application's service principal in Microsoft Entra ID. To review the application's permissions and activity, [investigate the non-human identity](https://learn.microsoft.com/en-us/defender-xdr/investigate-non-human-identities#investigate-identity-details).
 
 ## Track the actions in the Action center
 
